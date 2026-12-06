@@ -17,7 +17,9 @@ Commands
   selftest                           convert + validate examples/worked_examples.*; exit 1 on any fatal
 
 Standard library only. `jsonschema` is used for V01 when it is installed (with a stdlib fallback).
-Validators implemented here: V01-V08, V10-V13, V15-V20 and the card checks (C01-C05).
+Validators implemented here: V01-V08, V10-V13, V15-V23 and the card checks (C01-C07).
+Tagged text carries PII as ⟦LABEL|…⟧, look-alikes as ⟦NEG:kind|…⟧ and, from prompt v3, credentials and
+one-time codes as ⟦SECRET:kind|…⟧. ⟦NEG:otp|…⟧, the tag of prompts v1 and v2, is read as ⟦SECRET:otp|…⟧.
 Not implemented (need corpus state or external resources): V09 blocklist, V14 near-duplicates.
 """
 from __future__ import annotations
@@ -40,6 +42,24 @@ LABEL_RE = {k: re.compile(v) for k, v in FORMATS["label_regex"].items()}
 NOT_PHONE_RE = re.compile(FORMATS["not_personal_phone"]["regex"])
 SAMPLE_VALUES = set(FORMATS["sample_values"])
 TODAY = dt.date.today()
+SECRET_RE = {k: re.compile(v) for k, v in FORMATS["secret_formats"].items() if not k.startswith("_") and isinstance(v, str)}
+SECRET_KINDS = set(SECRET_RE)
+DENIED_KEY_PREFIXES = tuple(FORMATS["secret_formats"]["denied_api_key_prefixes"])
+NEG_AS_SECRET = {"otp"}  # ⟦NEG:otp|…⟧ from prompts v1 and v2 is a secret, not a look-alike
+
+
+def _keyword_res(words):
+    """Two regexes: words without diacritics, for the folded text; words with them, for the text as written."""
+    def build(ws, edge):
+        ws = sorted(set(ws), key=len, reverse=True)
+        return re.compile(rf"(?<!{edge})(?:" + "|".join(map(re.escape, ws)) + rf")(?!{edge})") if ws else None
+    plain = [w for w in words if not re.search(r"[^\x00-\x7f]", w)]
+    return build(plain, "[a-z0-9]"), build([w for w in words if w not in plain], r"\w")
+
+
+CTX_WINDOW = FORMATS["ctx_keywords"]["window"]
+CTX_KW = {label: {level: _keyword_res(kw.get(level, [])) for level in ("strong", "weak")}
+          for label, kw in FORMATS["ctx_keywords"].items() if label.isupper()}
 
 STRUCTURED = {
     "NATIONAL_ID", "OLD_NATIONAL_ID", "PASSPORT", "TAX_CODE", "PHONE", "EMAIL", "BANK_ACCOUNT",
@@ -63,7 +83,7 @@ VIET_TEXT_LABELS = {"PERSON", "ADDRESS", "ORGANIZATION", "LOCATION"}  # spans wr
 
 OPEN, CLOSE = "⟦", "⟧"  # ⟦ ⟧
 TAG_RE = re.compile(
-    OPEN + r"(?:(NEG):([a-z_]+)|([A-Z_]+)((?:\+[A-Z_]+)*))(?:#([A-Za-z0-9_-]+))?\|([^" + OPEN + CLOSE + r"]*)" + CLOSE)
+    OPEN + r"(?:(NEG|SECRET):([a-z_]+)|([A-Z_]+)((?:\+[A-Z_]+)*))(?:#([A-Za-z0-9_-]+))?\|([^" + OPEN + CLOSE + r"]*)" + CLOSE)
 
 
 # ---------------------------------------------------------------- helpers
@@ -229,6 +249,66 @@ def value_error(label: str, norm: str) -> str | None:
     return None
 
 
+def fold_same_length(s: str) -> str:
+    """fold() one character at a time, so offsets into `s` still hold; '_' and '-' read as spaces
+    (phone_number, so-dien-thoai)."""
+    out = []
+    for c in s:
+        f = fold(c)
+        out.append(" " if c in "_-" else f if len(f) == 1 else c.lower() if len(c.lower()) == 1 else " ")
+    return "".join(out)
+
+
+def span_ctx(texts: tuple[str, str], s: dict) -> str | None:
+    """strong, weak or none: the best keyword level, over the span's label and alt labels, within the ctx
+    window around it. `texts` is (folded, lowered) from ctx_text, both with every tagged item blanked."""
+    labels = [l for l in [s["label"], *s.get("alt_labels", [])] if l in CTX_KW]
+    if not labels:
+        return None
+    lo, hi = max(0, s["start"] - CTX_WINDOW["before"]), s["end"] + CTX_WINDOW["after"]
+    windows = [t[lo:s["start"]] + " \n " + t[s["end"]:hi] for t in texts]
+    for level in ("strong", "weak"):
+        if any(rx and rx.search(w) for l in labels for rx, w in zip(CTX_KW[l][level], windows)):
+            return level
+    return "none"
+
+
+DATE_SHAPE = re.compile(r"\d{1,4}\s*[/.-]\s*\d{1,2}|\d{1,2}\s*thang\s*\d{1,2}|\b(?:19|20)\d{2}\b")
+
+
+def lookalike_of(text: str) -> list[str]:
+    """The regex labels whose value shape a look-alike has, that is, the detectors it can fool: a 12-digit
+    number is shaped like a citizen ID, a 16-digit one like a card number whatever its Luhn digit."""
+    t, d, out = text.strip(), digits(text), []
+    if re.fullmatch(r"\+?\d[\d .()-]*\d", t):
+        if len(d) == 12:
+            out += ["NATIONAL_ID", "DRIVER_LICENSE"]
+        if len(d) == 9:
+            out.append("OLD_NATIONAL_ID")
+        if len(d) == 10:
+            out.append("SOCIAL_INSURANCE")
+        if norm_phone(t) and not NOT_PHONE_RE.match(d):
+            out.append("PHONE")
+        if mst_ok(d):
+            out.append("TAX_CODE")
+        if 13 <= len(d) <= 19:
+            out.append("CARD_NUMBER")
+    elif re.fullmatch(r"[A-Za-z0-9 .-]+", t):
+        canon = re.sub(r"[^A-Z0-9]", "", t.upper())
+        if re.search(r"[A-Z]", canon) and re.search(r"\d", canon):
+            out += [l for l in ("PASSPORT", "LICENSE_PLATE", "HEALTH_INSURANCE") if LABEL_RE[l].match(canon)]
+    if LABEL_RE["EMAIL"].match(t):
+        out.append("EMAIL")
+    try:
+        ipaddress.ip_address(t)
+        out.append("IP_ADDRESS")
+    except ValueError:
+        pass
+    if len(t) <= 24 and DATE_SHAPE.search(fold(t)) and norm_dob(t):
+        out.append("DATE_OF_BIRTH")
+    return out
+
+
 def placeholder_like(d: str) -> bool:
     """True for sample-looking digit strings: known samples, 6+ identical or sequential digits."""
     if d in SAMPLE_VALUES:
@@ -272,17 +352,20 @@ def gen_card_number(rng, bank: str | None = None, scheme: str = "napas") -> str:
 
 # ---------------------------------------------------------------- tagged text -> record
 def parse_tagged(tagged: str):
-    """Return (text, spans, negatives). Offsets are Unicode code points into the NFC text."""
+    """Return (text, spans, negatives, secrets). Offsets are Unicode code points into the NFC text.
+    A secret may contain '|' (a password); a span or look-alike may not."""
     tagged = nfc(tagged)
-    out, spans, negs, pos = [], [], [], 0
+    out, spans, negs, secrets, pos = [], [], [], [], 0
     cursor = 0
     for m in TAG_RE.finditer(tagged):
         chunk = tagged[pos:m.start()]
         out.append(chunk)
         cursor += len(chunk)
-        neg, kind, label, alts, ref, surface = m.groups()
+        family, kind, label, alts, ref, surface = m.groups()
         item = {"start": cursor, "end": cursor + len(surface), "text": surface}
-        if neg:
+        if family == "SECRET" or (family == "NEG" and kind in NEG_AS_SECRET):
+            secrets.append({**item, "kind": kind})
+        elif family == "NEG":
             negs.append({**item, "kind": kind})
         else:
             spans.append({**item, "label": label, "alt_labels": [a for a in alts.split("+") if a], "ref": ref})
@@ -293,11 +376,23 @@ def parse_tagged(tagged: str):
     text = "".join(out)
     if OPEN in text or CLOSE in text or "|" in "".join(s["text"] for s in spans + negs):
         raise ValueError("malformed or nested tag")
-    return text, spans, negs
+    return text, spans, negs, secrets
+
+
+def ctx_text(text: str, items: list[dict]) -> tuple[str, str]:
+    """The text folded and lowercased, each with every tagged item blanked: what span_ctx searches."""
+    out = []
+    for t in (fold_same_length(text), "".join(c.lower() if len(c.lower()) == 1 else c for c in text)):
+        chars = list(t)
+        for it in items:
+            chars[it["start"]:it["end"]] = " " * (it["end"] - it["start"])
+        out.append("".join(chars))
+    return out[0], out[1]
 
 
 def to_record(gen: dict, card: dict, meta: dict) -> dict:
-    text, spans, negs = parse_tagged(gen["tagged_text"])
+    text, spans, negs, secrets = parse_tagged(gen["tagged_text"])
+    ctx_texts = ctx_text(text, spans + negs + secrets)
     attrs = {a["ref"]: a for a in gen.get("attrs") or []}
     used = set()
     for s in spans:
@@ -320,6 +415,13 @@ def to_record(gen: dict, card: dict, meta: dict) -> dict:
         if not s["alt_labels"]:
             del s["alt_labels"]
         s["tier"] = "org" if s.get("owner") == "org" else TIER.get(s["label"], "basic")
+        ctx = span_ctx(ctx_texts, s)
+        if ctx:
+            s["ctx"] = ctx
+    for n in negs:
+        shapes = lookalike_of(n["text"])
+        if shapes:
+            n["confusable_with"] = shapes
     unused = set(attrs) - used
     if unused:
         raise ValueError(f"attrs without a tag: {sorted(unused)}")
@@ -328,7 +430,7 @@ def to_record(gen: dict, card: dict, meta: dict) -> dict:
     return {
         "id": meta["id"], "text": text,
         "lang": "vi" if card["code_switch"] in ("none", "light") else "vi-en",
-        "axes": axes, "spans": spans, "negatives": negs,
+        "axes": axes, "spans": spans, "negatives": negs, "secrets": secrets,
         "has_pii": any(s["disclosed"] for s in spans),
         "persona_id": gen.get("persona_id"),
         "provenance": {"stage": meta["stage"], "model": meta["model"], "prompt_version": meta["prompt_version"],
@@ -340,13 +442,14 @@ def to_record(gen: dict, card: dict, meta: dict) -> dict:
 
 def to_tagged(rec: dict):
     """Stored record -> (tagged_text, attrs), the form shown to reviewers. Round-trips with to_record."""
-    items = [(s["start"], s["end"], s, False) for s in rec["spans"]] + \
-            [(n["start"], n["end"], n, True) for n in rec.get("negatives", [])]
+    items = [(s["start"], s["end"], s, None) for s in rec["spans"]] + \
+            [(n["start"], n["end"], n, "NEG") for n in rec.get("negatives", [])] + \
+            [(x["start"], x["end"], x, "SECRET") for x in rec.get("secrets", [])]
     out, pos, attrs, refs = [], 0, [], {}
-    for start, end, it, is_neg in sorted(items, key=lambda x: x[0]):
+    for start, end, it, family in sorted(items, key=lambda x: x[0]):
         out.append(rec["text"][pos:start])
-        if is_neg:
-            head = f"NEG:{it['kind']}"
+        if family:
+            head = f"{family}:{it['kind']}"
         else:
             head = "+".join([it["label"], *it.get("alt_labels", [])])
             plain = it["form"] == "complete" and it["disclosed"] and it.get("owner") != "org"
@@ -394,14 +497,16 @@ def pack_canon(label: str, value: str) -> str:
 
 
 def card_issues(rec: dict, card: dict, pack: dict | None = None, strict: bool = True):
-    """C01-C05: the record against its card and against its value pack. C05 is fatal in bulk, where the
+    """C01-C07: the record against its card and against its value pack. C05 is fatal in bulk, where the
     pack is the only allowed source of identifiers, and a warning in the seed stage, where other
     people in the scene may carry invented ones. A value within C05_ALTERED_MAX edits of a pack value
     of the same label is that pack value written wrongly, which is fatal in both stages. The message
     says which case it is: the pack has no such label, or it has another value for it. A span is in
     the pack when it equals a pack value as written or, for labels whose value is a number, by its
     digits; for the others (EMAIL, PASSPORT, HEALTH_INSURANCE, LICENSE_PLATE) by letters and digits,
-    so a value that shares only its digits with a pack value, or has none, is not taken as that value."""
+    so a value that shares only its digits with a pack value, or has none, is not taken as that value.
+    C06: a secret kind the card requires is missing (fatal). C07: the card asks for a look-alike shaped like
+    a regex label and no look-alike has that shape (warning)."""
     issues = []
     labels = {s["label"] for s in rec["spans"]} | {a for s in rec["spans"] for a in s.get("alt_labels", [])}
     for l in card.get("labels_required", []):
@@ -413,10 +518,17 @@ def card_issues(rec: dict, card: dict, pack: dict | None = None, strict: bool = 
             issues.append(("F", "C02", f"required form {f} missing"))
     if card.get("disclosed_example") and not any(not s["disclosed"] for s in rec["spans"]):
         issues.append(("F", "C02", "card requires a disclosed=false example span"))
-    kinds = {n["kind"] for n in rec["negatives"]}
+    secret_kinds = {x["kind"] for x in rec.get("secrets", [])}
+    kinds = {n["kind"] for n in rec["negatives"]} | secret_kinds  # cards before v3 list otp among negatives
     for k in card.get("negatives_required", []):
         if k not in kinds:
             issues.append(("W", "C03", f"required negative kind {k} missing"))
+    for k in card.get("secrets_required", []):
+        if k not in secret_kinds:
+            issues.append(("F", "C06", f"required secret {k} missing"))
+    for label in card.get("confusables_required", []):
+        if not any(label in n.get("confusable_with", []) for n in rec["negatives"]):
+            issues.append(("W", "C07", f"no look-alike shaped like {label}"))
     if rec["provenance"]["axis_card_id"] != card["axis_card_id"]:
         issues.append(("F", "C04", "axis_card_id mismatch"))
     if pack is not None:
@@ -435,7 +547,7 @@ def card_issues(rec: dict, card: dict, pack: dict | None = None, strict: bool = 
                     allowed.add("0" + digits(val)[2:])
                 by_label.setdefault("CARD_NUMBER" if key == "CARD_NUMBER_INTL" else key, set()).add(val)
         for k, val in pack.items():
-            if k in ("LOOKALIKES", "notes", "value_pack_id"):
+            if k in ("LOOKALIKES", "SECRETS", "CONFUSABLES", "notes", "value_pack_id"):
                 continue
             collect(k, val)
         pack_values = [v for vals in by_label.values() for v in vals]
@@ -615,6 +727,7 @@ def validate_record(rec: dict, persona: dict | None = None, schema_validator=Non
     I = []  # (level, code, message)
     add = lambda lvl, code, msg: I.append((lvl, code, msg))
     text, spans, negs, ax = rec["text"], rec["spans"], rec.get("negatives", []), rec["axes"]
+    secrets = rec.get("secrets", [])
 
     if schema_validator:  # V01
         for e in schema_validator.iter_errors(rec):
@@ -622,10 +735,10 @@ def validate_record(rec: dict, persona: dict | None = None, schema_validator=Non
     if text != nfc(text) or OPEN in text or CLOSE in text or re.search(r"[\x00-\x08\x0b-\x1f]", text):  # V02
         add("F", "V02", "text not NFC, contains tag characters, or control characters")
 
-    for s in spans + negs:  # V03
+    for s in spans + negs + secrets:  # V03
         if text[s["start"]:s["end"]] != s["text"] or not s["text"].strip():
             add("F", "V03", f"offsets do not match text for {s['text']!r}")
-    ordered = sorted(spans + negs, key=lambda s: (s["start"], s["end"]))  # V05 / V19
+    ordered = sorted(spans + negs + secrets, key=lambda s: (s["start"], s["end"]))  # V05 / V19
     for a, b in zip(ordered, ordered[1:]):
         if b["start"] < a["end"]:
             add("F", "V05", f"overlap: {a['text']!r} and {b['text']!r}")
@@ -653,8 +766,9 @@ def validate_record(rec: dict, persona: dict | None = None, schema_validator=Non
                 elif persona and s.get("owner") != "org" and label in ("NATIONAL_ID", "DATE_OF_BIRTH"):
                     pm.setdefault(label, []).append(persona_mismatch(label, norm, persona))
                 for alt in s.get("alt_labels", []):
-                    if label == "NATIONAL_ID" and alt == "TAX_CODE":
-                        # Circular 86/2024/TT-BTC (from 1 Jul 2025): 12-digit CCCD is the personal tax code
+                    if label == "NATIONAL_ID" and alt in ("TAX_CODE", "SOCIAL_INSURANCE"):
+                        # the 12-digit CCCD is the personal tax code from 1 Jul 2025 (Circular 86/2024/TT-BTC)
+                        # and the social insurance number from 1 Aug 2025 (Official Letter 1804/BHXH-QLT)
                         continue
                     alt_norm = norm_phone(s["text"]) if alt == "PHONE" else norm
                     err = value_error(alt, alt_norm or "")
@@ -741,6 +855,27 @@ def validate_record(rec: dict, persona: dict | None = None, schema_validator=Non
             if not (has_dual or has_adj or has_handle or has_neg):
                 add("W", "V10", "density=overlapping but no dual-role, adjacent-ID, name-in-handle, or PII-next-to-lookalike pattern found")
 
+    for x in secrets:  # V22 secrets: kind, format, invented key prefixes, no untagged repeat
+        kind = x.get("kind")
+        if kind not in SECRET_KINDS:
+            add("F", "V22", f"unknown secret kind {kind!r}")
+            continue
+        if not SECRET_RE[kind].match(x["text"]):
+            add("F", "V22", f"secret {kind} {x['text']!r} does not match its format")
+        if kind == "api_key" and x["text"].lower().startswith(DENIED_KEY_PREFIXES):
+            add("F", "V22", f"api_key {x['text'][:12]!r}... starts with a real provider's prefix; use an invented one")
+        if kind in ("otp", "pin") and placeholder_like(digits(x["text"])):
+            add("F", "V22", f"secret {kind} {x['text']!r} looks like a placeholder")
+        for m in re.finditer(r"(?<!\w)" + re.escape(x["text"]) + r"(?!\w)", text):
+            if not any(o["start"] <= m.start() and m.end() <= o["end"] for o in secrets):
+                add("F", "V22", f"unannotated repeat of secret {kind} {x['text']!r} at {m.start()}")
+                break
+
+    if ax["ctx_kw"] == "none":  # V23 the card asks for identifiers without introducing words
+        keyed = sorted({s["label"] for s in disclosed if s.get("ctx") == "strong"})
+        if keyed:
+            add("W", "V23", f"ctx_kw=none but a keyword introduces {', '.join(keyed)}")
+
     dia = sum(1 for c in text if c.isalpha() and has_diacritics(c))  # V11
     if ax["diacritics"] == "none" and dia:
         bad = sorted({w for w in re.findall(r"\w+", text) if has_diacritics(w)})[:5]
@@ -796,8 +931,8 @@ def validate_record(rec: dict, persona: dict | None = None, schema_validator=Non
     if not lo <= words <= hi * 1.15:
         add("W", "V13", f"{words} words outside the {ax['length']} band")
 
-    masked = list(text)  # V16 language mix on carrier text (outside spans & negatives)
-    for s in spans + negs:
+    masked = list(text)  # V16 language mix on carrier text (outside spans, negatives and secrets)
+    for s in spans + negs + secrets:
         for i in range(s["start"], s["end"]):
             masked[i] = " "
     cwords = re.findall(r"[A-Za-zÀ-ỹ]{2,}", "".join(masked))
@@ -886,7 +1021,8 @@ def validate_file(path: Path, personas: dict | None = None, quiet=False, packs: 
         for lvl, code, _ in issues:
             counts[(lvl, code)] = counts.get((lvl, code), 0) + 1
         if not quiet:
-            print(f"{'FAIL' if fatal else 'ok  '} {r['id']}  spans={len(r['spans'])} negatives={len(r.get('negatives', []))}")
+            print(f"{'FAIL' if fatal else 'ok  '} {r['id']}  spans={len(r['spans'])} negatives={len(r.get('negatives', []))}"
+                  f" secrets={len(r.get('secrets', []))}")
             for lvl, code, msg in issues:
                 print(f"     {lvl} {code} {msg}")
     print(f"\n{len(recs) - fatal_recs}/{len(recs)} records pass; issues by code: "

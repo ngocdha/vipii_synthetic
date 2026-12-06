@@ -1,0 +1,170 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8959611729, 8817166021. TAX_CODE, company: 0443082160, 3115493766. CARD_NUMBER: 9704322966692277 (domestic), 4562428043125454 (Visa).
+
+### Item ac-fill-test-000278
+Card:
+{
+ "axis_card_id": "ac-fill-test-000278",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "USERNAME",
+  "IP_ADDRESS"
+ ],
+ "negatives_required": [
+  "provider_org"
+ ],
+ "secrets_required": [
+  "otp",
+  "password"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER"
+ ],
+ "scenario": "Khách báo tài khoản sàn thương mại bị người lạ đăng nhập, gửi email kèm tên đăng nhập, địa chỉ IP lạ và mã thiết bị trong thông báo bảo mật"
+}
+Persona (use it exactly):
+{"persona_id": "p-00865", "name": "Đỗ Mỹ Châu", "gender": "female", "birth_year": 1998, "birth_province_code": "048", "carrier": "mobifone", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000278",
+ "USERNAME": "bechau98",
+ "IP_ADDRESS": "14.5.192.224",
+ "SECRETS": {
+  "otp": "595866",
+  "password": "Bienxanh!22"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "CARD_NUMBER",
+   "kind": "ref_id",
+   "value": "8458341489470145",
+   "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: marketplace account owner."
+ ]
+}
+
+### Item ac-fill-test-000281
+Card:
+{
+ "axis_card_id": "ac-fill-test-000281",
+ "fmt": "form",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER"
+ ],
+ "scenario": "Shipper đăng ký giao hàng cho sàn thương mại điện tử, nộp ảnh giấy phép lái xe, biển số xe máy, số căn cước và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-00830", "name": "Trần Văn Chính", "gender": "male", "birth_year": 1987, "birth_province_code": "022", "carrier": "vinaphone", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000281",
+ "DRIVER_LICENSE": "220204831272",
+ "LOOKALIKES": {
+  "ref_id": "HD2026222340"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "CARD_NUMBER",
+   "kind": "ref_id",
+   "value": "4108402848690870",
+   "how": "as an invoice lookup code (mã tra cứu hóa đơn), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the delivery rider signing up."
+ ]
+}
+
+### Item ac-fill-test-000284
+Card:
+{
+ "axis_card_id": "ac-fill-test-000284",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE",
+  "SOCIAL_INSURANCE",
+  "PHONE",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "hotline",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Người dân phản ánh ứng dụng định danh điện tử không hiển thị thẻ BHYT khi đi khám, gửi kèm số định danh, mã số BHXH, mã thẻ BHYT và ảnh chụp màn hình lỗi"
+}
+Persona (use it exactly):
+{"persona_id": "p-01356", "name": "Trần Quốc Lợi", "gender": "male", "birth_year": 2004, "birth_province_code": "012", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000284",
+ "HEALTH_INSURANCE": "GD4121273635156",
+ "SOCIAL_INSURANCE": "1273635156",
+ "PHONE": "+84347931774",
+ "NATIONAL_ID": "012204803568",
+ "LOOKALIKES": {
+  "hotline": "18003111"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "DATE_OF_BIRTH",
+   "kind": "non_dob_date",
+   "value": "16/01/2017",
+   "how": "as the issue date (ngày cấp) of the NATIONAL_ID document, right after its number"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the citizen reporting the problem."
+ ]
+}

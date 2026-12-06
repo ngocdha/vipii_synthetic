@@ -1,0 +1,168 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8536021461, 8626583049. TAX_CODE, company: 0393673581, 3156631824. CARD_NUMBER: 9704059554974192 (domestic), 4964616977483170 (Visa).
+
+### Item ac-fill-test-000405
+Card:
+{
+ "axis_card_id": "ac-fill-test-000405",
+ "fmt": "sms_zalo",
+ "domain": "healthcare",
+ "register": "teencode_heavy",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE",
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount",
+  "place_name"
+ ],
+ "scenario": "Người bệnh nhắn phòng khám tư hỏi khám ngoài giờ có được dùng thẻ BHYT không, đọc mã thẻ, nơi đăng ký khám ban đầu và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-00836", "name": "Hồ Phương Ly", "gender": "female", "birth_year": 2002, "birth_province_code": "066", "carrier": "mobifone", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000405",
+ "HEALTH_INSURANCE": "GD4080818455431",
+ "PHONE": "+84935511181",
+ "LOOKALIKES": {
+  "amount": "5.800.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: the patient asking."
+ ]
+}
+
+### Item ac-fill-test-000408
+Card:
+{
+ "axis_card_id": "ac-fill-test-000408",
+ "fmt": "chat_turn",
+ "domain": "legal",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "OLD_NATIONAL_ID",
+  "DATE_OF_BIRTH",
+  "NATIONAL_ID",
+  "PERSON",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "scenario": "Công chứng viên đối chiếu sổ tiết kiệm mở năm 2010 đứng tên số chứng minh nhân dân cũ của người mất với căn cước của các con để làm thủ tục thừa kế"
+}
+Persona (use it exactly):
+{"persona_id": "p-01883", "name": "Trần Văn Quốc", "gender": "male", "birth_year": 1954, "birth_province_code": "001", "carrier": "vinaphone", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000408",
+ "OLD_NATIONAL_ID": "256275617",
+ "DATE_OF_BIRTH": "1954-11-21",
+ "NATIONAL_ID": "001054844213",
+ "LOOKALIKES": {
+  "non_dob_date": "23/12/2026",
+  "amount": "554.000đ"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "child",
+   "name": "Trần Phúc Tiến",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1984-03-18",
+   "OLD_NATIONAL_ID": "069385762",
+   "NATIONAL_ID": "001084097654"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the deceased account holder.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000413
+Card:
+{
+ "axis_card_id": "ac-fill-test-000413",
+ "fmt": "json",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "placeholder"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Lập trình viên của cổng dịch vụ công viết script khởi tạo dữ liệu mẫu cho bảng công dân để kiểm thử, các dòng mẫu có họ tên, số định danh, ngày sinh và mã số thuế"
+}
+Persona (use it exactly):
+{"persona_id": "p-01671", "name": "Hồ Văn Toản", "gender": "male", "birth_year": 1982, "birth_province_code": "001", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000413",
+ "TAX_CODE": "8593565274",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Tiến Nguyên",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1986-04-07",
+   "TAX_CODE": "8661188813"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0980229895",
+   "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: sample citizen row.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

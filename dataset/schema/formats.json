@@ -302,5 +302,381 @@
       "357",
       "358"
     ]
+  },
+  "ctx_keywords": {
+    "_note": "Words that introduce an identifier. A word without diacritics matches the folded text (lowercase, no diacritics, '_' and '-' read as spaces); a word with diacritics matches the lowercased text as written, so 'thẻ' is not taken for the English 'the'. convert sets each regex-label span's ctx: strong when a strong word for its label (or an alt label) stands within `window` characters before or after it, weak for a weak word, none otherwise. Text inside other spans, look-alikes and secrets does not count. ctx slices the scores by keyword dependence; it is measured on the text a window-based rule sees, so a CSV header far from its cell does not count.",
+    "window": {
+      "before": 40,
+      "after": 16
+    },
+    "NATIONAL_ID": {
+      "strong": [
+        "cccd",
+        "can cuoc",
+        "the can cuoc",
+        "can cuoc cong dan",
+        "so dinh danh",
+        "ma dinh danh",
+        "dinh danh ca nhan",
+        "citizen id",
+        "national id",
+        "nationalid",
+        "id card",
+        "idcard",
+        "id number",
+        "idnumber",
+        "cmnd cccd"
+      ],
+      "weak": [
+        "so",
+        "ma so",
+        "id",
+        "cc",
+        "giay to",
+        "giay to tuy than",
+        "ma"
+      ]
+    },
+    "OLD_NATIONAL_ID": {
+      "strong": [
+        "cmnd",
+        "cmt",
+        "cmtnd",
+        "chung minh",
+        "chung minh nhan dan",
+        "chung minh thu",
+        "so cm",
+        "old id"
+      ],
+      "weak": [
+        "so",
+        "id",
+        "giay to",
+        "giay to tuy than"
+      ]
+    },
+    "PASSPORT": {
+      "strong": [
+        "ho chieu",
+        "passport",
+        "passport no",
+        "passportno",
+        "so hc",
+        "hc so",
+        "pp no"
+      ],
+      "weak": [
+        "so",
+        "no",
+        "visa",
+        "xuat canh"
+      ]
+    },
+    "DRIVER_LICENSE": {
+      "strong": [
+        "gplx",
+        "giay phep lai xe",
+        "bang lai",
+        "bang lai xe",
+        "blx",
+        "driver license",
+        "drivers license",
+        "driver s license",
+        "driving licence",
+        "driving license",
+        "licenseno",
+        "license no"
+      ],
+      "weak": [
+        "so",
+        "lai xe",
+        "hang b2",
+        "hang b1",
+        "hang a1",
+        "hang a",
+        "hang b",
+        "hang c",
+        "license"
+      ]
+    },
+    "LICENSE_PLATE": {
+      "strong": [
+        "bien so",
+        "bien so xe",
+        "bien kiem soat",
+        "bks",
+        "bsx",
+        "license plate",
+        "plate",
+        "plateno",
+        "plate no"
+      ],
+      "weak": [
+        "xe",
+        "xe may",
+        "o to",
+        "oto",
+        "car",
+        "bien"
+      ]
+    },
+    "TAX_CODE": {
+      "strong": [
+        "mst",
+        "ma so thue",
+        "ma thue",
+        "tax code",
+        "taxcode",
+        "tax id",
+        "tax no"
+      ],
+      "weak": [
+        "so",
+        "ma so",
+        "thue",
+        "tax"
+      ]
+    },
+    "SOCIAL_INSURANCE": {
+      "strong": [
+        "bhxh",
+        "bao hiem xa hoi",
+        "so so bhxh",
+        "ma bhxh",
+        "ma so bhxh",
+        "social insurance"
+      ],
+      "weak": [
+        "so",
+        "ma so",
+        "bao hiem",
+        "so so"
+      ]
+    },
+    "HEALTH_INSURANCE": {
+      "strong": [
+        "bhyt",
+        "bao hiem y te",
+        "the bhyt",
+        "ma the bhyt",
+        "health insurance"
+      ],
+      "weak": [
+        "ma the",
+        "so the",
+        "bao hiem",
+        "so",
+        "kham benh",
+        "thẻ"
+      ]
+    },
+    "BANK_ACCOUNT": {
+      "strong": [
+        "stk",
+        "so tai khoan",
+        "so tk",
+        "tai khoan",
+        "tk",
+        "account no",
+        "account number",
+        "accountno",
+        "accountnumber",
+        "acc no",
+        "bank account",
+        "chuyen khoan",
+        "ck"
+      ],
+      "weak": [
+        "so",
+        "ngan hang",
+        "bank",
+        "nh",
+        "vcb",
+        "tcb",
+        "mbbank",
+        "momo",
+        "vietcombank",
+        "bidv",
+        "vietinbank",
+        "techcombank",
+        "mb",
+        "agribank",
+        "acb",
+        "tpbank",
+        "sacombank",
+        "vpbank",
+        "vib",
+        "shb",
+        "hdbank",
+        "ocb",
+        "msb",
+        "lpbank"
+      ]
+    },
+    "CARD_NUMBER": {
+      "strong": [
+        "so the",
+        "the visa",
+        "the mastercard",
+        "the jcb",
+        "the napas",
+        "the atm",
+        "the tin dung",
+        "the ghi no",
+        "visa",
+        "mastercard",
+        "master card",
+        "jcb",
+        "napas",
+        "card number",
+        "cardnumber",
+        "card no",
+        "credit card",
+        "debit card",
+        "thẻ"
+      ],
+      "weak": [
+        "so",
+        "card",
+        "atm",
+        "the ngan hang"
+      ]
+    },
+    "PHONE": {
+      "strong": [
+        "sdt",
+        "so dien thoai",
+        "dien thoai",
+        "dt",
+        "dthoai",
+        "dd",
+        "di dong",
+        "phone",
+        "phonenumber",
+        "mobile",
+        "mobilephone",
+        "tel",
+        "zalo",
+        "lh",
+        "lien he",
+        "hotline ca nhan"
+      ],
+      "weak": [
+        "so",
+        "goi",
+        "call",
+        "nhan tin",
+        "sms",
+        "nhan",
+        "alo"
+      ]
+    },
+    "EMAIL": {
+      "strong": [
+        "email",
+        "e mail",
+        "mail",
+        "gmail",
+        "thu dien tu",
+        "hop thu"
+      ],
+      "weak": [
+        "gui",
+        "send",
+        "contact",
+        "lien he"
+      ]
+    },
+    "IP_ADDRESS": {
+      "strong": [
+        "ip",
+        "ipv4",
+        "ipv6",
+        "ip address",
+        "dia chi ip",
+        "remote addr",
+        "client ip",
+        "src ip",
+        "source ip",
+        "remote ip"
+      ],
+      "weak": [
+        "dia chi",
+        "address",
+        "host",
+        "server",
+        "login",
+        "dang nhap",
+        "from",
+        "src"
+      ]
+    },
+    "DATE_OF_BIRTH": {
+      "strong": [
+        "ngay sinh",
+        "sinh ngay",
+        "nam sinh",
+        "sinh nam",
+        "ns",
+        "sn",
+        "dob",
+        "d o b",
+        "date of birth",
+        "dateofbirth",
+        "birthdate",
+        "birth date",
+        "born",
+        "birthday"
+      ],
+      "weak": [
+        "sinh nhat",
+        "tuoi",
+        "birth"
+      ]
+    }
+  },
+  "secret_formats": {
+    "_note": "SECRET spans (prompt v3): credentials and one-time codes. They are neither PII nor look-alikes and are stored in the record's secrets list. V22 checks each kind's regex against the tagged text. api_key values must use an invented prefix: a real provider's prefix (denied_api_key_prefixes) is fatal, so secret scanners never fire on the dataset.",
+    "otp": "^(?:\\d[ -]?){3,7}\\d$",
+    "pin": "^\\d{4,6}$",
+    "cvv": "^\\d{3,4}$",
+    "card_expiry": "^(?:0[1-9]|1[0-2]) ?[/.-] ?(?:\\d{2}|20\\d{2})$",
+    "password": "^\\S{4,64}$",
+    "api_key": "^(?=.*[A-Za-z])(?=.*\\d)[A-Za-z0-9][A-Za-z0-9_.-]{15,127}$",
+    "denied_api_key_prefixes": [
+      "sk-",
+      "sk_live_",
+      "sk_test_",
+      "rk_live_",
+      "rk_test_",
+      "pk_live_",
+      "pk_test_",
+      "sk-ant-",
+      "sk-proj-",
+      "akia",
+      "asia",
+      "aiza",
+      "ya29.",
+      "ghp_",
+      "gho_",
+      "ghs_",
+      "ghu_",
+      "ghr_",
+      "github_pat_",
+      "glpat-",
+      "xoxb-",
+      "xoxp-",
+      "xoxa-",
+      "xoxs-",
+      "hf_",
+      "sg.",
+      "shpat_",
+      "shpss_",
+      "npm_",
+      "pypi-",
+      "dop_v1_",
+      "sq0atp-",
+      "eaac"
+    ]
   }
 }

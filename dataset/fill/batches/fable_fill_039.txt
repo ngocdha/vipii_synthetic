@@ -1,0 +1,69 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8475179000, 8752646549. TAX_CODE, company: 3734969756, 0553434697. CARD_NUMBER: 9704269855184298 (domestic), 4051800342053157 (Visa).
+
+### Item ac-fill-test-000207
+Card:
+{
+ "axis_card_id": "ac-fill-test-000207",
+ "fmt": "support_ticket",
+ "domain": "realestate_utilities",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "provider_org",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "PHONE"
+ ],
+ "scenario": "Ticket của ban quản lý ghi nhận thang máy tòa nhà chạy ồn và rung vào buổi tối, đã báo nhà thầu bảo trì, không nêu tên hay căn hộ nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "TK2026731750", "non_dob_date": "28/06/2026", "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "087203188218", "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"}, {"shape": "PHONE", "kind": "ref_id", "value": "0778884906", "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000227
+Card:
+{
+ "axis_card_id": "ac-fill-test-000227",
+ "fmt": "email",
+ "domain": "hr",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "placeholder",
+  "product_code"
+ ],
+ "secrets_required": [
+  "pin",
+  "password"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Thông báo nội bộ gửi các phòng ban mật khẩu wifi dành cho khách và mã PIN dùng máy in chung, áp dụng từ đầu tháng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "11/09/2026", "product_code": "KM747-A", "SECRETS": {"pin": "3529", "password": "free_8976"}, "CONFUSABLES": [{"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "18/07/2026", "how": "as the date of a meeting or activity beside the word 'sinh hoạt' (sinh hoạt chi bộ, sinh hoạt tổ dân phố)"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "9704736373042970", "how": "as an invoice lookup code (mã tra cứu hóa đơn), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

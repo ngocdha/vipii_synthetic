@@ -1,0 +1,157 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8501842925, 8258668188. TAX_CODE, company: 0522484176, 0373338793. CARD_NUMBER: 9704437513253470 (domestic), 4215587889430319 (Visa).
+
+### Item ac-fill-test-000032
+Card:
+{
+ "axis_card_id": "ac-fill-test-000032",
+ "fmt": "form",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "ref_id",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "PHONE",
+  "OLD_NATIONAL_ID"
+ ],
+ "scenario": "Mẫu tờ khai thay đổi thông tin cư trú còn để trống các ô, chỉ in sẵn tên các mục cần điền và hướng dẫn ghi, dùng để phát cho người dân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "TK2026950023", "non_dob_date": "23/12/2026", "CONFUSABLES": [{"shape": "PHONE", "kind": "ref_id", "value": "0329471199", "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"}, {"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "044663534", "how": "as a customer or member number (mã khách hàng, mã hội viên), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000035
+Card:
+{
+ "axis_card_id": "ac-fill-test-000035",
+ "fmt": "chat_turn",
+ "domain": "education",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PASSPORT",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "secrets_required": [
+  "cvv",
+  "card_expiry"
+ ],
+ "scenario": "Phụ huynh đóng học phí cho con đi du học bằng thẻ tín dụng, gửi email cho văn phòng tuyển sinh kèm số thẻ, ngày hết hạn, mã CVV, họ tên và số hộ chiếu của học sinh"
+}
+Persona (use it exactly):
+{"persona_id": "p-00683", "name": "Trần Hữu Thịnh", "gender": "male", "birth_year": 1979, "birth_province_code": "025", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000035",
+ "CARD_NUMBER": "4903902548960035",
+ "PASSPORT": "B1190942",
+ "DATE_OF_BIRTH": "1979-11-03",
+ "LOOKALIKES": {
+  "amount": "856.000đ"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "child",
+   "name": "Trần Văn Minh Khải",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2008-08-03",
+   "CARD_NUMBER": "4872205267113837",
+   "PASSPORT": "E73895524",
+   "card": "visa",
+   "bank": "OCB"
+  }
+ ],
+ "SECRETS": {
+  "cvv": "215",
+  "card_expiry": "10/31"
+ },
+ "notes": [
+  "The persona's part in this scene: the parent paying the tuition.",
+  "CARD_NUMBER is an international Visa card.",
+  "Keep this message very brief (10-25 words), like a real quick chat or SMS.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000038
+Card:
+{
+ "axis_card_id": "ac-fill-test-000038",
+ "fmt": "multi_turn",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "PERSON",
+  "LICENSE_PLATE"
+ ],
+ "negatives_required": [
+  "hotline"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER"
+ ],
+ "scenario": "Người dân phản ánh lên tổng đài vì giấy phép lái xe và giấy đăng ký xe đã tích hợp mà không hiện trên ứng dụng định danh điện tử, đọc số giấy phép lái xe, biển số xe và số định danh"
+}
+Persona (use it exactly):
+{"persona_id": "p-01629", "name": "Lê Mai Xuân", "gender": "female", "birth_year": 1987, "birth_province_code": "056", "carrier": "mobifone", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000038",
+ "DRIVER_LICENSE": "561156025779",
+ "LICENSE_PLATE": "79-P6 650.71",
+ "LOOKALIKES": {
+  "hotline": "18009056"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "CARD_NUMBER",
+   "kind": "ref_id",
+   "value": "5694743477886990",
+   "how": "as a waybill number (mã vận đơn), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the citizen whose licence does not show."
+ ]
+}

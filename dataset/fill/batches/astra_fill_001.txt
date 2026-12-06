@@ -1,0 +1,173 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8120868561, 8820518604. TAX_CODE, company: 0105300988, 3601421512. CARD_NUMBER: 9704413109844378 (domestic), 4506995545073571 (Visa).
+
+### Item ac-fill-dev-000003
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000003",
+ "fmt": "sms_zalo",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "LICENSE_PLATE",
+  "OLD_NATIONAL_ID",
+  "PERSON",
+  "PHONE",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "place_name",
+  "amount"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Người bán xe máy cũ nhắn người mua ảnh giấy đăng ký xe cấp năm 2014 còn ghi số CMND 9 số, kèm biển số và số căn cước hiện tại để hai bên đi làm thủ tục sang tên"
+}
+Persona (use it exactly):
+{"persona_id": "p-00847", "name": "Trần Văn Nguyên", "gender": "male", "birth_year": 1962, "birth_province_code": "031", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000003",
+ "LICENSE_PLATE": "15-X2 497.49",
+ "OLD_NATIONAL_ID": "201873303",
+ "PHONE": "+84972869323",
+ "NATIONAL_ID": "031062024947",
+ "LOOKALIKES": {
+  "amount": "39.700.000 VND"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Hồng Sen",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2004-11-10",
+   "LICENSE_PLATE": "68H-912.62",
+   "PHONE": "+84557405060",
+   "NATIONAL_ID": "091304859172"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "DATE_OF_BIRTH",
+   "kind": "non_dob_date",
+   "value": "05/03/2008",
+   "how": "as the issue date (ngày cấp) of the OLD_NATIONAL_ID document, right after its number"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the seller of the used motorbike.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-dev-000004
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000004",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "mixed",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PASSPORT",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "secrets_required": [
+  "cvv",
+  "card_expiry"
+ ],
+ "scenario": "Khách gọi đặt phòng khách sạn ở nước ngoài, lễ tân đề nghị đọc số thẻ, ngày hết hạn và mã CVV để giữ phòng cùng số hộ chiếu để đăng ký lưu trú, rồi gửi email xác nhận"
+}
+Persona (use it exactly):
+{"persona_id": "p-00355", "name": "Phạm Khắc Thông", "gender": "male", "birth_year": 1982, "birth_province_code": "031", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000004",
+ "CARD_NUMBER": "9704075198566889",
+ "PASSPORT": "C4859122",
+ "PHONE": "+84390342795",
+ "LOOKALIKES": {
+  "amount": "620k"
+ },
+ "SECRETS": {
+  "cvv": "490",
+  "card_expiry": "12/27"
+ },
+ "notes": [
+  "The persona's part in this scene: the guest booking the room."
+ ]
+}
+
+### Item ac-fill-dev-000006
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000006",
+ "fmt": "support_ticket",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OLD_NATIONAL_ID",
+  "EMAIL",
+  "PERSON",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Khách hàng lâu năm ra quầy cập nhật giấy tờ vì ngân hàng vẫn lưu số chứng minh nhân dân 9 số, giao dịch viên đối chiếu với số căn cước mới"
+}
+Persona (use it exactly):
+{"persona_id": "p-01586", "name": "Trần Thị Dung", "gender": "female", "birth_year": 1986, "birth_province_code": "079", "carrier": "vinaphone", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000006",
+ "OLD_NATIONAL_ID": "293505019",
+ "EMAIL": "tdung.tran@icloud.com",
+ "DATE_OF_BIRTH": "1986-05-17",
+ "LOOKALIKES": {
+  "non_dob_date": "18/03/2026",
+  "ref_id": "DH2026730906"
+ },
+ "notes": [
+  "The persona's part in this scene: the long-time customer."
+ ]
+}

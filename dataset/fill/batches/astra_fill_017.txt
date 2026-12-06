@@ -1,0 +1,121 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8188279516, 8698484470. TAX_CODE, company: 0455856161, 3192260237. CARD_NUMBER: 9704039066951078 (domestic), 4333025180178607 (Visa).
+
+### Item ac-fill-dev-000086
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000086",
+ "fmt": "multi_turn",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "LICENSE_PLATE"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Khách thuê xe ô tô tự lái qua ứng dụng, cửa hàng yêu cầu gửi giấy phép lái xe, số căn cước và số điện thoại, rồi nhắn lại biển số chiếc xe được giao"
+}
+Persona (use it exactly):
+{"persona_id": "p-00935", "name": "Tôn Như Thu", "gender": "female", "birth_year": 1995, "birth_province_code": "036", "carrier": "viettel", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000086",
+ "DRIVER_LICENSE": "361259689800",
+ "LICENSE_PLATE": "18-H6 946.27",
+ "LOOKALIKES": {
+  "amount": "85k"
+ },
+ "notes": [
+  "The persona's part in this scene: the customer renting the car."
+ ]
+}
+
+### Item ac-fill-dev-000088
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000088",
+ "fmt": "llm_output",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "heavy",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "LICENSE_PLATE"
+ ],
+ "negatives_required": [
+  "product_code",
+  "amount"
+ ],
+ "scenario": "Người bán ô tô dán hợp đồng mua bán xe vào khung chat nhờ trợ lý AI kiểm tra xem đã đủ thông tin cho thủ tục sang tên hay chưa, hợp đồng có hai bên và biển số"
+}
+Persona (use it exactly):
+{"persona_id": "p-01348", "name": "Nguyễn Trường", "gender": "male", "birth_year": 1989, "birth_province_code": "066", "carrier": "mobifone", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000088",
+ "LICENSE_PLATE": "47-E2 319.66",
+ "LOOKALIKES": {
+  "product_code": "KM221-A",
+  "amount": "522k"
+ },
+ "notes": [
+  "The persona's part in this scene: car seller."
+ ]
+}
+
+### Item ac-fill-dev-000090
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000090",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "product_code"
+ ],
+ "secrets_required": [
+  "password",
+  "api_key"
+ ],
+ "confusables_required": [
+  "PHONE",
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Kỹ sư dán đoạn mã Python gọi API gửi email giao dịch vào trợ lý AI nhờ tối ưu, đoạn mã để lộ khóa API và mật khẩu máy chủ SMTP"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "SP083N", "SECRETS": {"password": "Sontra@9430", "api_key": "vtk_live_ghAjmOvr0gdvMd7lDFO4yWgt9zWRyIsr8OlSisvo"}, "CONFUSABLES": [{"shape": "PHONE", "kind": "ref_id", "value": "0875998923", "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"}, {"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "25/10/2019", "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

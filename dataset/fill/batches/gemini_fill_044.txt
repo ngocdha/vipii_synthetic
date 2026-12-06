@@ -1,0 +1,121 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8574384096, 8878461296. TAX_CODE, company: 3553758231, 3677328506. CARD_NUMBER: 9704417015754340 (domestic), 4006397595979234 (Visa).
+
+### Item ac-fill-test-000431
+Card:
+{
+ "axis_card_id": "ac-fill-test-000431",
+ "fmt": "form",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "split"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OLD_NATIONAL_ID",
+  "EMAIL",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "place_name"
+ ],
+ "scenario": "Chủ thuê bao đến cửa hàng chuẩn hóa thông tin SIM chính chủ, nhân viên quét căn cước và chụp ảnh khuôn mặt để đối chiếu sinh trắc học"
+}
+Persona (use it exactly):
+{"persona_id": "p-00152", "name": "Lê Thị Vân", "gender": "female", "birth_year": 1972, "birth_province_code": "036", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000431",
+ "OLD_NATIONAL_ID": "028977433",
+ "EMAIL": "letvan09@gmail.com",
+ "NATIONAL_ID": "036172542381",
+ "notes": [
+  "The persona's part in this scene: SIM owner."
+ ]
+}
+
+### Item ac-fill-test-000454
+Card:
+{
+ "axis_card_id": "ac-fill-test-000454",
+ "fmt": "document",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "dense",
+ "length": "long",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OLD_NATIONAL_ID",
+  "PHONE",
+  "ADDRESS",
+  "OTHER_ID",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "hotline",
+  "non_dob_date"
+ ],
+ "scenario": "Người mới mua nhà làm thủ tục đổi tên chủ hợp đồng mua bán điện, nộp căn cước, giấy tờ nhà và nhắc mã khách hàng cùng số CMND cũ của chủ trước"
+}
+Persona (use it exactly):
+{"persona_id": "p-00675", "name": "Trần Văn Hưng", "gender": "male", "birth_year": 1969, "birth_province_code": "079", "carrier": "vinaphone", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000454",
+ "OLD_NATIONAL_ID": "208345348",
+ "PHONE": "+84910902410",
+ "ADDRESS": "269 Nguyễn Trãi, phường Bến Thành, TP. Hồ Chí Minh",
+ "OTHER_ID": {
+  "kind": "mã khách hàng",
+  "value": "KH-892596"
+ },
+ "NATIONAL_ID": "079069309502",
+ "ORG": {
+  "name": "Công ty TNHH Thương mại Trí Việt Phát",
+  "TAX_CODE": "4016724774",
+  "PHONE": "+842830941738",
+  "ADDRESS": "174 Nguyễn Văn Linh, phường Tân Hưng, TP. Hồ Chí Minh"
+ },
+ "LOOKALIKES": {
+  "hotline": "1900141963",
+  "non_dob_date": "06/08/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Lê Mạnh Chính",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1983-07-06",
+   "OLD_NATIONAL_ID": "328395666",
+   "PHONE": "+84393616760",
+   "NATIONAL_ID": "086083925747",
+   "ADDRESS": "tổ 1, 200 Mậu Thân, phường Tân Ngãi, tỉnh Vĩnh Long"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: new house buyer changing electricity contract.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

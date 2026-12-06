@@ -1,0 +1,152 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8351571663, 8525362082. TAX_CODE, company: 3123544446, 0192502240. CARD_NUMBER: 9704494110562613 (domestic), 4182988013014731 (Visa).
+
+### Item ac-fill-test-000229
+Card:
+{
+ "axis_card_id": "ac-fill-test-000229",
+ "fmt": "chat_turn",
+ "domain": "legal",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dashed",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "hotline",
+  "amount",
+  "placeholder"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "OLD_NATIONAL_ID"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI chung chung về các loại giấy tờ thường cần khi công chứng hợp đồng mua bán nhà, không nêu thông tin cá nhân nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"hotline": "1900002435", "amount": "349k", "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "083148083931", "how": "as an order or contract number (mã đơn, số hợp đồng), written bare, never as anyone's own identifier"}, {"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "143341337", "how": "as a receipt or form number (số phiếu, số biên lai), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000232
+Card:
+{
+ "axis_card_id": "ac-fill-test-000232",
+ "fmt": "form",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "spaced",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "EMAIL",
+  "PHONE",
+  "LICENSE_PLATE"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Tài xế xe khách nộp hồ sơ xin việc cho nhà xe, ghi giấy phép lái xe hạng D, ngày sinh, số điện thoại và biển số những xe từng lái"
+}
+Persona (use it exactly):
+{"persona_id": "p-01104", "name": "Nguyễn Văn Dũng", "gender": "male", "birth_year": 1993, "birth_province_code": "044", "carrier": "mobifone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000232",
+ "DRIVER_LICENSE": "400212020013",
+ "DATE_OF_BIRTH": "1993-02-27",
+ "EMAIL": "dung.nv@congnghedainamson.com.vn",
+ "PHONE": "+84769914447",
+ "LICENSE_PLATE": "37-Z5 475.97",
+ "ORG": {
+  "name": "Công ty TNHH MTV Công nghệ Đại Nam Sơn",
+  "TAX_CODE": "0537157774",
+  "PHONE": "+842343347340",
+  "ADDRESS": "số 139 đường Nguyễn Huệ, phường Nam Đông Hà, tỉnh Quảng Trị"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "23/04/2026"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "DATE_OF_BIRTH",
+   "kind": "non_dob_date",
+   "value": "17/12/2019",
+   "how": "as the issue date (ngày cấp) of the DRIVER_LICENSE document, right after its number"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the bus driver applying.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-fill-test-000235
+Card:
+{
+ "axis_card_id": "ac-fill-test-000235",
+ "fmt": "multi_turn",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PASSPORT",
+  "NATIONAL_ID",
+  "PHONE",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "scenario": "Người dân hỏi cán bộ qua chat cách làm hộ chiếu mới vì hộ chiếu cũ sắp hết hạn, đọc số hộ chiếu cũ, số căn cước và ngày sinh để cán bộ kiểm tra"
+}
+Persona (use it exactly):
+{"persona_id": "p-00667", "name": "Nguyễn Thúy Sen", "gender": "female", "birth_year": 1983, "birth_province_code": "031", "carrier": "vinaphone", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000235",
+ "PASSPORT": "B4422877",
+ "NATIONAL_ID": "031183715736",
+ "PHONE": "+84887799237",
+ "DATE_OF_BIRTH": "1983-06-26",
+ "LOOKALIKES": {
+  "amount": "8.900.000 VND",
+  "non_dob_date": "07/07/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: citizen renewing passport."
+ ]
+}

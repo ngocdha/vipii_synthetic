@@ -1,0 +1,188 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8146000709, 8762135649. TAX_CODE, company: 3746086233, 0474123106. CARD_NUMBER: 9704185645718528 (domestic), 4457747396733392 (Visa).
+
+### Item ac-fill-test-000003
+Card:
+{
+ "axis_card_id": "ac-fill-test-000003",
+ "fmt": "log",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE",
+  "IP_ADDRESS",
+  "EMAIL",
+  "NATIONAL_ID",
+  "USERNAME",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "hotline",
+  "ref_id"
+ ],
+ "secrets_required": [
+  "otp",
+  "pin"
+ ],
+ "scenario": "Khách mở tài khoản trên ứng dụng ngân hàng không kích hoạt được Smart OTP, nhắn tổng đài kèm số điện thoại, số căn cước và mã PIN Smart OTP vừa đặt"
+}
+Persona (use it exactly):
+{"persona_id": "p-00383", "name": "Đinh Đình Mạnh", "gender": "male", "birth_year": 1968, "birth_province_code": "040", "carrier": "vinaphone", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000003",
+ "PHONE": "+84815385879",
+ "IP_ADDRESS": "171.159.79.115",
+ "EMAIL": "manhddinh1968@gmail.com",
+ "NATIONAL_ID": "040068506048",
+ "USERNAME": "manh_dn68",
+ "LOOKALIKES": {
+  "hotline": "1900245410",
+  "ref_id": "GD2026213929"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trần Quốc Công",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2003-09-18",
+   "PHONE": "+84983918343",
+   "IP_ADDRESS": "222.153.34.54",
+   "EMAIL": "cong.tran@yahoo.com",
+   "NATIONAL_ID": "001203499694",
+   "USERNAME": "cong_dn03"
+  }
+ ],
+ "SECRETS": {
+  "otp": "579186",
+  "pin": "458525"
+ },
+ "notes": [
+  "The persona's part in this scene: the new customer.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000006
+Card:
+{
+ "axis_card_id": "ac-fill-test-000006",
+ "fmt": "table_csv",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "mixed",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "split"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OTHER_ID",
+  "SOCIAL_INSURANCE",
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Bảng lương tháng xuất CSV từ hệ thống payroll gồm mã nhân viên, mã số thuế cá nhân, số tài khoản ngân hàng, lương thực nhận và mã số BHXH"
+}
+Persona (use it exactly):
+{"persona_id": "p-00986", "name": "Nguyễn Thành Vỹ", "gender": "male", "birth_year": 1996, "birth_province_code": "040", "carrier": "viettel", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000006",
+ "OTHER_ID": {
+  "kind": "mã nhân viên",
+  "value": "EMP-77034"
+ },
+ "SOCIAL_INSURANCE": "4042504759",
+ "TAX_CODE": "8976595643",
+ "LOOKALIKES": {
+  "ref_id": "YC2026674245"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Phạm Văn Vinh",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1958-05-15",
+   "SOCIAL_INSURANCE": "2541799006",
+   "TAX_CODE": "8115555732"
+  },
+  {
+   "relation": "other",
+   "name": "Trần Văn Tú",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1975-08-27",
+   "SOCIAL_INSURANCE": "8063839133",
+   "TAX_CODE": "8586202777"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: employee on payroll list.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000009
+Card:
+{
+ "axis_card_id": "ac-fill-test-000009",
+ "fmt": "json",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "placeholder"
+ ],
+ "scenario": "Lập trình viên của cổng dịch vụ công viết script khởi tạo dữ liệu mẫu cho bảng công dân để kiểm thử, các dòng mẫu có họ tên, số định danh, ngày sinh và mã số thuế"
+}
+Persona (use it exactly):
+{"persona_id": "p-01335", "name": "Phạm Trọng Đạt", "gender": "male", "birth_year": 1989, "birth_province_code": "092", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000009",
+ "TAX_CODE": "8905390470",
+ "ORG": {
+  "name": "Công ty TNHH Công nghệ Đại Nam Sơn",
+  "TAX_CODE": "3579754545",
+  "PHONE": "+842836797065",
+  "ADDRESS": "125/27/20 Lê Đức Thọ, phường An Hội Tây, TP. Hồ Chí Minh"
+ },
+ "notes": [
+  "The persona's part in this scene: sample citizen row.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

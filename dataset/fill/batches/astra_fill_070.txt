@@ -1,0 +1,103 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8981969887, 8188533466. TAX_CODE, company: 3537604668, 0333165174. CARD_NUMBER: 9704156868659582 (domestic), 4432308230335363 (Visa).
+
+### Item ac-fill-test-000179
+Card:
+{
+ "axis_card_id": "ac-fill-test-000179",
+ "fmt": "log",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "amount",
+  "non_dob_date"
+ ],
+ "secrets_required": [
+  "api_key"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Ticket nội bộ báo webhook thanh toán bị từ chối vì sai chữ ký, kèm khóa bí mật đang cấu hình, mã giao dịch và thời điểm lỗi"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "TK2026418933", "amount": "25.500.000 VND", "non_dob_date": "26/10/2026", "SECRETS": {"api_key": "nvk-PI0gH18Gxn78tcB2VbCv902J"}, "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "058062230334", "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "46A08021", "how": "as a product SKU (mã hàng), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000182
+Card:
+{
+ "axis_card_id": "ac-fill-test-000182",
+ "fmt": "sms_zalo",
+ "domain": "realestate_utilities",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "place_name",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH",
+  "PHONE"
+ ],
+ "scenario": "Bảng giá thuê căn hộ mẫu theo từng loại diện tích và tầng tại một tòa chung cư, kèm các khoản phí chung, gửi cho khách qua email và Zalo"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "657k", "product_code": "GOI117", "CONFUSABLES": [{"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "16/10/2022", "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"}, {"shape": "PHONE", "kind": "ref_id", "value": "0977940321", "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000186
+Card:
+{
+ "axis_card_id": "ac-fill-test-000186",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date",
+  "hotline"
+ ],
+ "secrets_required": [
+  "api_key"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Log hệ thống tổng đài SMS ghi lỗi xác thực khi gọi API của đối tác, mỗi dòng in kèm khóa API đang dùng và mã lỗi"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "YC2026207934", "non_dob_date": "15/08/2026", "hotline": "18001140", "SECRETS": {"api_key": "dpk_Hl1WJHPsrztwEaeMBLz1gottUndD6rWL"}, "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "033218072464", "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"}, {"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "14/11/2024", "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

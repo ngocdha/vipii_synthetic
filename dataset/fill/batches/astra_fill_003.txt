@@ -1,0 +1,170 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8520332711, 8890707700. TAX_CODE, company: 0146637500, 3714716475. CARD_NUMBER: 9704226517115177 (domestic), 4694630217320537 (Visa).
+
+### Item ac-fill-testood-000003
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000003",
+ "fmt": "chat_turn",
+ "domain": "hr",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "SOCIAL_INSURANCE",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "scenario": "Nhân viên đã nghỉ việc gửi email nhờ công ty chốt sổ BHXH để làm hồ sơ trợ cấp thất nghiệp, ghi mã số BHXH nay là số định danh, số tài khoản và email cá nhân"
+}
+Persona (use it exactly):
+{"persona_id": "p-00682", "name": "Bùi Văn Vinh", "gender": "male", "birth_year": 1974, "birth_province_code": "030", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000003",
+ "SOCIAL_INSURANCE": "030074912957",
+ "EMAIL": "vinh.bv@cokhiminhlong.com.vn",
+ "LOOKALIKES": {
+  "amount": "1.100.000 VND",
+  "non_dob_date": "23/07/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: the former employee.",
+  "The social insurance number is the citizen ID number, as it has been since 1 August 2025: tag it NATIONAL_ID+SOCIAL_INSURANCE."
+ ]
+}
+
+### Item ac-fill-testood-000004
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000004",
+ "fmt": "code",
+ "domain": "healthcare",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE",
+  "OTHER_ID",
+  "PERSON",
+  "USERNAME",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "ref_id"
+ ],
+ "scenario": "Log hệ thống HIS ghi lỗi đồng bộ dữ liệu giám định BHYT lên cổng BHXH, có mã thẻ BHYT và mã bệnh nhân của các lượt khám bị từ chối"
+}
+Persona (use it exactly):
+{"persona_id": "p-00256", "name": "Dương Thị Diệu", "gender": "female", "birth_year": 1982, "birth_province_code": "012", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000004",
+ "HEALTH_INSURANCE": "DN4797915713260",
+ "OTHER_ID": {
+  "kind": "mã bệnh nhân",
+  "value": "BN60990643"
+ },
+ "USERNAME": "duongdieu.1982",
+ "EMAIL": "dieutduong1982@gmail.com",
+ "LOOKALIKES": {
+  "ref_id": "YC2026268187"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Kiều Sen",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2004-03-09",
+   "HEALTH_INSURANCE": "GD4010152649308",
+   "USERNAME": "sen.nguyen03",
+   "EMAIL": "sennguyen04@yahoo.com"
+  },
+  {
+   "relation": "other",
+   "name": "Phạm Văn Thuận",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1966-07-01",
+   "HEALTH_INSURANCE": "HC4686889764698",
+   "USERNAME": "thuan.pham14",
+   "EMAIL": "thuanvpham1966@gmail.com"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: patient in HIS log.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-testood-000007
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000007",
+ "fmt": "ocr",
+ "domain": "insurance",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "heavy",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "confusables_required": [
+  "PASSPORT"
+ ],
+ "scenario": "Anh Thái bị tai nạn xe máy ở Thái Bình, nộp hồ sơ bồi thường TNDS gồm biên bản, biển số, giấy phép lái xe, vị trí và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-00635", "name": "Nguyễn Văn Thái", "gender": "male", "birth_year": 1962, "birth_province_code": "001", "carrier": "vinaphone", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000007",
+ "DRIVER_LICENSE": "010145717545",
+ "CONFUSABLES": [
+  {
+   "shape": "PASSPORT",
+   "kind": "product_code",
+   "value": "LH1521442",
+   "how": "as a product, model or batch code (mã sản phẩm, mã lô), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: Thai, man in motorbike accident."
+ ]
+}

@@ -1,0 +1,115 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8923816810, 8528729966. TAX_CODE, company: 3765976739, 3182111765. CARD_NUMBER: 9704373265617895 (domestic), 4436965602864902 (Visa).
+
+### Item ac-fill-test-000298
+Card:
+{
+ "axis_card_id": "ac-fill-test-000298",
+ "fmt": "document",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "dashed",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "CARD_NUMBER",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "amount",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Bản kê khai tài sản chung trong vụ ly hôn liệt kê tài khoản ngân hàng, thẻ tín dụng, sổ tiết kiệm của hai vợ chồng và giá trị từng khoản"
+}
+Persona (use it exactly):
+{"persona_id": "p-00230", "name": "Vũ Hoàng Đạt", "gender": "male", "birth_year": 1966, "birth_province_code": "011", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000298",
+ "CARD_NUMBER": "4726725229056608",
+ "BANK_ACCOUNT": "394087782",
+ "LOOKALIKES": {
+  "amount": "276k",
+  "ref_id": "HD2026832016"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "spouse",
+   "name": "Lương Thị Kiều",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1970-07-09",
+   "CARD_NUMBER": "4713368006257001",
+   "BANK_ACCOUNT": "565160352",
+   "card": "visa",
+   "bank": "VIB"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "LICENSE_PLATE",
+   "kind": "product_code",
+   "value": "18V87031",
+   "how": "as a product SKU (mã hàng), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: spouse in divorce asset declaration.",
+  "CARD_NUMBER is an international Visa card.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000315
+Card:
+{
+ "axis_card_id": "ac-fill-test-000315",
+ "fmt": "llm_output",
+ "domain": "healthcare",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PASSPORT"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Bệnh nhân người Hàn Quốc đến khám tổng quát, lễ tân nhập hộ chiếu, quốc tịch, tôn giáo vì chế độ ăn, ngày sinh, rồi nhờ AI dịch phiếu kết quả khám sang tiếng Hàn"
+}
+Persona (use it exactly):
+{"persona_id": "p-00010", "name": "Park Ji-ho", "gender": "male", "nationality": "Hàn Quốc", "birth_year": 1974, "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000315",
+ "PASSPORT": "M19574900",
+ "LOOKALIKES": {
+  "ref_id": "HD2026539587",
+  "amount": "40.300.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: Korean patient at checkup."
+ ]
+}

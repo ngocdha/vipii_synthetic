@@ -1,0 +1,66 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8205043880, 8581132477. TAX_CODE, company: 0591025399, 0484277056. CARD_NUMBER: 9704325279881461 (domestic), 4531162127243101 (Visa).
+
+### Item ac-fill-testood-000012
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000012",
+ "fmt": "ocr",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "mixed",
+ "num_fmt": "dashed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "ref_id",
+  "amount"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH",
+  "PHONE"
+ ],
+ "scenario": "Mẫu hợp đồng lao động để trống các ô họ tên, căn cước, mức lương, chỉ in sẵn các điều khoản chung về thử việc và nghỉ phép"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "GD2026998350", "amount": "278.000đ", "CONFUSABLES": [{"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "10/07/2026", "how": "as the date of a meeting or activity beside the word 'sinh hoạt' (sinh hoạt chi bộ, sinh hoạt tổ dân phố)"}, {"shape": "PHONE", "kind": "ref_id", "value": "0352456096", "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-testood-000035
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000035",
+ "fmt": "document",
+ "domain": "insurance",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "provider_org",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "OLD_NATIONAL_ID",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Biểu phí bảo hiểm trách nhiệm dân sự bắt buộc cho xe máy và ô tô theo loại xe và số chỗ ngồi, gửi cho khách và đăng trên website công ty"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "840k", "product_code": "ST505", "non_dob_date": "05/07/2026", "CONFUSABLES": [{"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "361751236", "how": "as a customer or member number (mã khách hàng, mã hội viên), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "58B7819", "how": "as a product SKU (mã hàng), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

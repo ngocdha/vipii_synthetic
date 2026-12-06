@@ -42,7 +42,9 @@ output can be read, checked and, where needed, written by hand. Field meanings a
 | length | short, medium, long, xlong |
 | address_era | pre_2025, post_2025, both, na |
 | form_targets | any of complete, partial, masked, obfuscated, split |
-| negatives_required | any of hotline, amount, ref_id, non_dob_date, product_code, provider_org, place_name, name_as_word, otp, placeholder |
+| negatives_required | any of hotline, amount, ref_id, non_dob_date, product_code, provider_org, place_name, name_as_word, placeholder; `otp` only on cards planned before prompt v3, where it is written as a secret |
+| secrets_required | fill cards only: any of otp, pin, cvv, card_expiry, password, api_key |
+| confusables_required | fill cards only: regex labels whose shape a look-alike in the record must copy (NATIONAL_ID, OLD_NATIONAL_ID, PHONE, CARD_NUMBER, PASSPORT, LICENSE_PLATE, DATE_OF_BIRTH) |
 
 ## Scenario
 
@@ -201,6 +203,36 @@ Built per card from the persona: only what the card requires, in canonical form.
   `overlapping` cards, the card scheme when the number is an international one, and the free-text
   labels the model has to write itself (HEALTH, FINANCIAL_INFO, LOCATION, CRIMINAL_RECORD,
   POLITICAL_VIEW, SEXUAL_ORIENTATION, BIOMETRIC).
+- `LOOKALIKES` holds a value for each look-alike kind the card requires that a generator could get
+  wrong (hotline, amount, ref_id, non_dob_date, product_code).
+
+Fill packs (`tools/fill_plan.py`) add two blocks and one dual role:
+
+```json
+{
+  "SECRETS": {"card_expiry": "09/28", "cvv": "417", "otp": "582906"},
+  "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "001087415203",
+                   "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"}]
+}
+```
+
+- `SECRETS` holds one fresh value for each kind in `secrets_required`, in the formats of
+  `secret_formats` in `schema/formats.json`. API keys get an invented prefix, never one listed in
+  `denied_api_key_prefixes`. One-time codes, passwords and API keys never repeat; a PIN, CVV or
+  expiry date may, as in life.
+- `CONFUSABLES` holds one look-alike for each label in `confusables_required`: a value with that
+  label's shape that is not that label here (a 12-digit transaction number that passes the citizen ID
+  check, a 16-digit order number that fails Luhn, a 10-digit number with a mobile prefix, a 9-digit
+  member number, a product code shaped like a passport or a plate, a date beside "sinh viên" or
+  "sinh hoạt", an ID's issue date), the `NEG:` kind to tag it with, and where it goes, in English. No
+  look-alike repeats a value of the persona bank or of another pack. The converter's C07 warns when
+  no look-alike of that shape is in the record.
+- About 30% of the fill cards that require `TAX_CODE` or `SOCIAL_INSURANCE` for an adult citizen
+  carry the persona's citizen ID number as that value, as it has been since 1 July 2025 (tax code)
+  and 1 August 2025 (social insurance), with a note to tag it `NATIONAL_ID+TAX_CODE` or
+  `NATIONAL_ID+SOCIAL_INSURANCE`; all of them where the scenario says the number "là số định danh",
+  none on a card that requires `OLD_NATIONAL_ID` (an old record keeps the old numbers), and the
+  social insurance number only when the card does not also require `HEALTH_INSURANCE`.
 
 A PII-free card has no persona and gets a look-alike pack:
 
@@ -210,8 +242,8 @@ A PII-free card has no persona and gets a look-alike pack:
 
 ## User message layout
 
-Seed and bulk messages share one layout. Seed messages add a line of spare values for other people in
-the scene; bulk messages end with exemplars.
+Seed, fill and bulk messages share one layout. Seed and fill messages add a line of spare values for
+other people in the scene; bulk messages end with exemplars.
 
 ```
 Write one record per item below, in order.
@@ -305,6 +337,45 @@ every non-complete form at least 20 times, at least one PII-free card for every 
 40 planted name collisions. A quarter of the cards go to the seed-test pools, with at least 40 that use
 no held-out value. `seed/coverage_report.md` shows what was reached. Meeting the label floors
 costs some PII-free share and a few value pairs, which the report lists.
+
+## Fill plan
+
+`tools/fill_plan.py plan dataset/fill/` plans the 959 cards that take the release to 2,000 records
+(`GENERATION_GUIDELINE.md` §2). It reuses the sampler, the persona picker and the pack builder, and
+differs from the seed plan as follows:
+
+- Every scenario belongs to one side (dev, or the held side of test and test_ood), fixed in
+  `dataset/fill/partition.json` from the scenarios the generated and kept records already use. A
+  scenario serves at most 8 cards in all, earlier ones included. The 74 new scenarios (32 dev, 42
+  held, 10 of them PII-free) are in `assets/scenarios_fill.json`, each bound to a side. Its `overlay`
+  adds rare labels to 16 scenarios of the frozen `assets/scenarios.json` and secret kinds to 21; the
+  frozen file is not changed. The deal of the frozen scenarios ignores the new scenarios and the
+  overlay labels, so an edit to `scenarios_fill.json` does not move it.
+- Labels are dealt by shortfall against the support floors (§12 of the guideline), not by
+  `label_quota_per_10k`, so the nine rare regex labels are upsampled. In dev and test every PII card
+  takes one while any is short, and a scenario that lists two still-needed rare labels is much likelier,
+  from another domain if need be (at half weight). The result is about 1.3 rare labels per PII card, at
+  most 2 (3 on long cards), always in a scenario that lists them. Single-label cards are 12% of the
+  fill instead of 20%, and they leave the two-label scenarios to other cards.
+- About 35% of test cards and 30% of dev and OOD cards with a format-plus-keyword label get
+  `ctx_kw: none`. The extra forms are partial 18%, masked 12%, obfuscated 8% (test_ood only), and
+  split on 25% of the cards that can hold it (a split format and a numeric label), about 5% of the
+  multi-label PII cards.
+- Cards get `secrets_required` and `confusables_required` with the `SECRETS` and `CONFUSABLES`
+  blocks above: a confusable on 40% of PII cards and two on every PII-free card. PII-free scenarios
+  that carry secrets (a building's door PIN, a café's wifi password, a pasted config file) take about
+  half the secret kinds, so that secrets do not crowd the rare labels off the PII cards; test_ood gets
+  secrets only where its scenario has them.
+- Astra cards are short or medium. Fable and Neon add 12% long cards; extra-long inputs come from the
+  kept Seed A and B cards.
+- New cards prefer personas never used before and avoid personas already used on the other side.
+- Each split is sampled with up to 12 seeds, and the first whose cards meet every target is kept.
+
+Batches are `fable_fill_NNN` (55) and `gemini_fill_NNN` (53), with a weight budget of 8 (eight short
+or medium cards, or two long ones), and `astra_fill_NNN` (120, three short or medium cards).
+`_fill_001`, `_fill_002` and `_fill_003` of each model are its dev, test and test_ood pilots, all
+short or medium. `dataset/fill/coverage_report.md` shows what was reached. The plan is the same under
+any `PYTHONHASHSEED`.
 
 ## Checks
 

@@ -1,0 +1,133 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8384282120, 8383399535. TAX_CODE, company: 3192428835, 4015269515. CARD_NUMBER: 9704033425888592 (domestic), 4437445854488675 (Visa).
+
+### Item ac-fill-test-000140
+Card:
+{
+ "axis_card_id": "ac-fill-test-000140",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "teencode_heavy",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date",
+  "hotline"
+ ],
+ "secrets_required": [
+  "api_key"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Log hệ thống tổng đài SMS ghi lỗi xác thực khi gọi API của đối tác, mỗi dòng in kèm khóa API đang dùng và mã lỗi"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "GD2026571016", "non_dob_date": "15/10/2026", "hotline": "19009058", "SECRETS": {"api_key": "dpk_LGDGE6iU2nHB7hzuXrn6PMizfQhjrKMX4HgfLjae"}, "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "070131928163", "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "9336860466157426", "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000143
+Card:
+{
+ "axis_card_id": "ac-fill-test-000143",
+ "fmt": "support_ticket",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "IP_ADDRESS"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "secrets_required": [
+  "password"
+ ],
+ "scenario": "Log hệ thống LMS ghi nhiều lần đăng nhập sai của một tài khoản sinh viên, có tên đăng nhập, mã sinh viên, địa chỉ IP và mã thiết bị"
+}
+Persona (use it exactly):
+{"persona_id": "p-01648", "name": "Ngô Minh Dung", "gender": "female", "birth_year": 2003, "birth_province_code": "091", "carrier": "gmobile", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000143",
+ "IP_ADDRESS": "171.16.236.14",
+ "LOOKALIKES": {
+  "ref_id": "DH2026368342"
+ },
+ "SECRETS": {
+  "password": "Meonho*64"
+ },
+ "notes": [
+  "The persona's part in this scene: student LMS account holder."
+ ]
+}
+
+### Item ac-fill-test-000147
+Card:
+{
+ "axis_card_id": "ac-fill-test-000147",
+ "fmt": "support_ticket",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "NATIONAL_ID",
+  "IP_ADDRESS"
+ ],
+ "negatives_required": [
+  "product_code"
+ ],
+ "secrets_required": [
+  "api_key"
+ ],
+ "scenario": "Kỹ sư vận hành xem log API tra cứu thông tin cư trú báo lỗi 500, log chứa số định danh công dân được tra, tài khoản cán bộ và địa chỉ IP nội bộ",
+ "disclosed_example": true
+}
+Persona (use it exactly):
+{"persona_id": "p-01713", "name": "Tô Văn Phú", "gender": "male", "birth_year": 2005, "birth_province_code": "001", "carrier": "viettel", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000147",
+ "NATIONAL_ID": "001205894259",
+ "IP_ADDRESS": "171.41.238.140",
+ "LOOKALIKES": {
+  "product_code": "GOI803-A"
+ },
+ "SECRETS": {
+  "api_key": "sgw_vSaRNXV9c3YZosOU7DunuV76WJiT3MTEQgkW8uBW"
+ },
+ "notes": [
+  "The persona's part in this scene: citizen looked up in residence API.",
+  "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true."
+ ]
+}

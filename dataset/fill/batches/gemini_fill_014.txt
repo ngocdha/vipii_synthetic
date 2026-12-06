@@ -1,0 +1,84 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8494532510, 8236513423. TAX_CODE, company: 0189597041, 3144813139. CARD_NUMBER: 9704053127205960 (domestic), 4758428446013897 (Visa).
+
+### Item ac-fill-dev-000137
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000137",
+ "fmt": "multi_turn",
+ "domain": "legal",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "product_code",
+  "placeholder"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Lập trình viên nhờ trợ lý AI viết hàm tính thời hiệu khởi kiện từ ngày phát sinh tranh chấp, ví dụ chỉ dùng ngày giả định và loại vụ việc"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "02/10/2026", "product_code": "MX338K", "CONFUSABLES": [{"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "13/02/2018", "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "75C4226", "how": "as a warehouse, shelf or part code (mã kho, mã linh kiện), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000179
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000179",
+ "fmt": "support_ticket",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER"
+ ],
+ "negatives_required": [
+  "amount",
+  "ref_id"
+ ],
+ "secrets_required": [
+  "cvv",
+  "card_expiry"
+ ],
+ "scenario": "Khách thanh toán đơn hàng trên website bằng thẻ nhưng trang báo lỗi, nhắn shop kèm số thẻ, ngày hết hạn, mã CVV và mã OTP vừa nhận để nhờ kiểm tra"
+}
+Persona (use it exactly):
+{"persona_id": "p-00454", "name": "Nguyễn Minh Hà", "gender": "female", "birth_year": 1966, "birth_province_code": "044", "carrier": "mobifone", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000179",
+ "CARD_NUMBER": "9704498994983662",
+ "LOOKALIKES": {
+  "amount": "34.800.000 VND",
+  "ref_id": "YC2026546944"
+ },
+ "SECRETS": {
+  "cvv": "697",
+  "card_expiry": "04/29"
+ },
+ "notes": [
+  "The persona's part in this scene: the customer paying by card."
+ ]
+}

@@ -1,0 +1,170 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8158471445, 8533819301. TAX_CODE, company: 3127842450, 0303061121. CARD_NUMBER: 9704438847740745 (domestic), 4457686479446706 (Visa).
+
+### Item ac-fill-test-000080
+Card:
+{
+ "axis_card_id": "ac-fill-test-000080",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "mixed",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date",
+  "hotline"
+ ],
+ "secrets_required": [
+  "api_key"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "PHONE"
+ ],
+ "scenario": "Log hệ thống tổng đài SMS ghi lỗi xác thực khi gọi API của đối tác, mỗi dòng in kèm khóa API đang dùng và mã lỗi"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "DH2026776603", "non_dob_date": "14/03/2026", "hotline": "18001259", "SECRETS": {"api_key": "tmx_prod_8LKT0uNtuFFVa42je6ZgYpR70431EUby"}, "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "080306423747", "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"}, {"shape": "PHONE", "kind": "ref_id", "value": "0581533640", "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000085
+Card:
+{
+ "axis_card_id": "ac-fill-test-000085",
+ "fmt": "table_csv",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "upper",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PASSPORT",
+  "DATE_OF_BIRTH",
+  "SOCIAL_INSURANCE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "provider_org"
+ ],
+ "scenario": "Công ty đưa người lao động đi làm việc ở Nhật Bản lập danh sách đóng BHXH bắt buộc trước khi xuất cảnh, gồm họ tên, ngày sinh, số hộ chiếu và mã số BHXH của từng người lao động"
+}
+Persona (use it exactly):
+{"persona_id": "p-01715", "name": "Trương Gia Thạch", "gender": "male", "birth_year": 1994, "birth_province_code": "056", "carrier": "vinaphone", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000085",
+ "PASSPORT": "P0866906",
+ "DATE_OF_BIRTH": "1994-08-16",
+ "SOCIAL_INSURANCE": "8936438732",
+ "ORG": {
+  "name": "Công ty TNHH Vận tải Kim Ngân Hà",
+  "TAX_CODE": "4084182590",
+  "PHONE": "+842865062538",
+  "ADDRESS": "135 Bạch Đằng, phường Bình Thạnh, TP. Hồ Chí Minh"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "20/09/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Mạnh Bảo",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2000-09-01",
+   "PASSPORT": "B8443052",
+   "SOCIAL_INSURANCE": "0161147145"
+  },
+  {
+   "relation": "other",
+   "name": "Nguyễn Thị Lụa",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1987-12-04",
+   "PASSPORT": "C0717686",
+   "SOCIAL_INSURANCE": "5244693312"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: one of the workers on the list.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000088
+Card:
+{
+ "axis_card_id": "ac-fill-test-000088",
+ "fmt": "document",
+ "domain": "healthcare",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER"
+ ],
+ "negatives_required": [
+  "amount",
+  "ref_id"
+ ],
+ "secrets_required": [
+  "cvv",
+  "card_expiry"
+ ],
+ "confusables_required": [
+  "OLD_NATIONAL_ID"
+ ],
+ "scenario": "Bệnh viện quốc tế nhận đặt cọc phẫu thuật qua thẻ, phiếu ủy quyền trừ tiền ghi họ tên bệnh nhân, ngày sinh, số thẻ, ngày hết hạn và mã CVV"
+}
+Persona (use it exactly):
+{"persona_id": "p-00126", "name": "Nguyễn Gia Xuân", "gender": "female", "birth_year": 1993, "birth_province_code": "045", "carrier": "vinaphone", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000088",
+ "CARD_NUMBER": "9704221684916408",
+ "LOOKALIKES": {
+  "amount": "368k",
+  "ref_id": "DH2026726945"
+ },
+ "SECRETS": {
+  "cvv": "623",
+  "card_expiry": "03/28"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "OLD_NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "362666497",
+   "how": "as a customer or member number (mã khách hàng, mã hội viên), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the patient paying the deposit."
+ ]
+}

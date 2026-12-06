@@ -1,0 +1,159 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8021248944, 8898286476. TAX_CODE, company: 3113091388, 4075388595. CARD_NUMBER: 9704434647205393 (domestic), 4004960547492291 (Visa).
+
+### Item ac-fill-test-000307
+Card:
+{
+ "axis_card_id": "ac-fill-test-000307",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE",
+  "BANK_ACCOUNT",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "name_as_word",
+  "amount"
+ ],
+ "scenario": "Freelancer tên Trang nhờ trợ lý AI kiểm tra số liệu quyết toán thuế thu nhập từ thiết kế trang web, dán mã số thuế cá nhân, doanh thu và tài khoản nhận tiền"
+}
+Persona (use it exactly):
+{"persona_id": "p-01511", "name": "Phan Phương Trang", "gender": "female", "birth_year": 1999, "birth_province_code": "079", "carrier": "vinaphone", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000307",
+ "TAX_CODE": "079199194835",
+ "BANK_ACCOUNT": "498697457",
+ "LOOKALIKES": {
+  "amount": "195k"
+ },
+ "notes": [
+  "The persona's part in this scene: Trang, freelance designer.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+  "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+ ]
+}
+
+### Item ac-fill-test-000311
+Card:
+{
+ "axis_card_id": "ac-fill-test-000311",
+ "fmt": "form",
+ "domain": "healthcare",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE",
+  "PERSON",
+  "HEALTH",
+  "DATE_OF_BIRTH",
+  "EMAIL",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "product_code"
+ ],
+ "scenario": "Kỹ thuật viên xét nghiệm nhập kết quả vào hệ thống kèm họ tên, ngày sinh, mã thẻ BHYT và mã bệnh nhân, ghi chú các chỉ số bất thường"
+}
+Persona (use it exactly):
+{"persona_id": "p-00323", "name": "Phan Khánh Trang", "gender": "female", "birth_year": 1986, "birth_province_code": "012", "carrier": "viettel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000311",
+ "HEALTH_INSURANCE": "DN4121276004950",
+ "DATE_OF_BIRTH": "1986-11-21",
+ "EMAIL": "trang.phan@hotmail.com",
+ "OTHER_ID": {
+  "kind": "mã bệnh nhân",
+  "value": "BN66352121"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "03/09/2026",
+  "product_code": "ST016N"
+ },
+ "notes": [
+  "The persona's part in this scene: the patient whose results are entered.",
+  "Write these yourself, fitting the scenario: HEALTH."
+ ]
+}
+
+### Item ac-fill-test-000314
+Card:
+{
+ "axis_card_id": "ac-fill-test-000314",
+ "fmt": "sms_zalo",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PASSPORT",
+  "PERSON",
+  "OLD_NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Người dân nhắn Phòng Quản lý xuất nhập cảnh hỏi thủ tục cấp lại hộ chiếu, vì hộ chiếu cũ cấp năm 2016 còn ghi số CMND 9 số, gửi kèm số hộ chiếu cũ, số căn cước và ngày sinh"
+}
+Persona (use it exactly):
+{"persona_id": "p-01322", "name": "Nguyễn Thị Thư", "gender": "female", "birth_year": 1989, "birth_province_code": "034", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000314",
+ "PASSPORT": "B6652113",
+ "OLD_NATIONAL_ID": "239077673",
+ "LOOKALIKES": {
+  "non_dob_date": "16/12/2026"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "DATE_OF_BIRTH",
+   "kind": "non_dob_date",
+   "value": "16/09/2025",
+   "how": "as the issue date (ngày cấp) of the PASSPORT document, right after its number"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the citizen renewing the passport."
+ ]
+}

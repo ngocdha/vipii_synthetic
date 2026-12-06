@@ -1,0 +1,169 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8049574151, 8094701524. TAX_CODE, company: 4052387034, 4099465979. CARD_NUMBER: 9704419009048853 (domestic), 4380402655213833 (Visa).
+
+### Item ac-fill-testood-000130
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000130",
+ "fmt": "email",
+ "domain": "healthcare",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "both",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "ADDRESS",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Con gái viết email xin bệnh viện sao lục hồ sơ bệnh án của mẹ đã mất để làm thủ tục bảo hiểm nhân thọ, kèm giấy tờ tùy thân của hai mẹ con"
+}
+Persona (use it exactly):
+{"persona_id": "p-00241", "name": "Hà Thị Dung", "gender": "female", "birth_year": 1991, "birth_province_code": "079", "carrier": "mobifone", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000130",
+ "PHONE": "+84785520861",
+ "ADDRESS": {
+  "pre_2025": "295/36/16 Hai Bà Trưng, phường Bến Thành, quận 1, TP. Hồ Chí Minh",
+  "post_2025": "295/36/16 Hai Bà Trưng, phường Bến Thành, TP. Hồ Chí Minh"
+ },
+ "NATIONAL_ID": "079191391842",
+ "LOOKALIKES": {
+  "ref_id": "DH2026212756"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "parent",
+   "name": "Lê Thị Hiền",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1968-01-23",
+   "PHONE": "+84328361860",
+   "NATIONAL_ID": "095168230270",
+   "ADDRESS": "210/44 Pasteur, phường Tân Định, TP. Hồ Chí Minh"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "008319688490",
+   "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: daughter requesting mother's record.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-testood-000133
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000133",
+ "fmt": "support_ticket",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "product_code"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Khách nhắn shop xin đổi địa chỉ giao hàng của đơn vừa đặt vì chuyển nhà, đọc lại họ tên người nhận, số điện thoại và địa chỉ mới"
+}
+Persona (use it exactly):
+{"persona_id": "p-01571", "name": "Nguyễn Uyên", "gender": "female", "birth_year": 2002, "birth_province_code": "031", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000133",
+ "PHONE": "+84341834620",
+ "LOOKALIKES": {
+  "product_code": "ST325K"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "033045931471",
+   "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: online shopper."
+ ]
+}
+
+### Item ac-fill-testood-000135
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000135",
+ "fmt": "llm_output",
+ "domain": "insurance",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "place_name"
+ ],
+ "scenario": "Nhân viên bồi thường dán hai bản tường trình tai nạn của hai tài xế vào trợ lý AI nhờ tóm tắt khác biệt, bản tường trình có tên, biển số, giấy phép lái xe, vị trí và thương tích"
+}
+Persona (use it exactly):
+{"persona_id": "p-01482", "name": "Hồ Khắc Viết Hoàng", "gender": "male", "birth_year": 2008, "birth_province_code": "079", "carrier": "viettel", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000135",
+ "LOOKALIKES": {
+  "non_dob_date": "07/09/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: driver in accident."
+ ]
+}

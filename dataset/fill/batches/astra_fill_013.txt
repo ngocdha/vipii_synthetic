@@ -1,0 +1,160 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8913853080, 8607829804. TAX_CODE, company: 3634739607, 0374804447. CARD_NUMBER: 9704039338443979 (domestic), 4479408332586170 (Visa).
+
+### Item ac-fill-dev-000062
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000062",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "IP_ADDRESS",
+  "DATE_OF_BIRTH",
+  "EMAIL",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "placeholder",
+  "product_code"
+ ],
+ "scenario": "Lập trình viên dán đoạn SQL lỗi kèm vài dòng khách hàng mẫu vào trợ lý AI nhờ gỡ lỗi, các cột có họ tên, email, căn cước, ngày sinh và IP đăng ký"
+}
+Persona (use it exactly):
+{"persona_id": "p-00076", "name": "Phạm Gia Xuân", "gender": "female", "birth_year": 2000, "birth_province_code": "079", "carrier": "mobifone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000062",
+ "IP_ADDRESS": "123.144.191.211",
+ "DATE_OF_BIRTH": "2000-10-10",
+ "EMAIL": "xuan.pg@anbinhphat.com.vn",
+ "NATIONAL_ID": "079300452038",
+ "LOOKALIKES": {
+  "product_code": "ST979K"
+ },
+ "notes": [
+  "The persona's part in this scene: sample customer in SQL table."
+ ]
+}
+
+### Item ac-fill-dev-000064
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000064",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PASSPORT",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER"
+ ],
+ "scenario": "Nhân viên đi công tác nhờ trợ lý AI viết email gửi lãnh sự quán báo mất hộ chiếu, nêu số hộ chiếu cũ, nơi bị mất, chức danh, số điện thoại và email"
+}
+Persona (use it exactly):
+{"persona_id": "p-01865", "name": "Trương Tường Phượng", "gender": "female", "birth_year": 1987, "birth_province_code": "087", "carrier": "viettel", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000064",
+ "PASSPORT": "C3775966",
+ "PHONE": "+84395469545",
+ "LOOKALIKES": {
+  "non_dob_date": "10/12/2026"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "CARD_NUMBER",
+   "kind": "ref_id",
+   "value": "1108986021402554",
+   "how": "as a waybill number (mã vận đơn), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: employee who lost passport."
+ ]
+}
+
+### Item ac-fill-dev-000066
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000066",
+ "fmt": "support_ticket",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "LICENSE_PLATE",
+  "NATIONAL_ID",
+  "PHONE",
+  "BANK_ACCOUNT",
+  "PERSON",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "ref_id"
+ ],
+ "scenario": "Tài xế đăng ký chạy xe công nghệ nộp hồ sơ trên ứng dụng gồm giấy phép lái xe, biển số xe, số căn cước và tài khoản ngân hàng nhận tiền"
+}
+Persona (use it exactly):
+{"persona_id": "p-00884", "name": "Hoàng Thanh Hằng", "gender": "female", "birth_year": 1995, "birth_province_code": "045", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000066",
+ "DRIVER_LICENSE": "141239381379",
+ "LICENSE_PLATE": "26C-138.06",
+ "NATIONAL_ID": "045195174692",
+ "PHONE": "+84396115638",
+ "BANK_ACCOUNT": "0487498642216",
+ "EMAIL": "hoang.hang.95@gmail.com",
+ "LOOKALIKES": {
+  "ref_id": "TK2026823825"
+ },
+ "notes": [
+  "The persona's part in this scene: the driver signing up."
+ ]
+}

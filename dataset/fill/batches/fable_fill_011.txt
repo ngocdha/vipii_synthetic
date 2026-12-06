@@ -1,0 +1,57 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8283117459, 8516248048. TAX_CODE, company: 0328352700, 0202966043. CARD_NUMBER: 9704482467477709 (domestic), 4698027546645534 (Visa).
+
+### Item ac-fill-dev-000297
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000297",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PERSON",
+  "EMAIL",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "amount",
+  "product_code"
+ ],
+ "secrets_required": [
+  "cvv"
+ ],
+ "scenario": "Người dùng dán thông tin thẻ tín dụng vào trợ lý AI nhờ điền biểu mẫu đăng ký một dịch vụ trả phí của nước ngoài, gồm số thẻ, ngày hết hạn, CVV và địa chỉ thanh toán"
+}
+Persona (use it exactly):
+{"persona_id": "p-00491", "name": "Võ Thị Gia Đào", "gender": "female", "birth_year": 2002, "birth_province_code": "079", "carrier": "viettel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000297",
+ "CARD_NUMBER": "4086835659808297",
+ "EMAIL": "daotgvo2002@gmail.com",
+ "ADDRESS": "3/20/13 Cách Mạng Tháng Tám, phường 1, quận 3, TP. Hồ Chí Minh",
+ "LOOKALIKES": {
+  "amount": "368.000đ",
+  "product_code": "SP636N"
+ },
+ "SECRETS": {
+  "cvv": "098"
+ },
+ "notes": [
+  "The persona's part in this scene: the user subscribing to the service.",
+  "CARD_NUMBER is an international Visa card."
+ ]
+}

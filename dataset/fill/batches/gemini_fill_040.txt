@@ -1,0 +1,118 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8144210690, 8521136371. TAX_CODE, company: 3160215880, 3771966513. CARD_NUMBER: 9704235677423925 (domestic), 4860922358549521 (Visa).
+
+### Item ac-fill-test-000240
+Card:
+{
+ "axis_card_id": "ac-fill-test-000240",
+ "fmt": "table_csv",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "SOCIAL_INSURANCE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "product_code"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER"
+ ],
+ "scenario": "Phòng nhân sự rà hồ sơ người lao động lâu năm còn ghi số chứng minh nhân dân 9 số, cập nhật sang số căn cước và đối chiếu mã số BHXH"
+}
+Persona (use it exactly):
+{"persona_id": "p-01626", "name": "Nguyễn Văn Giáp", "gender": "male", "birth_year": 1986, "birth_province_code": "052", "carrier": "viettel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000240",
+ "SOCIAL_INSURANCE": "5238820808",
+ "LOOKALIKES": {
+  "non_dob_date": "11/02/2026",
+  "product_code": "GOI129N"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "CARD_NUMBER",
+   "kind": "ref_id",
+   "value": "9704849321043615",
+   "how": "as a waybill number (mã vận đơn), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the long-serving employee."
+ ]
+}
+
+### Item ac-fill-test-000285
+Card:
+{
+ "axis_card_id": "ac-fill-test-000285",
+ "fmt": "form",
+ "domain": "realestate_utilities",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "upper",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "long",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete",
+  "split"
+ ],
+ "labels_required": [
+  "PERSON",
+  "LICENSE_PLATE",
+  "PHONE",
+  "OTHER_ID",
+  "EMAIL",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Cư dân đăng ký thẻ gửi xe tháng tại tòa nhà, khai họ tên chủ xe, biển số, mã căn hộ và số điện thoại; bảo vệ chụp lại giấy đăng ký xe"
+}
+Persona (use it exactly):
+{"persona_id": "p-00250", "name": "Nguyễn Quang Quý", "gender": "male", "birth_year": 1991, "birth_province_code": "079", "carrier": "viettel", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000285",
+ "LICENSE_PLATE": "50-H1 909.01",
+ "PHONE": "+84988954061",
+ "OTHER_ID": {
+  "kind": "mã danh bộ nước",
+  "value": "68651192865"
+ },
+ "EMAIL": "quyqnguyen1991@gmail.com",
+ "ADDRESS": "số nhà 86, ấp Xóm Mới, xã Củ Chi, TP. Hồ Chí Minh",
+ "ORG": {
+  "name": "Công ty CP Tư vấn Thiết kế An Phát",
+  "TAX_CODE": "3734623331",
+  "PHONE": "+842863189913",
+  "ADDRESS": "140/22/14 Lâm Văn Bền, phường Phú Thuận, TP. Hồ Chí Minh"
+ },
+ "LOOKALIKES": {
+  "ref_id": "YC2026427724",
+  "amount": "13.300.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: resident registering parking card.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

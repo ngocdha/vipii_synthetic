@@ -1,0 +1,147 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8154683551, 8101246156. TAX_CODE, company: 0329229763, 0592651293. CARD_NUMBER: 9704414480900904 (domestic), 4334004738340406 (Visa).
+
+### Item ac-fill-dev-000200
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000200",
+ "fmt": "email",
+ "domain": "legal",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OLD_NATIONAL_ID",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Người dân nhờ luật sư xem giúp giấy vay tiền viết tay năm 2016, giấy ghi họ tên, số chứng minh nhân dân, địa chỉ của hai bên và số tiền vay"
+}
+Persona (use it exactly):
+{"persona_id": "p-00575", "name": "Nông Kim Hà Trâm", "gender": "female", "birth_year": 1991, "birth_province_code": "056", "carrier": "mobifone", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000200",
+ "OLD_NATIONAL_ID": "168848856",
+ "EMAIL": "tramnong91@yahoo.com",
+ "LOOKALIKES": {
+  "amount": "836.000đ"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Bạch Thị Lụa",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1961-06-26",
+   "OLD_NATIONAL_ID": "051166033",
+   "EMAIL": "bach.lua.61@yahoo.com"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the lender asking the lawyer.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-dev-000202
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000202",
+ "fmt": "sms_zalo",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "hotline"
+ ],
+ "confusables_required": [
+  "PHONE",
+  "NATIONAL_ID"
+ ],
+ "scenario": "Hỏi đáp chung về chính sách đổi trả trong bảy ngày, điều kiện hàng còn nguyên tem và ai chịu phí vận chuyển"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "24.700.000 VND", "product_code": "KM255-A", "hotline": "18005298", "CONFUSABLES": [{"shape": "PHONE", "kind": "ref_id", "value": "0869974455", "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "034134297208", "how": "as an order or contract number (mã đơn, số hợp đồng), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000204
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000204",
+ "fmt": "form",
+ "domain": "healthcare",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "mixed",
+ "num_fmt": "mixed",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OLD_NATIONAL_ID",
+  "ADDRESS",
+  "HEALTH_INSURANCE",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "provider_org"
+ ],
+ "scenario": "Người nhà đưa cụ bà đi khám, nhân viên quầy tiếp đón nhập thẻ BHYT để đăng ký đúng tuyến và hỏi thêm căn cước, địa chỉ thường trú"
+}
+Persona (use it exactly):
+{"persona_id": "p-01831", "name": "Nguyễn Thị Nguyệt", "gender": "female", "birth_year": 1955, "birth_province_code": "011", "carrier": "viettel", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000204",
+ "OLD_NATIONAL_ID": "144499055",
+ "ADDRESS": "số 26 đường Bế Văn Đàn, phường Điện Biên Phủ, tỉnh Điện Biên",
+ "HEALTH_INSURANCE": "HT3111163174477",
+ "NATIONAL_ID": "011155397719",
+ "LOOKALIKES": {
+  "ref_id": "YC2026258861"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "child",
+   "name": "Nguyễn Thị Hường",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1989-05-04",
+   "OLD_NATIONAL_ID": "199059247",
+   "HEALTH_INSURANCE": "HC4111163340591",
+   "NATIONAL_ID": "011189239134"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: elderly woman patient.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

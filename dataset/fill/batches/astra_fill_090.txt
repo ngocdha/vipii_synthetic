@@ -1,0 +1,165 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8586690595, 8535955571. TAX_CODE, company: 0363319061, 0170633602. CARD_NUMBER: 9704152561866988 (domestic), 4497874249000225 (Visa).
+
+### Item ac-fill-test-000376
+Card:
+{
+ "axis_card_id": "ac-fill-test-000376",
+ "fmt": "table_csv",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OLD_NATIONAL_ID",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "provider_org"
+ ],
+ "scenario": "Bản scan phiếu lý lịch tư pháp do Sở Tư pháp cấp, ghi án tích đã được xóa của một công dân, kèm số CMND cũ, ngày sinh và nơi thường trú"
+}
+Persona (use it exactly):
+{"persona_id": "p-00572", "name": "Nguyễn Văn Tín", "gender": "male", "birth_year": 1958, "birth_province_code": "062", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000376",
+ "OLD_NATIONAL_ID": "237343721",
+ "EMAIL": "tinnguyen58@gmail.com",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Vũ Tường Diệu",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1970-06-08",
+   "OLD_NATIONAL_ID": "079542872",
+   "EMAIL": "vutdieu98@gmail.com"
+  },
+  {
+   "relation": "other",
+   "name": "Nguyễn Thanh Mỹ",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1993-05-25",
+   "OLD_NATIONAL_ID": "028620381",
+   "EMAIL": "mytnguyen1993@yahoo.com.vn"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: citizen on criminal record certificate.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000379
+Card:
+{
+ "axis_card_id": "ac-fill-test-000379",
+ "fmt": "llm_output",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "product_code",
+  "amount",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "PASSPORT",
+  "NATIONAL_ID"
+ ],
+ "scenario": "Mô tả sản phẩm nồi chiên không dầu gồm dung tích, công suất, chất liệu và chế độ bảo hành, đăng trên trang gian hàng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "KM989K", "amount": "4.400.000 VND", "CONFUSABLES": [{"shape": "PASSPORT", "kind": "product_code", "value": "SP38942993", "how": "as a product, model or batch code (mã sản phẩm, mã lô), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "031216516620", "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000383
+Card:
+{
+ "axis_card_id": "ac-fill-test-000383",
+ "fmt": "form",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "TAX_CODE",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Nhân viên gửi phòng kế toán mã số thuế cá nhân, nay là số định danh 12 số, kèm họ tên, ngày sinh và số định danh của con để đăng ký người phụ thuộc"
+}
+Persona (use it exactly):
+{"persona_id": "p-01921", "name": "Ngô Cẩm Xuyến", "gender": "female", "birth_year": 1991, "birth_province_code": "022", "carrier": "viettel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000383",
+ "TAX_CODE": "022191782391",
+ "NATIONAL_ID": "022191782391",
+ "ORG": {
+  "name": "Công ty Luật TNHH Minh Chính",
+  "TAX_CODE": "0343916831",
+  "PHONE": "+842432010795",
+  "ADDRESS": "tổ 3, 253 Chiến Thắng Sông Lô, phường Mỹ Lâm, tỉnh Tuyên Quang"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "16/11/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "child",
+   "name": "Trần Thị Dương",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2024-10-17",
+   "NATIONAL_ID": "022324388364"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "049035663051",
+   "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the employee registering a dependant.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+  "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+ ]
+}

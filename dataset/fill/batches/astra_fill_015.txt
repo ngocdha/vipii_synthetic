@@ -1,0 +1,140 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8658956078, 8859120068. TAX_CODE, company: 0188484461, 3688921316. CARD_NUMBER: 9704265650258378 (domestic), 4764580239811325 (Visa).
+
+### Item ac-fill-dev-000074
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000074",
+ "fmt": "sms_zalo",
+ "domain": "realestate_utilities",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date",
+  "hotline",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Ban quản lý thông báo lịch thu phí quản lý và phí gửi xe hằng tháng, hạn nộp và các kênh thanh toán, gửi chung cho toàn bộ cư dân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "46.200.000 VND", "non_dob_date": "02/08/2026", "hotline": "1800239106", "CONFUSABLES": [{"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "24/02/2024", "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "1937124242368665", "how": "as an invoice lookup code (mã tra cứu hóa đơn), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000076
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000076",
+ "fmt": "form",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE",
+  "OLD_NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Chủ hộ kinh doanh nhờ trợ lý AI soạn đơn đề nghị cấp lại thông báo mã số thuế, điền mã số thuế, căn cước, tên cửa hàng và địa chỉ kinh doanh"
+}
+Persona (use it exactly):
+{"persona_id": "p-01305", "name": "Đinh Ánh Trân", "gender": "female", "birth_year": 1987, "birth_province_code": "048", "carrier": "mobifone", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000076",
+ "TAX_CODE": "8650050789",
+ "OLD_NATIONAL_ID": "056254998",
+ "ORG": {
+  "name": "Công ty Cổ phần Nhựa Tiến Thành Công",
+  "TAX_CODE": "0400366785",
+  "PHONE": "+842346936050",
+  "ADDRESS": "số 118 đường Bà Triệu, phường Vỹ Dạ, TP. Huế"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "06/01/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: household business owner.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-fill-dev-000078
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000078",
+ "fmt": "email",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE",
+  "PHONE",
+  "EMAIL",
+  "USERNAME"
+ ],
+ "negatives_required": [
+  "name_as_word",
+  "ref_id"
+ ],
+ "secrets_required": [
+  "password"
+ ],
+ "scenario": "Chị Trang nộp hồ sơ khai thuế qua trang web thuế điện tử nhưng quên mật khẩu, nhắn bộ phận hỗ trợ kèm mã số thuế, email đăng ký và tên đăng nhập"
+}
+Persona (use it exactly):
+{"persona_id": "p-01770", "name": "Nguyễn Ánh Trang", "gender": "female", "birth_year": 1996, "birth_province_code": "031", "carrier": "viettel", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000078",
+ "TAX_CODE": "031196671784",
+ "PHONE": "+84344771706",
+ "EMAIL": "nguyen.trang.96@icloud.com",
+ "USERNAME": "trang.nguyen48",
+ "LOOKALIKES": {
+  "ref_id": "TK2026730299"
+ },
+ "SECRETS": {
+  "password": "meonho!40"
+ },
+ "notes": [
+  "The persona's part in this scene: Chi Trang tax filer.",
+  "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+ ]
+}

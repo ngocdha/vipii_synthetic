@@ -1,0 +1,143 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8854137170, 8188537654. TAX_CODE, company: 0522846852, 0521538566. CARD_NUMBER: 9704327162372806 (domestic), 4759045771036803 (Visa).
+
+### Item ac-fill-test-000366
+Card:
+{
+ "axis_card_id": "ac-fill-test-000366",
+ "fmt": "multi_turn",
+ "domain": "realestate_utilities",
+ "register": "teencode_heavy",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "LICENSE_PLATE"
+ ],
+ "negatives_required": [
+  "place_name",
+  "amount"
+ ],
+ "confusables_required": [
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Người thuê trọ nhắn chủ nhà gửi ảnh căn cước để làm hợp đồng thuê, kèm số điện thoại và biển số xe máy để đăng ký chỗ gửi xe trong khu trọ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00496", "name": "Đỗ Thanh Hương", "gender": "female", "birth_year": 2005, "birth_province_code": "008", "carrier": "vinaphone", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000366",
+ "LICENSE_PLATE": "22E-337.68",
+ "LOOKALIKES": {
+  "amount": "82k"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "LICENSE_PLATE",
+   "kind": "product_code",
+   "value": "78N7744",
+   "how": "as a warehouse, shelf or part code (mã kho, mã linh kiện), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: tenant of a boarding house."
+ ]
+}
+
+### Item ac-fill-test-000370
+Card:
+{
+ "axis_card_id": "ac-fill-test-000370",
+ "fmt": "chat_turn",
+ "domain": "education",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE",
+  "PERSON",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Sinh viên nộp mã thẻ BHYT hộ gia đình cho phòng công tác sinh viên để được miễn mua BHYT ở trường, kèm mã sinh viên và ngày sinh"
+}
+Persona (use it exactly):
+{"persona_id": "p-00949", "name": "Nguyễn Gia Mai Hân", "gender": "female", "birth_year": 2005, "birth_province_code": "079", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000370",
+ "HEALTH_INSURANCE": "SV4797989454914",
+ "OTHER_ID": {
+  "kind": "mã sinh viên",
+  "value": "18424975"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "18/09/2026"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "062067851168",
+   "how": "as an order or contract number (mã đơn, số hợp đồng), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the university student."
+ ]
+}
+
+### Item ac-fill-test-000373
+Card:
+{
+ "axis_card_id": "ac-fill-test-000373",
+ "fmt": "email",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "OLD_NATIONAL_ID",
+  "NATIONAL_ID"
+ ],
+ "scenario": "Thông báo nội bộ về lịch nghỉ Tết Dương lịch và quy định làm bù, gửi toàn công ty qua email, không nêu tên cá nhân nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "05/06/2026", "hotline": "1900141786", "CONFUSABLES": [{"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "196127253", "how": "as an internal file number (số hồ sơ), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "004205979135", "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

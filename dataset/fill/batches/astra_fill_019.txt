@@ -1,0 +1,119 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8412725200, 8169554245. TAX_CODE, company: 4087088074, 3125356173. CARD_NUMBER: 9704497863235998 (domestic), 4571242372169952 (Visa).
+
+### Item ac-fill-dev-000098
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000098",
+ "fmt": "sms_zalo",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "hotline"
+ ],
+ "secrets_required": [
+  "password"
+ ],
+ "confusables_required": [
+  "OLD_NATIONAL_ID",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Quán cà phê in mật khẩu wifi ở cuối hóa đơn và trên bảng thông báo, kèm giờ mở cửa và chương trình khuyến mãi trong tuần"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "626.000đ", "product_code": "KM977N", "hotline": "19000686", "SECRETS": {"password": "camon668017"}, "CONFUSABLES": [{"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "113724158", "how": "as a customer or member number (mã khách hàng, mã hội viên), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "8146478118273835", "how": "as a waybill number (mã vận đơn), written bare, never as anyone's own identifier"}], "notes": ["Keep this message very brief (10-25 words), like a real quick chat or SMS.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000100
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000100",
+ "fmt": "multi_turn",
+ "domain": "ecommerce",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PASSPORT"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "secrets_required": [
+  "cvv",
+  "card_expiry"
+ ],
+ "scenario": "Khách gọi đặt phòng khách sạn ở nước ngoài, lễ tân đề nghị đọc số thẻ, ngày hết hạn và mã CVV để giữ phòng cùng số hộ chiếu để đăng ký lưu trú, rồi gửi email xác nhận"
+}
+Persona (use it exactly):
+{"persona_id": "p-01705", "name": "Vũ Diệu Nguyệt", "gender": "female", "birth_year": 2004, "birth_province_code": "012", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000100",
+ "PASSPORT": "B6142667",
+ "LOOKALIKES": {
+  "ref_id": "DH2026324162"
+ },
+ "SECRETS": {
+  "cvv": "937",
+  "card_expiry": "02/31"
+ },
+ "notes": [
+  "The persona's part in this scene: the guest booking the room."
+ ]
+}
+
+### Item ac-fill-dev-000102
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000102",
+ "fmt": "sms_zalo",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "secrets_required": [
+  "pin",
+  "password"
+ ],
+ "confusables_required": [
+  "OLD_NATIONAL_ID",
+  "PHONE"
+ ],
+ "scenario": "Chủ cửa hàng tiện lợi nhắn nhóm nhân viên ca tối mã PIN két tiền, mật khẩu máy tính tiền và cách chốt doanh thu cuối ngày"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "38.700.000 VND", "non_dob_date": "21/07/2026", "SECRETS": {"pin": "5232", "password": "saigon!2979"}, "CONFUSABLES": [{"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "094040476", "how": "as a receipt or form number (số phiếu, số biên lai), written bare, never as anyone's own identifier"}, {"shape": "PHONE", "kind": "ref_id", "value": "0375418578", "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

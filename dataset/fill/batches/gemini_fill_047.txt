@@ -1,0 +1,440 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8697367118, 8966040924. TAX_CODE, company: 0283369846, 3733082993. CARD_NUMBER: 9704374484875389 (domestic), 4081900533515222 (Visa).
+
+### Item ac-fill-testood-000062
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000062",
+ "fmt": "chat_turn",
+ "domain": "insurance",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PASSPORT"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "scenario": "Chị Nga mua bảo hiểm du lịch cho chuyến công tác sang nước Nga, điền hộ chiếu, ngày sinh, email và người liên hệ khẩn cấp vào form của đại lý"
+}
+Persona (use it exactly):
+{"persona_id": "p-00229", "name": "Huỳnh Mỹ Nga", "gender": "female", "birth_year": 2004, "birth_province_code": "066", "carrier": "mobifone", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000062",
+ "PASSPORT": "P8606488",
+ "notes": [
+  "The persona's part in this scene: Nga, woman buying travel insurance."
+ ]
+}
+
+### Item ac-fill-testood-000065
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000065",
+ "fmt": "ocr",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PASSPORT",
+  "ADDRESS",
+  "FINANCIAL_INFO",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Khách bị tính cước roaming sai sau chuyến công tác nước ngoài, viết đơn đề nghị hoàn tiền vào tài khoản ngân hàng kèm giấy tờ cá nhân"
+}
+Persona (use it exactly):
+{"persona_id": "p-01442", "name": "Nguyễn Như Quyên", "gender": "female", "birth_year": 1988, "birth_province_code": "079", "carrier": "vinaphone", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000065",
+ "PASSPORT": "C7501949",
+ "ADDRESS": "3/16/19 Hai Bà Trưng, phường Phạm Ngũ Lão, quận 1, TP. Hồ Chí Minh",
+ "BANK_ACCOUNT": "490841970469",
+ "LOOKALIKES": {
+  "non_dob_date": "18/09/2026",
+  "ref_id": "DH2026779036"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "052076045425",
+   "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: customer with roaming refund.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO."
+ ]
+}
+
+### Item ac-fill-testood-000072
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000072",
+ "fmt": "ocr",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "hotline",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "PHONE",
+  "NATIONAL_ID"
+ ],
+ "scenario": "Bản quét mẫu tờ khai yêu cầu cấp phiếu lý lịch tư pháp chưa điền, chỉ có tiêu đề, các ô trống và hướng dẫn cách điền"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"hotline": "18002300", "CONFUSABLES": [{"shape": "PHONE", "kind": "ref_id", "value": "0335626177", "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "060207673122", "how": "as an order or contract number (mã đơn, số hợp đồng), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-testood-000075
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000075",
+ "fmt": "table_csv",
+ "domain": "insurance",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BANK_ACCOUNT",
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Phòng đại lý xuất bảng hoa hồng hằng tháng, mỗi dòng gồm tên đại lý, mã số thuế cá nhân, tài khoản nhận tiền và tiền hoa hồng đã khấu trừ thuế"
+}
+Persona (use it exactly):
+{"persona_id": "p-00932", "name": "Nguyễn Thị Thanh", "gender": "female", "birth_year": 1973, "birth_province_code": "038", "carrier": "itel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000075",
+ "BANK_ACCOUNT": "565851352758",
+ "TAX_CODE": "038173008108",
+ "LOOKALIKES": {
+  "ref_id": "DH2026078873",
+  "amount": "156k"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Viên Văn Bách",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1962-05-21",
+   "BANK_ACCOUNT": "515058927283",
+   "TAX_CODE": "8420420530",
+   "bank": "Sacombank"
+  },
+  {
+   "relation": "other",
+   "name": "Lý Mạnh",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1956-01-16",
+   "BANK_ACCOUNT": "936848221038",
+   "TAX_CODE": "8702668177",
+   "bank": "LPBank"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: insurance agent paid commission.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+  "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+ ]
+}
+
+### Item ac-fill-testood-000079
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000079",
+ "fmt": "chat_turn",
+ "domain": "insurance",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PASSPORT",
+  "PHONE",
+  "NATIONALITY",
+  "EMAIL",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "amount",
+  "product_code"
+ ],
+ "scenario": "Khách mua bảo hiểm du lịch quốc tế điền hộ chiếu, ngày sinh, quốc tịch, email và số điện thoại, kèm tên người đi cùng và lịch trình chuyến bay"
+}
+Persona (use it exactly):
+{"persona_id": "p-00094", "name": "Đinh Tuyết Giang", "gender": "female", "birth_year": 2006, "birth_province_code": "011", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000079",
+ "PASSPORT": "E36416712",
+ "PHONE": "+84978287170",
+ "NATIONALITY": "Việt Nam",
+ "EMAIL": "giang.dinh46@gmail.com",
+ "DATE_OF_BIRTH": "2006-07-14",
+ "LOOKALIKES": {
+  "amount": "582k",
+  "product_code": "GOI425"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Tú Thảo",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1983-09-04",
+   "PASSPORT": "P2132020",
+   "PHONE": "+84977630109",
+   "EMAIL": "thaotnguyen1983@gmail.com"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: travel insurance buyer.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-testood-000082
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000082",
+ "fmt": "code",
+ "domain": "realestate_utilities",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OTHER_ID",
+  "PHONE",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Thu ngân công ty điện nước xuất file đối soát thanh toán qua ví điện tử, mỗi dòng có mã khách hàng, tên người trả, số tiền, số điện thoại và tài khoản ngân hàng liên kết"
+}
+Persona (use it exactly):
+{"persona_id": "p-00273", "name": "Nguyễn Đức Thành", "gender": "male", "birth_year": 2000, "birth_province_code": "079", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000082",
+ "OTHER_ID": {
+  "kind": "mã khách hàng",
+  "value": "CIF49899861"
+ },
+ "PHONE": "+84322339753",
+ "ORG": {
+  "name": "Công ty TNHH Tư vấn Thiết kế Gia Hòa Phát",
+  "TAX_CODE": "3713643464",
+  "PHONE": "+842879029194",
+  "ADDRESS": "tổ 28, 147 Trần Hưng Đạo, phường Bình Đức, tỉnh An Giang"
+ },
+ "LOOKALIKES": {
+  "amount": "448k"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Ngô Ánh Mai",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1986-04-06",
+   "PHONE": "+84555289556"
+  },
+  {
+   "relation": "other",
+   "name": "Nguyễn Văn Toản",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1995-01-10",
+   "PHONE": "+84568732878"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: utility bill payer.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-testood-000085
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000085",
+ "fmt": "sms_zalo",
+ "domain": "gov",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "LICENSE_PLATE",
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Chủ xe đặt lịch đăng kiểm ô tô trực tuyến, khai biển số, số khung, họ tên chủ xe và số điện thoại nhận tin nhắn nhắc lịch"
+}
+Persona (use it exactly):
+{"persona_id": "p-00165", "name": "Nguyễn Gia Ngọc", "gender": "female", "birth_year": 1997, "birth_province_code": "004", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000085",
+ "LICENSE_PLATE": "11H-270.19",
+ "PHONE": "+84327022211",
+ "LOOKALIKES": {
+  "ref_id": "YC2026716333"
+ },
+ "notes": [
+  "The persona's part in this scene: the car owner."
+ ]
+}
+
+### Item ac-fill-testood-000089
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000089",
+ "fmt": "ocr",
+ "domain": "healthcare",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PHONE",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "amount",
+  "ref_id"
+ ],
+ "secrets_required": [
+  "cvv",
+  "card_expiry"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Bệnh viện quốc tế nhận đặt cọc phẫu thuật qua thẻ, phiếu ủy quyền trừ tiền ghi họ tên bệnh nhân, ngày sinh, số thẻ, ngày hết hạn và mã CVV"
+}
+Persona (use it exactly):
+{"persona_id": "p-01952", "name": "Hà Thị Phượng", "gender": "female", "birth_year": 1975, "birth_province_code": "020", "carrier": "viettel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000089",
+ "CARD_NUMBER": "9704320074836356",
+ "PHONE": "+84373722842",
+ "LOOKALIKES": {
+  "amount": "450k",
+  "ref_id": "TK2026757107"
+ },
+ "SECRETS": {
+  "cvv": "602",
+  "card_expiry": "03/31"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0320040792",
+   "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the patient paying the deposit."
+ ]
+}

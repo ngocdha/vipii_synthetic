@@ -1,0 +1,186 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8428332660, 8223704660. TAX_CODE, company: 0110209332, 0214056458. CARD_NUMBER: 9704221291743948 (domestic), 4963407816596013 (Visa).
+
+### Item ac-fill-test-000061
+Card:
+{
+ "axis_card_id": "ac-fill-test-000061",
+ "fmt": "form",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PASSPORT",
+  "SOCIAL_INSURANCE"
+ ],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Công ty đưa người lao động đi làm việc ở Nhật Bản lập danh sách đóng BHXH bắt buộc trước khi xuất cảnh, gồm họ tên, ngày sinh, số hộ chiếu và mã số BHXH của từng người lao động"
+}
+Persona (use it exactly):
+{"persona_id": "p-00638", "name": "Trần Thị Giao", "gender": "female", "birth_year": 1993, "birth_province_code": "001", "carrier": "viettel", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000061",
+ "PASSPORT": "B9820094",
+ "SOCIAL_INSURANCE": "0120222686",
+ "ORG": {
+  "name": "Công ty TNHH Dịch vụ Gia Hòa Phát",
+  "TAX_CODE": "0144378667",
+  "PHONE": "+842471801515",
+  "ADDRESS": "số 163 phố Phạm Ngọc Thạch, phường Láng, Hà Nội"
+ },
+ "LOOKALIKES": {
+  "amount": "650k",
+  "non_dob_date": "12/03/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Lê Văn Thành Hòa",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1992-07-10",
+   "PASSPORT": "C4546332",
+   "SOCIAL_INSURANCE": "2063710643"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0815009075",
+   "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: one of the workers on the list.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000065
+Card:
+{
+ "axis_card_id": "ac-fill-test-000065",
+ "fmt": "multi_turn",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PHONE",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "hotline"
+ ],
+ "secrets_required": [
+  "pin"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Khách nhắn tổng đài vì máy ATM nuốt thẻ, đọc số thẻ, số điện thoại và kể là đã đổi sang mã PIN mới hôm trước"
+}
+Persona (use it exactly):
+{"persona_id": "p-01938", "name": "Tăng Lan Phượng", "gender": "female", "birth_year": 1983, "birth_province_code": "079", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000065",
+ "CARD_NUMBER": "3533381654102130",
+ "PHONE": "+84387879385",
+ "LOOKALIKES": {
+  "hotline": "1900828886"
+ },
+ "SECRETS": {
+  "pin": "7291"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0393550813",
+   "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the customer whose card was swallowed.",
+  "CARD_NUMBER is an international JCB card."
+ ]
+}
+
+### Item ac-fill-test-000068
+Card:
+{
+ "axis_card_id": "ac-fill-test-000068",
+ "fmt": "email",
+ "domain": "education",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "secrets_required": [
+  "cvv",
+  "card_expiry"
+ ],
+ "scenario": "Phụ huynh đóng học phí cho con đi du học bằng thẻ tín dụng, gửi email cho văn phòng tuyển sinh kèm số thẻ, ngày hết hạn, mã CVV, họ tên và số hộ chiếu của học sinh"
+}
+Persona (use it exactly):
+{"persona_id": "p-01167", "name": "Nguyễn Thị Diệp", "gender": "female", "birth_year": 1971, "birth_province_code": "010", "carrier": "mobifone", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000068",
+ "CARD_NUMBER": "4020166827618536",
+ "LOOKALIKES": {
+  "amount": "246.000đ"
+ },
+ "SECRETS": {
+  "cvv": "867",
+  "card_expiry": "06/30"
+ },
+ "notes": [
+  "The persona's part in this scene: the parent paying the tuition.",
+  "CARD_NUMBER is an international Visa card."
+ ]
+}

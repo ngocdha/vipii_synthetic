@@ -1,0 +1,185 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8301046806, 8023867499. TAX_CODE, company: 0246043469, 3684895175. CARD_NUMBER: 9704417238862714 (domestic), 4694493862516176 (Visa).
+
+### Item ac-fill-testood-000010
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000010",
+ "fmt": "code",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "product_code"
+ ],
+ "scenario": "Lập trình viên của cổng dịch vụ công viết script khởi tạo dữ liệu mẫu cho bảng công dân để kiểm thử, các dòng mẫu có họ tên, số định danh, ngày sinh và mã số thuế"
+}
+Persona (use it exactly):
+{"persona_id": "p-01742", "name": "Phạm Thị Thúy Ánh", "gender": "female", "birth_year": 1992, "birth_province_code": "012", "carrier": "vinaphone", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000010",
+ "TAX_CODE": "012192672885",
+ "ORG": {
+  "name": "Công ty CP Giải pháp Số Bảo Tín Minh",
+  "TAX_CODE": "0526941183",
+  "PHONE": "+842435646356",
+  "ADDRESS": "số 266 đường Nguyễn Hữu Thọ, phường Đoàn Kết, tỉnh Lai Châu"
+ },
+ "LOOKALIKES": {
+  "product_code": "GOI939"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Phạm Khắc Vương",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1978-09-18",
+   "TAX_CODE": "8207509359"
+  },
+  {
+   "relation": "other",
+   "name": "Vũ Văn Hải",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1980-07-22",
+   "TAX_CODE": "8980419263"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: sample citizen row.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+  "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+ ]
+}
+
+### Item ac-fill-testood-000013
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000013",
+ "fmt": "email",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "SOCIAL_INSURANCE",
+  "NATIONAL_ID",
+  "PERSON",
+  "BANK_ACCOUNT",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "scenario": "Nhân viên đã nghỉ việc gửi email nhờ công ty chốt sổ BHXH để làm hồ sơ trợ cấp thất nghiệp, ghi mã số BHXH nay là số định danh, số tài khoản và email cá nhân"
+}
+Persona (use it exactly):
+{"persona_id": "p-01489", "name": "Doãn Minh Lộc", "gender": "male", "birth_year": 1982, "birth_province_code": "079", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000013",
+ "SOCIAL_INSURANCE": "079082776882",
+ "NATIONAL_ID": "079082776882",
+ "BANK_ACCOUNT": "34576222977806",
+ "EMAIL": "mloc.doan@gmail.com",
+ "ORG": {
+  "name": "Công ty CP Nội thất Gia Hòa Phát",
+  "TAX_CODE": "4031946122",
+  "PHONE": "+842831651317",
+  "ADDRESS": "số 216 đường Lý Thường Kiệt, phường Trung An, tỉnh Đồng Tháp"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "05/03/2026",
+  "amount": "349.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: the former employee.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "The social insurance number is the citizen ID number, as it has been since 1 August 2025: tag it NATIONAL_ID+SOCIAL_INSURANCE."
+ ]
+}
+
+### Item ac-fill-testood-000016
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000016",
+ "fmt": "document",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE",
+  "SOCIAL_INSURANCE"
+ ],
+ "negatives_required": [
+  "amount",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Quyết định thôi việc của nhân viên kèm biên bản bàn giao, nhắc trả lại sổ BHXH, chuyển sinh hoạt Đảng và chốt lương tháng cuối"
+}
+Persona (use it exactly):
+{"persona_id": "p-00401", "name": "Trần Văn Trọng", "gender": "male", "birth_year": 1972, "birth_province_code": "037", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000016",
+ "TAX_CODE": "037072670777",
+ "SOCIAL_INSURANCE": "8934801946",
+ "LOOKALIKES": {
+  "amount": "688k",
+  "ref_id": "YC2026979012"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "DATE_OF_BIRTH",
+   "kind": "non_dob_date",
+   "value": "07/01/2025",
+   "how": "as the date of a meeting or activity beside the word 'sinh hoạt' (sinh hoạt chi bộ, sinh hoạt tổ dân phố)"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: resigning employee.",
+  "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+ ]
+}

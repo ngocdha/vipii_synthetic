@@ -1,0 +1,93 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8885883997, 8094476886. TAX_CODE, company: 0573827424, 4005237899. CARD_NUMBER: 9704237596932671 (domestic), 4797852756202316 (Visa).
+
+### Item ac-fill-dev-000045
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000045",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "product_code"
+ ],
+ "secrets_required": [
+  "password",
+  "api_key"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER",
+  "OLD_NATIONAL_ID"
+ ],
+ "scenario": "Kỹ sư dán đoạn mã Python gọi API gửi email giao dịch vào trợ lý AI nhờ tối ưu, đoạn mã để lộ khóa API và mật khẩu máy chủ SMTP"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "SP615K", "SECRETS": {"password": "meonho#99", "api_key": "sgw_ZMbqZ0whIVsjbMrLdGaAmCADu6afnt1O"}, "CONFUSABLES": [{"shape": "CARD_NUMBER", "kind": "ref_id", "value": "4488903547002557", "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"}, {"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "165373104", "how": "as a receipt or form number (số phiếu, số biên lai), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000129
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000129",
+ "fmt": "email",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PASSPORT",
+  "PHONE",
+  "CARD_NUMBER"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "secrets_required": [
+  "cvv",
+  "card_expiry"
+ ],
+ "scenario": "Khách đặt vé máy bay quốc tế trên trang đại lý, nhập họ tên, số hộ chiếu, ngày hết hạn hộ chiếu, ngày sinh, email nhận vé rồi thanh toán bằng thẻ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00335", "name": "Viên Quỳnh Dung", "gender": "female", "birth_year": 1993, "birth_province_code": "031", "carrier": "vinaphone", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000129",
+ "PASSPORT": "E35454504",
+ "PHONE": "+84887037670",
+ "CARD_NUMBER": "2309156648959462",
+ "LOOKALIKES": {
+  "non_dob_date": "09/09/2026",
+  "amount": "229k"
+ },
+ "SECRETS": {
+  "cvv": "450",
+  "card_expiry": "07/30"
+ },
+ "notes": [
+  "The persona's part in this scene: the traveller booking the ticket.",
+  "CARD_NUMBER is an international Mastercard card."
+ ]
+}

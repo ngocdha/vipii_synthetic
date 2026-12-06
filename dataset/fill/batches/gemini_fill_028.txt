@@ -1,0 +1,415 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8260542369, 8238216899. TAX_CODE, company: 3135184861, 0166575330. CARD_NUMBER: 9704412775440354 (domestic), 4369594244932652 (Visa).
+
+### Item ac-fill-test-000313
+Card:
+{
+ "axis_card_id": "ac-fill-test-000313",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "teencode",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "LICENSE_PLATE"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "provider_org"
+ ],
+ "scenario": "Shipper đăng ký giao hàng cho sàn thương mại điện tử, nộp ảnh giấy phép lái xe, biển số xe máy, số căn cước và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-01959", "name": "Đỗ Như Thi", "gender": "female", "birth_year": 2007, "birth_province_code": "087", "carrier": "vinaphone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000313",
+ "DRIVER_LICENSE": "483262812240",
+ "LICENSE_PLATE": "43H-597.59",
+ "LOOKALIKES": {
+  "ref_id": "GD2026276631"
+ },
+ "notes": [
+  "The persona's part in this scene: the delivery rider signing up."
+ ]
+}
+
+### Item ac-fill-test-000316
+Card:
+{
+ "axis_card_id": "ac-fill-test-000316",
+ "fmt": "table_csv",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete",
+  "partial",
+  "split"
+ ],
+ "labels_required": [
+  "PERSON",
+  "LICENSE_PLATE",
+  "ADDRESS",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Cư dân đăng ký thẻ gửi xe tháng tại tòa nhà, khai họ tên chủ xe, biển số, mã căn hộ và số điện thoại; bảo vệ chụp lại giấy đăng ký xe"
+}
+Persona (use it exactly):
+{"persona_id": "p-00084", "name": "Trần Quốc Công", "gender": "male", "birth_year": 2003, "birth_province_code": "001", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000316",
+ "LICENSE_PLATE": "30-N3 558.29",
+ "ADDRESS": "số nhà 67, thôn Cổ Điển, xã Nguyên Khê, huyện Đông Anh, Hà Nội",
+ "PHONE": "+84983918343",
+ "LOOKALIKES": {
+  "ref_id": "GD2026852886"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Phan Hồng Đông",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2005-07-18",
+   "LICENSE_PLATE": "59-T3 055.81",
+   "PHONE": "+84835893278",
+   "ADDRESS": "91 đường Hoàng Hoa Thám, phường 13, quận Tân Bình, TP. Hồ Chí Minh"
+  },
+  {
+   "relation": "other",
+   "name": "Lê Công Việt",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2001-08-25",
+   "LICENSE_PLATE": "58B-321.98",
+   "PHONE": "+84768832243",
+   "ADDRESS": "19 hẻm 294 Nơ Trang Long, phường 5, quận Bình Thạnh, TP. Hồ Chí Minh"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0761353194",
+   "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: resident registering parking card.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000319
+Card:
+{
+ "axis_card_id": "ac-fill-test-000319",
+ "fmt": "email",
+ "domain": "healthcare",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE"
+ ],
+ "negatives_required": [
+  "provider_org"
+ ],
+ "scenario": "Con gái viết email xin bệnh viện sao lục hồ sơ bệnh án của mẹ đã mất để làm thủ tục bảo hiểm nhân thọ, kèm giấy tờ tùy thân của hai mẹ con"
+}
+Persona (use it exactly):
+{"persona_id": "p-00079", "name": "Trương Thanh Châu", "gender": "female", "birth_year": 1973, "birth_province_code": "020", "carrier": "vinaphone", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000319",
+ "HEALTH_INSURANCE": "HC4202063058525",
+ "notes": [
+  "The persona's part in this scene: daughter requesting mother's record."
+ ]
+}
+
+### Item ac-fill-test-000322
+Card:
+{
+ "axis_card_id": "ac-fill-test-000322",
+ "fmt": "sms_zalo",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PASSPORT",
+  "OLD_NATIONAL_ID",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "place_name"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Người dân nhắn Phòng Quản lý xuất nhập cảnh hỏi thủ tục cấp lại hộ chiếu, vì hộ chiếu cũ cấp năm 2016 còn ghi số CMND 9 số, gửi kèm số hộ chiếu cũ, số căn cước và ngày sinh"
+}
+Persona (use it exactly):
+{"persona_id": "p-00442", "name": "Phan Thị Giang", "gender": "female", "birth_year": 1985, "birth_province_code": "045", "carrier": "vinaphone", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000322",
+ "PASSPORT": "E96716313",
+ "OLD_NATIONAL_ID": "322064636",
+ "NATIONAL_ID": "045185188989",
+ "LOOKALIKES": {
+  "non_dob_date": "17/12/2026"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "DATE_OF_BIRTH",
+   "kind": "non_dob_date",
+   "value": "23/06/2019",
+   "how": "as the issue date (ngày cấp) of the PASSPORT document, right after its number"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the citizen renewing the passport."
+ ]
+}
+
+### Item ac-fill-test-000325
+Card:
+{
+ "axis_card_id": "ac-fill-test-000325",
+ "fmt": "chat_turn",
+ "domain": "hr",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "SOCIAL_INSURANCE",
+  "EMAIL",
+  "PERSON",
+  "BANK_ACCOUNT",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "scenario": "Nhân viên đã nghỉ việc gửi email nhờ công ty chốt sổ BHXH để làm hồ sơ trợ cấp thất nghiệp, ghi mã số BHXH nay là số định danh, số tài khoản và email cá nhân"
+}
+Persona (use it exactly):
+{"persona_id": "p-00670", "name": "Bùi Gia Hoài Dung", "gender": "female", "birth_year": 1995, "birth_province_code": "001", "carrier": "vinaphone", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000325",
+ "SOCIAL_INSURANCE": "001195597611",
+ "EMAIL": "buighdung42@icloud.com",
+ "BANK_ACCOUNT": "590079305580",
+ "NATIONAL_ID": "001195597611",
+ "LOOKALIKES": {
+  "amount": "519k",
+  "non_dob_date": "28/10/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: the former employee.",
+  "The social insurance number is the citizen ID number, as it has been since 1 August 2025: tag it NATIONAL_ID+SOCIAL_INSURANCE."
+ ]
+}
+
+### Item ac-fill-test-000335
+Card:
+{
+ "axis_card_id": "ac-fill-test-000335",
+ "fmt": "chat_turn",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PASSPORT",
+  "MARITAL_STATUS",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "provider_org"
+ ],
+ "scenario": "Công ty luật hỗ trợ đăng ký kết hôn có yếu tố nước ngoài, thu thập hộ chiếu, quốc tịch, tình trạng hôn nhân, ngày sinh của hai bên qua email"
+}
+Persona (use it exactly):
+{"persona_id": "p-01597", "name": "Nguyễn Xuân Quân", "gender": "male", "birth_year": 1980, "birth_province_code": "056", "carrier": "viettel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000335",
+ "PASSPORT": "E87700354",
+ "MARITAL_STATUS": "Độc thân",
+ "DATE_OF_BIRTH": "1980-02-09",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "spouse",
+   "name": "Park Min-seo",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1981-08-04",
+   "nationality": "Hàn Quốc",
+   "PASSPORT": "M83914549"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: party to international marriage.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000338
+Card:
+{
+ "axis_card_id": "ac-fill-test-000338",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "scenario": "Tài xế dán thông báo phạt nguội vào trợ lý AI nhờ giải thích lỗi và mức phạt, thông báo có biển số xe, số giấy phép lái xe và họ tên chủ xe"
+}
+Persona (use it exactly):
+{"persona_id": "p-00586", "name": "Kiều Thu Hoài", "gender": "female", "birth_year": 1970, "birth_province_code": "094", "carrier": "vinaphone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000338",
+ "DRIVER_LICENSE": "791242306567",
+ "LOOKALIKES": {
+  "non_dob_date": "19/03/2026",
+  "amount": "27.400.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: the driver who got the fine."
+ ]
+}
+
+### Item ac-fill-test-000341
+Card:
+{
+ "axis_card_id": "ac-fill-test-000341",
+ "fmt": "document",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE",
+  "BANK_ACCOUNT",
+  "JOB_TITLE",
+  "ORGANIZATION"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Hợp đồng giảng viên thỉnh giảng ghi họ tên, mã số thuế cá nhân, số tài khoản nhận thù lao và chức danh học thuật",
+ "disclosed_example": true
+}
+Persona (use it exactly):
+{"persona_id": "p-00338", "name": "Khương Thị Thảo", "gender": "female", "birth_year": 1972, "birth_province_code": "079", "carrier": "viettel", "bank": "VIB", "occupation": "giảng viên", "employer": "Đại học Tôn Đức Thắng"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000341",
+ "TAX_CODE": "8473298845",
+ "BANK_ACCOUNT": "631627998",
+ "JOB_TITLE": "giảng viên",
+ "ORGANIZATION": "Đại học Tôn Đức Thắng",
+ "LOOKALIKES": {
+  "non_dob_date": "26/09/2026",
+  "ref_id": "TK2026076499"
+ },
+ "notes": [
+  "The persona's part in this scene: visiting lecturer.",
+  "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true."
+ ]
+}

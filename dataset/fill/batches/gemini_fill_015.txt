@@ -1,0 +1,108 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8325790387, 8289499885. TAX_CODE, company: 0134496654, 0163395964. CARD_NUMBER: 9704497361230061 (domestic), 4897055982773972 (Visa).
+
+### Item ac-fill-dev-000203
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000203",
+ "fmt": "support_ticket",
+ "domain": "education",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "english",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "hotline",
+  "non_dob_date"
+ ],
+ "secrets_required": [
+  "otp"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER",
+  "PHONE"
+ ],
+ "scenario": "Thông báo bảo trì hệ thống LMS tối thứ bảy, người dùng chưa nhận mã xác thực đăng nhập sẽ thử lại sau khi hệ thống mở lại"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"hotline": "19004761", "non_dob_date": "24/04/2026", "SECRETS": {"otp": "753164"}, "CONFUSABLES": [{"shape": "CARD_NUMBER", "kind": "ref_id", "value": "9571191050091805", "how": "as an invoice lookup code (mã tra cứu hóa đơn), written bare, never as anyone's own identifier"}, {"shape": "PHONE", "kind": "ref_id", "value": "0327763426", "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000247
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000247",
+ "fmt": "document",
+ "domain": "healthcare",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE",
+  "OLD_NATIONAL_ID",
+  "DATE_OF_BIRTH",
+  "PHONE",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Con gái chụp trang đầu sổ khám bệnh cũ năm 2018 của mẹ gửi bác sĩ qua Zalo để hỏi lại tiền sử bệnh, trang này còn ghi số CMND 9 số, mã thẻ BHYT và ngày sinh của mẹ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01862", "name": "Đỗ Thị Hương", "gender": "female", "birth_year": 1958, "birth_province_code": "027", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000247",
+ "HEALTH_INSURANCE": "HT3272796632821",
+ "OLD_NATIONAL_ID": "255067147",
+ "DATE_OF_BIRTH": "1958-05-22",
+ "PHONE": "+84358213130",
+ "LOOKALIKES": {
+  "non_dob_date": "12/07/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "child",
+   "name": "Ngô Thị Huyền",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1990-11-20",
+   "HEALTH_INSURANCE": "HC4272700890313",
+   "OLD_NATIONAL_ID": "271824047",
+   "PHONE": "+84790649763"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "067200258045",
+   "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the mother whose old medical record is shown.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

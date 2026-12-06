@@ -1,0 +1,112 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8377403310, 8243711465. TAX_CODE, company: 3562821578, 3607137667. CARD_NUMBER: 9704361826400943 (domestic), 4050292683015980 (Visa).
+
+### Item ac-fill-test-000087
+Card:
+{
+ "axis_card_id": "ac-fill-test-000087",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial",
+  "masked"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE",
+  "DATE_OF_BIRTH",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "amount",
+  "place_name"
+ ],
+ "scenario": "Người dùng nhờ trợ lý AI giải thích mức hưởng ghi trên thẻ BHYT của mẹ, dán mã thẻ, họ tên, ngày sinh và nơi đăng ký khám ban đầu"
+}
+Persona (use it exactly):
+{"persona_id": "p-00119", "name": "Lê Thị Lan", "gender": "female", "birth_year": 1951, "birth_province_code": "022", "carrier": "viettel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000087",
+ "HEALTH_INSURANCE": "HT3010164574747",
+ "DATE_OF_BIRTH": "1951-08-11",
+ "LOOKALIKES": {
+  "amount": "36.100.000 VND"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "child",
+   "name": "Trương Duy Phát",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1982-06-11",
+   "HEALTH_INSURANCE": "DN4010135943430"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the mother whose card is explained.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000131
+Card:
+{
+ "axis_card_id": "ac-fill-test-000131",
+ "fmt": "multi_turn",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PASSPORT"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER"
+ ],
+ "scenario": "Người dân hỏi cán bộ qua chat cách làm hộ chiếu mới vì hộ chiếu cũ sắp hết hạn, đọc số hộ chiếu cũ, số căn cước và ngày sinh để cán bộ kiểm tra"
+}
+Persona (use it exactly):
+{"persona_id": "p-00144", "name": "Nguyễn Mỹ Hà My", "gender": "female", "birth_year": 1996, "birth_province_code": "001", "carrier": "mobifone", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000131",
+ "PASSPORT": "P9593849",
+ "LOOKALIKES": {
+  "non_dob_date": "26/04/2026",
+  "amount": "374k"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "CARD_NUMBER",
+   "kind": "ref_id",
+   "value": "3831451296321548",
+   "how": "as an invoice lookup code (mã tra cứu hóa đơn), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: citizen renewing passport."
+ ]
+}

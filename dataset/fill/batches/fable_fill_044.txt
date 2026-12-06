@@ -1,0 +1,91 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8291458773, 8038463280. TAX_CODE, company: 0198420918, 3525129513. CARD_NUMBER: 9704269910123596 (domestic), 4969549659163577 (Visa).
+
+### Item ac-fill-test-000447
+Card:
+{
+ "axis_card_id": "ac-fill-test-000447",
+ "fmt": "email",
+ "domain": "realestate_utilities",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "place_name",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Bảng giá thuê căn hộ mẫu theo từng loại diện tích và tầng tại một tòa chung cư, kèm các khoản phí chung, gửi cho khách qua email và Zalo"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "400.000đ", "product_code": "KM331K", "CONFUSABLES": [{"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "20/05/2022", "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "4737551450705046", "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000467
+Card:
+{
+ "axis_card_id": "ac-fill-test-000467",
+ "fmt": "support_ticket",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "long",
+ "address_era": "both",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "NATIONAL_ID",
+  "OLD_NATIONAL_ID",
+  "PHONE",
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "EMAIL",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Người bán lớn tuổi đăng ký gian hàng bằng chứng minh nhân dân 9 số đã hết hiệu lực, nhân viên sàn yêu cầu chụp thẻ căn cước mới và xác nhận địa chỉ kinh doanh"
+}
+Persona (use it exactly):
+{"persona_id": "p-01627", "name": "Phạm Văn Vinh", "gender": "male", "birth_year": 1958, "birth_province_code": "025", "carrier": "vinaphone", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000467",
+ "NATIONAL_ID": "025058841531",
+ "OLD_NATIONAL_ID": "221681831",
+ "PHONE": "+84916192319",
+ "DATE_OF_BIRTH": "1958-05-15",
+ "EMAIL": "vinh.pham@yahoo.com",
+ "ADDRESS": {
+  "pre_2025": "tổ 17, 282 Nguyễn Tất Thành, phường Nông Trang, thành phố Việt Trì, tỉnh Phú Thọ",
+  "post_2025": "tổ 17, 282 Nguyễn Tất Thành, phường Nông Trang, tỉnh Phú Thọ"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "23/09/2026",
+  "ref_id": "GD2026385006"
+ },
+ "notes": [
+  "The persona's part in this scene: elderly seller."
+ ]
+}

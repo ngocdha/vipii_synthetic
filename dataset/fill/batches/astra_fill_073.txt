@@ -1,0 +1,127 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8267441634, 8285323305. TAX_CODE, company: 3526942062, 3716981292. CARD_NUMBER: 9704239614219917 (domestic), 4772891015405723 (Visa).
+
+### Item ac-fill-test-000209
+Card:
+{
+ "axis_card_id": "ac-fill-test-000209",
+ "fmt": "chat_turn",
+ "domain": "legal",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "hotline",
+  "amount",
+  "placeholder"
+ ],
+ "confusables_required": [
+  "OLD_NATIONAL_ID",
+  "NATIONAL_ID"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI chung chung về các loại giấy tờ thường cần khi công chứng hợp đồng mua bán nhà, không nêu thông tin cá nhân nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"hotline": "1900604269", "amount": "182k", "CONFUSABLES": [{"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "366050455", "how": "as a receipt or form number (số phiếu, số biên lai), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "092169014078", "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000212
+Card:
+{
+ "axis_card_id": "ac-fill-test-000212",
+ "fmt": "sms_zalo",
+ "domain": "hr",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "placeholder",
+  "product_code"
+ ],
+ "secrets_required": [
+  "pin",
+  "password"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH",
+  "NATIONAL_ID"
+ ],
+ "scenario": "Thông báo nội bộ gửi các phòng ban mật khẩu wifi dành cho khách và mã PIN dùng máy in chung, áp dụng từ đầu tháng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "09/10/2026", "product_code": "ST908-A", "SECRETS": {"pin": "4337", "password": "wifi4886"}, "CONFUSABLES": [{"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "17/02/2026", "how": "as the date of a meeting or activity beside the word 'sinh hoạt' (sinh hoạt chi bộ, sinh hoạt tổ dân phố)"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "040038400003", "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000218
+Card:
+{
+ "axis_card_id": "ac-fill-test-000218",
+ "fmt": "llm_output",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial",
+  "masked"
+ ],
+ "labels_required": [
+  "TAX_CODE",
+  "OLD_NATIONAL_ID",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Chủ hộ kinh doanh hỏi chatbot của cơ quan thuế vì tờ khai năm 2019 còn ghi mã số thuế cá nhân cũ và số CMND 9 số, nay muốn biết có phải cập nhật theo số định danh hay không"
+}
+Persona (use it exactly):
+{"persona_id": "p-00597", "name": "Huỳnh Văn Sơn", "gender": "male", "birth_year": 1957, "birth_province_code": "074", "carrier": "viettel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000218",
+ "TAX_CODE": "8466016874",
+ "OLD_NATIONAL_ID": "218300162",
+ "LOOKALIKES": {
+  "non_dob_date": "10/02/2026",
+  "amount": "27.300.000 VND"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0914381401",
+   "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the household business owner."
+ ]
+}

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Wave checks for the seed runs in dataset/seed/WAVE_PLAN.md (§4 and §6.4).
 
-    python3 dataset/tools/wave_check.py preflight
-    python3 dataset/tools/wave_check.py check FableYYYYMMDD <first> <last> [--model=ID]
-    python3 dataset/tools/wave_check.py merge FableYYYYMMDD <batch-number> <retry-round>
+    python3 dataset/tools/wave_check.py preflight [<first> <last> [FableYYYYMMDD]] [--plan=DIR]
+    python3 dataset/tools/wave_check.py check FableYYYYMMDD <first> <last> [--model=ID] [--plan=DIR]
+    python3 dataset/tools/wave_check.py merge FableYYYYMMDD <batch-number> <retry-round> [--plan=DIR]
 
 preflight  Seed A only. Confirms .claude/agents/fable-seed-generator.md exists and still carries the
            current rendered seed system prompt, and prints the launch prompt for each batch of a wave
@@ -18,8 +18,12 @@ merge      Puts the records of <folder>/retries/<batch>_r<k>.json into <folder>/
            axis_card_id, keeping item order. Passing records keep their values; the file is
            re-serialized. Run `check` again afterwards.
 
-The folder name picks the half: Fable* -> fable_NNN, claude-fable-5-2; Gemini* -> gemini_NNN,
-gemini-4-neon. Standard library only; `jsonschema` is used for the output schema when installed.
+The folder name picks the model: Fable* -> fable_NNN, claude-fable-5-2; Gemini* -> gemini_NNN,
+gemini-4-neon; Astra* -> astra_NNN, gpt-6.2-astra. --plan names the plan directory that holds the
+batches/, cards.json, packs.json, assignments.json and personas.json of the batches: dataset/seed by
+default, dataset/seed/astra for an Astra folder. In a plan whose batch files are named
+<model>_fill_NNN.txt (dataset/fill), batch number 7 means <model>_fill_007. Standard library only;
+`jsonschema` is used for the output schema when installed.
 """
 import json
 import re
@@ -31,8 +35,8 @@ DS = Path(__file__).resolve().parents[1]
 WS = DS.parent
 VIPII = DS / "tools" / "vipii.py"
 AGENT = WS / ".claude" / "agents" / "fable-seed-generator.md"
-HALVES = {"fable": "claude-fable-5-2", "gemini": "gemini-4-neon"}
-EFFORT = {"fable": "high", "gemini": "xhigh"}
+HALVES = {"fable": "claude-fable-5-2", "gemini": "gemini-4-neon", "astra": "gpt-6.2-astra"}
+EFFORT = {"fable": "high", "gemini": "xhigh", "astra": "xhigh"}
 REC_KEYS = {"axis_card_id", "persona_id", "tagged_text", "attrs", "persona"}
 ATTR_KEYS = {"ref", "form", "disclosed", "owner", "normalized"}
 
@@ -41,12 +45,45 @@ def half_of(folder: Path):
     for prefix, model in HALVES.items():
         if folder.name.lower().startswith(prefix):
             return prefix, model
-    sys.exit(f"{folder.name}: folder name must start with Fable or Gemini")
+    sys.exit(f"{folder.name}: folder name must start with Fable, Gemini or Astra")
 
 
-def batch_order(batch: str):
+def plan_dir(plan, prefix: str) -> Path:
+    """The plan directory: --plan, else dataset/seed/astra for Astra and dataset/seed for the others."""
+    if plan is None:
+        return DS / "seed" / "astra" if prefix == "astra" else DS / "seed"
+    path = Path(plan) if Path(plan).is_absolute() else WS / plan
+    missing = [n for n in ("batches", "cards.json", "packs.json", "assignments.json", "personas.json")
+               if not (path / n).exists()]
+    if missing:
+        sys.exit(f"{path}: not a plan directory, it lacks {', '.join(missing)}")
+    return path
+
+
+def batch_name(plan: Path, prefix: str, n) -> str:
+    """fable_007 in the seed plans, fable_fill_007 in a plan whose batch files are named that way."""
+    fill = f"{prefix}_fill_{int(n):03d}"
+    return fill if (plan / "batches" / f"{fill}.txt").exists() else f"{prefix}_{int(n):03d}"
+
+
+def prompt_versions_of(plan: Path) -> Path:
+    own = plan / "prompt_versions.json"
+    return own if own.exists() else DS / "seed" / "prompt_versions.json"
+
+
+def scenario_index() -> dict:
+    """Every scenario by id: the frozen bank plus the fill scenarios, once they exist."""
+    out = {}
+    for name in ("scenarios.json", "scenarios_fill.json"):
+        path = DS / "assets" / name
+        if path.exists():
+            out.update({s["id"]: s for s in json.loads(path.read_text(encoding="utf-8"))["scenarios"]})
+    return out
+
+
+def batch_order(plan: Path, batch: str):
     """The batch file is the authority on item order (it differs from assignments.json for fable_047/048)."""
-    text = (DS / "seed" / "batches" / f"{batch}.txt").read_text(encoding="utf-8")
+    text = (plan / "batches" / f"{batch}.txt").read_text(encoding="utf-8")
     return re.findall(r"^### Item (\S+)", text, re.M)
 
 
@@ -152,14 +189,14 @@ def pack_fidelity_warnings(jsonl: Path, packs: dict):
     return out
 
 
-def check_batch(folder: Path, batch: str, model: str, persona_of: dict, planted: dict, packs: dict):
+def check_batch(folder: Path, batch: str, model: str, plan: Path, persona_of: dict, planted: dict, packs: dict):
     res = {"batch": batch, "integrity": [], "fatal": {}, "warnings": [], "pass": 0, "collisions": {}, "notes": None}
     notes = [folder / f"{batch}.notes.md", *sorted((folder / "retries").glob(f"{batch}_r*.notes.md"))]
     if notes[0].exists():  # the retry rounds' notes follow the first run's
         res["notes"] = "\n".join(f"[{n.stem.split('.')[0]}] {n.read_text(encoding='utf-8', errors='replace').strip()}"
                                  if i else n.read_text(encoding="utf-8", errors="replace").strip()
                                  for i, n in enumerate(notes) if n.exists())
-    order = batch_order(batch)
+    order = batch_order(plan, batch)
     res["total"] = len(order)
     path = folder / f"{batch}.json"
     if not path.exists():
@@ -184,10 +221,10 @@ def check_batch(folder: Path, batch: str, model: str, persona_of: dict, planted:
             res["integrity"].append(f"{cid}: persona must be null")
 
     jsonl = folder / f"{batch}.jsonl"
-    code, out, err = run(["convert", path, DS / "seed" / "cards.json", jsonl, "--stage=seed", f"--model={model}",
-                          f"--effort={EFFORT[batch.split('_')[0]]}", f"--packs={DS / 'seed' / 'packs.json'}",
-                          f"--assignments={DS / 'seed' / 'assignments.json'}",
-                          f"--prompt_versions={DS / 'seed' / 'prompt_versions.json'}"])
+    code, out, err = run(["convert", path, plan / "cards.json", jsonl, "--stage=seed", f"--model={model}",
+                          f"--effort={EFFORT[batch.split('_')[0]]}", f"--packs={plan / 'packs.json'}",
+                          f"--assignments={plan / 'assignments.json'}",
+                          f"--prompt_versions={prompt_versions_of(plan)}"])
     if code not in (0, 1) or "converted" not in out:
         res["integrity"].append(f"convert crashed (exit {code}): {err.strip()[-300:]}")
         return res
@@ -198,15 +235,20 @@ def check_batch(folder: Path, batch: str, model: str, persona_of: dict, planted:
         elif re.match(r"W C\d\d ", line):
             res["warnings"].append(line)
 
-    code, out, err = run(["validate", jsonl, DS / "seed" / "personas.json", f"--packs={DS / 'seed' / 'packs.json'}"])
+    code, out, err = run(["validate", jsonl, plan / "personas.json", f"--packs={plan / 'packs.json'}"])
     if code not in (0, 1) or "records pass" not in out:
         res["integrity"].append(f"validate crashed (exit {code}): {err.strip()[-300:]}")
         return res
+    card_of = {}  # record id -> axis_card_id; ids are derived from the card, so read them from the converted file
+    for line in jsonl.read_text(encoding="utf-8").splitlines():
+        if line.strip():
+            rec = json.loads(line)
+            card_of[rec["id"]] = rec["provenance"]["axis_card_id"]
     cur = None
     for line in out.splitlines():
-        m = re.match(r"(?:FAIL|ok  ) \S+-(\d{6})\s", line)
-        if m:  # the id's number is the record's position in the raw output, rejected records included
-            cur = ids[int(m.group(1)) - 1]
+        m = re.match(r"(?:FAIL|ok  ) (\S+)\s", line)
+        if m:
+            cur = card_of.get(m.group(1), m.group(1))
             continue
         m = re.match(r"\s+([FW]) (V\d\d) (.*)", line)
         if m and cur:
@@ -222,20 +264,21 @@ def check_batch(folder: Path, batch: str, model: str, persona_of: dict, planted:
     return res
 
 
-def cmd_check(folder, first, last, model=None):
+def cmd_check(folder, first, last, model=None, plan=None):
     folder = Path(folder) if Path(folder).is_absolute() else WS / folder
     prefix, default_model = half_of(folder)
     model = model or default_model
-    assign = json.loads((DS / "seed" / "assignments.json").read_text(encoding="utf-8"))
+    plan = plan_dir(plan, prefix)
+    assign = json.loads((plan / "assignments.json").read_text(encoding="utf-8"))
     persona_of = {a["axis_card_id"]: a["persona_id"] for a in assign}
-    packs = json.loads((DS / "seed" / "packs.json").read_text(encoding="utf-8"))
-    scenarios = {s["id"]: s for s in json.loads((DS / "assets" / "scenarios.json").read_text(encoding="utf-8"))["scenarios"]}
+    packs = json.loads((plan / "packs.json").read_text(encoding="utf-8"))
+    scenarios = scenario_index()
     planted = {a["axis_card_id"]: scenarios[a["scenario_id"]]["collision"] for a in assign
                if scenarios.get(a["scenario_id"], {}).get("collision")}
-    results = [check_batch(folder, f"{prefix}_{n:03d}", model, persona_of, planted, packs)
-               for n in range(int(first), int(last) + 1)]
+    names = [batch_name(plan, prefix, n) for n in range(int(first), int(last) + 1)]
+    results = [check_batch(folder, b, model, plan, persona_of, planted, packs) for b in names]
 
-    print(f"== {folder.name} {prefix}_{int(first):03d}-{prefix}_{int(last):03d}, model {model}")
+    print(f"== {folder.name} {names[0]}-{names[-1]}, model {model}, plan {plan.relative_to(WS)}")
     for r in results:
         failing = len(r["fatal"]) if not r["integrity"] else r["total"]
         print(f"{r['batch']}: {r['pass']}/{r['total']} pass, {failing} failing, {len(r['warnings'])} warnings")
@@ -287,10 +330,11 @@ def cmd_check(folder, first, last, model=None):
     return 1 if any(r["pass"] != r["total"] for r in results) else 0
 
 
-def cmd_merge(folder, number, round_):
+def cmd_merge(folder, number, round_, plan=None):
     folder = Path(folder) if Path(folder).is_absolute() else WS / folder
     prefix, _ = half_of(folder)
-    batch = f"{prefix}_{int(number):03d}"
+    plan = plan_dir(plan, prefix)
+    batch = batch_name(plan, prefix, number)
     main_path = folder / f"{batch}.json"
     retry_path = folder / "retries" / f"{batch}_r{int(round_)}.json"
     main = json.loads(main_path.read_text(encoding="utf-8"))
@@ -298,7 +342,7 @@ def cmd_merge(folder, number, round_):
     errs = schema_errors(retry)
     if errs:
         sys.exit(f"{retry_path.name}: " + "; ".join(errs))
-    order = batch_order(batch)
+    order = batch_order(plan, batch)
     new = {r["axis_card_id"]: r for r in retry["records"]}
     if len(new) != len(retry["records"]) or not set(new) <= set(order):
         sys.exit(f"{retry_path.name}: duplicate ids or ids outside {batch}: {sorted(new)}")
@@ -312,7 +356,7 @@ def cmd_merge(folder, number, round_):
     return 0
 
 
-def cmd_preflight(first=None, last=None, folder=None):
+def cmd_preflight(first=None, last=None, folder=None, plan=None):
     bad = 0
     rendered = (DS / "prompts" / "rendered" / "seed_system_prompt.txt").read_text(encoding="utf-8")
     if not AGENT.exists():
@@ -334,14 +378,15 @@ def cmd_preflight(first=None, last=None, folder=None):
     if first is not None:
         from datetime import date
         folder = folder or f"Fable{date.today():%Y%m%d}"
+        plan = plan_dir(plan, "fable")
         print(f"\nLaunch prompts ({folder}/ and {folder}/retries/ must exist):")
         for n in range(int(first), int(last) + 1):
-            batch = f"fable_{n:03d}"
-            if not (DS / "seed" / "batches" / f"{batch}.txt").exists():
+            batch = batch_name(plan, "fable", n)
+            if not (plan / "batches" / f"{batch}.txt").exists():
                 print(f"MISSING batch file {batch}.txt")
                 bad = 1
                 continue
-            print(f"\nBatch file: {DS / 'seed' / 'batches' / (batch + '.txt')}\nOutput file: {WS / folder / (batch + '.json')}")
+            print(f"\nBatch file: {plan / 'batches' / (batch + '.txt')}\nOutput file: {WS / folder / (batch + '.json')}")
     return bad
 
 
@@ -350,11 +395,11 @@ def main(argv):
     args = [a for a in argv[2:] if not a.startswith("--")]
     cmd = argv[1] if len(argv) > 1 else ""
     if cmd == "check" and len(args) == 3:
-        sys.exit(cmd_check(*args, model=opts.get("model")))
+        sys.exit(cmd_check(*args, model=opts.get("model"), plan=opts.get("plan")))
     if cmd == "merge" and len(args) == 3:
-        sys.exit(cmd_merge(*args))
+        sys.exit(cmd_merge(*args, plan=opts.get("plan")))
     if cmd == "preflight" and len(args) in (0, 2, 3):
-        sys.exit(cmd_preflight(*args))
+        sys.exit(cmd_preflight(*args, plan=opts.get("plan")))
     sys.exit(__doc__)
 
 

@@ -1,0 +1,109 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8061942637, 8997870019. TAX_CODE, company: 3109481593, 0114518701. CARD_NUMBER: 9704485049672762 (domestic), 4476031532586072 (Visa).
+
+### Item ac-fill-test-000118
+Card:
+{
+ "axis_card_id": "ac-fill-test-000118",
+ "fmt": "llm_output",
+ "domain": "healthcare",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PASSPORT"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Bệnh nhân người Hàn Quốc đến khám tổng quát, lễ tân nhập hộ chiếu, quốc tịch, tôn giáo vì chế độ ăn, ngày sinh, rồi nhờ AI dịch phiếu kết quả khám sang tiếng Hàn"
+}
+Persona (use it exactly):
+{"persona_id": "p-00002", "name": "Park Min-seo", "gender": "female", "nationality": "Hàn Quốc", "birth_year": 1981, "carrier": "mobifone", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000118",
+ "PASSPORT": "M83914549",
+ "LOOKALIKES": {
+  "ref_id": "GD2026345022",
+  "amount": "671.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: Korean patient at checkup."
+ ]
+}
+
+### Item ac-fill-test-000168
+Card:
+{
+ "axis_card_id": "ac-fill-test-000168",
+ "fmt": "email",
+ "domain": "realestate_utilities",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "both",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE",
+  "ADDRESS",
+  "BANK_ACCOUNT",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "place_name",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Anh Phú muốn cho khách nước ngoài thuê biệt thự ở Phú Quốc, gửi email cho công ty quản lý kèm giấy tờ chủ sở hữu, mã số thuế và tài khoản nhận tiền"
+}
+Persona (use it exactly):
+{"persona_id": "p-00243", "name": "Vi Văn Phú", "gender": "male", "birth_year": 1953, "birth_province_code": "030", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000168",
+ "TAX_CODE": "8474282968",
+ "ADDRESS": {
+  "pre_2025": "tổ 1, 247 Thanh Niên, phường Hải Tân, thành phố Hải Dương, tỉnh Hải Dương",
+  "post_2025": "tổ 1, 247 Thanh Niên, phường Thành Đông, TP. Hải Phòng"
+ },
+ "BANK_ACCOUNT": "0976254635",
+ "PHONE": "+84976254635",
+ "LOOKALIKES": {
+  "ref_id": "YC2026064545"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0987952740",
+   "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: Phu, man renting out a villa.",
+  "BANK_ACCOUNT is the person's phone number used as the account number: tag it BANK_ACCOUNT+PHONE where it is introduced as an account."
+ ]
+}

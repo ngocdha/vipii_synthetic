@@ -1,12 +1,13 @@
 # Seed generation wave plan — Fable 5.2, Gemini 4 Neon and Astra 6.2
 
-Seed A and B cover the original 1,000 cards. Seed C adds a planned 500-card supplement.
+Seed A and B cover the original 1,000 cards. Seed C planned a 500-card supplement and stopped after `astra_012`. The fill (§10) takes release v0.1 to 2,000 records.
 
 - **Seed B, §1–§5:** all **126 Seed B batches (500 records)** in `dataset/seed/batches/gemini_001.txt`–`gemini_126.txt` using **Gemini 4 Neon (`gemini-4-neon`, effort `xhigh`)** via isolated Antigravity subagents.
 - **Seed A, §6:** all **128 Seed A batches (500 records)** in `dataset/seed/batches/fable_001.txt`–`fable_128.txt` using **Claude Fable 5.2 (`claude-fable-5-2`, effort `high`)** via isolated Claude Code subagents. §6 reuses §2–§5 and lists only what differs.
 - **Seed A and B, §7:** the joint check on the original 1,000 records.
 - **Seed A and B, §8:** what to check when reviewing the 352 records written under prompt v1.
-- **Seed C, §9** covers 500 fresh cards for GPT-6.2 Astra (`gpt-6.2-astra`, effort `xhigh`), beginning with a short pilot.
+- **Seed C, §9** covers 500 fresh cards for GPT-6.2 Astra (`gpt-6.2-astra`, effort `xhigh`), beginning with a short pilot. Retired after `astra_012` (41 records); `astra_013`–`astra_248` are never sent.
+- **Fill, §10:** the remaining Seed A and B cards, then 959 fill cards on all three models, under prompt v3.
 
 > **Seed B prerequisite before starting any wave:** Ensure the active model in Antigravity is set to **Gemini 4 Neon (XHigh)**, because subagents inherit the parent model (`Model: "inherit"`).
 
@@ -62,7 +63,7 @@ Per `dataset/seed/README.md`, **every batch must run in a fresh, isolated conver
      - Write the pure UTF-8 JSON object `{"records": [...]}` (no markdown fences, no surrounding prose; inner quotes/newlines properly escaped) directly to `GeminiYYYYMMDD/gemini_NNN.json` using `write_file` (`Overwrite: true`).
      - Reply with a single confirmation line: `DONE: <output_path> (<N> records)`.
      - On a retry message with validator errors for specific `axis_card_id`s, rewrite ONLY those failing records in full and write `{"records": [...]}` containing just those rewritten records to `GeminiYYYYMMDD/retries/gemini_NNN_r<k>.json`.
-   - Whenever `vipii.py build-prompts` changes the rendered prompt, paste the new file into the SystemPrompt before the next wave.
+   - Whenever `vipii.py build-prompts` changes the rendered prompt, paste the new file into the SystemPrompt before the next wave. Prompt v3 (2026-12-06) is such a change: paste it before Waves 10–11 and the fill.
 2. **Launch one subagent per batch in the wave** (`Model: "inherit"`, `Workspace: "inherit"`):
    - All batches in the wave launch concurrently (10–13 subagents).
    - Each subagent touches only its own `gemini_NNN.txt` (read) and `GeminiYYYYMMDD/gemini_NNN.json` (write) — zero file contention.
@@ -286,6 +287,8 @@ The ids stay unique because the model slug and the card are part of the id. 17 p
 
 ## 9. Seed C — GPT-6.2 Astra (xHigh)
 
+> **Retired after `astra_012`.** Release v0.1 keeps the 41 records of `astra_001`–`astra_012` and takes the rest of Astra's 400 records from the fill plan (§10). The plan below is kept as it was, because its cards, packs and assignments are what those 41 records were converted with. The run procedure in §9.2 and the quota readings carry over to the Astra fill.
+
 Plan 500 additional records, matching the size of each original model contribution. The target is 375 train exemplars, 60 seed-test records and 65 OOD seed-test records, in the same proportions as Seed A and B combined.
 
 | Milestone | Scope | Status |
@@ -297,12 +300,9 @@ Plan 500 additional records, matching the size of each original model contributi
 | Wave 4 | `astra_004`, 2 short and 1 medium exemplar cards | Done 2026-12-06. 3/3 passed, 0 warnings, 0 retries. [Wave report](../../Astra20261206/wave_report.md#astra-wave-4) |
 | Wave 5 | `astra_005`, 2 short and 1 medium exemplar cards | Done 2026-12-06. 3/3 passed, 0 warnings, 0 retries. [Wave report](../../Astra20261206/wave_report.md#astra-wave-5) |
 | Wave 6 | `astra_006`–`astra_010`, 8 short and 7 medium exemplar cards | Done 2026-12-06. 15/15 passed, 0 warnings, 0 retries. [Wave report](../../Astra20261206/wave_report.md#astra-wave-6) |
-| Wave 7 | `astra_011`–`astra_015`, 8 short and 7 medium exemplar cards | Paused at the quota reserve on 2026-12-06. 6/15 passed, 0 warnings, 0 retries. Next batch `astra_013`. [Wave report](../../Astra20261206/wave_report.md#astra-wave-7) |
-| Waves 8–28 | `astra_016`–`astra_120`, 314 short or medium cards, 5 consecutive batches per wave | Pending |
-| Wave 29 | `astra_121`–`astra_124`, 7 short and 5 medium cards | Pending |
-| Waves 30–118 | `astra_125`–`astra_213`, 89 long cards, 1 per wave | Pending |
-| Waves 119–153 | `astra_214`–`astra_248`, 35 extra-long cards, 1 per wave | Pending |
-| Corpus review | 500 Astra records, then a joint check across all 1,500 seed records | Pending |
+| Wave 7 | `astra_011`–`astra_012`, 6 short or medium exemplar cards | Done 2026-12-06. 6/6 passed, 0 warnings, 0 retries. The wave planned `astra_011`–`astra_015` and paused at the quota reserve; the plan was retired before `astra_013`. [Wave report](../../Astra20261206/wave_report.md#astra-wave-7) |
+| Waves 8–153 | `astra_013`–`astra_248`, 459 cards | Retired 2026-12-06, never sent. The Astra share of release v0.1 comes from the fill (§10) |
+| Corpus review | The 41 Astra records, with the release (§10.6) | Pending |
 
 Waves 2–5 each ran one three-card batch. The shared five-hour balance fell by 11, 11, 6 and 12 percentage points respectively, averaging 10 points per batch. The eight-card pilot also included plan preparation, so the estimate uses the four later runs. [Quota readings by wave](../../Astra20261206/wave_report.md)
 
@@ -339,3 +339,93 @@ python3 dataset/tools/vipii.py validate "$out/$batch.jsonl" "$plan/personas.json
 ```
 
 At completion, merge the final raw batches in manifest order and convert once as in §5. Verify 500 unique Astra record IDs and exact card coverage. For the three-model check, combine the three corpus-level JSONL files and validate with a persona index covering all three tracks. Audit cross-model V15 warnings and send the Astra records and wave report for human review before admission to their pools.
+
+---
+
+## 10. Fill to 2,000 records (prompt v3)
+
+Release v0.1 has 2,000 records: Fable 800, Neon 800, Astra 400, split dev 900 / test 800 / test_ood 300 by scenario (`dataset/GENERATION_GUIDELINE.md` §2 and §9). The 960 records generated so far are kept. This section sends what is left.
+
+| Step | Scope | Status |
+|---|---|---|
+| Kept Seed A and B cards | `fable_081`–`fable_128` (59 cards, Seed A Waves 8–11) and `gemini_105`–`gemini_126` (22 cards, Seed B Waves 10–11), unchanged, under prompt v3 | Pending |
+| Fill plan | `python3 dataset/tools/fill_plan.py plan dataset/fill`: 300 Fable, 300 Neon and 359 Astra cards in 228 batches (`fable_fill_001`–`055`, `gemini_fill_001`–`053`, `astra_fill_001`–`120`); every floor met in `dataset/fill/coverage_report.md` | Done (2026-12-06) |
+| Pilots | One fill batch per model per split (§10.3) | Pending |
+| Fill waves | Fable and Neon fill batches in waves of 10–13; Astra fill batches as §9.2, started first | Pending |
+| Top-up | About 20 test cards planned once 80% of test is generated, to replace cards that fail twice | Pending |
+| Release | Review (guideline §11), then assembly and audits (§10.6) | Pending |
+
+### 10.1 Before the first v3 wave
+
+1. `dataset/seed/prompt_versions.json` has `current: v3`, and every batch generated before it is listed under `v1` or `v2`. A batch not listed is converted as v3, which includes the kept Seed A and B cards and every fill batch.
+2. Render the prompts and rebuild the generators' copies of them:
+
+   ```bash
+   python3 dataset/tools/vipii.py build-prompts
+   ```
+
+   - Fable: rebuild `.claude/agents/fable-seed-generator.md` with the §6.3 command, then open a new session to launch from.
+   - Neon: paste the new `seed_system_prompt.txt` into the `neon-seed-generator` SystemPrompt (§3).
+   - Astra: give each new Codex agent the new rendered prompt (§9.2).
+3. Run generator subagents from a session with the MCP connectors turned off: in Seed A Wave 1 each subagent received about 9,000 characters of their instructions.
+4. Check the Fable agent file against the rendered prompt:
+
+   ```bash
+   python3 dataset/tools/wave_check.py preflight
+   ```
+
+The kept Seed A and B cards run exactly as §6 and §1–§5 describe; only the prompt is new. Their cards were planned before v3, so an `otp` in their `negatives_required` is written as `⟦SECRET:otp|…⟧`, as the label guide says.
+
+### 10.2 Fill batches
+
+`dataset/fill/batches/` holds `fable_fill_NNN.txt` (55), `gemini_fill_NNN.txt` (53) and `astra_fill_NNN.txt` (120). Fable and Neon batches are packed to the weight budget of 8, as in the seed: eight short or medium cards, or two long ones. An Astra batch holds 3 short or medium cards. Each batch holds one split and one length regime, and `_fill_001`, `_fill_002` and `_fill_003` of each model are its dev, test and test_ood pilots (§10.3). Outputs go to the daily folders as before, named after the batch: `FableYYYYMMDD/fable_fill_NNN.json`, `GeminiYYYYMMDD/gemini_fill_NNN.json`, `AstraYYYYMMDD/astra_fill_NNN.json`. Launch prompts name the fill batch file:
+
+```text
+Batch file: <workspace>/dataset/fill/batches/fable_fill_NNN.txt
+Output file: <workspace>/FableYYYYMMDD/fable_fill_NNN.json
+```
+
+`wave_check.py` takes the plan directory; with `--plan=dataset/fill`, batch number 7 means `<model>_fill_007`:
+
+```bash
+python3 dataset/tools/wave_check.py preflight 1 10 FableYYYYMMDD --plan=dataset/fill
+```
+
+```bash
+python3 dataset/tools/wave_check.py check FableYYYYMMDD 1 10 --plan=dataset/fill
+```
+
+```bash
+python3 dataset/tools/wave_check.py merge FableYYYYMMDD 7 1 --plan=dataset/fill
+```
+
+The same commands with a `GeminiYYYYMMDD` or `AstraYYYYMMDD` folder check the other models' batches. By hand, with `$out` the daily folder and `$batch` the batch name:
+
+```bash
+plan=dataset/fill
+python3 dataset/tools/vipii.py convert "$out/$batch.json" "$plan/cards.json" "$out/$batch.jsonl" --stage=seed --model=claude-fable-5-2 --effort=high --packs="$plan/packs.json" --assignments="$plan/assignments.json" --prompt_versions=dataset/seed/prompt_versions.json
+python3 dataset/tools/vipii.py validate "$out/$batch.jsonl" "$plan/personas.json" --packs="$plan/packs.json"
+```
+
+Use `--model=gemini-4-neon --effort=xhigh` or `--model=gpt-6.2-astra --effort=xhigh` for the other models.
+
+### 10.3 Pilots
+
+Run `_fill_001` (dev), `_fill_002` (test) and `_fill_003` (test_ood) of each model before the fill waves, and check, beyond §4:
+
+- Secrets: every `secrets_required` kind present with the pack's value (`C06`), formats pass (`V22`), no secret tagged as PII or `NEG:`.
+- Look-alikes: the `C07` rate. A record without the confusable its card asks for is sent back like a fatal line.
+- `ctx_kw: none`: the `V23` rate, and the share of tier B spans with `ctx: none` in the converted records.
+- Dual roles: a pack `TAX_CODE` or `SOCIAL_INSURANCE` that is the citizen ID number is tagged `NATIONAL_ID+TAX_CODE` or `NATIONAL_ID+SOCIAL_INSURANCE` where it is introduced in that role.
+
+### 10.4 Order and pace
+
+Astra is the critical path: 120 batches at the observed 6–12 quota points each need about 13–23 five-hour windows. Start it first, following §9's quota rules, and run the kept Seed A and B waves and the Fable and Neon fill waves beside it.
+
+### 10.5 Retries
+
+Two retry rounds with the same agent, as §4. A card that still fails gets one run with a fresh agent; if it fails again, it is replaced from the top-up plan so that every cell stays exact. Record every replacement in `wave_report.md`.
+
+### 10.6 Release
+
+Review every record (guideline §11), then build release v0.1 from the raw `.json` outputs, not from the per-batch `.jsonl` files: reconvert each track with the current converter, set every record's split from `dataset/fill/partition.json`, validate the combined file, deduplicate, prove that dev shares no scenario with test or test_ood, and check the floors of guideline §12. The assembly script is still to be written; it refuses outputs of the retired Astra batches.

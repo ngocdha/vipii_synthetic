@@ -101,6 +101,20 @@
     }
    ],
    "tagged_text": "⟦NEG:non_dob_date|2026-12-04 09:12:03.114⟧ INFO  [transfer-svc] txn=⟦NEG:ref_id|TXN20261204091203⟧ start customer=\"⟦PERSON|Bui Thanh Son⟧\" c=⟦IP_ADDRESS|113.161.74.208⟧\n2026-12-04 09:12:11.872 INFO  [transfer-svc] txn=TXN20261204091203 f1=⟦BANK_ACCOUNT#s|7042⟧ f2=⟦BANK_ACCOUNT#s|4764595⟧ resolved=true\n2026-12-04 09:12:12.640 INFO  [ledger] txn=TXN20261204091203 debit ⟦BANK_ACCOUNT|70424764595⟧ amt=⟦NEG:amount|1200000⟧ ccy=VND\n2026-12-04 09:12:12.655 INFO  [notify-svc] txn=TXN20261204091203 sms ⟦PHONE|0864507961⟧ queued"
+  },
+  {
+   "axis_card_id": "ex-I",
+   "persona_id": "p-exI",
+   "persona": null,
+   "attrs": [],
+   "tagged_text": "chị ơi em ⟦PERSON|Lê Thị Thu Hằng⟧, thẻ ⟦CARD_NUMBER|9704 3691 4585 6307⟧ của em vừa bị trừ ⟦NEG:amount|3.450.000đ⟧, mã GD ⟦NEG:ref_id|202612061734⟧ mà em không làm. bên chị hỏi thì em đọc luôn: hạn thẻ ⟦SECRET:card_expiry|09/28⟧, CVV ⟦SECRET:cvv|417⟧, OTP vừa nhận là ⟦SECRET:otp|582 906⟧. khóa thẻ giúp em gấp với ạ"
+  },
+  {
+   "axis_card_id": "ex-J",
+   "persona_id": "p-exJ",
+   "persona": null,
+   "attrs": [],
+   "tagged_text": "Help mình với, app call API cứ bị 401 Unauthorized. Config hiện tại: login ⟦EMAIL|tuan.pham.dev@outlook.com⟧, password ⟦SECRET:password|Hoasen@2611⟧, API key ⟦SECRET:api_key|vtk_live_9fQ2mX7rL4pZ8sT1wK6c⟧, request goi den endpoint /v2/orders cua goi ⟦NEG:product_code|PRO-500⟧. Is the token expired or is the key wrong?"
   }
  ]
 }

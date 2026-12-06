@@ -1,0 +1,84 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8013617027, 8486249115. TAX_CODE, company: 3777048005, 0263065448. CARD_NUMBER: 9704368026505454 (domestic), 4473657569341768 (Visa).
+
+### Item ac-fill-test-000062
+Card:
+{
+ "axis_card_id": "ac-fill-test-000062",
+ "fmt": "multi_turn",
+ "domain": "general_llm",
+ "register": "teencode_heavy",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "product_code",
+  "placeholder",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "OLD_NATIONAL_ID",
+  "NATIONAL_ID"
+ ],
+ "scenario": "Lập trình viên nhờ trợ lý AI giải thích khác biệt giữa LEFT JOIN và INNER JOIN, ví dụ chỉ có tên bảng và tên cột"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "MX792-A", "ref_id": "GD2026254164", "CONFUSABLES": [{"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "246238571", "how": "as a receipt or form number (số phiếu, số biên lai), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "077046257744", "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000079
+Card:
+{
+ "axis_card_id": "ac-fill-test-000079",
+ "fmt": "multi_turn",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "hotline",
+  "place_name"
+ ],
+ "secrets_required": [
+  "pin"
+ ],
+ "scenario": "Khách nhắn tổng đài vì máy ATM nuốt thẻ, đọc số thẻ, số điện thoại và kể là đã đổi sang mã PIN mới hôm trước"
+}
+Persona (use it exactly):
+{"persona_id": "p-00158", "name": "Vũ Xuyến", "gender": "female", "birth_year": 1995, "birth_province_code": "049", "carrier": "viettel", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000079",
+ "CARD_NUMBER": "9704417355563202",
+ "PHONE": "+84982953146",
+ "LOOKALIKES": {
+  "hotline": "1900599252"
+ },
+ "SECRETS": {
+  "pin": "0670"
+ },
+ "notes": [
+  "The persona's part in this scene: the customer whose card was swallowed."
+ ]
+}

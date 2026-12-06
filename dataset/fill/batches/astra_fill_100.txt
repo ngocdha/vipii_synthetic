@@ -1,0 +1,166 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8388981761, 8192778490. TAX_CODE, company: 0449324899, 0407377722. CARD_NUMBER: 9704480547737415 (domestic), 4027828077796006 (Visa).
+
+### Item ac-fill-test-000475
+Card:
+{
+ "axis_card_id": "ac-fill-test-000475",
+ "fmt": "document",
+ "domain": "healthcare",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "mixed",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER"
+ ],
+ "scenario": "Bệnh viện quốc tế nhận đặt cọc phẫu thuật qua thẻ, phiếu ủy quyền trừ tiền ghi họ tên bệnh nhân, ngày sinh, số thẻ, ngày hết hạn và mã CVV"
+}
+Persona (use it exactly):
+{"persona_id": "p-00914", "name": "Nguyễn Khánh Dương", "gender": "female", "birth_year": 1990, "birth_province_code": "079", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000475",
+ "CARD_NUMBER": "9704074002152804",
+ "PHONE": "+84360052661",
+ "LOOKALIKES": {
+  "amount": "78.000đ",
+  "ref_id": "GD2026376858"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "CARD_NUMBER",
+   "kind": "ref_id",
+   "value": "5330191393875606",
+   "how": "as a waybill number (mã vận đơn), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the patient paying the deposit."
+ ]
+}
+
+### Item ac-fill-test-000478
+Card:
+{
+ "axis_card_id": "ac-fill-test-000478",
+ "fmt": "chat_turn",
+ "domain": "education",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date",
+  "provider_org",
+  "hotline"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH",
+  "PHONE"
+ ],
+ "scenario": "Trích quy chế đào tạo giải thích điều kiện xét học bổng khuyến khích học tập và cách tính điểm rèn luyện, nêu chung không cá nhân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "314k", "non_dob_date": "25/06/2026", "hotline": "1900806948", "CONFUSABLES": [{"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "10/08/2015", "how": "as a date beside the word 'sinh viên' that is not a birth date (enrolment, graduation, a deadline)"}, {"shape": "PHONE", "kind": "ref_id", "value": "0890348120", "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000481
+Card:
+{
+ "axis_card_id": "ac-fill-test-000481",
+ "fmt": "table_csv",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "EMAIL",
+  "DATE_OF_BIRTH",
+  "NATIONALITY"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "scenario": "Người nước ngoài thuê căn hộ cần khai báo lưu trú; chủ nhà nhập hộ chiếu, quốc tịch, ngày sinh, thời hạn visa và địa chỉ căn hộ vào hệ thống của công an"
+}
+Persona (use it exactly):
+{"persona_id": "p-00033", "name": "Brian Whitaker", "gender": "male", "nationality": "Hoa Kỳ", "birth_year": 1990, "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000481",
+ "ADDRESS": "số 279 đường Đinh Bộ Lĩnh, phường 10, thành phố Mỹ Tho, tỉnh Tiền Giang",
+ "EMAIL": "brian_whitaker30@gmail.com",
+ "DATE_OF_BIRTH": "1990-03-07",
+ "NATIONALITY": "Hoa Kỳ",
+ "ORG": {
+  "name": "Công ty Cổ phần May Việt Thắng Lợi",
+  "TAX_CODE": "0331616294",
+  "PHONE": "+842864989761",
+  "ADDRESS": "số 64 đường Đồng Khởi, phường Bửu Long, thành phố Biên Hòa, tỉnh Đồng Nai"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "20/06/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Thị Lụa",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1987-10-04",
+   "EMAIL": "lua.nguyen46@gmail.com",
+   "ADDRESS": "13 hẻm 66 Huỳnh Văn Bánh, phường 15, quận Phú Nhuận, TP. Hồ Chí Minh"
+  },
+  {
+   "relation": "other",
+   "name": "Nguyễn Mai Hà",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1984-10-25",
+   "EMAIL": "nguyenmha09@gmail.com",
+   "ADDRESS": "số 265 đường Hàm Nghi, phường Duyên Hải, thành phố Lào Cai, tỉnh Lào Cai"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: foreign tenant.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

@@ -1,0 +1,141 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8882438042, 8511548760. TAX_CODE, company: 0168137445, 3675690291. CARD_NUMBER: 9704263968826374 (domestic), 4962137310733256 (Visa).
+
+### Item ac-fill-dev-000038
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000038",
+ "fmt": "sms_zalo",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "mixed",
+ "num_fmt": "mixed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PHONE",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "secrets_required": [
+  "cvv",
+  "card_expiry"
+ ],
+ "scenario": "Khách thanh toán đơn hàng trên website bằng thẻ nhưng trang báo lỗi, nhắn shop kèm số thẻ, ngày hết hạn, mã CVV và mã OTP vừa nhận để nhờ kiểm tra"
+}
+Persona (use it exactly):
+{"persona_id": "p-01850", "name": "Đỗ Văn Nhân", "gender": "male", "birth_year": 1984, "birth_province_code": "022", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000038",
+ "CARD_NUMBER": "9704189154659982",
+ "PHONE": "+84972691435",
+ "LOOKALIKES": {
+  "ref_id": "YC2026506782"
+ },
+ "SECRETS": {
+  "cvv": "023",
+  "card_expiry": "07/27"
+ },
+ "notes": [
+  "The persona's part in this scene: the customer paying by card."
+ ]
+}
+
+### Item ac-fill-dev-000040
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000040",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE",
+  "PHONE",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "name_as_word",
+  "hotline"
+ ],
+ "secrets_required": [
+  "password"
+ ],
+ "scenario": "Chị Trang nộp hồ sơ khai thuế qua trang web thuế điện tử nhưng quên mật khẩu, nhắn bộ phận hỗ trợ kèm mã số thuế, email đăng ký và tên đăng nhập"
+}
+Persona (use it exactly):
+{"persona_id": "p-00305", "name": "Hoàng Thị Mỹ Trang", "gender": "female", "birth_year": 2003, "birth_province_code": "058", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000040",
+ "TAX_CODE": "8216211632",
+ "PHONE": "+84352927474",
+ "EMAIL": "hoangtmtrang24@gmail.com",
+ "LOOKALIKES": {
+  "hotline": "18003992"
+ },
+ "SECRETS": {
+  "password": "Hoamai!7227"
+ },
+ "notes": [
+  "The persona's part in this scene: Chi Trang tax filer."
+ ]
+}
+
+### Item ac-fill-dev-000042
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000042",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "hotline",
+  "placeholder",
+  "product_code"
+ ],
+ "secrets_required": [
+  "password",
+  "api_key"
+ ],
+ "confusables_required": [
+  "PHONE",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Lập trình viên dán đoạn cấu hình gửi SMS brandname vào trợ lý AI nhờ sửa lỗi xác thực, đoạn cấu hình có khóa API và mật khẩu của tài khoản dịch vụ"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"hotline": "18007751", "product_code": "GOI276N", "SECRETS": {"password": "k8b48Mjnb9Qj%7", "api_key": "sgw_woD2VaIE1bTz4UXyPxnrjkdJTs3BUPtP"}, "CONFUSABLES": [{"shape": "PHONE", "kind": "ref_id", "value": "0925973160", "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "5575706455362508", "how": "as an invoice lookup code (mã tra cứu hóa đơn), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

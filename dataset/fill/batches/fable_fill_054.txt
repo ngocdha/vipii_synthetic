@@ -1,0 +1,126 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8672221910, 8915418943. TAX_CODE, company: 3550104537, 0157070686. CARD_NUMBER: 9704157562722817 (domestic), 4733616336718647 (Visa).
+
+### Item ac-fill-testood-000100
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000100",
+ "fmt": "support_ticket",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONAL_ID",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "provider_org"
+ ],
+ "secrets_required": [
+  "otp"
+ ],
+ "scenario": "Người dùng ví điện tử nâng hạn mức bằng cách xác minh danh tính, tải ảnh giấy tờ, quay video khuôn mặt và liên kết số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-01654", "name": "Lê Văn Định", "gender": "male", "birth_year": 1990, "birth_province_code": "019", "carrier": "mobifone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000100",
+ "NATIONAL_ID": "019090045487",
+ "PHONE": "+84700115732",
+ "SECRETS": {
+  "otp": "755556"
+ },
+ "notes": [
+  "The persona's part in this scene: e-wallet user verifying identity."
+ ]
+}
+
+### Item ac-fill-testood-000131
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000131",
+ "fmt": "email",
+ "domain": "insurance",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "DATE_OF_BIRTH",
+  "PASSPORT"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Chị Nga mua bảo hiểm du lịch cho chuyến công tác sang nước Nga, điền hộ chiếu, ngày sinh, email và người liên hệ khẩn cấp vào form của đại lý"
+}
+Persona (use it exactly):
+{"persona_id": "p-01554", "name": "Lê Thị Nga", "gender": "female", "birth_year": 1990, "birth_province_code": "001", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000131",
+ "PHONE": "+84869306067",
+ "DATE_OF_BIRTH": "1990-04-12",
+ "PASSPORT": "E12007394",
+ "ORG": {
+  "name": "Công ty TNHH Đầu tư Hải Đăng Xanh",
+  "TAX_CODE": "0588401406",
+  "PHONE": "+842431782961",
+  "ADDRESS": "số 42 đường Minh Cầu, phường Phan Đình Phùng, tỉnh Thái Nguyên"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "11/08/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Đàm Gia Nhi",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1995-05-14",
+   "PHONE": "+84874286148",
+   "PASSPORT": "C1139670"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "DATE_OF_BIRTH",
+   "kind": "non_dob_date",
+   "value": "18/09/2023",
+   "how": "as the issue date (ngày cấp) of the PASSPORT document, right after its number"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: Nga, woman buying travel insurance.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

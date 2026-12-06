@@ -1,0 +1,191 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8755326730, 8202912726. TAX_CODE, company: 0492249736, 3590369931. CARD_NUMBER: 9704438136001254 (domestic), 4308777717753689 (Visa).
+
+### Item ac-fill-dev-000176
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000176",
+ "fmt": "support_ticket",
+ "domain": "hr",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "HEALTH_INSURANCE",
+  "SOCIAL_INSURANCE"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Nhân viên xin nghỉ ốm dài ngày vì phẫu thuật, đính kèm giấy ra viện, nhập mã số BHXH để công ty làm hồ sơ chế độ ốm đau"
+}
+Persona (use it exactly):
+{"persona_id": "p-00233", "name": "Nguyễn Hà Thu Oanh", "gender": "female", "birth_year": 1991, "birth_province_code": "052", "carrier": "vinaphone", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000176",
+ "HEALTH_INSURANCE": "DN4525259858488",
+ "SOCIAL_INSURANCE": "5259858488",
+ "ORG": {
+  "name": "Công ty CP Tư vấn Thiết kế Sông Hàn",
+  "TAX_CODE": "3555661676",
+  "PHONE": "+842367308687",
+  "ADDRESS": "41 2 Tháng 9, phường Hải Châu, TP. Đà Nẵng"
+ },
+ "LOOKALIKES": {
+  "ref_id": "YC2026617556"
+ },
+ "notes": [
+  "The persona's part in this scene: employee on sick leave.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-fill-dev-000178
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000178",
+ "fmt": "json",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "mixed",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "LICENSE_PLATE",
+  "PHONE",
+  "NATIONAL_ID",
+  "PERSON",
+  "EMAIL",
+  "USERNAME"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "confusables_required": [
+  "PASSPORT"
+ ],
+ "scenario": "Khách thuê xe ô tô tự lái qua ứng dụng, cửa hàng yêu cầu gửi giấy phép lái xe, số căn cước và số điện thoại, rồi nhắn lại biển số chiếc xe được giao"
+}
+Persona (use it exactly):
+{"persona_id": "p-00578", "name": "Trần Thị Mỹ", "gender": "female", "birth_year": 1973, "birth_province_code": "074", "carrier": "vinaphone", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000178",
+ "DRIVER_LICENSE": "741196172649",
+ "LICENSE_PLATE": "61-P3 411.16",
+ "PHONE": "+84833467408",
+ "NATIONAL_ID": "074173648574",
+ "EMAIL": "myttran1973@icloud.com",
+ "USERNAME": "bemy73",
+ "LOOKALIKES": {
+  "non_dob_date": "28/11/2026",
+  "amount": "380k"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Tống Thị Châu",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1963-10-12",
+   "DRIVER_LICENSE": "661223310916",
+   "LICENSE_PLATE": "47-B6 787.71",
+   "PHONE": "+84873598122",
+   "NATIONAL_ID": "066163605480",
+   "EMAIL": "chauu63@gmail.com",
+   "USERNAME": "tongchau.1963"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "PASSPORT",
+   "kind": "product_code",
+   "value": "SP3245518",
+   "how": "as a booking or voucher code (mã đặt chỗ, mã voucher), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the customer renting the car.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-dev-000180
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000180",
+ "fmt": "llm_output",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "SOCIAL_INSURANCE",
+  "JOB_TITLE",
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Thực tập sinh luật dán nội dung hợp đồng lao động đã quét vào trợ lý AI, nhờ trích họ tên, chức danh, lương, mã số thuế và mã BHXH ra JSON"
+}
+Persona (use it exactly):
+{"persona_id": "p-00137", "name": "La Văn Giáp", "gender": "male", "birth_year": 1998, "birth_province_code": "036", "carrier": "viettel", "bank": "Vietcombank", "occupation": "giao dịch viên ngân hàng", "employer": "Ngân hàng VPBank, chi nhánh Hải Hậu"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000180",
+ "SOCIAL_INSURANCE": "3655304693",
+ "JOB_TITLE": "giao dịch viên ngân hàng",
+ "TAX_CODE": "8012598195",
+ "LOOKALIKES": {
+  "amount": "221k",
+  "non_dob_date": "10/02/2026"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "LICENSE_PLATE",
+   "kind": "product_code",
+   "value": "99C60108",
+   "how": "as a warehouse, shelf or part code (mã kho, mã linh kiện), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: employee in labour contract."
+ ]
+}

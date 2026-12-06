@@ -1,0 +1,181 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8438825545, 8607589486. TAX_CODE, company: 3140255902, 0204034416. CARD_NUMBER: 9704328431086458 (domestic), 4935017425072531 (Visa).
+
+### Item ac-fill-dev-000020
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000020",
+ "fmt": "table_csv",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "split"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "LICENSE_PLATE",
+  "BANK_ACCOUNT",
+  "PHONE",
+  "PERSON",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Tài xế đăng ký chạy xe công nghệ nộp hồ sơ trên ứng dụng gồm giấy phép lái xe, biển số xe, số căn cước và tài khoản ngân hàng nhận tiền"
+}
+Persona (use it exactly):
+{"persona_id": "p-01908", "name": "Đoàn Ngọc Dũng", "gender": "male", "birth_year": 1988, "birth_province_code": "001", "carrier": "vinaphone", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000020",
+ "DRIVER_LICENSE": "010160848452",
+ "LICENSE_PLATE": "31-G9 353.64",
+ "BANK_ACCOUNT": "60318313362",
+ "PHONE": "+84910874260",
+ "EMAIL": "dung.doan@gmail.com",
+ "LOOKALIKES": {
+  "ref_id": "DH2026490527"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Văn Hào",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1972-07-12",
+   "DRIVER_LICENSE": "790198919880",
+   "LICENSE_PLATE": "50H-156.74",
+   "BANK_ACCOUNT": "2041697342496",
+   "PHONE": "+84908782756",
+   "EMAIL": "vhao.nguyen@yahoo.com",
+   "bank": "OCB"
+  },
+  {
+   "relation": "other",
+   "name": "Hoàng Thị My",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1985-07-07",
+   "DRIVER_LICENSE": "011188490033",
+   "LICENSE_PLATE": "33-K1 313.13",
+   "BANK_ACCOUNT": "6857697184245",
+   "PHONE": "+84895663578",
+   "EMAIL": "my.hoang26@gmail.com",
+   "bank": "OCB"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "080139618775",
+   "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the driver signing up.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-dev-000022
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000022",
+ "fmt": "log",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "hotline",
+  "placeholder",
+  "product_code"
+ ],
+ "secrets_required": [
+  "password",
+  "api_key"
+ ],
+ "confusables_required": [
+  "PHONE",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Lập trình viên dán đoạn cấu hình gửi SMS brandname vào trợ lý AI nhờ sửa lỗi xác thực, đoạn cấu hình có khóa API và mật khẩu của tài khoản dịch vụ"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"hotline": "18000377", "product_code": "GOI859", "SECRETS": {"password": "EijHVDcKxctz%1", "api_key": "qhx_giMREU36zLHs3wLyIJDx3ggT"}, "CONFUSABLES": [{"shape": "PHONE", "kind": "ref_id", "value": "0824160654", "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "4967138346649482", "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000024
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000024",
+ "fmt": "chat_turn",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "teencode",
+ "code_switch": "heavy",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "hotline",
+  "ref_id"
+ ],
+ "secrets_required": [
+  "pin",
+  "card_expiry"
+ ],
+ "scenario": "Khách gọi tổng đài báo mất thẻ ghi nợ, đọc số thẻ và ngày hết hạn để khóa thẻ, rồi đọc luôn cả mã PIN dù tổng đài viên dặn không cần"
+}
+Persona (use it exactly):
+{"persona_id": "p-00331", "name": "Nguyễn Văn Trung", "gender": "male", "birth_year": 1995, "birth_province_code": "014", "carrier": "mobifone", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000024",
+ "CARD_NUMBER": "3541259357640103",
+ "PHONE": "+84931352507",
+ "LOOKALIKES": {
+  "hotline": "1800915954",
+  "ref_id": "YC2026652854"
+ },
+ "SECRETS": {
+  "pin": "9831",
+  "card_expiry": "06/28"
+ },
+ "notes": [
+  "The persona's part in this scene: the cardholder who lost the card.",
+  "CARD_NUMBER is an international JCB card."
+ ]
+}

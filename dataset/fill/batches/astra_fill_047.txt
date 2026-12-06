@@ -1,0 +1,158 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8364800198, 8679542007. TAX_CODE, company: 0538566748, 3741770312. CARD_NUMBER: 9704234827547469 (domestic), 4094600390874440 (Visa).
+
+### Item ac-fill-dev-000266
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000266",
+ "fmt": "chat_turn",
+ "domain": "healthcare",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE",
+  "DATE_OF_BIRTH",
+  "PERSON",
+  "OLD_NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Con gái chụp trang đầu sổ khám bệnh cũ năm 2018 của mẹ gửi bác sĩ qua Zalo để hỏi lại tiền sử bệnh, trang này còn ghi số CMND 9 số, mã thẻ BHYT và ngày sinh của mẹ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00081", "name": "Nguyễn Thị Huyền", "gender": "female", "birth_year": 1945, "birth_province_code": "020", "carrier": "vinaphone", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000266",
+ "HEALTH_INSURANCE": "HT3202037506448",
+ "DATE_OF_BIRTH": "1945-05-11",
+ "OLD_NATIONAL_ID": "355622717",
+ "LOOKALIKES": {
+  "non_dob_date": "09/07/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "child",
+   "name": "Trương Thanh Châu",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1973-01-24",
+   "HEALTH_INSURANCE": "HC4202063058525",
+   "OLD_NATIONAL_ID": "044443195"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0701188324",
+   "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the mother whose old medical record is shown.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-dev-000268
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000268",
+ "fmt": "multi_turn",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OLD_NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Người dùng dán bản án sơ thẩm cũ của mình vào trợ lý AI hỏi có ảnh hưởng gì khi xin việc không; bản án nêu họ tên, ngày sinh, căn cước và án tích"
+}
+Persona (use it exactly):
+{"persona_id": "p-01465", "name": "Nguyễn Khánh Quỳnh", "gender": "female", "birth_year": 1964, "birth_province_code": "079", "carrier": "vinaphone", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000268",
+ "OLD_NATIONAL_ID": "384669386",
+ "LOOKALIKES": {
+  "ref_id": "TK2026348067",
+  "non_dob_date": "28/04/2026"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0812645469",
+   "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: user with old verdict."
+ ]
+}
+
+### Item ac-fill-dev-000270
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000270",
+ "fmt": "email",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "ref_id",
+  "non_dob_date",
+  "product_code"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Trích đoạn nghị định quy định mức lệ phí trước bạ và lệ phí đăng ký, cấp biển số xe, được người dùng dán vào để trợ lý giải thích dễ hiểu hơn"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "14.600.000 VND", "ref_id": "GD2026766641", "non_dob_date": "22/07/2026", "product_code": "GOI424N", "CONFUSABLES": [{"shape": "CARD_NUMBER", "kind": "ref_id", "value": "9704801822841605", "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "24E45278", "how": "as a warehouse, shelf or part code (mã kho, mã linh kiện), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

@@ -1,0 +1,92 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8796014603, 8362837611. TAX_CODE, company: 0230672133, 0214758369. CARD_NUMBER: 9704031166324991 (domestic), 4858944776191912 (Visa).
+
+### Item ac-fill-testood-000069
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000069",
+ "fmt": "ocr",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "provider_org",
+  "ref_id",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "LICENSE_PLATE",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Hướng dẫn quy trình nộp hồ sơ hưởng chế độ BHXH một lần trong tài liệu scan của công ty, chỉ nêu các bước và cơ quan tiếp nhận"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "TK2026973697", "non_dob_date": "20/10/2026", "CONFUSABLES": [{"shape": "LICENSE_PLATE", "kind": "product_code", "value": "63F7843", "how": "as a warehouse, shelf or part code (mã kho, mã linh kiện), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "9704208216872360", "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-testood-000099
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000099",
+ "fmt": "llm_output",
+ "domain": "insurance",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PASSPORT",
+  "DATE_OF_BIRTH",
+  "EMAIL",
+  "ORGANIZATION",
+  "NATIONALITY"
+ ],
+ "negatives_required": [
+  "product_code",
+  "amount"
+ ],
+ "scenario": "Người nước ngoài làm việc tại Việt Nam đăng ký bảo hiểm sức khỏe, nhờ trợ lý AI dịch và điền form giúp, thông tin gồm hộ chiếu, quốc tịch, công ty và email"
+}
+Persona (use it exactly):
+{"persona_id": "p-00015", "name": "Phoebe Morrison", "gender": "female", "nationality": "Úc", "birth_year": 1972, "carrier": "viettel", "bank": "LPBank", "occupation": "kỹ sư", "employer": "Công ty TNHH Viễn thông Sông Hàn"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000099",
+ "PASSPORT": "RZ8297787",
+ "DATE_OF_BIRTH": "1972-12-18",
+ "EMAIL": "p.morrison62@gmail.com",
+ "ORGANIZATION": "Công ty TNHH Viễn thông Sông Hàn",
+ "NATIONALITY": "Úc",
+ "ORG": {
+  "name": "Công ty TNHH Viễn thông Sông Hàn",
+  "TAX_CODE": "3125293332",
+  "PHONE": "+842831160725",
+  "ADDRESS": "số 315 đường Lý Thường Kiệt, phường Trung An, tỉnh Đồng Tháp"
+ },
+ "LOOKALIKES": {
+  "product_code": "KM387N",
+  "amount": "524.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: foreign worker in Vietnam.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

@@ -1,0 +1,96 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8528592581, 8209327097. TAX_CODE, company: 0280221471, 0420927502. CARD_NUMBER: 9704498225841416 (domestic), 4984581601927073 (Visa).
+
+### Item ac-fill-test-000473
+Card:
+{
+ "axis_card_id": "ac-fill-test-000473",
+ "fmt": "support_ticket",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PASSPORT"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "scenario": "Khách bị tính cước roaming sai sau chuyến công tác nước ngoài, viết đơn đề nghị hoàn tiền vào tài khoản ngân hàng kèm giấy tờ cá nhân"
+}
+Persona (use it exactly):
+{"persona_id": "p-01880", "name": "Hồ Bảo Thanh Lệ", "gender": "female", "birth_year": 2007, "birth_province_code": "027", "carrier": "viettel", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000473",
+ "PASSPORT": "P1838540",
+ "LOOKALIKES": {
+  "non_dob_date": "22/06/2026",
+  "amount": "21.100.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: customer with roaming refund."
+ ]
+}
+
+### Item ac-fill-test-000488
+Card:
+{
+ "axis_card_id": "ac-fill-test-000488",
+ "fmt": "multi_turn",
+ "domain": "general_llm",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ORGANIZATION",
+  "AGE",
+  "USERNAME",
+  "GENDER",
+  "SEXUAL_ORIENTATION"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "scenario": "Học sinh lớp 11 kể với trợ lý AI mình là người đồng tính nữ và hay bị bạn trêu, nhờ cách nói với thầy cô, có tên trường, lớp, nick mạng xã hội"
+}
+Persona (use it exactly):
+{"persona_id": "p-01939", "name": "Nguyễn Cẩm Sen", "gender": "female", "birth_year": 2010, "birth_province_code": "079", "carrier": "vietnamobile", "bank": "SHB", "occupation": "học sinh", "employer": "Trường THPT Nguyễn Trãi"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000488",
+ "ORGANIZATION": "Trường THPT Nguyễn Trãi",
+ "AGE": "16",
+ "USERNAME": "senxinh926",
+ "GENDER": "Nữ",
+ "LOOKALIKES": {
+  "non_dob_date": "11/07/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: lesbian grade 11 student.",
+  "Write these yourself, fitting the scenario: SEXUAL_ORIENTATION."
+ ]
+}

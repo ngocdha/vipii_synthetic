@@ -1,0 +1,178 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8197147121, 8080699586. TAX_CODE, company: 3721432964, 0144776548. CARD_NUMBER: 9704483512686278 (domestic), 4610259506367214 (Visa).
+
+### Item ac-fill-testood-000061
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000061",
+ "fmt": "ocr",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH",
+  "PHONE"
+ ],
+ "scenario": "Trích đoạn nội quy tòa nhà chung cư về giờ giấc sinh hoạt, quy định gửi xe và nuôi thú cưng, được dán vào để trợ lý AI giải thích"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "36.600.000 VND", "non_dob_date": "25/06/2026", "CONFUSABLES": [{"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "10/06/2022", "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"}, {"shape": "PHONE", "kind": "ref_id", "value": "0917119598", "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-testood-000064
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000064",
+ "fmt": "chat_turn",
+ "domain": "legal",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PASSPORT",
+  "DATE_OF_BIRTH",
+  "MARITAL_STATUS",
+  "EMAIL",
+  "NATIONALITY"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER"
+ ],
+ "scenario": "Công ty luật hỗ trợ đăng ký kết hôn có yếu tố nước ngoài, thu thập hộ chiếu, quốc tịch, tình trạng hôn nhân, ngày sinh của hai bên qua email"
+}
+Persona (use it exactly):
+{"persona_id": "p-01608", "name": "Vũ Xuân Nguyên", "gender": "male", "birth_year": 1985, "birth_province_code": "034", "carrier": "viettel", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000064",
+ "PASSPORT": "C2087701",
+ "DATE_OF_BIRTH": "1985-11-21",
+ "MARITAL_STATUS": "Độc thân",
+ "EMAIL": "nguyenn85@gmail.com",
+ "NATIONALITY": "Việt Nam",
+ "LOOKALIKES": {
+  "non_dob_date": "04/11/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "spouse",
+   "name": "Zhou Jiayi",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1983-05-24",
+   "nationality": "Trung Quốc",
+   "PASSPORT": "E35685165",
+   "EMAIL": "zhoujiayi83@yahoo.com"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "CARD_NUMBER",
+   "kind": "ref_id",
+   "value": "6709238834647079",
+   "how": "as an invoice lookup code (mã tra cứu hóa đơn), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: party to international marriage.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-testood-000067
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000067",
+ "fmt": "code",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Lập trình viên viết script SQL tạo dữ liệu mẫu cho phần mềm quản lý thân chủ, mỗi dòng có họ tên, căn cước, điện thoại, email và mã số thuế"
+}
+Persona (use it exactly):
+{"persona_id": "p-00224", "name": "Nguyễn Diệu Thùy Nhi", "gender": "female", "birth_year": 1996, "birth_province_code": "001", "carrier": "vinaphone", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000067",
+ "TAX_CODE": "8103960863",
+ "NATIONAL_ID": "001196879086",
+ "ORG": {
+  "name": "Công ty TNHH Dịch vụ Song Long Phát",
+  "TAX_CODE": "3758896419",
+  "PHONE": "+842431324487",
+  "ADDRESS": "số 31 ngõ 21 Giải Phóng, phường Khương Đình, Hà Nội"
+ },
+ "LOOKALIKES": {
+  "ref_id": "HD2026916671"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Huỳnh Thị Hà",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2004-08-20",
+   "TAX_CODE": "8783097930",
+   "NATIONAL_ID": "079304162951"
+  },
+  {
+   "relation": "other",
+   "name": "Bùi Sỹ An",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1977-08-09",
+   "TAX_CODE": "8570081566",
+   "NATIONAL_ID": "024077065486"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: sample law firm client.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

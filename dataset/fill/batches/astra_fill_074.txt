@@ -1,0 +1,136 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8792532347, 8590700616. TAX_CODE, company: 0378834883, 4051540096. CARD_NUMBER: 9704054590179559 (domestic), 4983438348469201 (Visa).
+
+### Item ac-fill-test-000215
+Card:
+{
+ "axis_card_id": "ac-fill-test-000215",
+ "fmt": "email",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "placeholder",
+  "product_code"
+ ],
+ "secrets_required": [
+  "pin",
+  "password"
+ ],
+ "confusables_required": [
+  "PHONE",
+  "NATIONAL_ID"
+ ],
+ "scenario": "Thông báo nội bộ gửi các phòng ban mật khẩu wifi dành cho khách và mã PIN dùng máy in chung, áp dụng từ đầu tháng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "28/12/2026", "product_code": "SP166", "SECRETS": {"pin": "3130", "password": "camon@3134"}, "CONFUSABLES": [{"shape": "PHONE", "kind": "ref_id", "value": "0884027249", "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "079056686236", "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000222
+Card:
+{
+ "axis_card_id": "ac-fill-test-000222",
+ "fmt": "json",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE",
+  "IP_ADDRESS"
+ ],
+ "negatives_required": [],
+ "secrets_required": [
+  "otp",
+  "api_key"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER"
+ ],
+ "scenario": "Lập trình viên ví điện tử dán payload API chứa dữ liệu thật vào trợ lý AI và nhờ sửa lỗi code xử lý chuyển tiền"
+}
+Persona (use it exactly):
+{"persona_id": "p-01043", "name": "Viên Xuân Khôi", "gender": "male", "birth_year": 1993, "birth_province_code": "042", "carrier": "viettel", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000222",
+ "PHONE": "+84338272174",
+ "IP_ADDRESS": "42.101.64.36",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Bùi Bích Hoa",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1959-08-14",
+   "PHONE": "+84892301821",
+   "IP_ADDRESS": "222.35.66.196"
+  }
+ ],
+ "SECRETS": {
+  "otp": "75060470",
+  "api_key": "zlx_bGenhNjan8ZVlqwkRv8X32uImZdDpk9Q2E1KdVpT"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "CARD_NUMBER",
+   "kind": "ref_id",
+   "value": "2978216225663466",
+   "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: e-wallet user in payload.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000225
+Card:
+{
+ "axis_card_id": "ac-fill-test-000225",
+ "fmt": "table_csv",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "LICENSE_PLATE",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Bảng niêm yết phí công chứng và thù lao công chứng theo giá trị tài sản của một văn phòng công chứng, chỉ có mức phí và tên dịch vụ"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "14.800.000 VND", "product_code": "ST483-A", "CONFUSABLES": [{"shape": "LICENSE_PLATE", "kind": "product_code", "value": "81B1789", "how": "as a product SKU (mã hàng), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "4867715451674985", "how": "as an invoice lookup code (mã tra cứu hóa đơn), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

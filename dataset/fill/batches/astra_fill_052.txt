@@ -1,0 +1,142 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8346224713, 8362710848. TAX_CODE, company: 0398638100, 0528768142. CARD_NUMBER: 9704220432288169 (domestic), 4756810607318094 (Visa).
+
+### Item ac-fill-dev-000296
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000296",
+ "fmt": "multi_turn",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date",
+  "hotline",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "PASSPORT",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Nhà trường đăng thông báo mức học phí và hạn nộp năm học mới, trợ lý AI trả lời các câu hỏi chung của phụ huynh trong chat"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "40.900.000 VND", "non_dob_date": "24/07/2026", "hotline": "1800594224", "CONFUSABLES": [{"shape": "PASSPORT", "kind": "product_code", "value": "SP48280794", "how": "as a booking or voucher code (mã đặt chỗ, mã voucher), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "9704352450812931", "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000298
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000298",
+ "fmt": "support_ticket",
+ "domain": "healthcare",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "hotline",
+  "non_dob_date"
+ ],
+ "secrets_required": [
+  "otp"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Thông báo bảo trì ứng dụng đặt lịch khám cuối tuần, khách chưa nhận được mã xác thực sẽ chờ hệ thống mở lại",
+ "disclosed_example": true
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"hotline": "1800732317", "non_dob_date": "08/07/2026", "SECRETS": {"otp": "560707"}, "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "054209234465", "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "9911937964189740", "how": "as a waybill number (mã vận đơn), written bare, never as anyone's own identifier"}], "notes": ["Include 1-2 format-example or sample-data PII-shaped values tagged disclosed: false (no disclosed PII).", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000300
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000300",
+ "fmt": "email",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "OLD_NATIONAL_ID",
+  "PERSON",
+  "ADDRESS",
+  "EMAIL",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Người dân nhờ luật sư xem giúp giấy vay tiền viết tay năm 2016, giấy ghi họ tên, số chứng minh nhân dân, địa chỉ của hai bên và số tiền vay"
+}
+Persona (use it exactly):
+{"persona_id": "p-01666", "name": "Bùi Văn Khoa", "gender": "male", "birth_year": 1958, "birth_province_code": "045", "carrier": "vinaphone", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000300",
+ "OLD_NATIONAL_ID": "219338986",
+ "ADDRESS": "số 28 đường Hàm Nghi, phường 3, thành phố Đông Hà, tỉnh Quảng Trị",
+ "EMAIL": "khoabui58@gmail.com",
+ "LOOKALIKES": {
+  "amount": "684k",
+  "non_dob_date": "10/02/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Phạm Văn Long",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1972-09-25",
+   "OLD_NATIONAL_ID": "323119568",
+   "EMAIL": "vlong.pham@gmail.com",
+   "ADDRESS": "số 250 đường Võ Nguyên Giáp, xã San Thàng, thành phố Lai Châu, tỉnh Lai Châu"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "033223900524",
+   "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the lender asking the lawyer.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

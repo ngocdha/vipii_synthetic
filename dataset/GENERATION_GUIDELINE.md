@@ -9,23 +9,27 @@ Background literature, evaluation design and source references live in
 |---|---|
 | `GENERATION_GUIDELINE.md` | This manual |
 | `prompts/label_guide.md` | Single source for tag syntax, labels and axis definitions; included in every prompt |
-| `prompts/seed_system_prompt.md` | Seed stage system prompt (Fable, Gemini Neon, Astra) |
-| `prompts/bulk_system_prompt.md` | Bulk stage system prompt (Opus, Sonnet) |
+| `prompts/seed_system_prompt.md` | Seed and fill stage system prompt (Fable, Gemini Neon, Astra) |
+| `prompts/bulk_system_prompt.md` | Bulk stage system prompt (Opus, Sonnet; the bulk stage is deferred) |
 | `prompts/review_prompt.md` | Cross-model review system prompt |
 | `prompts/rendered/*.txt` | The three prompts with the label guide inlined. These are what you send |
 | `prompts/axis_card_template.md` | Card, persona, value pack shapes; user message layout; sampling targets |
 | `schema/generation_output.schema.json` | What a generator returns. Safe for Claude structured outputs |
 | `schema/record.schema.json` | The stored record |
-| `schema/taxonomy.md` | 34 labels with legal tier, validators, verification status |
-| `schema/formats.json` | Province codes, phone prefixes, regexes, sample values. Loaded by the tool |
+| `schema/taxonomy.md` | 34 labels with legal tier, Layer 1 scope, validators, verification status, the 2025 legal changes |
+| `schema/formats.json` | Province codes, phone prefixes, regexes, sample values, context keywords, secret formats. Loaded by the tool |
 | `tools/vipii.py` | Renders prompts, generates valid tax codes and card numbers, converts model output to records, runs the validators |
 | `tools/assets.py` | Stage 0: builds the persona bank, samples axis cards, builds value packs and request messages |
+| `tools/fill_plan.py` | Stage 1b: the scenario partition and the fill plan that takes the release to 2,000 records |
+| `tools/wave_check.py` | Checks, merges and retries generated batches of the seed, Astra and fill plans |
 | `assets/names.json`, `gazetteer.json`, `occupations.json` | Raw material for personas: names with frequencies, 60 areas in all 34 provinces with streets and wards before and after the 2025 reform, jobs and employers |
 | `assets/personas.jsonl` | Generated locally by `assets.py personas` (git-ignored): 2,000 people in about 960 households, each with a valid, stable set of identifiers that fits their age |
-| `assets/scenarios.json` | The scenario bank: 462 one-line situations, 42 per domain, each tagged with formats, labels, look-alikes and participant roles |
+| `assets/scenarios.json` | The scenario bank: 462 one-line situations, 42 per domain, each tagged with formats, labels, look-alikes and participant roles. Frozen |
+| `assets/scenarios_fill.json` | New scenarios for the fill plan, each bound to one side, and an overlay of secret kinds and labels on existing scenarios |
 | `assets/sampling.json` | Target shares, constraints, label quotas, holdouts, seed-plan floors, request sizes. The source of truth for sampling |
-| `seed/` | The seed plan: 1,000 cards with personas and packs, and 254 ready-to-send user messages. See `seed/README.md` |
-| `examples/worked_examples.*` | Eight hand-written records that pass `vipii.py selftest` |
+| `seed/` | The seed plan: 1,000 cards with personas and packs, and 254 ready-to-send user messages. See `seed/README.md`. Frozen |
+| `fill/` | The fill plan: cards, packs, batches and `partition.json`, which fixes every scenario's side |
+| `examples/worked_examples.*` | Ten hand-written records that pass `vipii.py selftest` |
 
 Commands in this manual run from the repository root. After editing `label_guide.md` or a prompt, run:
 
@@ -45,32 +49,53 @@ python3 dataset/tools/assets.py selftest
 
 ## 1. Goals and non-goals
 
-Goal: a span-annotated Vietnamese corpus for building and evaluating the Layer 1 PII redactor of the
-AI gateway, and later a token classifier. The text should look like gateway traffic: prompts, pasted
-documents, tickets, JSON, logs, and model outputs.
+Goal of release v0.1: 2,000 span-annotated Vietnamese records for developing and evaluating the
+rule-based Layer 1 PII redactor of the AI gateway. Layer 1 covers the labels a regex can decide, by
+format alone (tier A) or with a nearby keyword (tier B), as listed in `schema/taxonomy.md`. Every other
+label is annotated all the same, so that rule precision can be scored and a token classifier trained
+later. The text should look like gateway traffic: prompts, pasted documents, tickets, JSON, logs, and
+model outputs (`llm_output`, about 8%).
 
-Non-goals: secrets and API keys (their own detector), prompt-injection text (Layer 2), and real
-personal data of any kind. Every person and value is fictional.
+Secrets (one-time codes, PINs, card security codes and expiry dates, passwords, API keys) are not PII.
+They are tagged in a family of their own so the gateway's secret rules can be scored on the same text.
+
+Non-goals: prompt-injection text (Layer 2), a corpus large enough to train a classifier (the bulk
+stage, deferred), and real personal data of any kind. Every person and value is fictional.
 
 ## 2. Pipeline
 
 ```
 Stage 0  Assets    persona bank, value generators, scenario bank, axis sampler
-Stage 1  Seed      Fable + Gemini Neon (1,000), plus a planned Astra supplement (500), human-reviewed
-Stage 2  Bulk      Opus (hard axes) + Sonnet (volume), Batches API, 50-100K records
-Stage 3  Review    validators, then cross-model review, then a human sample
+Stage 1  Seed      Fable + Gemini Neon (1,000 cards planned), Astra astra_001-012
+Stage 1b Fill      959 new cards that take the release to 2,000 records
+Stage 2  Bulk      deferred: Opus (hard axes) + Sonnet (volume), Batches API, for classifier training
+Stage 3  Review    validators, cross-model review, human review of all test and OOD records
 Stage 4  Gold      ~1K human-written texts, double annotated, never model-written
-Stage 5  Release   splits by persona, audits, dataset card
+Stage 5  Release   v0.1: 2,000 records split by scenario, audits, dataset card
 ```
+
+Release v0.1 is fixed at 2,000 records:
+
+| | dev | test | test_ood | Total |
+|---|---|---|---|---|
+| Claude Fable 5.2 | 360 | 320 | 120 | 800 |
+| Gemini 4 Neon | 360 | 320 | 120 | 800 |
+| GPT-6.2 Astra | 180 | 160 | 60 | 400 |
+| **Total** | **900** | **800** | **300** | **2,000** |
+
+All 960 records generated by 2026-12-06 are kept (Fable 441, Neon 478, Astra 41), and so are the 81
+planned Seed A and B cards not yet sent. The fill plan (§7) supplies the rest: 300 Fable, 300 Neon and
+359 Astra cards. The dev/test cut of existing records is set by `fill/partition.json` (§9), and the
+fill plan makes each cell exact.
 
 | Stage | Model | Why |
 |---|---|---|
 | Seed A | Claude Fable 5.2 (`claude-fable-5-2`, effort `high`) | Best adherence on the hardest cards |
 | Seed B | Gemini 4 Neon (`gemini-4-neon`, effort `xhigh`) | A second model family at matching capability, so the seed style is not one model's style |
-| Seed C (planned supplement) | GPT-6.2 Astra (`gpt-6.2-astra`, effort `xhigh`) | 500 fresh cards from a third model family |
-| Bulk, hard axes | Claude Opus 5.5 (`claude-opus-5-5`) | Teencode, heavy code-switching, long documents, non-complete forms, code, OCR, logs |
-| Bulk, volume | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | Everything else |
-| Review | Never the record's generator | Opus reviews Sonnet records; Sonnet or Gemini reviews Opus records |
+| Seed C and fill | GPT-6.2 Astra (`gpt-6.2-astra`, effort `xhigh`) | A third model family: 400 records, from `astra_001`–`012` and the fill plan |
+| Bulk, hard axes (deferred) | Claude Opus 5.5 (`claude-opus-5-5`) | Teencode, heavy code-switching, long documents, non-complete forms, code, OCR, logs |
+| Bulk, volume (deferred) | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | Everything else |
+| Review | Never the record's generator | Fable reviews Neon and Astra records, Neon reviews Fable records; in bulk, Opus reviews Sonnet and Sonnet or Gemini reviews Opus |
 | Gold | Native speakers | Not generated |
 
 ## 3. Design decisions
@@ -85,7 +110,8 @@ Stage 5  Release   splits by persona, audits, dataset card
    beyond the pack in either stage, and a value within two characters of a pack value is
    rejected as that value written wrongly.
 2. **Models annotate inline, the pipeline computes offsets.** A model returns `tagged_text` with
-   `⟦LABEL|surface⟧` tags around PII and `⟦NEG:kind|surface⟧` around look-alikes. The converter strips
+   `⟦LABEL|surface⟧` tags around PII, `⟦NEG:kind|surface⟧` around look-alikes and
+   `⟦SECRET:kind|surface⟧` around secrets. The converter strips
    the tags, which gives the final text and exact character offsets. Nothing is counted or located
    after the fact.
 3. **Annotation is flat.** Spans never nest or overlap. A value with two roles (a bank account that is
@@ -97,12 +123,17 @@ Stage 5  Release   splits by persona, audits, dataset card
    temperature, so all diversity has to come from the inputs: cards, personas, scenarios, exemplars.
 6. **Look-alikes are annotated too.** About a quarter of records contain no PII, and look-alikes
    (hotlines, amounts, reference numbers, non-birth dates, place names, names used as ordinary words)
-   are tagged so over-redaction can be scored on them.
+   are tagged so over-redaction can be scored on them. Look-alikes with an identifier's shape (a
+   12-digit transaction number that passes the citizen ID check, a 16-digit order number) carry
+   `confusable_with`, the regex labels they could be mistaken for.
 7. **Three attributes mark the hard cases.** `form` (complete, partial, masked, obfuscated, split),
    `disclosed` (false for documentation examples and sample data), `owner` (org for a company's tax
    code, address, phone line). Evaluation can treat undisclosed and org-owned spans as optional.
 8. **Tier is derived.** The legal tier comes from the table in `schema/taxonomy.md`. Models never set
-   it.
+   it. So is each span's `ctx` (strong, weak or none): whether a keyword for its label stands next to
+   it, which lets recall be reported for values a rule must find without a keyword.
+9. **Secrets are their own family.** They are neither PII nor look-alikes, and they are stored in a
+   record's `secrets`, never in `spans`. Old outputs tagged `⟦NEG:otp|…⟧` convert to `SECRET:otp`.
 
 ## 4. The two formats
 
@@ -130,13 +161,14 @@ What is stored (`schema/record.schema.json`), produced by `vipii.py convert`:
            "density": "medium", "length": "short", "address_era": "na"},
   "spans": [
     {"start": 29, "end": 33, "text": "7731", "label": "NATIONAL_ID", "group": "a", "form": "partial",
-     "disclosed": true, "normalized": "079202617731", "tier": "basic"},
+     "disclosed": true, "normalized": "079202617731", "tier": "basic", "ctx": "strong"},
     {"start": 38, "end": 45, "text": "15/8/02", "label": "DATE_OF_BIRTH", "form": "complete",
-     "disclosed": true, "normalized": "2002-08-15", "tier": "basic"},
+     "disclosed": true, "normalized": "2002-08-15", "tier": "basic", "ctx": "strong"},
     {"start": 51, "end": 64, "text": "le hoang phuc", "label": "PERSON", "form": "complete",
      "disclosed": true, "tier": "basic"}
   ],
   "negatives": [],
+  "secrets": [],
   "has_pii": true,
   "persona_id": "p-exC",
   "provenance": {"stage": "seed", "model": "handwritten", "prompt_version": "v1",
@@ -152,7 +184,9 @@ tags for classifier training are an export from this file, never a second source
 
 The converter fills in `normalized` for complete values (E.164 phone, digits-only identifiers, ISO
 dates). The model supplies it only for partial, masked, obfuscated and split values, where the full
-value is not in the text.
+value is not in the text. The converter also sets `ctx` on spans of the regex labels, from the keyword
+lists and window in `formats.json` (`ctx_keywords`); a look-alike's `confusable_with`; and the
+`secrets` array, each entry with `start`, `end`, `text` and `kind`.
 
 ## 5. Taxonomy
 
@@ -168,6 +202,11 @@ Sensitive under Decree 356/2025 Article 4: ETHNICITY, RELIGION, POLITICAL_VIEW, 
 SEXUAL_ORIENTATION, CRIMINAL_RECORD, FINANCIAL_INFO, LOCATION, BIOMETRIC. BANK_ACCOUNT and CARD_NUMBER
 also carry the sensitive tier.
 
+Layer 1 scope (`schema/taxonomy.md`): tier A, decided by format alone, is NATIONAL_ID, PHONE, EMAIL,
+CARD_NUMBER and IP_ADDRESS. Tier B, format plus keyword, is BANK_ACCOUNT, DATE_OF_BIRTH, PASSPORT,
+DRIVER_LICENSE, LICENSE_PLATE, TAX_CODE, SOCIAL_INSURANCE, HEALTH_INSURANCE and OLD_NATIONAL_ID.
+Everything else is left to a classifier. Secret kinds: otp, pin, cvv, card_expiry, password, api_key.
+
 Key tagging rules:
 
 - Tag by what a value is, not whose it is. A company's tax code or office address gets the normal label
@@ -175,7 +214,9 @@ Key tagging rules:
 - Titles and keywords stay outside the tag: `anh ⟦PERSON|An⟧`, `SĐT: ⟦PHONE|…⟧`.
 - Everyone named is a PERSON, not only the persona.
 - A city or hometown without street or ward is not ADDRESS and not LOCATION.
-- A 12-digit number after "MST" is `NATIONAL_ID+TAX_CODE`. A 10-digit one is TAX_CODE.
+- A 12-digit number after "MST" is `NATIONAL_ID+TAX_CODE`. A 10-digit one is TAX_CODE. A 12-digit
+  number given as the social insurance number is `NATIONAL_ID+SOCIAL_INSURANCE` (since August 2025).
+- Secrets are `⟦SECRET:kind|…⟧`, every mention, the value alone.
 - Requests and category mentions ("cho em xin số điện thoại", "số đó") are not tagged. Placeholders
   such as `09xxxxxxxx` and `[SĐT]` are `NEG:placeholder`.
 
@@ -229,7 +270,9 @@ The seed plan in `seed/` is frozen as well. It was built with `assets.py seed-pl
 code and assets of 2026-12-05, both models have answered its batch files, and the Astra plan is built
 from them. Do not run `seed-plan` in this repository: the current code writes a different plan and
 replaces the 254 batch files in the `dataset/seed/` beside the script, whatever the working
-directory. Try sampler changes on a copy of `dataset/`.
+directory. Try sampler changes on a copy of `dataset/`. The Astra plan in `seed/astra/` is frozen too;
+its batches `astra_013`–`astra_248` were never sent and are retired. `fill_plan.py plan` refuses to
+write into a directory that exists, so the fill plan cannot be overwritten either.
 
 Routing and weights:
 
@@ -242,14 +285,17 @@ Known limits of the assets are listed in section 15.
 
 ## 7. Stage 1: seed
 
-Seed A and B cover 1,000 records, half per model. Seed C adds a planned 500-record Astra supplement with its own inputs and pilot. See [the Astra wave plan](seed/WAVE_PLAN.md#9-seed-c--gpt-62-astra-xhigh).
+Seed A and B planned 1,000 records, half per model. 919 have been generated (Fable 441, Neon 478),
+and the 81 cards left (59 in `fable_081`–`fable_128`, 22 in `gemini_105`–`gemini_126`, long and xlong)
+are sent unchanged. Seed C planned 500 Astra records; `astra_001`–`astra_012` gave 41, and
+the rest of its plan is retired in favour of the fill. See [the wave plan](seed/WAVE_PLAN.md).
 
 The original plan in `seed/` covers every axis value at least 20 times, every
 label in at least 25 cards, every non-complete form at least 35 times, all 1,492 compatible value pairs
 at least once, a PII-free card for every format (24.8% PII-free overall), and 199 planted name
 collisions. 32 cards have a persona under 18 and 16 a foreign one. `seed/coverage_report.md` shows the
 full breakdown. Seeds serve as bulk exemplars, as the first regression test, and as reference for the
-people writing gold. Every seed record is human-reviewed.
+people writing gold. Human review covers every test and OOD record of the release (§11).
 
 Per batch, which is one file in `seed/batches/`:
 
@@ -277,11 +323,57 @@ Per batch, which is one file in `seed/batches/`:
 5. Human review of every record: missed mentions, boundaries, naturalness, card compliance.
 
 Each card belongs to a pool, recorded in `seed/assignments.json` and, for Seed C,
-`seed/astra/assignments.json`. The `exemplar` records (750 in Seed A and B, 375 in Seed C) may be shown
-inside bulk prompts. The `seed_test` (120 + 60) and `seed_test_ood` (130 + 65) records are never shown
-to a generator; the second pool is every card that uses a held-out axis value.
+`seed/astra/assignments.json`. The pools did not keep scenarios apart (47 of 54 Fable `seed_test`
+records share a scenario with an exemplar record), so release v0.1 ignores them and splits every
+record by scenario instead (§9).
+
+### Fill (Stage 1b)
+
+`tools/fill_plan.py` plans the 959 cards that take the release to 2,000 records:
+
+```bash
+python3 dataset/tools/fill_plan.py partition
+```
+
+```bash
+python3 dataset/tools/fill_plan.py plan dataset/fill
+```
+
+The first prints the scenario partition and the room each label has on each side, and writes nothing.
+The second writes `dataset/fill/`: `partition.json`, cards, packs, personas, assignments, batches and a
+coverage report. It refuses a directory that exists. It plans:
+
+- Per model and split, exactly the cards that make the §2 cells.
+- Scenarios from the frozen bank on their side, and 74 new ones in `assets/scenarios_fill.json` (32
+  dev, 42 held; 70 of them used), whose overlay adds rare labels to 16 frozen scenarios and secret
+  kinds to 21. At most 8 cards per scenario, earlier records included.
+- Labels by shortfall against the §12 floors, so the nine rare regex labels are upsampled: in dev and
+  test every PII card takes one while any is short, and scenarios that list two are preferred. About
+  1.3 per PII card (1.37 dev, 1.25 test, 0.68 test_ood). PHONE gets no targeted slots.
+- `ctx_kw: none` on about 35% of test cards with a tier B label and 30% in dev and OOD; extra forms at
+  partial 18%, masked 12%, obfuscated 8% (OOD only), and split on 25% of the cards that can hold it.
+- Secrets (`secrets_required` with a `SECRETS` pack block) to 15% above the floors in dev and test;
+  shape-confusable look-alikes (`confusables_required` with a `CONFUSABLES` block) on 40% of PII cards
+  and two on every PII-free card.
+- About 30% of personal `TAX_CODE` and `SOCIAL_INSURANCE` values as the citizen ID number, with the
+  dual tag; none on cards that show a 9-digit ID, whose records are old.
+- About 25% PII-free cards, 12% single-label cards (20% in the seed), and the format shares of
+  `assets/sampling.json`. Astra cards are short or medium; Fable and Neon add 12% long cards.
+
+The planner tries up to 12 seeds per split and keeps the first whose cards meet every target.
+`dataset/fill/coverage_report.md` shows the result: every floor met with the margin, at least 8
+scenarios per rare label per split, and 2 of 719 PII cards with a persona outside the scenario's age
+range. The domain mix leans toward the scenarios that carry the rare labels (telecom is 5% of the new
+cards against 18% in `sampling.json`); the release audit reports domain shares on the whole set.
+
+Fill batches are named `fable_fill_NNN`, `gemini_fill_NNN` and `astra_fill_NNN` and are run as
+`seed/WAVE_PLAN.md` §10 describes, with the same seed system prompt (v3).
 
 ## 8. Stage 2: bulk
+
+Deferred: release v0.1 has no bulk records. When a classifier needs them, the bulk run must exclude
+the held-out scenarios in `fill/partition.json` and the personas used in them, and its exemplars come
+from dev only.
 
 50-100K records through the Message Batches API, which is asynchronous and half the per-token price.
 
@@ -331,6 +423,21 @@ family.
 
 ## 9. Splits and leakage control
 
+Release v0.1 is split by scenario:
+
+- A record is `test_ood` when its card uses a held-out axis value (formats `ocr` and `code`, domain
+  `insurance`, form `obfuscated`; `assets.uses_holdout`).
+- Every scenario used by an OOD record is bound to the held-out side, and that scenario's other
+  records go to `test`. The remaining scenarios are dealt to dev or test whole, balancing rare-label
+  spans and scenario counts. Unused scenarios go to test, insurance ones to OOD.
+- Dev shares no scenario with test or test_ood. A fictional person's values may appear in more than
+  one split: the bank has too few personas to keep them apart at 2,000 records, so new cards prefer
+  unused personas and avoid personas already used on the other side.
+- `fill/partition.json` records every scenario's side and every existing record's split. The release
+  assembly proves the isolation and fails on any dev record near-duplicating a held-out one.
+
+The rules below apply to the bulk stage, when it runs.
+
 - Partition households first. A household, and therefore every person and value in a pack built from
   it, lives in one split. Ordinary households are drawn 80% train, 5% dev, 10% test and 5% OOD test.
   Households built around a collision name are dealt evenly instead, so that small splits have them,
@@ -353,15 +460,17 @@ F rejects the record. W keeps it and flags it for review. "Tool" marks what `too
 
 | ID | Check | Level | Tool |
 |---|---|---|---|
-| C01-C03 | Card's required labels, forms and look-alike kinds are present | F, F, W | yes |
+| C01-C03 | Card's required labels, forms and look-alike kinds are present. An `otp` listed among the look-alikes is found among the secrets | F, F, W | yes |
 | C04 | Record echoes the right `axis_card_id` | F | yes |
+| C06 | Every secret kind in `secrets_required` is present | F | yes |
+| C07 | For every label in `confusables_required`, a look-alike with that label's shape is present | W | yes |
 | C05 | Every phone, ID, tax code, account, card, passport, licence, plate, insurance number and e-mail of a person is in the value pack. Phones and digit-only identifiers are compared by their digits, e-mail addresses ignoring case, and passport, health insurance and plate numbers by their letters and digits. Fatal in bulk, a warning in the seed stage. A value within two characters of a pack value of the same label is fatal in both | F, W | yes |
 | V01 | Record matches `record.schema.json` | F | yes |
 | V02 | Text is NFC, with no tag characters or control characters left in it | F | yes |
-| V03 | Each span's offsets reproduce its text | F | yes |
+| V03 | Each span's, look-alike's and secret's offsets reproduce its text | F | yes |
 | V04 | No untagged repeat of a disclosed identifier (fatal); possible untagged repeat of a full name (warning) | F, W | yes |
-| V05 | Spans and look-alikes do not overlap | F | yes |
-| V06 | Structured values pass their format check: citizen ID structure, tax code checksum, phone prefix, Luhn, plate pattern, real dates | F | yes |
+| V05 | Spans, look-alikes and secrets do not overlap | F | yes |
+| V06 | Structured values pass their format check: citizen ID structure, tax code checksum, phone prefix, Luhn, plate pattern, real dates. A citizen ID number with a tax code or social insurance alt label is checked as a citizen ID | F | yes |
 | V07 | Labels and alt labels are in the taxonomy | F | yes |
 | V08 | No sample-looking disclosed values: known samples, six or more identical or counting digits, sample names and domains, hotlines tagged as phones | F | yes |
 | V09 | No public figure and no real hotline tagged as PII (blocklists) | F | no |
@@ -371,12 +480,14 @@ F rejects the record. W keeps it and flags it for review. "Tool" marks what `too
 | V13 | Word count is inside the card's band | W | yes |
 | V14 | Not an exact or near duplicate of an existing record | F | no |
 | V15 | A structured value is not shared by two personas | W | yes |
-| V16 | English share matches `code_switch` | W | no |
+| V16 | English share of the carrier text (outside spans, look-alikes and secrets) matches `code_switch` | W | yes |
 | V17 | Address era: pre_2025 has a district level, post_2025 has none. A district level is a district word, a provincial city followed by its province, or a known district-level city | F, W | yes |
 | V18 | `normalized` agrees with the text for its form; split fragments rebuild the value. Phones are read in both their `0` and `84` forms, and dates of birth may use digits, "tháng" or an English month name. Each occurrence of a split value needs its own ref, which the label guide does not say yet | F | yes |
 | V19 | Look-alike tags do not overlap PII (subsumed by V05) | F | yes |
 | V20 | Persona consistency: some PERSON span matches the persona, and where IDs, birth dates or phones occur, at least one agrees with the persona (other people's values appear too) | W | yes |
 | V21 | Record ids are unique within the file. An id is `vipii-<stage>-<model>-<card>`, with the card id's `ac-` prefix dropped, so one model has at most one record per card | F | yes |
+| V22 | Secrets: a known kind, the kind's format (`secret_formats`), no real provider's API key prefix, no placeholder OTP or PIN, no untagged repeat | F | yes |
+| V23 | On a `ctx_kw: none` card, no strong keyword stands next to a disclosed regex-label span | W | yes |
 
 Validators cannot see a missing tag on free-text PII, a wrong label, or unnatural Vietnamese. Those are
 the reviewer's job.
@@ -390,24 +501,36 @@ the reviewer's job.
    validators again. `reject` drops the record.
 3. Track the fix and reject rates per generator model and per axis value. A value with a reject rate
    far above the rest points at a prompt problem, not at bad luck.
-4. Human sample per release: 300-500 records stratified by label and axis, two annotators. Report
-   agreement on boundaries, labels and `disclosed`. Any label under 0.8 agreement goes back to the
-   label guide before release.
+4. Human review in release v0.1: every test and test_ood record (about 1,100), focused on regex
+   labels, secrets, look-alikes and boundaries; in dev, the records flagged by a validator or the
+   cross-model review plus a 15% sample. This relaxes the earlier rule that every seed record is
+   human-reviewed, and the dataset card says so.
+5. Agreement sample: 300-500 records stratified by label and axis, two annotators. Report agreement on
+   boundaries, labels and `disclosed`. Any label under 0.8 agreement goes back to the label guide
+   before release.
 
 ## 12. Release audits
 
 Publish in the dataset card:
 
 - Records, spans and PII characters per split; share of PII-free records.
-- Spans per label per split. A label under 300 test spans is marked low-support.
+- Spans per label per split, and label by generator model. Support floors for release v0.1, on
+  disclosed person-owned spans: in test, 100 per tier A label and 80 per tier B label, of which at
+  least 25% with `ctx: none`; in dev, 60 per regex label; in test_ood, 20 per regex label; 25 per
+  secret kind in dev and in test. The fill plan aims 15% above them. A label under its floor is
+  marked low-support. With 100 positives at 90% recall the 95% interval is about ±6 points; with 80,
+  about ±7.
+- The rare regex labels are upsampled (§7): report scores per label and macro-averaged, and reweight
+  any pooled score by a natural prior such as `label_quota_per_10k`.
 - Counts per axis value and the pairwise coverage table.
 - Unique-value ratio per structured label (target above 0.6 in train) and unique-name ratio for PERSON
   (target above 0.5).
 - Near-duplicate rate after deduplication (target under 0.5%).
 - Reviewer fix and reject rates by generator model.
 - Human agreement figures.
-- Baseline results for the rule-based detector per label, per form and per axis value, with
-  undisclosed and org-owned spans scored separately.
+- Baseline results for the rule-based detector per label, per form, per `ctx` and per axis value,
+  with undisclosed and org-owned spans scored separately, precision on look-alikes by
+  `confusable_with`, and secret detection per kind.
 
 ## 13. Dataset card checklist
 
@@ -419,7 +542,7 @@ limitations (synthetic, no real text, address era mix, low-support labels, forma
 
 ## 14. Worked examples
 
-`examples/worked_examples.gen.json` holds eight records in generation-output form, with their cards and
+`examples/worked_examples.gen.json` holds ten records in generation-output form, with their cards and
 personas beside them. `selftest` converts and validates them, so they cannot drift from the spec.
 
 | Id | Shows |
@@ -432,6 +555,8 @@ personas beside them. `selftest` converts and validates them, so they cannot dri
 | ex-F | The name Hà beside Hà Nội; a phone number used as a bank account |
 | ex-G | Assistant output: masked and spelled-out phone, a placeholder, a documentation example marked undisclosed |
 | ex-H | English log lines: a split account number, repeated values, reference numbers and timestamps |
+| ex-I | A card number read out with its expiry, CVV and OTP as secrets, and a 12-digit transaction number that is a citizen-ID look-alike |
+| ex-J | A developer's chat with an e-mail, a password and an API key with an invented prefix |
 
 ## 15. Open decisions and known limits
 
@@ -440,6 +565,11 @@ personas beside them. `selftest` converts and validates them, so they cannot dri
 | Should org-owned identifiers be redacted by Layer 1? | Tagged with `owner: org`; scored separately |
 | Public figures in text | Not generated; blocklist check V09 still to be built |
 | Model outputs as their own `fmt` quota | Yes, 8% (`llm_output`) |
+| Release v0.1 size and models | 2,000 records: Fable 800, Neon 800, Astra 400 (decided 2026-12-06) |
+| Release v0.1 splits | dev 900, test 800, test_ood 300, isolated by scenario only (decided 2026-12-06) |
+| Secrets | Their own `SECRET` tag family, not PII; the 74 `NEG:otp` tags moved there (decided 2026-12-06) |
+| Bulk stage | Deferred until a classifier is built |
+| Human review scope in v0.1 | All test and test_ood records; dev records flagged by checks plus a 15% sample |
 | Gemini-written seeds as exemplars for Claude bulk models | Yes; that is the point of two families |
 | Bank account numbers as sensitive tier | Sensitive, pending a legal reading of Article 4(1)(k) |
 | VNeID account login names | Under `OTHER_ID` (`basic`); Decree 356 Article 4(1)(i) lists them as sensitive — confirm with legal |
@@ -466,6 +596,10 @@ Known limits of the Stage 0 assets:
   number or temporary residence card.
 - **Demographics:** Ethnic groups and southern religions (`Cao Đài`, `Phật giáo Hòa Hảo`) are
   region-filtered, but religion is not coupled to ethnicity or Party-membership scenarios.
-- **Label quotas:** Steered on cards and audited on finished records. In the seed plan, `TAX_CODE`,
-  `CARD_NUMBER` and `LICENSE_PLATE` sit below their target share due to scenario frequency; review span
-  counts after the first bulk run and adjust quotas or expand scenarios if needed.
+- **Label quotas:** Steered on cards and audited on finished records. In the seed plan, the rare regex
+  labels (card number, passport, driver's licence, plate, tax code, insurance numbers, old ID, IP
+  address) sit at 2-3% of records each. The fill plan upsamples them and adds scenarios for them
+  (`assets/scenarios_fill.json`), so their share in the release is well above their share of real
+  traffic.
+- **Persona reuse:** With 2,000 personas and scenario-only isolation, one fictional person's values
+  can occur in two splits.

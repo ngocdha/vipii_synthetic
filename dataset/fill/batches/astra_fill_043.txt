@@ -1,0 +1,172 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8555275912, 8258595980. TAX_CODE, company: 0156243537, 0515475572. CARD_NUMBER: 9704036694601059 (domestic), 4453889894844646 (Visa).
+
+### Item ac-fill-dev-000242
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000242",
+ "fmt": "form",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OLD_NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "provider_org"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER"
+ ],
+ "scenario": "Phòng nhân sự ngân hàng kiểm tra hồ sơ ứng viên giao dịch viên, gồm phiếu lý lịch tư pháp, bản khai sơ yếu lý lịch và giấy tờ cá nhân"
+}
+Persona (use it exactly):
+{"persona_id": "p-01728", "name": "Nguyễn Phương Dương", "gender": "female", "birth_year": 1995, "birth_province_code": "001", "carrier": "mobifone", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000242",
+ "OLD_NATIONAL_ID": "384312158",
+ "ORG": {
+  "name": "Công ty Cổ phần Cơ khí Bảo Tín Minh",
+  "TAX_CODE": "4063503349",
+  "PHONE": "+842479855581",
+  "ADDRESS": "số 281 phố Xã Đàn, phường Kim Liên, Hà Nội"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "CARD_NUMBER",
+   "kind": "ref_id",
+   "value": "8174291241826557",
+   "how": "as an invoice lookup code (mã tra cứu hóa đơn), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: bank teller job candidate.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-fill-dev-000244
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000244",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PASSPORT",
+  "PERSON",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "secrets_required": [
+  "cvv"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Khách đặt vé máy bay quốc tế trên trang đại lý, nhập họ tên, số hộ chiếu, ngày hết hạn hộ chiếu, ngày sinh, email nhận vé rồi thanh toán bằng thẻ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00218", "name": "Nguyễn Kim Thắm", "gender": "female", "birth_year": 2007, "birth_province_code": "031", "carrier": "viettel", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000244",
+ "PASSPORT": "E74386579",
+ "EMAIL": "tham.nguyen20@yahoo.com",
+ "LOOKALIKES": {
+  "non_dob_date": "18/04/2026",
+  "amount": "660.000đ"
+ },
+ "SECRETS": {
+  "cvv": "985"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "022096843252",
+   "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the traveller booking the ticket."
+ ]
+}
+
+### Item ac-fill-dev-000246
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000246",
+ "fmt": "support_ticket",
+ "domain": "hr",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "HEALTH_INSURANCE",
+  "HEALTH",
+  "SOCIAL_INSURANCE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Nhân viên xin nghỉ ốm dài ngày vì phẫu thuật, đính kèm giấy ra viện, nhập mã số BHXH để công ty làm hồ sơ chế độ ốm đau",
+ "disclosed_example": true
+}
+Persona (use it exactly):
+{"persona_id": "p-00804", "name": "Tống Thị Hương", "gender": "female", "birth_year": 1980, "birth_province_code": "052", "carrier": "vinaphone", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000246",
+ "HEALTH_INSURANCE": "HC4125282370797",
+ "SOCIAL_INSURANCE": "5282370797",
+ "LOOKALIKES": {
+  "non_dob_date": "18/05/2026",
+  "ref_id": "TK2026045199"
+ },
+ "notes": [
+  "The persona's part in this scene: employee on sick leave.",
+  "Write these yourself, fitting the scenario: HEALTH.",
+  "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true."
+ ]
+}

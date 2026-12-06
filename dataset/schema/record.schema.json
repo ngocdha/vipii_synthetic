@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "vipii-record-v1",
   "title": "Stored record of the synthetic Vietnamese PII dataset",
-  "description": "Offsets are Unicode code points (Python str indexes) into the NFC-normalized text; end is exclusive. Spans and negatives never overlap.",
+  "description": "Offsets are Unicode code points (Python str indexes) into the NFC-normalized text; end is exclusive. Spans, negatives and secrets never overlap.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -12,6 +12,7 @@
     "axes",
     "spans",
     "negatives",
+    "secrets",
     "has_pii",
     "provenance"
   ],
@@ -299,6 +300,14 @@
               "quasi",
               "org"
             ]
+          },
+          "ctx": {
+            "enum": [
+              "strong",
+              "weak",
+              "none"
+            ],
+            "description": "Set by convert for the regex labels: the best introducing keyword for the span's labels within the window around it (schema/formats.json ctx_keywords)."
           }
         }
       }
@@ -340,6 +349,67 @@
               "otp",
               "placeholder",
               "other"
+            ],
+            "description": "otp is kept for records converted before prompt v3; convert now stores it under secrets."
+          },
+          "confusable_with": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "NATIONAL_ID",
+                "OLD_NATIONAL_ID",
+                "PASSPORT",
+                "TAX_CODE",
+                "PHONE",
+                "EMAIL",
+                "BANK_ACCOUNT",
+                "CARD_NUMBER",
+                "LICENSE_PLATE",
+                "SOCIAL_INSURANCE",
+                "HEALTH_INSURANCE",
+                "DRIVER_LICENSE",
+                "IP_ADDRESS",
+                "DATE_OF_BIRTH"
+              ]
+            },
+            "description": "Set by convert: the regex labels whose value shape this look-alike has."
+          }
+        }
+      }
+    },
+    "secrets": {
+      "type": "array",
+      "description": "Credentials and one-time codes (⟦SECRET:kind|…⟧). Neither PII nor look-alikes: Layer 1 blocks or masks them on their own rules.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "start",
+          "end",
+          "text",
+          "kind"
+        ],
+        "properties": {
+          "start": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "otp",
+              "password",
+              "pin",
+              "cvv",
+              "card_expiry",
+              "api_key"
             ]
           }
         }

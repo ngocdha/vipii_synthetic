@@ -55,7 +55,7 @@ pack. You return one record per item. Exemplars at the end of the request show t
 7. An item marked as PII-free has no persona: write no PII at all and use the look-alike pack, whose
    values may be restyled to suit the carrier (a date as a timestamp in a log).
 8. The exemplars show tone and tagging for similar cards. Do not reuse their wording, names or values.
-9. Mark all PII and the look-alikes with inline tags as defined below. Tag every mention.
+9. Mark all PII, the secrets and the look-alikes with inline tags as defined below. Tag every mention.
 10. Reply with the JSON object described under "Output" and nothing else.
 
 {{LABEL_GUIDE}}
@@ -84,4 +84,4 @@ One JSON object:
 - Every pack value the card requires is present, unchanged, and tagged at every mention.
 - No structured identifier appears that is not in the pack.
 - Every `#ref` has an `attrs` entry; non-complete forms carry the pack's canonical value.
-- Every label, form and look-alike kind the card requires is present.
+- Every label, form, look-alike kind, secret kind and confusable the card requires is present.

@@ -1,0 +1,78 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8995105710, 8319171364. TAX_CODE, company: 0543823503, 3663518585. CARD_NUMBER: 9704416716938384 (domestic), 4658854736114676 (Visa).
+
+### Item ac-fill-test-000378
+Card:
+{
+ "axis_card_id": "ac-fill-test-000378",
+ "fmt": "form",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "PHONE",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Bảng so sánh giá các gói dịch vụ trợ lý AI cho doanh nghiệp theo tháng, số lượt gọi và hạn mức, không nêu khách hàng nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "5.400.000 VND", "product_code": "GOI856-A", "CONFUSABLES": [{"shape": "PHONE", "kind": "ref_id", "value": "0392605718", "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "8170104404356895", "how": "as a waybill number (mã vận đơn), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000411
+Card:
+{
+ "axis_card_id": "ac-fill-test-000411",
+ "fmt": "multi_turn",
+ "domain": "healthcare",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE",
+  "PHONE",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "place_name",
+  "amount"
+ ],
+ "scenario": "Người bệnh nhắn phòng khám tư hỏi khám ngoài giờ có được dùng thẻ BHYT không, đọc mã thẻ, nơi đăng ký khám ban đầu và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-00223", "name": "Nguyễn Khắc Phong", "gender": "male", "birth_year": 1999, "birth_province_code": "001", "carrier": "mobifone", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000411",
+ "HEALTH_INSURANCE": "DN4010195839960",
+ "PHONE": "+84777757095",
+ "LOOKALIKES": {
+  "amount": "22.500.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: the patient asking."
+ ]
+}

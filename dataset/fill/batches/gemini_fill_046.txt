@@ -1,0 +1,459 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8285056850, 8005274739. TAX_CODE, company: 4098321357, 3624392441. CARD_NUMBER: 9704417965650209 (domestic), 4279198864238967 (Visa).
+
+### Item ac-fill-testood-000032
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000032",
+ "fmt": "form",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONAL_ID",
+  "OLD_NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Người mới mua nhà làm thủ tục đổi tên chủ hợp đồng mua bán điện, nộp căn cước, giấy tờ nhà và nhắc mã khách hàng cùng số CMND cũ của chủ trước"
+}
+Persona (use it exactly):
+{"persona_id": "p-00645", "name": "Trần Văn Tài", "gender": "male", "birth_year": 1974, "birth_province_code": "025", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000032",
+ "NATIONAL_ID": "025074741221",
+ "OLD_NATIONAL_ID": "259020319",
+ "ORG": {
+  "name": "Công ty CP Du lịch Thiên An Lộc",
+  "TAX_CODE": "0427471956",
+  "PHONE": "+842477521324",
+  "ADDRESS": "P.812 tòa B2, số 168 Nguyễn Phong Sắc, phường Yên Hòa, Hà Nội"
+ },
+ "LOOKALIKES": {
+  "ref_id": "YC2026921299"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Thu Phượng",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1997-10-22",
+   "NATIONAL_ID": "001197888168",
+   "OLD_NATIONAL_ID": "357255040"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "054313294439",
+   "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: new house buyer changing electricity contract.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-testood-000038
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000038",
+ "fmt": "code",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "ORGANIZATION",
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Văn phòng luật chuẩn bị hồ sơ thay đổi đăng ký kinh doanh, cần mã số thuế công ty, chức danh, căn cước và địa chỉ của người đại diện"
+}
+Persona (use it exactly):
+{"persona_id": "p-00151", "name": "Trần Văn Hải", "gender": "male", "birth_year": 1965, "birth_province_code": "015", "carrier": "mobifone", "bank": "BIDV", "occupation": "luật sư", "employer": "Văn phòng Luật sư Tín Nghĩa"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000038",
+ "ORGANIZATION": "Văn phòng Luật sư Tín Nghĩa",
+ "TAX_CODE": "8971769751",
+ "ORG": {
+  "name": "Văn phòng Luật sư Tín Nghĩa",
+  "TAX_CODE": "4073815354",
+  "PHONE": "+842875107945",
+  "ADDRESS": "303 Phan Trung, phường Trấn Biên, tỉnh Đồng Nai"
+ },
+ "LOOKALIKES": {
+  "ref_id": "DH2026115742"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Tống Văn Đạt",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1964-08-11",
+   "TAX_CODE": "8803736271"
+  },
+  {
+   "relation": "other",
+   "name": "Viên Văn Nam",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1990-08-18",
+   "TAX_CODE": "8267112534"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: company legal representative.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-testood-000042
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000042",
+ "fmt": "code",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Phần mềm quản lý vụ việc của văn phòng luật xuất hồ sơ thân chủ ra JSON gồm mã vụ việc, họ tên, điện thoại, email và công ty đối tác"
+}
+Persona (use it exactly):
+{"persona_id": "p-01655", "name": "Lê Văn Trí", "gender": "male", "birth_year": 1968, "birth_province_code": "019", "carrier": "itel", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000042",
+ "PHONE": "+84872695115",
+ "ORG": {
+  "name": "Công ty CP Vận tải Hoàng Gia Phát",
+  "TAX_CODE": "0220262836",
+  "PHONE": "+842473880815",
+  "ADDRESS": "số 98 đường Thanh Niên, phường Lào Cai, tỉnh Lào Cai"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "16/05/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Hoàng Thành Công",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2004-05-14",
+   "PHONE": "+84811707183"
+  },
+  {
+   "relation": "other",
+   "name": "Quách Thị Thương",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2005-06-12",
+   "PHONE": "+84350365749"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0947740693",
+   "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: law firm client.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-testood-000046
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000046",
+ "fmt": "chat_turn",
+ "domain": "insurance",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Biên bản tai nạn giao thông giữa hai xe máy do hai bên cùng ký, ghi họ tên, biển số, số giấy phép lái xe, vị trí xảy ra tai nạn và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-00282", "name": "Châu Thị Hân", "gender": "female", "birth_year": 1971, "birth_province_code": "056", "carrier": "viettel", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000046",
+ "DRIVER_LICENSE": "561168916904",
+ "LOOKALIKES": {
+  "non_dob_date": "09/08/2026",
+  "ref_id": "GD2026017834"
+ },
+ "notes": [
+  "The persona's part in this scene: motorbike rider in accident."
+ ]
+}
+
+### Item ac-fill-testood-000049
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000049",
+ "fmt": "ocr",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE",
+  "SOCIAL_INSURANCE"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Quyết định thôi việc của nhân viên kèm biên bản bàn giao, nhắc trả lại sổ BHXH, chuyển sinh hoạt Đảng và chốt lương tháng cuối"
+}
+Persona (use it exactly):
+{"persona_id": "p-01962", "name": "Trần Văn Lĩnh", "gender": "male", "birth_year": 1993, "birth_province_code": "066", "carrier": "viettel", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000049",
+ "TAX_CODE": "8260971738",
+ "SOCIAL_INSURANCE": "7466449933",
+ "ORG": {
+  "name": "Công ty CP Thực phẩm Việt Tín Thành",
+  "TAX_CODE": "0443565714",
+  "PHONE": "+842860721164",
+  "ADDRESS": "85 hẻm 327 Trần Hưng Đạo, phường Tân Định, TP. Hồ Chí Minh"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "19/05/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: resigning employee.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-fill-testood-000052
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000052",
+ "fmt": "ocr",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "ref_id",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH",
+  "NATIONAL_ID"
+ ],
+ "scenario": "Mẫu tờ khai thay đổi thông tin cư trú còn để trống các ô, chỉ in sẵn tên các mục cần điền và hướng dẫn ghi, dùng để phát cho người dân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "DH2026082547", "non_dob_date": "26/09/2026", "CONFUSABLES": [{"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "19/06/2026", "how": "as the date of a meeting or activity beside the word 'sinh hoạt' (sinh hoạt chi bộ, sinh hoạt tổ dân phố)"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "037223079542", "how": "as an order or contract number (mã đơn, số hợp đồng), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-testood-000055
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000055",
+ "fmt": "llm_output",
+ "domain": "insurance",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "dashed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "scenario": "Nhân viên bồi thường dán hai bản tường trình tai nạn của hai tài xế vào trợ lý AI nhờ tóm tắt khác biệt, bản tường trình có tên, biển số, giấy phép lái xe, vị trí và thương tích"
+}
+Persona (use it exactly):
+{"persona_id": "p-00140", "name": "Nguyễn Hoàng Đức Sơn", "gender": "male", "birth_year": 1993, "birth_province_code": "091", "carrier": "wintel", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000055",
+ "DRIVER_LICENSE": "910213536504",
+ "LOOKALIKES": {
+  "non_dob_date": "27/09/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: driver in accident."
+ ]
+}
+
+### Item ac-fill-testood-000058
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000058",
+ "fmt": "email",
+ "domain": "insurance",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "CARD_NUMBER",
+  "PHONE",
+  "TAX_CODE",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "secrets_required": [
+  "card_expiry"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Khách đăng ký đóng phí bảo hiểm định kỳ bằng thẻ tín dụng, điền giấy ủy quyền trích nợ gồm họ tên, số thẻ, số điện thoại, mã số thuế cá nhân và email nhận hóa đơn"
+}
+Persona (use it exactly):
+{"persona_id": "p-00793", "name": "Lê Khắc Khánh", "gender": "male", "birth_year": 1971, "birth_province_code": "089", "carrier": "mobifone", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000058",
+ "CARD_NUMBER": "4764949580001754",
+ "PHONE": "+84894902798",
+ "TAX_CODE": "089071902074",
+ "EMAIL": "khanh.le@outlook.com",
+ "ORG": {
+  "name": "Công ty TNHH MTV Đầu tư Thái Sơn Bắc",
+  "TAX_CODE": "3114114856",
+  "PHONE": "+842864055970",
+  "ADDRESS": "120/2 Tô Hiến Thành, phường Diên Hồng, TP. Hồ Chí Minh"
+ },
+ "LOOKALIKES": {
+  "ref_id": "DH2026386983",
+  "amount": "178k"
+ },
+ "SECRETS": {
+  "card_expiry": "01/29"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0582825899",
+   "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the policyholder paying premiums by credit card.",
+  "CARD_NUMBER is an international Visa card.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+ ]
+}

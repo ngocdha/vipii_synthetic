@@ -1,0 +1,114 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8696870590, 8305490547. TAX_CODE, company: 3746325361, 0561210108. CARD_NUMBER: 9704418685079695 (domestic), 4417662762810592 (Visa).
+
+### Item ac-fill-test-000197
+Card:
+{
+ "axis_card_id": "ac-fill-test-000197",
+ "fmt": "document",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "upper",
+ "num_fmt": "dashed",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OLD_NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "scenario": "Công chứng viên lập văn bản khai nhận di sản thừa kế, liệt kê các con của người mất cùng quan hệ, ngày sinh, căn cước, địa chỉ và số CMND cũ của người mất"
+}
+Persona (use it exactly):
+{"persona_id": "p-01342", "name": "Bùi Mạnh Tâm", "gender": "male", "birth_year": 1989, "birth_province_code": "092", "carrier": "viettel", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000197",
+ "OLD_NATIONAL_ID": "242896684",
+ "ORG": {
+  "name": "Công ty TNHH Công nghệ Tâm Đức Việt",
+  "TAX_CODE": "3727196047",
+  "PHONE": "+842865846798",
+  "ADDRESS": "tổ 13, 290 Hoàng Thái Hiếu, phường Phước Hậu, tỉnh Vĩnh Long"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "03/03/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "parent",
+   "name": "Bùi Văn Bình",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1966-01-26",
+   "OLD_NATIONAL_ID": "212016732"
+  },
+  {
+   "relation": "sibling",
+   "name": "Bùi Diệu Ly",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1994-08-08",
+   "OLD_NATIONAL_ID": "345903930"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: heir child of deceased.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000226
+Card:
+{
+ "axis_card_id": "ac-fill-test-000226",
+ "fmt": "llm_output",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "TAX_CODE",
+  "OLD_NATIONAL_ID",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "hotline",
+  "amount"
+ ],
+ "scenario": "Chủ hộ kinh doanh hỏi chatbot của cơ quan thuế vì tờ khai năm 2019 còn ghi mã số thuế cá nhân cũ và số CMND 9 số, nay muốn biết có phải cập nhật theo số định danh hay không"
+}
+Persona (use it exactly):
+{"persona_id": "p-00591", "name": "Nguyễn Mai Ánh", "gender": "female", "birth_year": 1985, "birth_province_code": "001", "carrier": "mobifone", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000226",
+ "TAX_CODE": "8837058916",
+ "OLD_NATIONAL_ID": "212258270",
+ "LOOKALIKES": {
+  "hotline": "19009581",
+  "amount": "155.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: the household business owner."
+ ]
+}

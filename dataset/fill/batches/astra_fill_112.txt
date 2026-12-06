@@ -1,0 +1,136 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8111254798, 8464956914. TAX_CODE, company: 4089710036, 0125428305. CARD_NUMBER: 9704374439026468 (domestic), 4836423323600508 (Visa).
+
+### Item ac-fill-testood-000096
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000096",
+ "fmt": "support_ticket",
+ "domain": "healthcare",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "PHONE",
+  "EMAIL",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER"
+ ],
+ "scenario": "Phụ huynh điền form đăng ký tiêm vắc xin cho con ở điểm tiêm chủng, khai tên bé, ngày sinh, mã tiêm chủng quốc gia, điện thoại và địa chỉ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00678", "name": "Lê Ngọc Phượng", "gender": "female", "birth_year": 2025, "birth_province_code": "074"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000096",
+ "DATE_OF_BIRTH": "2025-05-28",
+ "ADDRESS": "tổ 2, 118 Lý Thái Tổ, phường Kinh Bắc, tỉnh Bắc Ninh",
+ "LOOKALIKES": {
+  "non_dob_date": "19/02/2026",
+  "ref_id": "DH2026969533"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "parent",
+   "name": "Lê Quang Bảo Tâm",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2001-10-06",
+   "PHONE": "+84701254421",
+   "EMAIL": "le.tam.01@gmail.com"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "CARD_NUMBER",
+   "kind": "ref_id",
+   "value": "9704382832817464",
+   "how": "as a waybill number (mã vận đơn), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: baby being vaccinated.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+  "The persona is 1 years old and has no PHONE, EMAIL of their own: use the parent's."
+ ]
+}
+
+### Item ac-fill-testood-000098
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000098",
+ "fmt": "code",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "product_code",
+  "ref_id",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "OLD_NATIONAL_ID",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Tệp cấu hình của hệ thống một cửa quy định thời hạn xử lý tối đa cho từng loại thủ tục hành chính, tính bằng ngày làm việc, kèm mã loại thủ tục"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "ST010-A", "ref_id": "DH2026617752", "non_dob_date": "17/05/2026", "CONFUSABLES": [{"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "162554599", "how": "as a customer or member number (mã khách hàng, mã hội viên), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "1165640979092313", "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-testood-000101
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000101",
+ "fmt": "ocr",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "hotline",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "PASSPORT",
+  "PHONE"
+ ],
+ "scenario": "Bản quét mẫu tờ khai yêu cầu cấp phiếu lý lịch tư pháp chưa điền, chỉ có tiêu đề, các ô trống và hướng dẫn cách điền"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"hotline": "18002990", "CONFUSABLES": [{"shape": "PASSPORT", "kind": "product_code", "value": "N4398114", "how": "as a booking or voucher code (mã đặt chỗ, mã voucher), written bare, never as anyone's own identifier"}, {"shape": "PHONE", "kind": "ref_id", "value": "0390253671", "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

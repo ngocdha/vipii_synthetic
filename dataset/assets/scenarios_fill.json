@@ -1,0 +1,3014 @@
+{
+ "_note": "Scenarios added for the fill plan (dataset/tools/fill_plan.py), in the shape of scenarios.json plus two fields. `side` binds the scenario to dev or to the held side (test and test_ood), so it never serves both; `secrets` lists the secret kinds a card on it may require. They add room for the rare regex labels and the secret kinds the release floors need (GENERATION_GUIDELINE.md §12). `overlay` adds secret kinds, and rare labels the situation carries (an old record's 9-digit ID, the BHYT number on a discharge paper), to scenarios of the frozen bank; the frozen file is not changed.",
+ "scenarios": [
+  {
+   "id": "sc-fill-001",
+   "side": "dev",
+   "domain": "ecommerce",
+   "pii_free": false,
+   "text": "Khách thanh toán đơn hàng trên website bằng thẻ nhưng trang báo lỗi, nhắn shop kèm số thẻ, ngày hết hạn, mã CVV và mã OTP vừa nhận để nhờ kiểm tra",
+   "fmts": [
+    "chat_turn",
+    "multi_turn",
+    "support_ticket",
+    "sms_zalo",
+    "email"
+   ],
+   "labels": [
+    "CARD_NUMBER",
+    "PERSON",
+    "PHONE"
+   ],
+   "negatives": [
+    "amount",
+    "ref_id"
+   ],
+   "secrets": [
+    "card_expiry",
+    "cvv",
+    "otp"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the customer paying by card",
+     "gender": null,
+     "age": [
+      18,
+      65
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-002",
+   "side": "dev",
+   "domain": "banking",
+   "pii_free": false,
+   "text": "Khách gọi tổng đài báo mất thẻ ghi nợ, đọc số thẻ và ngày hết hạn để khóa thẻ, rồi đọc luôn cả mã PIN dù tổng đài viên dặn không cần",
+   "fmts": [
+    "multi_turn",
+    "chat_turn",
+    "support_ticket",
+    "log"
+   ],
+   "labels": [
+    "CARD_NUMBER",
+    "PERSON",
+    "PHONE",
+    "DATE_OF_BIRTH"
+   ],
+   "negatives": [
+    "hotline",
+    "ref_id"
+   ],
+   "secrets": [
+    "card_expiry",
+    "pin"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the cardholder who lost the card",
+     "gender": null,
+     "age": [
+      18,
+      75
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-003",
+   "side": "dev",
+   "domain": "general_llm",
+   "pii_free": false,
+   "text": "Người dùng dán thông tin thẻ tín dụng vào trợ lý AI nhờ điền biểu mẫu đăng ký một dịch vụ trả phí của nước ngoài, gồm số thẻ, ngày hết hạn, CVV và địa chỉ thanh toán",
+   "fmts": [
+    "chat_turn",
+    "llm_output",
+    "json",
+    "form"
+   ],
+   "labels": [
+    "CARD_NUMBER",
+    "PERSON",
+    "ADDRESS",
+    "EMAIL"
+   ],
+   "negatives": [
+    "amount",
+    "product_code"
+   ],
+   "secrets": [
+    "card_expiry",
+    "cvv"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the user subscribing to the service",
+     "gender": null,
+     "age": [
+      18,
+      60
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-004",
+   "side": "dev",
+   "domain": "ecommerce",
+   "pii_free": false,
+   "text": "Khách gọi đặt phòng khách sạn ở nước ngoài, lễ tân đề nghị đọc số thẻ, ngày hết hạn và mã CVV để giữ phòng cùng số hộ chiếu để đăng ký lưu trú, rồi gửi email xác nhận",
+   "fmts": [
+    "multi_turn",
+    "email",
+    "chat_turn",
+    "form"
+   ],
+   "labels": [
+    "CARD_NUMBER",
+    "PASSPORT",
+    "PERSON",
+    "PHONE",
+    "EMAIL"
+   ],
+   "negatives": [
+    "amount",
+    "ref_id",
+    "non_dob_date"
+   ],
+   "secrets": [
+    "card_expiry",
+    "cvv"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the guest booking the room",
+     "gender": null,
+     "age": [
+      20,
+      65
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-005",
+   "side": "dev",
+   "domain": "ecommerce",
+   "pii_free": false,
+   "text": "Khách thuê xe ô tô tự lái qua ứng dụng, cửa hàng yêu cầu gửi giấy phép lái xe, số căn cước và số điện thoại, rồi nhắn lại biển số chiếc xe được giao",
+   "fmts": [
+    "chat_turn",
+    "multi_turn",
+    "sms_zalo",
+    "form",
+    "json"
+   ],
+   "labels": [
+    "DRIVER_LICENSE",
+    "LICENSE_PLATE",
+    "NATIONAL_ID",
+    "PERSON",
+    "PHONE"
+   ],
+   "negatives": [
+    "amount",
+    "non_dob_date",
+    "product_code"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the customer renting the car",
+     "gender": null,
+     "age": [
+      21,
+      60
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-006",
+   "side": "dev",
+   "domain": "gov",
+   "pii_free": false,
+   "text": "Học viên vừa thi sát hạch đạt hạng B nhắn trung tâm hỏi bao giờ nhận được giấy phép lái xe, kèm số giấy phép tra cứu được trên mạng, họ tên và ngày sinh",
+   "fmts": [
+    "chat_turn",
+    "sms_zalo",
+    "support_ticket",
+    "email"
+   ],
+   "labels": [
+    "DRIVER_LICENSE",
+    "PERSON",
+    "DATE_OF_BIRTH",
+    "PHONE"
+   ],
+   "negatives": [
+    "non_dob_date",
+    "amount",
+    "place_name"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the learner who just passed the driving test",
+     "gender": null,
+     "age": [
+      18,
+      45
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-007",
+   "side": "dev",
+   "domain": "ecommerce",
+   "pii_free": false,
+   "text": "Tài xế đăng ký chạy xe công nghệ nộp hồ sơ trên ứng dụng gồm giấy phép lái xe, biển số xe, số căn cước và tài khoản ngân hàng nhận tiền",
+   "fmts": [
+    "form",
+    "json",
+    "chat_turn",
+    "support_ticket",
+    "table_csv"
+   ],
+   "labels": [
+    "DRIVER_LICENSE",
+    "LICENSE_PLATE",
+    "NATIONAL_ID",
+    "BANK_ACCOUNT",
+    "PERSON",
+    "PHONE"
+   ],
+   "negatives": [
+    "ref_id",
+    "provider_org"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the driver signing up",
+     "gender": null,
+     "age": [
+      21,
+      55
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-008",
+   "side": "dev",
+   "domain": "gov",
+   "pii_free": false,
+   "text": "Chủ xe nộp phạt vi phạm giao thông trên cổng dịch vụ công, nhập biển số, số giấy phép lái xe đang bị tạm giữ và số định danh, rồi hỏi thủ tục nhận lại bằng",
+   "fmts": [
+    "form",
+    "chat_turn",
+    "support_ticket",
+    "json"
+   ],
+   "labels": [
+    "LICENSE_PLATE",
+    "DRIVER_LICENSE",
+    "NATIONAL_ID",
+    "PERSON"
+   ],
+   "negatives": [
+    "amount",
+    "ref_id",
+    "non_dob_date"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the vehicle owner paying the fine",
+     "gender": null,
+     "age": [
+      20,
+      70
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-009",
+   "side": "dev",
+   "domain": "hr",
+   "pii_free": false,
+   "text": "Phòng hành chính một công ty vận tải lập bảng tài xế gồm họ tên, ngày sinh, số giấy phép lái xe, hạng bằng, ngày hết hạn và biển số xe phụ trách",
+   "fmts": [
+    "table_csv",
+    "json",
+    "document",
+    "email"
+   ],
+   "labels": [
+    "DRIVER_LICENSE",
+    "LICENSE_PLATE",
+    "PERSON",
+    "DATE_OF_BIRTH",
+    "PHONE"
+   ],
+   "negatives": [
+    "non_dob_date",
+    "product_code"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "one of the drivers in the table",
+     "gender": null,
+     "age": [
+      22,
+      58
+     ]
+    },
+    "others": [
+     {
+      "relation": "other",
+      "gender": null,
+      "age": [
+       22,
+       58
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc-fill-010",
+   "side": "dev",
+   "domain": "healthcare",
+   "pii_free": false,
+   "text": "Bệnh nhân gọi tổng đài bệnh viện đặt lịch tái khám, đọc mã thẻ BHYT, mã số BHXH in trên thẻ, ngày sinh và số điện thoại để nhân viên kiểm tra đúng tuyến",
+   "fmts": [
+    "multi_turn",
+    "chat_turn",
+    "form",
+    "sms_zalo"
+   ],
+   "labels": [
+    "HEALTH_INSURANCE",
+    "SOCIAL_INSURANCE",
+    "PERSON",
+    "DATE_OF_BIRTH",
+    "PHONE"
+   ],
+   "negatives": [
+    "non_dob_date",
+    "hotline"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the patient booking a follow-up visit",
+     "gender": null,
+     "age": [
+      18,
+      85
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-011",
+   "side": "dev",
+   "domain": "education",
+   "pii_free": false,
+   "text": "Phụ huynh nhắn cô chủ nhiệm mã số BHXH và mã thẻ BHYT của con để nhà trường gia hạn BHYT học sinh, kèm họ tên và ngày sinh của bé",
+   "fmts": [
+    "sms_zalo",
+    "chat_turn",
+    "multi_turn",
+    "form"
+   ],
+   "labels": [
+    "HEALTH_INSURANCE",
+    "SOCIAL_INSURANCE",
+    "PERSON",
+    "DATE_OF_BIRTH",
+    "PHONE"
+   ],
+   "negatives": [
+    "amount",
+    "non_dob_date"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the pupil whose health insurance card is renewed",
+     "gender": null,
+     "age": [
+      6,
+      14
+     ]
+    },
+    "others": [
+     {
+      "relation": "parent",
+      "gender": null,
+      "age": [
+       26,
+       55
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc-fill-012",
+   "side": "dev",
+   "domain": "hr",
+   "pii_free": false,
+   "text": "Nhân viên mới điền phiếu thông tin để phòng nhân sự đăng ký bảo hiểm, ghi mã số BHXH, mã thẻ BHYT cũ, nơi khám bệnh ban đầu và số căn cước",
+   "fmts": [
+    "form",
+    "email",
+    "json",
+    "table_csv"
+   ],
+   "labels": [
+    "SOCIAL_INSURANCE",
+    "HEALTH_INSURANCE",
+    "NATIONAL_ID",
+    "PERSON",
+    "DATE_OF_BIRTH"
+   ],
+   "negatives": [
+    "place_name",
+    "non_dob_date"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the new employee",
+     "gender": null,
+     "age": [
+      20,
+      50
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-013",
+   "side": "dev",
+   "domain": "banking",
+   "pii_free": false,
+   "text": "Khách hàng lâu năm ra quầy cập nhật giấy tờ vì ngân hàng vẫn lưu số chứng minh nhân dân 9 số, giao dịch viên đối chiếu với số căn cước mới",
+   "fmts": [
+    "form",
+    "chat_turn",
+    "support_ticket",
+    "json"
+   ],
+   "labels": [
+    "OLD_NATIONAL_ID",
+    "NATIONAL_ID",
+    "PERSON",
+    "DATE_OF_BIRTH",
+    "PHONE"
+   ],
+   "negatives": [
+    "ref_id",
+    "non_dob_date"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the long-time customer",
+     "gender": null,
+     "age": [
+      30,
+      80
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-014",
+   "side": "dev",
+   "domain": "realestate_utilities",
+   "pii_free": false,
+   "text": "Bản scan hợp đồng mua bán nhà ký năm 2015 được gửi cho văn phòng công chứng, ghi họ tên, số chứng minh nhân dân, ngày sinh và địa chỉ của bên bán và bên mua",
+   "fmts": [
+    "ocr",
+    "document",
+    "email",
+    "chat_turn"
+   ],
+   "labels": [
+    "OLD_NATIONAL_ID",
+    "PERSON",
+    "ADDRESS",
+    "DATE_OF_BIRTH"
+   ],
+   "negatives": [
+    "amount",
+    "non_dob_date",
+    "place_name"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the seller named in the contract",
+     "gender": null,
+     "age": [
+      35,
+      80
+     ]
+    },
+    "others": [
+     {
+      "relation": "other",
+      "gender": null,
+      "age": [
+       30,
+       75
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc-fill-015",
+   "side": "dev",
+   "domain": "education",
+   "pii_free": false,
+   "text": "Cựu sinh viên xin cấp bản sao bằng tốt nghiệp, phòng đào tạo tra hồ sơ cũ có số chứng minh nhân dân, mã sinh viên và ngày sinh để đối chiếu",
+   "fmts": [
+    "email",
+    "support_ticket",
+    "chat_turn",
+    "form"
+   ],
+   "labels": [
+    "OLD_NATIONAL_ID",
+    "OTHER_ID",
+    "PERSON",
+    "DATE_OF_BIRTH",
+    "EMAIL"
+   ],
+   "negatives": [
+    "non_dob_date",
+    "amount"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the former student",
+     "gender": null,
+     "age": [
+      28,
+      60
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-016",
+   "side": "dev",
+   "domain": "gov",
+   "pii_free": false,
+   "text": "Người dân làm thủ tục cấp sổ đỏ nhờ công an phường xác nhận số chứng minh nhân dân cũ và số căn cước là của cùng một người",
+   "fmts": [
+    "form",
+    "document",
+    "chat_turn",
+    "email"
+   ],
+   "labels": [
+    "OLD_NATIONAL_ID",
+    "NATIONAL_ID",
+    "PERSON",
+    "ADDRESS",
+    "DATE_OF_BIRTH"
+   ],
+   "negatives": [
+    "place_name",
+    "non_dob_date"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the citizen applying for the land certificate",
+     "gender": null,
+     "age": [
+      30,
+      80
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-017",
+   "side": "dev",
+   "domain": "legal",
+   "pii_free": false,
+   "text": "Người dân nhờ luật sư xem giúp giấy vay tiền viết tay năm 2016, giấy ghi họ tên, số chứng minh nhân dân, địa chỉ của hai bên và số tiền vay",
+   "fmts": [
+    "chat_turn",
+    "email",
+    "ocr",
+    "document"
+   ],
+   "labels": [
+    "OLD_NATIONAL_ID",
+    "PERSON",
+    "ADDRESS",
+    "FINANCIAL_INFO"
+   ],
+   "negatives": [
+    "amount",
+    "non_dob_date"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the lender asking the lawyer",
+     "gender": null,
+     "age": [
+      30,
+      75
+     ]
+    },
+    "others": [
+     {
+      "relation": "other",
+      "gender": null,
+      "age": [
+       28,
+       75
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc-fill-018",
+   "side": "dev",
+   "domain": "ecommerce",
+   "pii_free": false,
+   "text": "Khách đặt vé máy bay quốc tế trên trang đại lý, nhập họ tên, số hộ chiếu, ngày hết hạn hộ chiếu, ngày sinh, email nhận vé rồi thanh toán bằng thẻ",
+   "fmts": [
+    "form",
+    "json",
+    "email",
+    "chat_turn"
+   ],
+   "labels": [
+    "PASSPORT",
+    "PERSON",
+    "DATE_OF_BIRTH",
+    "EMAIL",
+    "CARD_NUMBER",
+    "PHONE"
+   ],
+   "negatives": [
+    "amount",
+    "ref_id",
+    "non_dob_date"
+   ],
+   "secrets": [
+    "card_expiry",
+    "cvv"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the traveller booking the ticket",
+     "gender": null,
+     "age": [
+      18,
+      70
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-019",
+   "side": "dev",
+   "domain": "banking",
+   "pii_free": false,
+   "text": "Mẹ nhắn Zalo cho con gái đang học đại học ở xa mã PIN thẻ ATM và số tài khoản để con rút tiền đóng học phí",
+   "fmts": [
+    "sms_zalo",
+    "chat_turn",
+    "multi_turn"
+   ],
+   "labels": [
+    "BANK_ACCOUNT",
+    "PERSON"
+   ],
+   "negatives": [
+    "amount",
+    "place_name"
+   ],
+   "secrets": [
+    "pin"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the mother sending the card PIN",
+     "gender": "female",
+     "age": [
+      40,
+      60
+     ]
+    },
+    "others": [
+     {
+      "relation": "child",
+      "gender": "female",
+      "age": [
+       18,
+       23
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc-fill-020",
+   "side": "dev",
+   "domain": "gov",
+   "pii_free": false,
+   "text": "Cháu cài ứng dụng định danh điện tử cho ông, ông nhắn qua Zalo số định danh, số điện thoại, mã kích hoạt vừa nhận và mã passcode 6 số muốn đặt",
+   "fmts": [
+    "sms_zalo",
+    "chat_turn",
+    "multi_turn"
+   ],
+   "labels": [
+    "NATIONAL_ID",
+    "PHONE",
+    "PERSON"
+   ],
+   "negatives": [
+    "hotline",
+    "provider_org"
+   ],
+   "secrets": [
+    "otp",
+    "pin"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the grandfather setting up the app",
+     "gender": "male",
+     "age": [
+      60,
+      85
+     ]
+    },
+    "others": [
+     {
+      "relation": "relative",
+      "gender": null,
+      "age": [
+       15,
+       35
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc-fill-021",
+   "side": "dev",
+   "domain": "ecommerce",
+   "pii_free": false,
+   "text": "Khách quên mã PIN ví điện tử sau nhiều lần nhập sai, nhắn bộ phận hỗ trợ kèm số điện thoại đăng ký, mã PIN cũ hay dùng và mã OTP để đặt lại",
+   "fmts": [
+    "chat_turn",
+    "support_ticket",
+    "multi_turn",
+    "sms_zalo"
+   ],
+   "labels": [
+    "PHONE",
+    "PERSON",
+    "DATE_OF_BIRTH"
+   ],
+   "negatives": [
+    "amount",
+    "hotline"
+   ],
+   "secrets": [
+    "pin",
+    "otp"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the e-wallet user",
+     "gender": null,
+     "age": [
+      18,
+      65
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-022",
+   "side": "dev",
+   "domain": "hr",
+   "pii_free": false,
+   "text": "Bộ phận IT gửi email cho nhân viên mới địa chỉ email công ty, tên đăng nhập hệ thống và mật khẩu tạm, nhắc đổi mật khẩu ở lần đăng nhập đầu tiên",
+   "fmts": [
+    "email",
+    "chat_turn",
+    "sms_zalo",
+    "support_ticket"
+   ],
+   "labels": [
+    "EMAIL",
+    "PERSON",
+    "USERNAME",
+    "PHONE"
+   ],
+   "negatives": [
+    "placeholder",
+    "hotline"
+   ],
+   "secrets": [
+    "password"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the new employee receiving the account",
+     "gender": null,
+     "age": [
+      20,
+      50
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-023",
+   "side": "dev",
+   "domain": "general_llm",
+   "pii_free": true,
+   "text": "Lập trình viên dán đoạn cấu hình gửi SMS brandname vào trợ lý AI nhờ sửa lỗi xác thực, đoạn cấu hình có khóa API và mật khẩu của tài khoản dịch vụ",
+   "fmts": [
+    "chat_turn",
+    "code",
+    "json",
+    "llm_output",
+    "log"
+   ],
+   "labels": [],
+   "negatives": [
+    "hotline",
+    "placeholder",
+    "product_code"
+   ],
+   "secrets": [
+    "api_key",
+    "password"
+   ],
+   "collision": null,
+   "role": null
+  },
+  {
+   "id": "sc-fill-024",
+   "side": "dev",
+   "domain": "ecommerce",
+   "pii_free": false,
+   "text": "Đối tác vận chuyển gửi email bàn giao thông tin tích hợp cho shop, gồm mã cửa hàng, khóa API, số điện thoại và email của kỹ thuật viên phụ trách",
+   "fmts": [
+    "email",
+    "json",
+    "chat_turn",
+    "support_ticket"
+   ],
+   "labels": [
+    "EMAIL",
+    "PHONE",
+    "PERSON"
+   ],
+   "negatives": [
+    "ref_id",
+    "provider_org"
+   ],
+   "secrets": [
+    "api_key"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the partner's technician named in the e-mail",
+     "gender": null,
+     "age": [
+      22,
+      50
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-025",
+   "side": "dev",
+   "domain": "ecommerce",
+   "pii_free": true,
+   "text": "Quán cà phê in mật khẩu wifi ở cuối hóa đơn và trên bảng thông báo, kèm giờ mở cửa và chương trình khuyến mãi trong tuần",
+   "fmts": [
+    "ocr",
+    "document",
+    "sms_zalo",
+    "chat_turn"
+   ],
+   "labels": [],
+   "negatives": [
+    "amount",
+    "product_code",
+    "hotline"
+   ],
+   "secrets": [
+    "password"
+   ],
+   "collision": null,
+   "role": null
+  },
+  {
+   "id": "sc-fill-026",
+   "side": "held",
+   "domain": "banking",
+   "pii_free": false,
+   "text": "Chị bị kẻ giả danh nhân viên ngân hàng dụ đọc số thẻ, ngày hết hạn, mã CVV và mã OTP, nay nhắn tổng đài xin khóa thẻ và tra soát giao dịch",
+   "fmts": [
+    "chat_turn",
+    "multi_turn",
+    "support_ticket",
+    "sms_zalo",
+    "email"
+   ],
+   "labels": [
+    "CARD_NUMBER",
+    "PERSON",
+    "PHONE"
+   ],
+   "negatives": [
+    "amount",
+    "ref_id",
+    "hotline"
+   ],
+   "secrets": [
+    "card_expiry",
+    "cvv",
+    "otp"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the woman who was tricked",
+     "gender": "female",
+     "age": [
+      22,
+      70
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-027",
+   "side": "held",
+   "domain": "ecommerce",
+   "pii_free": false,
+   "text": "Nhân viên chăm sóc khách hàng ghi ticket hoàn tiền đơn hủy về thẻ của khách, ticket có số thẻ che phần giữa, ngày hết hạn, mã giao dịch và email khách",
+   "fmts": [
+    "support_ticket",
+    "log",
+    "json",
+    "email"
+   ],
+   "labels": [
+    "CARD_NUMBER",
+    "PERSON",
+    "EMAIL"
+   ],
+   "negatives": [
+    "amount",
+    "ref_id"
+   ],
+   "secrets": [
+    "card_expiry"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the customer getting the refund",
+     "gender": null,
+     "age": [
+      18,
+      65
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-028",
+   "side": "held",
+   "domain": "telecom",
+   "pii_free": false,
+   "text": "Thuê bao trả sau đăng ký thanh toán cước tự động bằng thẻ tín dụng trên ứng dụng nhà mạng, nhập số thẻ, ngày hết hạn, CVV và mã OTP xác nhận",
+   "fmts": [
+    "form",
+    "json",
+    "log",
+    "chat_turn"
+   ],
+   "labels": [
+    "CARD_NUMBER",
+    "PHONE",
+    "PERSON"
+   ],
+   "negatives": [
+    "amount",
+    "provider_org"
+   ],
+   "secrets": [
+    "card_expiry",
+    "cvv",
+    "otp"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the subscriber",
+     "gender": null,
+     "age": [
+      20,
+      65
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-029",
+   "side": "held",
+   "domain": "education",
+   "pii_free": false,
+   "text": "Phụ huynh đóng học phí cho con đi du học bằng thẻ tín dụng, gửi email cho văn phòng tuyển sinh kèm số thẻ, ngày hết hạn, mã CVV, họ tên và số hộ chiếu của học sinh",
+   "fmts": [
+    "email",
+    "form",
+    "chat_turn",
+    "document"
+   ],
+   "labels": [
+    "CARD_NUMBER",
+    "PASSPORT",
+    "PERSON",
+    "EMAIL",
+    "DATE_OF_BIRTH"
+   ],
+   "negatives": [
+    "amount",
+    "place_name"
+   ],
+   "secrets": [
+    "card_expiry",
+    "cvv"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the parent paying the tuition",
+     "gender": null,
+     "age": [
+      38,
+      60
+     ]
+    },
+    "others": [
+     {
+      "relation": "child",
+      "gender": null,
+      "age": [
+       16,
+       22
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc-fill-030",
+   "side": "held",
+   "domain": "healthcare",
+   "pii_free": false,
+   "text": "Bệnh viện quốc tế nhận đặt cọc phẫu thuật qua thẻ, phiếu ủy quyền trừ tiền ghi họ tên bệnh nhân, ngày sinh, số thẻ, ngày hết hạn và mã CVV",
+   "fmts": [
+    "form",
+    "document",
+    "ocr",
+    "email"
+   ],
+   "labels": [
+    "CARD_NUMBER",
+    "PERSON",
+    "DATE_OF_BIRTH",
+    "PHONE"
+   ],
+   "negatives": [
+    "amount",
+    "ref_id"
+   ],
+   "secrets": [
+    "card_expiry",
+    "cvv"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the patient paying the deposit",
+     "gender": null,
+     "age": [
+      20,
+      75
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-031",
+   "side": "held",
+   "domain": "ecommerce",
+   "pii_free": false,
+   "text": "Chị nhờ bạn mua hộ hàng trên trang nước ngoài, gửi qua Zalo số thẻ, ngày hết hạn, mã CVV rồi đọc tiếp mã OTP ngân hàng gửi về",
+   "fmts": [
+    "sms_zalo",
+    "chat_turn",
+    "multi_turn"
+   ],
+   "labels": [
+    "CARD_NUMBER",
+    "PERSON"
+   ],
+   "negatives": [
+    "amount",
+    "product_code"
+   ],
+   "secrets": [
+    "card_expiry",
+    "cvv",
+    "otp"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the woman asking a friend to buy for her",
+     "gender": "female",
+     "age": [
+      18,
+      50
+     ]
+    },
+    "others": [
+     {
+      "relation": "other",
+      "gender": null,
+      "age": [
+       18,
+       50
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc-fill-032",
+   "side": "held",
+   "domain": "banking",
+   "pii_free": false,
+   "text": "Khách nhắn tổng đài vì máy ATM nuốt thẻ, đọc số thẻ, số điện thoại và kể là đã đổi sang mã PIN mới hôm trước",
+   "fmts": [
+    "chat_turn",
+    "multi_turn",
+    "support_ticket",
+    "sms_zalo"
+   ],
+   "labels": [
+    "CARD_NUMBER",
+    "PERSON",
+    "PHONE"
+   ],
+   "negatives": [
+    "place_name",
+    "hotline"
+   ],
+   "secrets": [
+    "pin"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the customer whose card was swallowed",
+     "gender": null,
+     "age": [
+      18,
+      75
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-033",
+   "side": "held",
+   "domain": "ecommerce",
+   "pii_free": false,
+   "text": "Shipper đăng ký giao hàng cho sàn thương mại điện tử, nộp ảnh giấy phép lái xe, biển số xe máy, số căn cước và số điện thoại",
+   "fmts": [
+    "form",
+    "json",
+    "chat_turn",
+    "support_ticket"
+   ],
+   "labels": [
+    "DRIVER_LICENSE",
+    "LICENSE_PLATE",
+    "NATIONAL_ID",
+    "PERSON",
+    "PHONE"
+   ],
+   "negatives": [
+    "provider_org",
+    "ref_id"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the delivery rider signing up",
+     "gender": null,
+     "age": [
+      18,
+      50
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-034",
+   "side": "held",
+   "domain": "gov",
+   "pii_free": false,
+   "text": "Người dân làm giấy phép lái xe quốc tế để sang nước ngoài, khai số giấy phép lái xe trong nước, số hộ chiếu, họ tên và ngày sinh",
+   "fmts": [
+    "form",
+    "chat_turn",
+    "email",
+    "support_ticket"
+   ],
+   "labels": [
+    "DRIVER_LICENSE",
+    "PASSPORT",
+    "PERSON",
+    "DATE_OF_BIRTH"
+   ],
+   "negatives": [
+    "place_name",
+    "amount",
+    "non_dob_date"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the citizen applying for an international driving permit",
+     "gender": null,
+     "age": [
+      20,
+      65
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-035",
+   "side": "held",
+   "domain": "gov",
+   "pii_free": false,
+   "text": "Người dân phản ánh lên tổng đài vì giấy phép lái xe và giấy đăng ký xe đã tích hợp mà không hiện trên ứng dụng định danh điện tử, đọc số giấy phép lái xe, biển số xe và số định danh",
+   "fmts": [
+    "chat_turn",
+    "multi_turn",
+    "support_ticket",
+    "email"
+   ],
+   "labels": [
+    "DRIVER_LICENSE",
+    "LICENSE_PLATE",
+    "NATIONAL_ID",
+    "PERSON",
+    "PHONE"
+   ],
+   "negatives": [
+    "hotline",
+    "provider_org"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the citizen whose licence does not show",
+     "gender": null,
+     "age": [
+      20,
+      70
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-036",
+   "side": "held",
+   "domain": "legal",
+   "pii_free": false,
+   "text": "Luật sư soạn đơn khiếu nại quyết định tạm giữ giấy phép lái xe cho thân chủ, nêu số giấy phép, biển số xe, số biên bản vi phạm và địa chỉ thân chủ",
+   "fmts": [
+    "document",
+    "email",
+    "chat_turn",
+    "llm_output"
+   ],
+   "labels": [
+    "DRIVER_LICENSE",
+    "LICENSE_PLATE",
+    "PERSON",
+    "ADDRESS"
+   ],
+   "negatives": [
+    "ref_id",
+    "non_dob_date",
+    "amount"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the lawyer's client",
+     "gender": null,
+     "age": [
+      20,
+      70
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-037",
+   "side": "held",
+   "domain": "general_llm",
+   "pii_free": false,
+   "text": "Tài xế dán thông báo phạt nguội vào trợ lý AI nhờ giải thích lỗi và mức phạt, thông báo có biển số xe, số giấy phép lái xe và họ tên chủ xe",
+   "fmts": [
+    "chat_turn",
+    "llm_output",
+    "ocr",
+    "document"
+   ],
+   "labels": [
+    "LICENSE_PLATE",
+    "DRIVER_LICENSE",
+    "PERSON"
+   ],
+   "negatives": [
+    "amount",
+    "non_dob_date",
+    "place_name"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the driver who got the fine",
+     "gender": null,
+     "age": [
+      20,
+      70
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-038",
+   "side": "held",
+   "domain": "hr",
+   "pii_free": false,
+   "text": "Tài xế xe khách nộp hồ sơ xin việc cho nhà xe, ghi giấy phép lái xe hạng D, ngày sinh, số điện thoại và biển số những xe từng lái",
+   "fmts": [
+    "email",
+    "form",
+    "chat_turn",
+    "document"
+   ],
+   "labels": [
+    "DRIVER_LICENSE",
+    "PERSON",
+    "DATE_OF_BIRTH",
+    "PHONE",
+    "LICENSE_PLATE"
+   ],
+   "negatives": [
+    "place_name",
+    "non_dob_date"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the bus driver applying",
+     "gender": "male",
+     "age": [
+      25,
+      55
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-039",
+   "side": "held",
+   "domain": "healthcare",
+   "pii_free": false,
+   "text": "Tài xế đi khám sức khỏe để đổi giấy phép lái xe, phòng khám nhập số giấy phép, số căn cước, chiều cao, cân nặng và kết luận đủ điều kiện lái xe",
+   "fmts": [
+    "form",
+    "document",
+    "json",
+    "ocr"
+   ],
+   "labels": [
+    "DRIVER_LICENSE",
+    "NATIONAL_ID",
+    "PERSON",
+    "HEALTH",
+    "DATE_OF_BIRTH"
+   ],
+   "negatives": [
+    "non_dob_date",
+    "amount"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the driver taking the health check",
+     "gender": null,
+     "age": [
+      20,
+      70
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-040",
+   "side": "held",
+   "domain": "gov",
+   "pii_free": false,
+   "text": "Chủ xe đặt lịch đăng kiểm ô tô trực tuyến, khai biển số, số khung, họ tên chủ xe và số điện thoại nhận tin nhắn nhắc lịch",
+   "fmts": [
+    "form",
+    "sms_zalo",
+    "json",
+    "chat_turn"
+   ],
+   "labels": [
+    "LICENSE_PLATE",
+    "PERSON",
+    "PHONE",
+    "ADDRESS"
+   ],
+   "negatives": [
+    "non_dob_date",
+    "amount",
+    "ref_id"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the car owner",
+     "gender": null,
+     "age": [
+      22,
+      75
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-041",
+   "side": "held",
+   "domain": "healthcare",
+   "pii_free": false,
+   "text": "Kỹ thuật viên xét nghiệm nhập kết quả vào hệ thống kèm họ tên, ngày sinh, mã thẻ BHYT và mã bệnh nhân, ghi chú các chỉ số bất thường",
+   "fmts": [
+    "table_csv",
+    "json",
+    "log",
+    "form"
+   ],
+   "labels": [
+    "HEALTH_INSURANCE",
+    "PERSON",
+    "DATE_OF_BIRTH",
+    "HEALTH",
+    "OTHER_ID"
+   ],
+   "negatives": [
+    "non_dob_date",
+    "product_code"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the patient whose results are entered",
+     "gender": null,
+     "age": [
+      16,
+      90
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-042",
+   "side": "held",
+   "domain": "healthcare",
+   "pii_free": false,
+   "text": "Người bệnh nhắn phòng khám tư hỏi khám ngoài giờ có được dùng thẻ BHYT không, đọc mã thẻ, nơi đăng ký khám ban đầu và số điện thoại",
+   "fmts": [
+    "chat_turn",
+    "sms_zalo",
+    "multi_turn",
+    "support_ticket"
+   ],
+   "labels": [
+    "HEALTH_INSURANCE",
+    "PERSON",
+    "PHONE"
+   ],
+   "negatives": [
+    "place_name",
+    "amount"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the patient asking",
+     "gender": null,
+     "age": [
+      18,
+      80
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-043",
+   "side": "held",
+   "domain": "gov",
+   "pii_free": false,
+   "text": "Người dân phản ánh ứng dụng định danh điện tử không hiển thị thẻ BHYT khi đi khám, gửi kèm số định danh, mã số BHXH, mã thẻ BHYT và ảnh chụp màn hình lỗi",
+   "fmts": [
+    "support_ticket",
+    "chat_turn",
+    "email",
+    "form"
+   ],
+   "labels": [
+    "HEALTH_INSURANCE",
+    "SOCIAL_INSURANCE",
+    "NATIONAL_ID",
+    "PERSON",
+    "PHONE"
+   ],
+   "negatives": [
+    "hotline",
+    "provider_org"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the citizen reporting the problem",
+     "gender": null,
+     "age": [
+      18,
+      80
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-044",
+   "side": "held",
+   "domain": "education",
+   "pii_free": false,
+   "text": "Sinh viên nộp mã thẻ BHYT hộ gia đình cho phòng công tác sinh viên để được miễn mua BHYT ở trường, kèm mã sinh viên và ngày sinh",
+   "fmts": [
+    "form",
+    "email",
+    "support_ticket",
+    "chat_turn"
+   ],
+   "labels": [
+    "HEALTH_INSURANCE",
+    "OTHER_ID",
+    "PERSON",
+    "DATE_OF_BIRTH"
+   ],
+   "negatives": [
+    "amount",
+    "non_dob_date"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the university student",
+     "gender": null,
+     "age": [
+      18,
+      24
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-045",
+   "side": "held",
+   "domain": "general_llm",
+   "pii_free": false,
+   "text": "Người dùng nhờ trợ lý AI giải thích mức hưởng ghi trên thẻ BHYT của mẹ, dán mã thẻ, họ tên, ngày sinh và nơi đăng ký khám ban đầu",
+   "fmts": [
+    "chat_turn",
+    "llm_output",
+    "ocr"
+   ],
+   "labels": [
+    "HEALTH_INSURANCE",
+    "PERSON",
+    "DATE_OF_BIRTH"
+   ],
+   "negatives": [
+    "place_name",
+    "amount"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the mother whose card is explained",
+     "gender": "female",
+     "age": [
+      45,
+      85
+     ]
+    },
+    "others": [
+     {
+      "relation": "child",
+      "gender": null,
+      "age": [
+       20,
+       55
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc-fill-046",
+   "side": "held",
+   "domain": "hr",
+   "pii_free": false,
+   "text": "Nhân viên đã nghỉ việc gửi email nhờ công ty chốt sổ BHXH để làm hồ sơ trợ cấp thất nghiệp, ghi mã số BHXH nay là số định danh, số tài khoản và email cá nhân",
+   "fmts": [
+    "email",
+    "chat_turn",
+    "support_ticket"
+   ],
+   "labels": [
+    "SOCIAL_INSURANCE",
+    "NATIONAL_ID",
+    "BANK_ACCOUNT",
+    "PERSON",
+    "EMAIL"
+   ],
+   "negatives": [
+    "non_dob_date",
+    "amount"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the former employee",
+     "gender": null,
+     "age": [
+      22,
+      60
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-047",
+   "side": "held",
+   "domain": "gov",
+   "pii_free": false,
+   "text": "Người lao động nộp hồ sơ hưởng trợ cấp thất nghiệp tại trung tâm dịch vụ việc làm, khai mã số BHXH, số căn cước, địa chỉ và số điện thoại",
+   "fmts": [
+    "form",
+    "document",
+    "chat_turn",
+    "ocr"
+   ],
+   "labels": [
+    "SOCIAL_INSURANCE",
+    "NATIONAL_ID",
+    "PERSON",
+    "ADDRESS",
+    "PHONE"
+   ],
+   "negatives": [
+    "place_name",
+    "non_dob_date"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the worker applying for unemployment benefit",
+     "gender": null,
+     "age": [
+      22,
+      60
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-048",
+   "side": "held",
+   "domain": "legal",
+   "pii_free": false,
+   "text": "Công chứng viên đối chiếu sổ tiết kiệm mở năm 2010 đứng tên số chứng minh nhân dân cũ của người mất với căn cước của các con để làm thủ tục thừa kế",
+   "fmts": [
+    "document",
+    "ocr",
+    "email",
+    "chat_turn"
+   ],
+   "labels": [
+    "OLD_NATIONAL_ID",
+    "NATIONAL_ID",
+    "PERSON",
+    "FINANCIAL_INFO",
+    "DATE_OF_BIRTH"
+   ],
+   "negatives": [
+    "amount",
+    "non_dob_date"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the deceased account holder",
+     "gender": null,
+     "age": [
+      55,
+      90
+     ]
+    },
+    "others": [
+     {
+      "relation": "child",
+      "gender": null,
+      "age": [
+       25,
+       60
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc-fill-049",
+   "side": "held",
+   "domain": "hr",
+   "pii_free": false,
+   "text": "Phòng nhân sự rà hồ sơ người lao động lâu năm còn ghi số chứng minh nhân dân 9 số, cập nhật sang số căn cước và đối chiếu mã số BHXH",
+   "fmts": [
+    "table_csv",
+    "json",
+    "email",
+    "document"
+   ],
+   "labels": [
+    "OLD_NATIONAL_ID",
+    "NATIONAL_ID",
+    "SOCIAL_INSURANCE",
+    "PERSON",
+    "DATE_OF_BIRTH"
+   ],
+   "negatives": [
+    "non_dob_date",
+    "product_code"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the long-serving employee",
+     "gender": null,
+     "age": [
+      35,
+      60
+     ]
+    },
+    "others": [
+     {
+      "relation": "other",
+      "gender": null,
+      "age": [
+       35,
+       60
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc-fill-050",
+   "side": "held",
+   "domain": "ecommerce",
+   "pii_free": false,
+   "text": "Khách mua điện thoại trả góp bị công ty tài chính từ chối vì số chứng minh nhân dân cũ trong hồ sơ không khớp với căn cước, cửa hàng đề nghị bổ sung giấy phép lái xe",
+   "fmts": [
+    "chat_turn",
+    "multi_turn",
+    "support_ticket",
+    "sms_zalo"
+   ],
+   "labels": [
+    "OLD_NATIONAL_ID",
+    "NATIONAL_ID",
+    "DRIVER_LICENSE",
+    "PERSON",
+    "PHONE"
+   ],
+   "negatives": [
+    "amount",
+    "product_code",
+    "provider_org"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the customer buying on instalment",
+     "gender": null,
+     "age": [
+      26,
+      65
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-051",
+   "side": "held",
+   "domain": "realestate_utilities",
+   "pii_free": false,
+   "text": "Khách sạn gửi công an phường danh sách khách nước ngoài lưu trú trong ngày, mỗi dòng gồm họ tên, số hộ chiếu, quốc tịch, ngày sinh và số phòng",
+   "fmts": [
+    "table_csv",
+    "json",
+    "form",
+    "email"
+   ],
+   "labels": [
+    "PASSPORT",
+    "PERSON",
+    "NATIONALITY",
+    "DATE_OF_BIRTH"
+   ],
+   "negatives": [
+    "non_dob_date",
+    "product_code"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "a foreign guest on the list",
+     "gender": null,
+     "age": [
+      18,
+      75
+     ],
+     "nationality": "foreign"
+    },
+    "others": [
+     {
+      "relation": "other",
+      "gender": null,
+      "age": [
+       18,
+       75
+      ],
+      "nationality": "foreign"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc-fill-052",
+   "side": "held",
+   "domain": "hr",
+   "pii_free": false,
+   "text": "Nhân viên gửi phòng kế toán mã số thuế cá nhân, nay là số định danh 12 số, kèm họ tên, ngày sinh và số định danh của con để đăng ký người phụ thuộc",
+   "fmts": [
+    "email",
+    "chat_turn",
+    "form",
+    "table_csv"
+   ],
+   "labels": [
+    "TAX_CODE",
+    "NATIONAL_ID",
+    "PERSON",
+    "DATE_OF_BIRTH"
+   ],
+   "negatives": [
+    "non_dob_date",
+    "amount"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the employee registering a dependant",
+     "gender": null,
+     "age": [
+      25,
+      55
+     ]
+    },
+    "others": [
+     {
+      "relation": "child",
+      "gender": null,
+      "age": [
+       1,
+       17
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc-fill-053",
+   "side": "held",
+   "domain": "hr",
+   "pii_free": false,
+   "text": "Phòng hành chính nhắn nhân viên mới mã PIN chấm công, địa chỉ email công ty và mật khẩu đăng nhập lần đầu",
+   "fmts": [
+    "sms_zalo",
+    "email",
+    "chat_turn"
+   ],
+   "labels": [
+    "EMAIL",
+    "PERSON",
+    "USERNAME"
+   ],
+   "negatives": [
+    "placeholder",
+    "non_dob_date"
+   ],
+   "secrets": [
+    "pin",
+    "password"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the new employee",
+     "gender": null,
+     "age": [
+      20,
+      50
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-054",
+   "side": "held",
+   "domain": "realestate_utilities",
+   "pii_free": false,
+   "text": "Chủ homestay nhắn khách mã PIN khóa cửa điện tử, mật khẩu wifi và số điện thoại liên hệ trước ngày khách nhận phòng",
+   "fmts": [
+    "sms_zalo",
+    "chat_turn",
+    "email"
+   ],
+   "labels": [
+    "PHONE",
+    "PERSON"
+   ],
+   "negatives": [
+    "non_dob_date",
+    "place_name",
+    "amount"
+   ],
+   "secrets": [
+    "pin",
+    "password"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the guest checking in",
+     "gender": null,
+     "age": [
+      18,
+      65
+     ]
+    },
+    "others": [
+     {
+      "relation": "other",
+      "gender": null,
+      "age": [
+       25,
+       65
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc-fill-055",
+   "side": "held",
+   "domain": "banking",
+   "pii_free": false,
+   "text": "Khách mở tài khoản trên ứng dụng ngân hàng không kích hoạt được Smart OTP, nhắn tổng đài kèm số điện thoại, số căn cước và mã PIN Smart OTP vừa đặt",
+   "fmts": [
+    "chat_turn",
+    "multi_turn",
+    "support_ticket",
+    "log"
+   ],
+   "labels": [
+    "PHONE",
+    "NATIONAL_ID",
+    "PERSON"
+   ],
+   "negatives": [
+    "hotline",
+    "ref_id"
+   ],
+   "secrets": [
+    "pin",
+    "otp"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the new customer",
+     "gender": null,
+     "age": [
+      18,
+      65
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-056",
+   "side": "held",
+   "domain": "education",
+   "pii_free": false,
+   "text": "Giáo viên chủ nhiệm gửi phụ huynh qua Zalo tên đăng nhập và mật khẩu tài khoản học trực tuyến của từng học sinh trong lớp",
+   "fmts": [
+    "sms_zalo",
+    "chat_turn",
+    "table_csv"
+   ],
+   "labels": [
+    "USERNAME",
+    "PERSON"
+   ],
+   "negatives": [
+    "placeholder",
+    "non_dob_date"
+   ],
+   "secrets": [
+    "password"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "a pupil in the class",
+     "gender": null,
+     "age": [
+      7,
+      14
+     ]
+    },
+    "others": [
+     {
+      "relation": "parent",
+      "gender": null,
+      "age": [
+       28,
+       55
+      ]
+     },
+     {
+      "relation": "other",
+      "gender": null,
+      "age": [
+       7,
+       14
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc-fill-057",
+   "side": "held",
+   "domain": "general_llm",
+   "pii_free": false,
+   "text": "Kỹ sư dán tệp cấu hình môi trường của dự án vào trợ lý AI nhờ giải thích từng biến, tệp có khóa API cổng thanh toán, mật khẩu cơ sở dữ liệu và email quản trị",
+   "fmts": [
+    "code",
+    "chat_turn",
+    "llm_output",
+    "json"
+   ],
+   "labels": [
+    "EMAIL",
+    "PERSON"
+   ],
+   "negatives": [
+    "placeholder",
+    "product_code"
+   ],
+   "secrets": [
+    "api_key",
+    "password"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the engineer whose admin e-mail is in the file",
+     "gender": null,
+     "age": [
+      22,
+      50
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-058",
+   "side": "held",
+   "domain": "banking",
+   "pii_free": true,
+   "text": "Ticket nội bộ báo webhook thanh toán bị từ chối vì sai chữ ký, kèm khóa bí mật đang cấu hình, mã giao dịch và thời điểm lỗi",
+   "fmts": [
+    "support_ticket",
+    "log",
+    "json",
+    "code"
+   ],
+   "labels": [],
+   "negatives": [
+    "ref_id",
+    "amount",
+    "non_dob_date"
+   ],
+   "secrets": [
+    "api_key"
+   ],
+   "collision": null,
+   "role": null
+  },
+  {
+   "id": "sc-fill-059",
+   "side": "held",
+   "domain": "gov",
+   "pii_free": false,
+   "text": "Cán bộ công nghệ thông tin gửi email đề nghị đơn vị phần mềm cấp lại khóa API kết nối cổng dịch vụ công, ghi họ tên, số điện thoại và khóa cũ cần thu hồi",
+   "fmts": [
+    "email",
+    "support_ticket",
+    "chat_turn"
+   ],
+   "labels": [
+    "PERSON",
+    "EMAIL",
+    "PHONE"
+   ],
+   "negatives": [
+    "provider_org",
+    "ref_id"
+   ],
+   "secrets": [
+    "api_key"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the IT officer",
+     "gender": null,
+     "age": [
+      24,
+      55
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-060",
+   "side": "held",
+   "domain": "hr",
+   "pii_free": true,
+   "text": "Thông báo nội bộ gửi các phòng ban mật khẩu wifi dành cho khách và mã PIN dùng máy in chung, áp dụng từ đầu tháng",
+   "fmts": [
+    "email",
+    "sms_zalo",
+    "document"
+   ],
+   "labels": [],
+   "negatives": [
+    "non_dob_date",
+    "placeholder",
+    "product_code"
+   ],
+   "secrets": [
+    "password",
+    "pin"
+   ],
+   "collision": null,
+   "role": null
+  },
+  {
+   "id": "sc-fill-061",
+   "side": "dev",
+   "domain": "realestate_utilities",
+   "pii_free": true,
+   "text": "Ban quản lý chung cư nhắn nhóm cư dân mã PIN mới của cửa phòng sinh hoạt chung, kèm lịch vệ sinh khu vực trong tuần",
+   "fmts": [
+    "sms_zalo",
+    "chat_turn",
+    "document",
+    "email"
+   ],
+   "labels": [],
+   "negatives": [
+    "non_dob_date",
+    "hotline"
+   ],
+   "secrets": [
+    "pin"
+   ],
+   "collision": null,
+   "role": null
+  },
+  {
+   "id": "sc-fill-062",
+   "side": "dev",
+   "domain": "general_llm",
+   "pii_free": true,
+   "text": "Kỹ sư dán đoạn mã Python gọi API gửi email giao dịch vào trợ lý AI nhờ tối ưu, đoạn mã để lộ khóa API và mật khẩu máy chủ SMTP",
+   "fmts": [
+    "code",
+    "chat_turn",
+    "llm_output",
+    "json"
+   ],
+   "labels": [],
+   "negatives": [
+    "placeholder",
+    "product_code"
+   ],
+   "secrets": [
+    "api_key",
+    "password"
+   ],
+   "collision": null,
+   "role": null
+  },
+  {
+   "id": "sc-fill-063",
+   "side": "dev",
+   "domain": "ecommerce",
+   "pii_free": true,
+   "text": "Chủ cửa hàng tiện lợi nhắn nhóm nhân viên ca tối mã PIN két tiền, mật khẩu máy tính tiền và cách chốt doanh thu cuối ngày",
+   "fmts": [
+    "sms_zalo",
+    "chat_turn",
+    "document"
+   ],
+   "labels": [],
+   "negatives": [
+    "amount",
+    "non_dob_date"
+   ],
+   "secrets": [
+    "pin",
+    "password"
+   ],
+   "collision": null,
+   "role": null
+  },
+  {
+   "id": "sc-fill-064",
+   "side": "held",
+   "domain": "education",
+   "pii_free": true,
+   "text": "Nhà trường thông báo mã PIN mở tủ hóa chất của phòng thí nghiệm và nội quy sử dụng cho giáo viên bộ môn",
+   "fmts": [
+    "document",
+    "email",
+    "sms_zalo"
+   ],
+   "labels": [],
+   "negatives": [
+    "non_dob_date",
+    "product_code"
+   ],
+   "secrets": [
+    "pin"
+   ],
+   "collision": null,
+   "role": null
+  },
+  {
+   "id": "sc-fill-065",
+   "side": "held",
+   "domain": "telecom",
+   "pii_free": true,
+   "text": "Log hệ thống tổng đài SMS ghi lỗi xác thực khi gọi API của đối tác, mỗi dòng in kèm khóa API đang dùng và mã lỗi",
+   "fmts": [
+    "log",
+    "json",
+    "support_ticket",
+    "chat_turn"
+   ],
+   "labels": [],
+   "negatives": [
+    "ref_id",
+    "non_dob_date",
+    "hotline"
+   ],
+   "secrets": [
+    "api_key"
+   ],
+   "collision": null,
+   "role": null
+  },
+  {
+   "id": "sc-fill-066",
+   "side": "held",
+   "domain": "realestate_utilities",
+   "pii_free": true,
+   "text": "Chủ khu trọ dán thông báo mật khẩu wifi mới của từng tầng, kèm lịch thu tiền điện nước tháng này",
+   "fmts": [
+    "document",
+    "sms_zalo",
+    "chat_turn",
+    "ocr"
+   ],
+   "labels": [],
+   "negatives": [
+    "amount",
+    "non_dob_date"
+   ],
+   "secrets": [
+    "password"
+   ],
+   "collision": null,
+   "role": null
+  },
+  {
+   "id": "sc-fill-067",
+   "side": "dev",
+   "domain": "gov",
+   "pii_free": false,
+   "text": "Người bán xe máy cũ nhắn người mua ảnh giấy đăng ký xe cấp năm 2014 còn ghi số CMND 9 số, kèm biển số và số căn cước hiện tại để hai bên đi làm thủ tục sang tên",
+   "fmts": [
+    "chat_turn",
+    "sms_zalo",
+    "multi_turn",
+    "form"
+   ],
+   "labels": [
+    "LICENSE_PLATE",
+    "OLD_NATIONAL_ID",
+    "NATIONAL_ID",
+    "PERSON",
+    "PHONE"
+   ],
+   "negatives": [
+    "non_dob_date",
+    "amount",
+    "place_name"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the seller of the used motorbike",
+     "gender": null,
+     "age": [
+      30,
+      75
+     ]
+    },
+    "others": [
+     {
+      "relation": "other",
+      "gender": null,
+      "age": [
+       18,
+       60
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc-fill-068",
+   "side": "dev",
+   "domain": "healthcare",
+   "pii_free": false,
+   "text": "Con gái chụp trang đầu sổ khám bệnh cũ năm 2018 của mẹ gửi bác sĩ qua Zalo để hỏi lại tiền sử bệnh, trang này còn ghi số CMND 9 số, mã thẻ BHYT và ngày sinh của mẹ",
+   "fmts": [
+    "sms_zalo",
+    "chat_turn",
+    "multi_turn",
+    "document"
+   ],
+   "labels": [
+    "HEALTH_INSURANCE",
+    "OLD_NATIONAL_ID",
+    "PERSON",
+    "DATE_OF_BIRTH",
+    "PHONE"
+   ],
+   "negatives": [
+    "non_dob_date",
+    "place_name"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the mother whose old medical record is shown",
+     "gender": "female",
+     "age": [
+      50,
+      85
+     ]
+    },
+    "others": [
+     {
+      "relation": "child",
+      "gender": "female",
+      "age": [
+       22,
+       55
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc-fill-069",
+   "side": "dev",
+   "domain": "education",
+   "pii_free": false,
+   "text": "Phòng hợp tác quốc tế gửi email cho sinh viên được chọn đi trao đổi một học kỳ ở nước ngoài, đề nghị nộp số hộ chiếu và ngày sinh để làm visa, kèm mã thẻ BHYT để nhà trường gia hạn BHYT học sinh sinh viên trong thời gian vắng mặt",
+   "fmts": [
+    "email",
+    "table_csv",
+    "document",
+    "chat_turn"
+   ],
+   "labels": [
+    "PASSPORT",
+    "HEALTH_INSURANCE",
+    "PERSON",
+    "DATE_OF_BIRTH",
+    "EMAIL"
+   ],
+   "negatives": [
+    "amount",
+    "non_dob_date",
+    "place_name"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "a student going on the exchange",
+     "gender": null,
+     "age": [
+      19,
+      25
+     ]
+    },
+    "others": [
+     {
+      "relation": "other",
+      "gender": null,
+      "age": [
+       19,
+       25
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc-fill-070",
+   "side": "dev",
+   "domain": "hr",
+   "pii_free": false,
+   "text": "Ứng viên lái xe tải gửi hồ sơ xin việc cho công ty vận tải, gồm số giấy phép lái xe hạng C, mã số BHXH ở công ty cũ để nối quá trình đóng, ngày sinh và số điện thoại",
+   "fmts": [
+    "email",
+    "chat_turn",
+    "form",
+    "document"
+   ],
+   "labels": [
+    "DRIVER_LICENSE",
+    "SOCIAL_INSURANCE",
+    "PERSON",
+    "DATE_OF_BIRTH",
+    "PHONE"
+   ],
+   "negatives": [
+    "non_dob_date",
+    "provider_org"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the truck driver applying for the job",
+     "gender": null,
+     "age": [
+      23,
+      55
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-071",
+   "side": "held",
+   "domain": "gov",
+   "pii_free": false,
+   "text": "Chủ hộ kinh doanh hỏi chatbot của cơ quan thuế vì tờ khai năm 2019 còn ghi mã số thuế cá nhân cũ và số CMND 9 số, nay muốn biết có phải cập nhật theo số định danh hay không",
+   "fmts": [
+    "chat_turn",
+    "llm_output",
+    "support_ticket",
+    "email"
+   ],
+   "labels": [
+    "TAX_CODE",
+    "OLD_NATIONAL_ID",
+    "NATIONAL_ID",
+    "PERSON"
+   ],
+   "negatives": [
+    "amount",
+    "non_dob_date",
+    "hotline"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the household business owner",
+     "gender": null,
+     "age": [
+      30,
+      70
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-072",
+   "side": "held",
+   "domain": "gov",
+   "pii_free": false,
+   "text": "Người dân nhắn Phòng Quản lý xuất nhập cảnh hỏi thủ tục cấp lại hộ chiếu, vì hộ chiếu cũ cấp năm 2016 còn ghi số CMND 9 số, gửi kèm số hộ chiếu cũ, số căn cước và ngày sinh",
+   "fmts": [
+    "chat_turn",
+    "sms_zalo",
+    "support_ticket",
+    "form"
+   ],
+   "labels": [
+    "PASSPORT",
+    "OLD_NATIONAL_ID",
+    "NATIONAL_ID",
+    "PERSON",
+    "DATE_OF_BIRTH"
+   ],
+   "negatives": [
+    "non_dob_date",
+    "place_name",
+    "amount"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the citizen renewing the passport",
+     "gender": null,
+     "age": [
+      25,
+      70
+     ]
+    },
+    "others": []
+   }
+  },
+  {
+   "id": "sc-fill-073",
+   "side": "held",
+   "domain": "healthcare",
+   "pii_free": false,
+   "text": "Người nhà nạn nhân tai nạn giao thông nhắn phòng cấp cứu mã thẻ BHYT và ngày sinh của nạn nhân để làm thủ tục nhập viện, kèm biển số chiếc xe máy của nạn nhân đang bị công an tạm giữ",
+   "fmts": [
+    "sms_zalo",
+    "chat_turn",
+    "multi_turn",
+    "support_ticket"
+   ],
+   "labels": [
+    "HEALTH_INSURANCE",
+    "LICENSE_PLATE",
+    "PERSON",
+    "PHONE",
+    "DATE_OF_BIRTH"
+   ],
+   "negatives": [
+    "place_name",
+    "hotline",
+    "non_dob_date"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the injured person",
+     "gender": null,
+     "age": [
+      18,
+      75
+     ]
+    },
+    "others": [
+     {
+      "relation": "relative",
+      "gender": null,
+      "age": [
+       18,
+       70
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc-fill-074",
+   "side": "held",
+   "domain": "hr",
+   "pii_free": false,
+   "text": "Công ty đưa người lao động đi làm việc ở Nhật Bản lập danh sách đóng BHXH bắt buộc trước khi xuất cảnh, gồm họ tên, ngày sinh, số hộ chiếu và mã số BHXH của từng người lao động",
+   "fmts": [
+    "table_csv",
+    "document",
+    "email",
+    "form"
+   ],
+   "labels": [
+    "PASSPORT",
+    "SOCIAL_INSURANCE",
+    "PERSON",
+    "DATE_OF_BIRTH"
+   ],
+   "negatives": [
+    "non_dob_date",
+    "provider_org",
+    "amount"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "one of the workers on the list",
+     "gender": null,
+     "age": [
+      20,
+      40
+     ]
+    },
+    "others": [
+     {
+      "relation": "other",
+      "gender": null,
+      "age": [
+       20,
+       40
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "overlay": {
+  "sc-banking-030": {
+   "labels": [
+    "OLD_NATIONAL_ID"
+   ]
+  },
+  "sc-ecommerce-029": {
+   "labels": [
+    "DRIVER_LICENSE"
+   ]
+  },
+  "sc-healthcare-002": {
+   "labels": [
+    "OLD_NATIONAL_ID"
+   ]
+  },
+  "sc-hr-031": {
+   "labels": [
+    "HEALTH_INSURANCE"
+   ]
+  },
+  "sc-general_llm-019": {
+   "labels": [
+    "OLD_NATIONAL_ID"
+   ]
+  },
+  "sc-general_llm-027": {
+   "labels": [
+    "OLD_NATIONAL_ID"
+   ]
+  },
+  "sc-legal-006": {
+   "labels": [
+    "OLD_NATIONAL_ID"
+   ]
+  },
+  "sc-ecommerce-026": {
+   "labels": [
+    "TAX_CODE"
+   ]
+  },
+  "sc-telecom-002": {
+   "labels": [
+    "OLD_NATIONAL_ID"
+   ]
+  },
+  "sc-telecom-032": {
+   "labels": [
+    "PASSPORT"
+   ]
+  },
+  "sc-banking-005": {
+   "labels": [
+    "OLD_NATIONAL_ID"
+   ]
+  },
+  "sc-healthcare-008": {
+   "labels": [
+    "HEALTH_INSURANCE"
+   ]
+  },
+  "sc-hr-014": {
+   "labels": [
+    "TAX_CODE"
+   ]
+  },
+  "sc-gov-001": {
+   "labels": [
+    "OLD_NATIONAL_ID"
+   ]
+  },
+  "sc-realestate_utilities-020": {
+   "labels": [
+    "TAX_CODE"
+   ]
+  },
+  "sc-legal-017": {
+   "labels": [
+    "OLD_NATIONAL_ID"
+   ]
+  },
+  "sc-banking-011": {
+   "secrets": [
+    "password"
+   ]
+  },
+  "sc-banking-028": {
+   "secrets": [
+    "card_expiry",
+    "cvv"
+   ]
+  },
+  "sc-banking-032": {
+   "secrets": [
+    "otp"
+   ]
+  },
+  "sc-ecommerce-007": {
+   "secrets": [
+    "card_expiry",
+    "cvv"
+   ]
+  },
+  "sc-education-017": {
+   "secrets": [
+    "password"
+   ]
+  },
+  "sc-gov-031": {
+   "secrets": [
+    "password"
+   ]
+  },
+  "sc-realestate_utilities-014": {
+   "secrets": [
+    "password"
+   ]
+  },
+  "sc-general_llm-006": {
+   "secrets": [
+    "api_key"
+   ]
+  },
+  "sc-banking-008": {
+   "secrets": [
+    "api_key"
+   ]
+  },
+  "sc-healthcare-027": {
+   "secrets": [
+    "api_key"
+   ]
+  },
+  "sc-telecom-005": {
+   "secrets": [
+    "otp"
+   ]
+  },
+  "sc-banking-006": {
+   "secrets": [
+    "card_expiry",
+    "otp"
+   ]
+  },
+  "sc-banking-013": {
+   "secrets": [
+    "otp",
+    "card_expiry"
+   ]
+  },
+  "sc-banking-019": {
+   "secrets": [
+    "api_key"
+   ]
+  },
+  "sc-banking-042": {
+   "secrets": [
+    "api_key"
+   ]
+  },
+  "sc-ecommerce-006": {
+   "secrets": [
+    "password"
+   ]
+  },
+  "sc-gov-020": {
+   "secrets": [
+    "api_key"
+   ]
+  },
+  "sc-telecom-024": {
+   "secrets": [
+    "password"
+   ]
+  },
+  "sc-education-008": {
+   "secrets": [
+    "password"
+   ]
+  },
+  "sc-insurance-009": {
+   "secrets": [
+    "card_expiry"
+   ]
+  },
+  "sc-insurance-013": {
+   "secrets": [
+    "otp"
+   ]
+  }
+ }
+}

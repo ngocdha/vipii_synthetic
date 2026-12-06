@@ -1,0 +1,128 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8565235757, 8700890257. TAX_CODE, company: 0366150381, 0144002671. CARD_NUMBER: 9704366652342739 (domestic), 4920585975459453 (Visa).
+
+### Item ac-fill-test-000317
+Card:
+{
+ "axis_card_id": "ac-fill-test-000317",
+ "fmt": "sms_zalo",
+ "domain": "realestate_utilities",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "secrets_required": [
+  "password"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "PHONE"
+ ],
+ "scenario": "Chủ khu trọ dán thông báo mật khẩu wifi mới của từng tầng, kèm lịch thu tiền điện nước tháng này"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "917.000đ", "non_dob_date": "03/12/2026", "SECRETS": {"password": "wifi789276"}, "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "020153094674", "how": "as an order or contract number (mã đơn, số hợp đồng), written bare, never as anyone's own identifier"}, {"shape": "PHONE", "kind": "ref_id", "value": "0945375964", "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000320
+Card:
+{
+ "axis_card_id": "ac-fill-test-000320",
+ "fmt": "sms_zalo",
+ "domain": "banking",
+ "register": "teencode_heavy",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OLD_NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "provider_org"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Con gái nhắn Zalo cho phòng giao dịch nhờ hướng dẫn rút sổ tiết kiệm của bố vừa mất, gửi kèm thông tin của bố và của mình"
+}
+Persona (use it exactly):
+{"persona_id": "p-01692", "name": "Kim Quỳnh Giao", "gender": "female", "birth_year": 1996, "birth_province_code": "082", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000320",
+ "OLD_NATIONAL_ID": "151999827",
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0893858557",
+   "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: daughter of deceased father."
+ ]
+}
+
+### Item ac-fill-test-000323
+Card:
+{
+ "axis_card_id": "ac-fill-test-000323",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE",
+  "JOB_TITLE"
+ ],
+ "negatives_required": [
+  "name_as_word",
+  "ref_id"
+ ],
+ "scenario": "Freelancer tên Trang nhờ trợ lý AI kiểm tra số liệu quyết toán thuế thu nhập từ thiết kế trang web, dán mã số thuế cá nhân, doanh thu và tài khoản nhận tiền"
+}
+Persona (use it exactly):
+{"persona_id": "p-00644", "name": "Nguyễn Thị Trang", "gender": "female", "birth_year": 1974, "birth_province_code": "012", "carrier": "mobifone", "bank": "HDBank", "occupation": "giám đốc", "employer": "Công ty Cổ phần Tư vấn Thiết kế Bảo Tín Minh"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000323",
+ "TAX_CODE": "8174595215",
+ "JOB_TITLE": "giám đốc",
+ "LOOKALIKES": {
+  "ref_id": "YC2026658245"
+ },
+ "notes": [
+  "The persona's part in this scene: Trang, freelance designer."
+ ]
+}

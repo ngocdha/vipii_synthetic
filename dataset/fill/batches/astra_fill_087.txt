@@ -1,0 +1,131 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8407804048, 8139581146. TAX_CODE, company: 3787094709, 0586913575. CARD_NUMBER: 9704328862962284 (domestic), 4439851238217482 (Visa).
+
+### Item ac-fill-test-000346
+Card:
+{
+ "axis_card_id": "ac-fill-test-000346",
+ "fmt": "chat_turn",
+ "domain": "legal",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PASSPORT"
+ ],
+ "negatives_required": [
+  "provider_org"
+ ],
+ "scenario": "Công ty luật hỗ trợ đăng ký kết hôn có yếu tố nước ngoài, thu thập hộ chiếu, quốc tịch, tình trạng hôn nhân, ngày sinh của hai bên qua email"
+}
+Persona (use it exactly):
+{"persona_id": "p-01735", "name": "Viên Văn Nam", "gender": "male", "birth_year": 1990, "birth_province_code": "094", "carrier": "vietnamobile", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000346",
+ "PASSPORT": "C8201232",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "spouse",
+   "name": "Suzuki Aoi",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1995-04-14",
+   "nationality": "Nhật Bản",
+   "PASSPORT": "MY7130638"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: party to international marriage.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000350
+Card:
+{
+ "axis_card_id": "ac-fill-test-000350",
+ "fmt": "multi_turn",
+ "domain": "telecom",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "heavy",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OLD_NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "product_code"
+ ],
+ "scenario": "Bác lớn tuổi vẫn dùng chứng minh nhân dân 9 số để đăng ký SIM từ lâu, nhân viên đối chiếu và cập nhật sang căn cước gắn chip"
+}
+Persona (use it exactly):
+{"persona_id": "p-00641", "name": "Trần Văn Tài", "gender": "male", "birth_year": 1957, "birth_province_code": "044", "carrier": "mobifone", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000350",
+ "OLD_NATIONAL_ID": "020653415",
+ "LOOKALIKES": {
+  "product_code": "GOI403N"
+ },
+ "notes": [
+  "The persona's part in this scene: elderly SIM owner."
+ ]
+}
+
+### Item ac-fill-test-000353
+Card:
+{
+ "axis_card_id": "ac-fill-test-000353",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "SOCIAL_INSURANCE",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "scenario": "Người lao động nộp hồ sơ hưởng trợ cấp thất nghiệp tại trung tâm dịch vụ việc làm, khai mã số BHXH, số căn cước, địa chỉ và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-01039", "name": "Trương Công Đạt", "gender": "male", "birth_year": 2002, "birth_province_code": "031", "carrier": "vinaphone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000353",
+ "SOCIAL_INSURANCE": "031202302806",
+ "notes": [
+  "The persona's part in this scene: the worker applying for unemployment benefit.",
+  "The social insurance number is the citizen ID number, as it has been since 1 August 2025: tag it NATIONAL_ID+SOCIAL_INSURANCE."
+ ]
+}

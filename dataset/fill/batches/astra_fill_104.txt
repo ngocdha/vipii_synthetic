@@ -1,0 +1,130 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8607154622, 8546603966. TAX_CODE, company: 0265735472, 0192450063. CARD_NUMBER: 9704072167308740 (domestic), 4271517128104947 (Visa).
+
+### Item ac-fill-testood-000027
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000027",
+ "fmt": "chat_turn",
+ "domain": "insurance",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "product_code",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "OLD_NATIONAL_ID",
+  "PASSPORT"
+ ],
+ "scenario": "Ticket nội bộ báo màn hình tra cứu hợp đồng của nhân viên chạy chậm vào giờ cao điểm, kèm thời gian xảy ra và thời gian phản hồi trung bình"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "GD2026466263", "product_code": "KM071", "non_dob_date": "22/04/2026", "CONFUSABLES": [{"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "386357655", "how": "as a customer or member number (mã khách hàng, mã hội viên), written bare, never as anyone's own identifier"}, {"shape": "PASSPORT", "kind": "product_code", "value": "TB2662828", "how": "as a booking or voucher code (mã đặt chỗ, mã voucher), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-testood-000030
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000030",
+ "fmt": "code",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "USERNAME",
+  "DEVICE_ID",
+  "IP_ADDRESS"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Kỹ thuật viên gỡ lỗi mất mạng của khách, kiểm tra log kết nối PPPoE gồm tên đăng nhập, địa chỉ IP cấp phát và MAC của modem"
+}
+Persona (use it exactly):
+{"persona_id": "p-00633", "name": "Trần Thị Tươi", "gender": "female", "birth_year": 1994, "birth_province_code": "008", "carrier": "mobifone", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000030",
+ "USERNAME": "tuoixinh718",
+ "DEVICE_ID": "355001142848828",
+ "IP_ADDRESS": "42.34.86.207",
+ "LOOKALIKES": {
+  "ref_id": "YC2026958156"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Văn An",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1971-11-26",
+   "USERNAME": "bean71",
+   "DEVICE_ID": "862831374270671",
+   "IP_ADDRESS": "42.107.223.35"
+  },
+  {
+   "relation": "other",
+   "name": "Phạm Kim Trúc",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1980-12-13",
+   "USERNAME": "phamtruc.1980",
+   "DEVICE_ID": "351603727584514",
+   "IP_ADDRESS": "116.37.217.189"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: broadband customer.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-testood-000033
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000033",
+ "fmt": "ocr",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "ref_id",
+  "product_code"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Mẫu đơn xin xác nhận sinh viên để trống các ô họ tên, mã sinh viên, ngày sinh, chỉ in sẵn tiêu đề và hướng dẫn nộp"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "YC2026157553", "product_code": "KM645N", "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "037160251749", "how": "as an order or contract number (mã đơn, số hợp đồng), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "18N0412", "how": "as a product SKU (mã hàng), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

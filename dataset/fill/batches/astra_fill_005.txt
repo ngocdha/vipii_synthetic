@@ -1,0 +1,148 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8393940802, 8144947117. TAX_CODE, company: 3687716184, 0261772498. CARD_NUMBER: 9704188657095744 (domestic), 4727271765190542 (Visa).
+
+### Item ac-fill-dev-000014
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000014",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "IP_ADDRESS",
+  "EMAIL",
+  "DATE_OF_BIRTH",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "placeholder",
+  "ref_id"
+ ],
+ "scenario": "Lập trình viên dán đoạn SQL lỗi kèm vài dòng khách hàng mẫu vào trợ lý AI nhờ gỡ lỗi, các cột có họ tên, email, căn cước, ngày sinh và IP đăng ký"
+}
+Persona (use it exactly):
+{"persona_id": "p-00831", "name": "Trịnh Thị Lan", "gender": "female", "birth_year": 1990, "birth_province_code": "048", "carrier": "viettel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000014",
+ "IP_ADDRESS": "113.129.35.41",
+ "EMAIL": "trinhtlan97@gmail.com",
+ "DATE_OF_BIRTH": "1990-01-04",
+ "NATIONAL_ID": "048190215861",
+ "LOOKALIKES": {
+  "ref_id": "DH2026214521"
+ },
+ "notes": [
+  "The persona's part in this scene: sample customer in SQL table."
+ ]
+}
+
+### Item ac-fill-dev-000016
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000016",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "USERNAME",
+  "IP_ADDRESS"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "secrets_required": [
+  "api_key"
+ ],
+ "scenario": "Lập trình viên dán log lỗi đăng nhập của ứng dụng di động vào trợ lý AI nhờ tìm nguyên nhân, log có tên đăng nhập, địa chỉ IP, IMEI và email"
+}
+Persona (use it exactly):
+{"persona_id": "p-01058", "name": "Nguyễn Thị Minh Nhàn", "gender": "female", "birth_year": 1992, "birth_province_code": "017", "carrier": "mobifone", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000016",
+ "USERNAME": "nhanxinh726",
+ "IP_ADDRESS": "171.149.226.172",
+ "LOOKALIKES": {
+  "ref_id": "YC2026570212"
+ },
+ "SECRETS": {
+  "api_key": "sgw_tHK4myFD2nZu7dGlBLWFUocq2ayVacSs"
+ },
+ "notes": [
+  "The persona's part in this scene: mobile app user.",
+  "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+ ]
+}
+
+### Item ac-fill-dev-000018
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000018",
+ "fmt": "email",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Học viên vừa thi sát hạch đạt hạng B nhắn trung tâm hỏi bao giờ nhận được giấy phép lái xe, kèm số giấy phép tra cứu được trên mạng, họ tên và ngày sinh"
+}
+Persona (use it exactly):
+{"persona_id": "p-00056", "name": "Phạm Văn Vỹ", "gender": "male", "birth_year": 1990, "birth_province_code": "011", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000018",
+ "DRIVER_LICENSE": "110149052820",
+ "ORG": {
+  "name": "Công ty TNHH MTV Dược phẩm Đại Nam Sơn",
+  "TAX_CODE": "0366821985",
+  "PHONE": "+842432737150",
+  "ADDRESS": "số 87 phố Tân Mai, phường Tương Mai, Hà Nội"
+ },
+ "LOOKALIKES": {
+  "amount": "320.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: the learner who just passed the driving test.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

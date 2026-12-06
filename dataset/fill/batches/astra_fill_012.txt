@@ -1,0 +1,135 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8872776902, 8608806341. TAX_CODE, company: 4067093661, 3109029669. CARD_NUMBER: 9704035554633012 (domestic), 4463419209551633 (Visa).
+
+### Item ac-fill-dev-000056
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000056",
+ "fmt": "json",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "dashed",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "LICENSE_PLATE",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Tài xế đăng ký chạy xe công nghệ nộp hồ sơ trên ứng dụng gồm giấy phép lái xe, biển số xe, số căn cước và tài khoản ngân hàng nhận tiền"
+}
+Persona (use it exactly):
+{"persona_id": "p-00298", "name": "Nguyễn Văn Thái", "gender": "male", "birth_year": 1980, "birth_province_code": "027", "carrier": "wintel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000056",
+ "DRIVER_LICENSE": "270241243021",
+ "LICENSE_PLATE": "99A-778.04",
+ "LOOKALIKES": {
+  "ref_id": "YC2026785330"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trần Diệu Thắm",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1989-02-24",
+   "DRIVER_LICENSE": "791207665439",
+   "LICENSE_PLATE": "55B-569.01"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the driver signing up.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-dev-000058
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000058",
+ "fmt": "support_ticket",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OLD_NATIONAL_ID",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Khách hàng lâu năm ra quầy cập nhật giấy tờ vì ngân hàng vẫn lưu số chứng minh nhân dân 9 số, giao dịch viên đối chiếu với số căn cước mới"
+}
+Persona (use it exactly):
+{"persona_id": "p-00492", "name": "Đoàn Nhật Vinh", "gender": "male", "birth_year": 1995, "birth_province_code": "079", "carrier": "viettel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000058",
+ "OLD_NATIONAL_ID": "388216977",
+ "DATE_OF_BIRTH": "1995-09-08",
+ "LOOKALIKES": {
+  "non_dob_date": "12/05/2026",
+  "ref_id": "YC2026637089"
+ },
+ "notes": [
+  "The persona's part in this scene: the long-time customer."
+ ]
+}
+
+### Item ac-fill-dev-000060
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000060",
+ "fmt": "document",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "secrets_required": [
+  "pin",
+  "password"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "PHONE"
+ ],
+ "scenario": "Chủ cửa hàng tiện lợi nhắn nhóm nhân viên ca tối mã PIN két tiền, mật khẩu máy tính tiền và cách chốt doanh thu cuối ngày"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "27.200.000 VND", "non_dob_date": "19/09/2026", "SECRETS": {"pin": "304400", "password": "Muaxuan.65"}, "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "015165076001", "how": "as an order or contract number (mã đơn, số hợp đồng), written bare, never as anyone's own identifier"}, {"shape": "PHONE", "kind": "ref_id", "value": "0879248712", "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
