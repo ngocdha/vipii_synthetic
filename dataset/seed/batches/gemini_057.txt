@@ -1,0 +1,134 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8037743479, 8415854684. TAX_CODE, company: 0187729221, 0592463282. CARD_NUMBER: 9704263874901568 (domestic), 4417865565463309 (Visa).
+
+### Item ac-seed-000249
+Card:
+{
+ "axis_card_id": "ac-seed-000249",
+ "fmt": "table_csv",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "long",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "FINANCIAL_INFO",
+  "BANK_ACCOUNT",
+  "PHONE",
+  "EMAIL",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "amount",
+  "placeholder"
+ ],
+ "scenario": "Kế toán dán bảng đối soát tiền thu hộ từ đơn vị vận chuyển vào trợ lý AI để tìm các đơn lệch, bảng có người nhận và tài khoản nhận tiền"
+}
+Persona (use it exactly):
+{"persona_id": "p-00513", "name": "Hoàng Nhật Kỳ", "gender": "male", "birth_year": 1967, "birth_province_code": "011", "carrier": "mobifone", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000249",
+ "BANK_ACCOUNT": "782335287929",
+ "PHONE": "+84706300813",
+ "EMAIL": "kyhoang67@yahoo.com",
+ "ADDRESS": "54 Bế Văn Đàn, phường Mường Thanh, tỉnh Điện Biên",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Diệu Giang",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1992-11-13",
+   "BANK_ACCOUNT": "18673450334384",
+   "PHONE": "+84774187613",
+   "EMAIL": "giang.nguyen92@outlook.com",
+   "bank": "MSB",
+   "ADDRESS": "tổ 25, 208 Lê Lợi, phường An Cựu, TP. Huế"
+  },
+  {
+   "relation": "other",
+   "name": "Trần Văn Toản",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1982-06-27",
+   "BANK_ACCOUNT": "77449394089",
+   "PHONE": "+84344883992",
+   "EMAIL": "toann82@icloud.com",
+   "bank": "MB",
+   "ADDRESS": "227 Lê Lợi, phường Đạo Thạnh, tỉnh Đồng Tháp"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: COD recipient in list.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000251
+Card:
+{
+ "axis_card_id": "ac-seed-000251",
+ "fmt": "llm_output",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONAL_ID",
+  "MARITAL_STATUS"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "provider_org"
+ ],
+ "scenario": "Hai bạn trẻ nộp tờ khai đăng ký kết hôn tại UBND phường, khai rõ tình trạng hôn nhân trước đó, số căn cước, nghề nghiệp và nơi cư trú của từng người"
+}
+Persona (use it exactly):
+{"persona_id": "p-00048", "name": "Trần Minh Tùng", "gender": "male", "birth_year": 1995, "birth_province_code": "066", "carrier": "viettel", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000251",
+ "NATIONAL_ID": "066095274618",
+ "MARITAL_STATUS": "Độc thân",
+ "ORG": {
+  "name": "Công ty TNHH MTV Logistics Kim Ngân Hà",
+  "TAX_CODE": "0531542353",
+  "PHONE": "+842343113431",
+  "ADDRESS": "194 Huỳnh Thúc Kháng, phường Quảng Phú, TP. Đà Nẵng"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "spouse",
+   "name": "Trần Thị Trân",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1998-10-27",
+   "NATIONAL_ID": "060198935832"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: young person registering marriage.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

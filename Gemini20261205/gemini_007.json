@@ -1,0 +1,68 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000127",
+      "persona_id": null,
+      "tagged_text": "{\n  \"tên bảng\": \"so sánh giá gói trợ lý trí tuệ nhân tạo cho doanh nghiệp\",\n  \"nhà cung cấp\": \"⟦NEG:provider_org|trung tâm trí tuệ nhân tạo viettel⟧\",\n  \"chu kỳ tính phí\": \"hàng tháng\",\n  \"danh sách gói\": [\n    {\n      \"tên gói\": \"gói cơ bản\",\n      \"mã gói\": \"⟦NEG:product_code|st163⟧\",\n      \"giá tháng\": \"⟦NEG:amount|518k⟧\",\n      \"số lượt gọi\": \"15.000 lượt\",\n      \"hạn mức tài khoản\": \"10 tài khoản\"\n    },\n    {\n      \"tên gói\": \"gói tiêu chuẩn\",\n      \"mã gói\": \"⟦NEG:product_code|st280⟧\",\n      \"giá tháng\": \"⟦NEG:amount|1.450.000 đồng⟧\",\n      \"số lượt gọi\": \"60.000 lượt\",\n      \"hạn mức tài khoản\": \"40 tài khoản\"\n    },\n    {\n      \"tên gói\": \"gói nâng cao\",\n      \"mã gói\": \"⟦NEG:product_code|st520⟧\",\n      \"giá tháng\": \"⟦NEG:amount|3.200.000 đồng⟧\",\n      \"số lượt gọi\": \"180.000 lượt\",\n      \"hạn mức tài khoản\": \"120 tài khoản\"\n    }\n  ],\n  \"ghi chú\": \"mức giá áp dụng chung, chưa gồm thuế và không gắn với khách hàng cụ thể\"\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000129",
+      "persona_id": "p-01413",
+      "tagged_text": "patient: hi doc, im ⟦PERSON|kim tuong mai hoa⟧, been having ⟦HEALTH|sneezing and skin rashes from pollen allergy⟧ since ⟦NEG:non_dob_date|14/03/2026⟧, can i get a prescription?\ndoctor: got it ⟦PERSON|hoa⟧, ill write one up and send it over shortly\npatient: thanks doc, ⟦PHONE|+84 824 578 500⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000133",
+      "persona_id": null,
+      "tagged_text": "Anh chị ơi, dạo này có kẻ giả danh nhân viên ⟦NEG:provider_org|Ngân hàng Quân đội⟧ gửi đường dẫn giả để lừa đảo nhé\nTuyệt đối không bấm vào trang lạ và không chia sẻ mã OTP dạng ⟦NEG:otp|060859⟧ cho ai nha\nThấy nghi ngờ cứ gọi tổng đài ⟦NEG:hotline|19004786⟧ ạ",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000135",
+      "persona_id": "p-00410",
+      "tagged_text": "bà ơi mik vừa chat riêng với hs lớp 11 ⟦PERSON|nguyễn minh tài⟧ ⟦AGE|17⟧ tuổi nè, bé share mình là ⟦SEXUAL_ORIENTATION|người đồng tính⟧ nên đang stress căng thẳng lắm, mik ghi nhận rùi có gửi bé số tổng đài ⟦NEG:hotline|18006429⟧ để đc support thêm nha ko bít còn cần làm j nữa ko á",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000137",
+      "persona_id": "p-00703",
+      "tagged_text": "[⟦NEG:non_dob_date|2026-04-12 08:15:04⟧] muc_do=thong_bao nguon=he_thong_giam_sat_bao_hiem_xe su_kien=khoi_tao_phien_truyen bks=\"⟦LICENSE_PLATE|75-h4 861.18⟧\" ma_hd=⟦NEG:ref_id|bhx2026041892⟧ trang_thai=dang_hoat_dong ket_noi=on_dinh mo_ta=\"tiep nhan tin hieu dinh vi tu xe tai thuoc dien bao hiem vat chat\"\n[⟦NEG:non_dob_date|2026-04-12 08:20:04⟧] muc_do=thong_bao nguon=he_thong_giam_sat_bao_hiem_xe su_kien=cap_nhat_hanh_trinh ma_hd=⟦NEG:ref_id|bhx2026041892⟧ ma_ban_tin=⟦NEG:ref_id|bt2604120082⟧ van_toc=52_km/gio dong_co=bat nhien_lieu=68_phan_tram mo_ta=\"xac nhan goi du lieu van hanh hop le va luu tru thanh cong\"\n[⟦NEG:non_dob_date|2026-04-12 08:25:04⟧] muc_do=thong_bao nguon=he_thong_giam_sat_bao_hiem_xe su_kien=kiem_tra_an_toan ma_hd=⟦NEG:ref_id|bhx2026041892⟧ ma_ban_tin=⟦NEG:ref_id|bt2604120089⟧ van_toc=48_km/gio canh_bao=khong_co tin_hieu=tot mo_ta=\"khong ghi nhan dau hieu va cham hoac dung do bat thuong tren tuyen\"\n[⟦NEG:non_dob_date|2026-04-12 08:30:04⟧] muc_do=thong_bao nguon=he_thong_giam_sat_bao_hiem_xe su_kien=dong_bo_du_lieu ma_hd=⟦NEG:ref_id|bhx2026041892⟧ ma_ban_tin=⟦NEG:ref_id|bt2604120095⟧ ket_qua=hoan_tat mo_ta=\"da doi soat ban ghi hanh trinh dinh ky phuc vu tham dinh rui ro bao hiem\"",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000139",
+      "persona_id": null,
+      "tagged_text": "Ban hoi dk mo the tin dung goi ⟦NEG:product_code|ST760N⟧ dung ko? Mik giải đáp chung nè chỉ cần đủ 18 tuổi có căn cước với bảng lương là đc r, hạn mức tùy hồ sơ còn phí năm ⟦NEG:amount|901.000đ⟧ nha, k rõ j cứ gọi ⟦NEG:hotline|18001493⟧ á",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000143",
+      "persona_id": null,
+      "tagged_text": "Mã phiếu: ⟦NEG:ref_id|DH2026287286⟧\nTiêu đề: Lỗi nhật ký tồn kho\nNội dung: Anh ơi, nhật ký hệ thống kho sau đợt nhập mới báo mã sản phẩm ⟦NEG:product_code|ST715K⟧ đã cộng tồn nhưng ô vị trí lại hiện ⟦NEG:placeholder|<mã kho>⟧ ạ. Bản ghi không có dữ liệu khách đâu, anh kiểm tra giúp em nha",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000145",
+      "persona_id": "p-01347",
+      "tagged_text": "người gửi: ⟦PERSON|lê công bảo⟧\nngười nhận: trợ lý trí tuệ nhân tạo\ntiêu đề: nhờ soạn thông báo tiền phòng gửi chú ⟦PERSON|bình⟧\n\nchào bạn nhé, nhờ bạn viết giúp mình thông báo gửi người thuê phòng tầng hai là chú ⟦PERSON|lê văn bình⟧, sđt ⟦PHONE|+84 944 990 031⟧ ạ. dạo này chi phí dịch vụ ở ⟦NEG:place_name|thành phố hồ chí minh⟧ đều tăng nên tháng sau mình dự định điều chỉnh giá thuê lên một chút.\n\nnhắn khéo giúp mình là nếu chú ⟦PERSON|bình⟧ chuyển trước ngày ⟦NEG:non_dob_date|05/05/2026⟧ từ stk đuôi ⟦BANK_ACCOUNT#a|5371⟧ như mọi tháng thì vẫn giữ mức ⟦NEG:name_as_word|bình thường⟧ chưa tăng đâu nhé, còn sau ngày ⟦NEG:non_dob_date|10/05/2026⟧ mới đóng thì tính theo mức mới nha.\n\nkèm giúp mình stk nhận tiền ⟦BANK_ACCOUNT|667970165522⟧ tại ⟦NEG:provider_org|ngân hàng sài gòn thương tín⟧ để chú tiện kiểm tra lại nhé. viết lịch sự, dễ hiểu nha bạn.\n\ncảm ơn nhiều ạ,\n⟦PERSON|lê công bảo⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "618197395371"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8683902365, 8645436314. TAX_CODE, company: 3794344741, 3629089382. CARD_NUMBER: 9704229542974345 (domestic), 4515433339028097 (Visa).
+
+### Item ac-astra-train-000109
+Card:
+{
+ "axis_card_id": "ac-astra-train-000109",
+ "fmt": "support_ticket",
+ "domain": "hr",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Nhân viên xin nghỉ ốm dài ngày vì phẫu thuật, đính kèm giấy ra viện, nhập mã số BHXH để công ty làm hồ sơ chế độ ốm đau"
+}
+Persona (use it exactly):
+{"persona_id": "p-01474", "name": "Nguyễn Tuyết Thúy", "gender": "female", "birth_year": 1976, "birth_province_code": "031", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000109",
+ "DATE_OF_BIRTH": "1976-09-04",
+ "LOOKALIKES": {
+  "non_dob_date": "19/12/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: employee on sick leave."
+ ]
+}
+
+### Item ac-astra-train-000111
+Card:
+{
+ "axis_card_id": "ac-astra-train-000111",
+ "fmt": "table_csv",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "place_name"
+ ],
+ "scenario": "Công chứng viên lập văn bản khai nhận di sản thừa kế, liệt kê các con của người mất cùng quan hệ, ngày sinh, căn cước, địa chỉ và số CMND cũ của người mất"
+}
+Persona (use it exactly):
+{"persona_id": "p-00643", "name": "Trần Quang Nghĩa", "gender": "male", "birth_year": 1992, "birth_province_code": "031", "carrier": "viettel", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000111",
+ "LOOKALIKES": {
+  "non_dob_date": "21/03/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: heir child of deceased."
+ ]
+}
+
+### Item ac-astra-train-000112
+Card:
+{
+ "axis_card_id": "ac-astra-train-000112",
+ "fmt": "form",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Mẫu hợp đồng lao động để trống các ô họ tên, căn cước, mức lương, chỉ in sẵn các điều khoản chung về thử việc và nghỉ phép"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "TK2026797253", "amount": "474.000đ"}

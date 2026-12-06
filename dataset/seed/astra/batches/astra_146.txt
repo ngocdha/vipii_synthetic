@@ -1,0 +1,44 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8610588588, 8206694003. TAX_CODE, company: 3655373255, 3573588517. CARD_NUMBER: 9704434006660824 (domestic), 4763546962896487 (Visa).
+
+### Item ac-astra-train-000129
+Card:
+{
+ "axis_card_id": "ac-astra-train-000129",
+ "fmt": "support_ticket",
+ "domain": "healthcare",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "provider_org"
+ ],
+ "scenario": "Con gái viết email xin bệnh viện sao lục hồ sơ bệnh án của mẹ đã mất để làm thủ tục bảo hiểm nhân thọ, kèm giấy tờ tùy thân của hai mẹ con"
+}
+Persona (use it exactly):
+{"persona_id": "p-01050", "name": "Lê Thị Như", "gender": "female", "birth_year": 1993, "birth_province_code": "001", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000129",
+ "NATIONAL_ID": "001193334888",
+ "LOOKALIKES": {
+  "non_dob_date": "12/02/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: daughter requesting mother's record."
+ ]
+}

@@ -1,0 +1,497 @@
+{
+ "_note": "Occupations with the kind of employer they imply. min_age and max_age bound the persona's age in the reference year.",
+ "occupations": [
+  [
+   "sinh viên",
+   "university",
+   18,
+   24
+  ],
+  [
+   "học sinh",
+   "school",
+   15,
+   18
+  ],
+  [
+   "nhân viên kinh doanh",
+   "company",
+   22,
+   55
+  ],
+  [
+   "kế toán",
+   "company",
+   22,
+   58
+  ],
+  [
+   "kế toán trưởng",
+   "company",
+   30,
+   58
+  ],
+  [
+   "nhân viên văn phòng",
+   "company",
+   22,
+   55
+  ],
+  [
+   "lập trình viên",
+   "tech",
+   22,
+   45
+  ],
+  [
+   "kỹ sư phần mềm",
+   "tech",
+   23,
+   48
+  ],
+  [
+   "kỹ sư xây dựng",
+   "company",
+   24,
+   58
+  ],
+  [
+   "kỹ sư mạng",
+   "tech",
+   23,
+   50
+  ],
+  [
+   "chuyên viên nhân sự",
+   "company",
+   23,
+   52
+  ],
+  [
+   "trưởng phòng kinh doanh",
+   "company",
+   30,
+   58
+  ],
+  [
+   "trưởng phòng kỹ thuật",
+   "company",
+   32,
+   58
+  ],
+  [
+   "giám đốc",
+   "company",
+   35,
+   62
+  ],
+  [
+   "phó giám đốc",
+   "company",
+   33,
+   60
+  ],
+  [
+   "nhân viên chăm sóc khách hàng",
+   "company",
+   21,
+   45
+  ],
+  [
+   "giao dịch viên ngân hàng",
+   "bank",
+   22,
+   45
+  ],
+  [
+   "chuyên viên tín dụng",
+   "bank",
+   23,
+   50
+  ],
+  [
+   "giáo viên",
+   "school",
+   23,
+   60
+  ],
+  [
+   "giảng viên",
+   "university",
+   27,
+   62
+  ],
+  [
+   "bác sĩ",
+   "hospital",
+   27,
+   65
+  ],
+  [
+   "điều dưỡng",
+   "hospital",
+   22,
+   55
+  ],
+  [
+   "dược sĩ",
+   "pharmacy",
+   23,
+   60
+  ],
+  [
+   "công nhân",
+   "factory",
+   18,
+   50
+  ],
+  [
+   "công nhân may",
+   "factory",
+   18,
+   48
+  ],
+  [
+   "tài xế",
+   "self",
+   21,
+   58
+  ],
+  [
+   "tài xế công nghệ",
+   "self",
+   20,
+   50
+  ],
+  [
+   "shipper",
+   "self",
+   18,
+   40
+  ],
+  [
+   "thợ điện",
+   "self",
+   20,
+   58
+  ],
+  [
+   "thợ cắt tóc",
+   "self",
+   19,
+   50
+  ],
+  [
+   "chủ cửa hàng tạp hóa",
+   "self",
+   25,
+   65
+  ],
+  [
+   "tiểu thương",
+   "self",
+   25,
+   68
+  ],
+  [
+   "bán hàng online",
+   "self",
+   19,
+   45
+  ],
+  [
+   "nông dân",
+   "self",
+   20,
+   70
+  ],
+  [
+   "nội trợ",
+   "none",
+   22,
+   65
+  ],
+  [
+   "hưu trí",
+   "none",
+   56,
+   82
+  ],
+  [
+   "bảo vệ",
+   "company",
+   25,
+   60
+  ],
+  [
+   "nhân viên kho",
+   "company",
+   20,
+   50
+  ],
+  [
+   "nhân viên marketing",
+   "company",
+   22,
+   42
+  ],
+  [
+   "thiết kế đồ họa",
+   "company",
+   21,
+   40
+  ],
+  [
+   "luật sư",
+   "lawfirm",
+   27,
+   62
+  ],
+  [
+   "công chức",
+   "gov",
+   24,
+   60
+  ],
+  [
+   "viên chức",
+   "gov",
+   24,
+   60
+  ],
+  [
+   "cán bộ tư pháp phường",
+   "gov",
+   25,
+   58
+  ],
+  [
+   "công an",
+   "gov",
+   22,
+   55
+  ],
+  [
+   "hướng dẫn viên du lịch",
+   "company",
+   22,
+   45
+  ],
+  [
+   "đầu bếp",
+   "company",
+   21,
+   55
+  ],
+  [
+   "lễ tân khách sạn",
+   "company",
+   20,
+   40
+  ],
+  [
+   "môi giới bất động sản",
+   "company",
+   23,
+   50
+  ],
+  [
+   "tư vấn bảo hiểm",
+   "insurer",
+   23,
+   55
+  ],
+  [
+   "freelancer",
+   "self",
+   21,
+   45
+  ],
+  [
+   "biên dịch viên",
+   "self",
+   23,
+   55
+  ],
+  [
+   "phóng viên",
+   "company",
+   24,
+   55
+  ],
+  [
+   "thợ may",
+   "self",
+   22,
+   62
+  ],
+  [
+   "kiểm toán viên",
+   "company",
+   24,
+   50
+  ]
+ ],
+ "company_forms": [
+  "Công ty TNHH",
+  "Công ty Cổ phần",
+  "Công ty TNHH MTV",
+  "Công ty CP"
+ ],
+ "company_sectors": [
+  "Thương mại",
+  "Dịch vụ",
+  "Xây dựng",
+  "Cơ khí",
+  "Vận tải",
+  "Dược phẩm",
+  "Thực phẩm",
+  "Công nghệ",
+  "Giải pháp Số",
+  "Đầu tư",
+  "Nội thất",
+  "May mặc",
+  "Logistics",
+  "Du lịch",
+  "Truyền thông",
+  "Thiết bị Y tế",
+  "Nhựa",
+  "Bao bì",
+  "Điện tử",
+  "Tư vấn Thiết kế"
+ ],
+ "company_names": [
+  "An Phát",
+  "Minh Long",
+  "Tân Việt",
+  "Hưng Thịnh Phú",
+  "Đại Nam Sơn",
+  "Trí Việt Phát",
+  "Nam Hà",
+  "Sông Hàn",
+  "Bình Minh Xanh",
+  "Thiên An Lộc",
+  "Phúc Khang Gia",
+  "Việt Tín Thành",
+  "Hoàng Gia Phát",
+  "Tâm Đức Việt",
+  "Kim Ngân Hà",
+  "Đông Á Phát",
+  "Thành Đạt Tín",
+  "Quang Minh Trí",
+  "Lộc Phát Tài",
+  "Hải Đăng Xanh",
+  "Bảo Tín Minh",
+  "Vạn Xuân Thịnh",
+  "Thái Sơn Bắc",
+  "Nhật Tân Phong",
+  "Khánh An Việt",
+  "Trường Hải Nam",
+  "Song Long Phát",
+  "Tiến Thành Công",
+  "Phú Quý Hưng",
+  "Gia Hòa Phát"
+ ],
+ "factory_names": [
+  "May Việt Thắng Lợi",
+  "Giày Thuận Phát",
+  "Điện tử Sao Bắc",
+  "Nhựa Tân Tiến Phát",
+  "Gỗ Trường Sơn Xanh",
+  "Dệt Phong Nam",
+  "Bao bì Đông Hải"
+ ],
+ "tech_names": [
+  "Công ty CP Công nghệ Bình Minh Số",
+  "Công ty TNHH Phần mềm Sao Khuê Việt",
+  "Công ty CP Giải pháp Dữ liệu Tân Phong",
+  "Công ty TNHH Viễn thông Sông Hàn",
+  "Công ty CP Hạ tầng Mạng Thiên Long"
+ ],
+ "banks": [
+  "Vietcombank",
+  "BIDV",
+  "VietinBank",
+  "Agribank",
+  "Techcombank",
+  "MB",
+  "ACB",
+  "TPBank",
+  "Sacombank",
+  "VPBank",
+  "VIB",
+  "SHB",
+  "HDBank",
+  "OCB",
+  "MSB",
+  "LPBank"
+ ],
+ "hospitals": [
+  "Bệnh viện Đa khoa Tâm Đức",
+  "Phòng khám Đa khoa An Khang",
+  "Bệnh viện Đa khoa khu vực Thủ Đức",
+  "Bệnh viện Phụ sản Hồng Phúc",
+  "Trung tâm Y tế phường",
+  "Bệnh viện Đa khoa tỉnh"
+ ],
+ "pharmacies": [
+  "Nhà thuốc An Tâm",
+  "Nhà thuốc Minh Châu",
+  "Quầy thuốc Hồng Đức"
+ ],
+ "schools": [
+  "Trường THPT Nguyễn Trãi",
+  "Trường THPT Lê Quý Đôn",
+  "Trường THCS Chu Văn An",
+  "Trường Tiểu học Kim Đồng",
+  "Trường THPT Trần Phú",
+  "Trường THCS Lê Lợi",
+  "Trường THPT Phan Bội Châu",
+  "Trường Tiểu học Lý Tự Trọng"
+ ],
+ "universities": [
+  "Đại học Bách khoa Hà Nội",
+  "Đại học Kinh tế TP.HCM",
+  "Đại học Cần Thơ",
+  "Đại học Đà Nẵng",
+  "Đại học Sư phạm Hà Nội",
+  "Đại học Công nghiệp TP.HCM",
+  "Đại học Thương mại",
+  "Đại học Vinh",
+  "Đại học Tôn Đức Thắng",
+  "Học viện Tài chính",
+  "Đại học Huế",
+  "Đại học Hải Phòng",
+  "Đại học Thái Nguyên",
+  "Đại học Hồng Đức",
+  "Đại học Hà Tĩnh",
+  "Đại học Phạm Văn Đồng",
+  "Đại học Quy Nhơn",
+  "Đại học Nha Trang",
+  "Đại học Tây Nguyên",
+  "Đại học Đà Lạt",
+  "Đại học Thủ Dầu Một",
+  "Đại học Đồng Nai",
+  "Đại học An Giang"
+ ],
+ "lawfirms": [
+  "Công ty Luật TNHH Minh Chính",
+  "Văn phòng Luật sư Tín Nghĩa",
+  "Công ty Luật Hợp danh Đông Dương Việt"
+ ],
+ "insurers": [
+  "Công ty Bảo hiểm Nhân thọ An Bình Phát",
+  "Công ty CP Bảo hiểm Sông Hồng Việt",
+  "Tổng đại lý Bảo hiểm Tâm An"
+ ],
+ "gov": [
+  "UBND phường",
+  "UBND xã",
+  "Thuế tỉnh/TP",
+  "Thuế cơ sở",
+  "Sở Tư pháp",
+  "Bảo hiểm xã hội tỉnh/TP",
+  "Bảo hiểm xã hội cơ sở",
+  "Trung tâm Phục vụ hành chính công"
+ ]
+}

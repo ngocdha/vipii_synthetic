@@ -1,0 +1,63 @@
+{"records": [
+  {
+    "axis_card_id": "ac-seed-000604",
+    "persona_id": null,
+    "tagged_text": "tiêu đề: cổng dvc hết thời gian chờ khi thanh toán lệ phí\nnội dung: các anh ơi, lại bị hết thời gian chờ lúc kết nối cổng thanh toán ạ. nhật ký chỉ ghi mã gd ⟦NEG:ref_id|gd2026087720⟧, mã dịch vụ ⟦NEG:product_code|st322k⟧, lúc 09:42 ⟦NEG:non_dob_date|27/11/2026⟧, không có dữ liệu người dùng. xem giúp em nhé",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000606",
+    "persona_id": null,
+    "tagged_text": "viết giúp mình hàm tính thời hiệu khởi kiện với. Đầu vào là ngày phát sinh tranh chấp, vd ⟦NEG:non_dob_date|19/02/2026⟧, và loại vụ việc, tạm lấy mã gói ⟦NEG:product_code|SP708K⟧ là tranh chấp hợp đồng 3 năm. tên đương sự cứ để ⟦NEG:placeholder|{{ten_duong_su}}⟧ nha, trả về ngày hết hạn là đc",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000608",
+    "persona_id": null,
+    "tagged_text": "⟦NEG:non_dob_date|2026-12-16 08:14:27.512⟧ ERROR [his.eprescription] request_id=⟦NEG:ref_id|YC2026593525⟧ code=ERX-504 msg=\"timeout after 30000 ms calling e-prescription gateway\" payload=⟦NEG:placeholder|[REDACTED]⟧\n⟦NEG:non_dob_date|2026-12-16 08:14:27.540⟧ WARN [his.eprescription] request_id=⟦NEG:ref_id|YC2026593525⟧ retry=1/3 backoff_ms=2000\n⟦NEG:non_dob_date|2026-12-16 08:14:29.611⟧ INFO [his.eprescription] request_id=⟦NEG:ref_id|YC2026593525⟧ retry ok",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000612",
+    "persona_id": "p-01484",
+    "tagged_text": "Mình đang làm bulk payroll tháng 11 cho ⟦ORGANIZATION|Công ty Cổ phần Công nghệ Đại Nam Sơn⟧, batch ref ⟦NEG:ref_id|BLK2611-07734⟧. I've pasted the list below, bạn check giúp mình which rows are missing or have a duplicated acct no. nhé, sắp tới cut-off rồi:\n\n1. ⟦PERSON|Tạ Ánh Yên⟧ - VIB - acct no. ⟦BANK_ACCOUNT|562 654 481⟧ - customer ID ⟦OTHER_ID|CIF59080662⟧ - net pay ⟦FINANCIAL_INFO|18.450.000đ⟧\n2. ⟦PERSON|Lương Gia Khánh⟧ - MB - acct no. ⟦BANK_ACCOUNT|0458 2719 6630⟧ - net pay ⟦FINANCIAL_INFO|23.900.000đ⟧\n3. ⟦PERSON|Đinh Thị Mỹ Duyên⟧ - VIB - acct no. ⟦BANK_ACCOUNT|562 654 481⟧ - net pay ⟦FINANCIAL_INFO|15.200.000đ⟧\n4. ⟦PERSON|Phạm Quốc Huy⟧ - Techcombank - file chỉ còn last 4 digits ⟦BANK_ACCOUNT#a|8307⟧ - net pay ⟦FINANCIAL_INFO|27.650.000đ⟧\n\nRow 3 nhìn giống copy nhầm từ row 1, is that right? Còn transfer fee ⟦NEG:amount|5.500đ⟧ per transaction thì bank charge riêng hay trừ thẳng vào total vậy?",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "19036274518307"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000614",
+    "persona_id": "p-01117",
+    "tagged_text": "em đăng ký khám thai định kỳ ạ. tên ⟦PERSON|trần quỳnh hà⟧, sđt ⟦PHONE|033-522-5842⟧, đang ⟦HEALTH|mang thai tuần 24⟧, trước khám ở ⟦NEG:place_name|hà nội⟧ giờ về quê rồi. đ/c ⟦ADDRESS|số 127 đường nguyễn tất thành, phường tân thành, tỉnh cà mau⟧. cho em hẹn sáng ⟦NEG:non_dob_date|12/12/2026⟧ được không ạ",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000616",
+    "persona_id": "p-00816",
+    "tagged_text": "{\"sự kiện\": \"OTP đổi SIM\", \"thời gian\": \"⟦NEG:non_dob_date|2026-12-03T09:21:44+07:00⟧\", \"số thuê bao\": \"⟦PHONE|0871674943⟧\", \"số điện thoại liên hệ\": \"⟦PHONE|+84 871 674 943⟧\", \"mã IMEI\": \"⟦DEVICE_ID|356938471205683⟧\", \"địa chỉ IP\": \"⟦IP_ADDRESS|113.185.47.206⟧\", \"địa chỉ email\": \"⟦EMAIL|tuoi.le@gmail.com⟧\", \"mã OTP\": \"⟦NEG:otp|482917⟧\", \"ghi chú\": \"OTP gửi tới số đuôi ⟦PHONE#a|943⟧; khách đọc email: ⟦EMAIL#b|tuoi chấm le a còng gmail chấm com⟧\"}",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "+84871674943"},
+      {"ref": "b", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "tuoi.le@gmail.com"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000620",
+    "persona_id": null,
+    "tagged_text": "UBND phường ⟦NEG:place_name|Yên Hòa⟧ thông báo: từ ngày ⟦NEG:non_dob_date|17/01/2026⟧, bộ phận một cửa tiếp nhận hồ sơ cấp, cấp đổi, cấp lại thẻ căn cước vào các buổi sáng từ thứ Hai đến thứ Sáu. Lệ phí cấp đổi ⟦NEG:amount|50.000 đồng⟧/thẻ, cấp lại ⟦NEG:amount|70.000 đồng⟧/thẻ; bà con có thể đăng ký online trước trên Cổng dịch vụ công để không phải chờ.\nThời gian trả kết quả: sau 7 ngày làm việc kể từ ngày nhận đủ hồ sơ. Bà con mang giấy hẹn đến bộ phận một cửa để nhận thẻ hoặc đăng ký nhận qua bưu điện.\nTrong đợt cấp lưu động vừa qua, phường đã tiếp nhận 930 hồ sơ cấp đổi, thu nộp ngân sách ⟦NEG:amount|46.500.000 VND⟧ lệ phí. Thông báo này được phát trên loa phường, gửi qua Zalo và email. Cần hỗ trợ, xin gọi tổng đài ⟦NEG:hotline|1800 2710⟧.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000622",
+    "persona_id": "p-01355",
+    "tagged_text": "From: ⟦PERSON|Đặng Đức Bảo⟧ <⟦EMAIL|dbao.dang@gmail.com⟧>\nTo: ⟦PERSON|Đặng Thảo Vy⟧ <⟦EMAIL|thaovy.dang93@gmail.com⟧>\nSubject: Fwd: [⟦NEG:provider_org|VinaPhone⟧] Thong bao cuoc tra sau ky 11/2026\n\nchị ⟦PERSON|Vy⟧ ơi, em forward cái bill tháng 11 nha, this month hơi cao vì em dùng data roaming mấy hôm. Total em đang nợ là ⟦FINANCIAL_INFO|715.400đ⟧ including nợ kỳ trước, deadline ⟦NEG:non_dob_date|20/12⟧, chị pay giúp em qua app rồi em transfer lại sau nhé. thanks chị!\n\n⟦PERSON|bảo⟧\n\n---------- Forwarded message ----------\nTu: He thong eBill VinaPhone\n\nKinh gui Quy khach ⟦PERSON|DANG DUC BAO⟧,\nSo thue bao: ⟦PHONE|0913.280.400⟧\nMa thue bao: ⟦OTHER_ID|HNI886004569⟧\nDia chi nhan hoa don: ⟦ADDRESS|237 Nguyen Van Linh, phuong Tan Phong, tinh Lai Chau⟧\nSo hoa don: ⟦NEG:ref_id|INV-1126-0048213⟧\nTong tien phai thanh toan / Total amount due: ⟦FINANCIAL_INFO|715.400 VND⟧ (da gom no ky truoc ⟦FINANCIAL_INFO|268.000 VND⟧)\nHan thanh toan: ⟦NEG:non_dob_date|20/12/2026⟧",
+    "attrs": [],
+    "persona": null
+  }
+]}

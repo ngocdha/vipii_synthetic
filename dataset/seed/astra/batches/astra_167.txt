@@ -1,0 +1,30 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8510983016, 8707765784. TAX_CODE, company: 3180232531, 0346999240. CARD_NUMBER: 9704055540301912 (domestic), 4585375579223273 (Visa).
+
+### Item ac-astra-train-000245
+Card:
+{
+ "axis_card_id": "ac-astra-train-000245",
+ "fmt": "support_ticket",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id",
+  "placeholder"
+ ],
+ "scenario": "Log hệ thống lõi ngân hàng ghi sự kiện bảo trì và khởi động lại dịch vụ lúc nửa đêm, không có dữ liệu giao dịch của khách"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "01/06/2026", "ref_id": "HD2026253471"}

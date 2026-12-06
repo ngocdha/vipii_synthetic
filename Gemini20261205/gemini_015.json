@@ -1,0 +1,83 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000295",
+      "persona_id": "p-01512",
+      "tagged_text": "Phan loai: Ho so thanh vien\nTieu de: Loi cap nhat thong tin nhan qua sinh nhat\nKinh gui Bo phan Ho tro,\nToi la ⟦PERSON|Vu Van Nam⟧, gioi tinh ⟦GENDER|nam⟧, SDT ⟦PHONE|0331315080⟧. Khi dien ho so tren san, muc ⟦NEG:placeholder|<ngay sinh>⟧ va ⟦NEG:placeholder|[dia chi]⟧ khong luu duoc. Kinh mong duoc ho tro.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000297",
+      "persona_id": "p-01253",
+      "tagged_text": "PHIEU DANG KY LAP DAT INTERNET CAP QUANG\nHo va ten khach hang: ⟦PERSON|TANG VAN THANH⟧\nDoi tuong: Ho gia dinh - can ho chung cu\nGoi cuoc: ⟦NEG:product_code|HOME-MESH3⟧\nThiet bi: Modem wifi va router mesh\nGhi chu: Ky thuat vien gui tin nhan hen gio va ghim vi tri ban do.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000299",
+      "persona_id": "p-01036",
+      "tagged_text": "chào anh ⟦PERSON|nguyễn đình tùng⟧, em bên hr mời anh qua pv round 2 vị trí ⟦JOB_TITLE|nhân viên kinh doanh⟧ tại chi nhánh ⟦NEG:place_name|hà nội⟧ ạ\nanh confirm giup e sdt ⟦PHONE|0389 941 132⟧ de ben e gui lich nhe\nok em, đúng số của anh rồi nha",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000301",
+      "persona_id": "p-01451",
+      "tagged_text": "[Ghi nhận] ⟦NEG:non_dob_date|2026-04-12 08:15:40⟧ | Sự kiện: Quét xuất kho tại trạm ⟦NEG:place_name|Hạ Long⟧ | Mã vận đơn: ⟦NEG:ref_id|VD849203175⟧ | Nhân viên giao hàng: ⟦PERSON|Nguyễn Thanh Lan⟧ | Bốn số cuối số điện thoại: ⟦PHONE#a|0839⟧ | Địa chỉ IP máy quét: ⟦IP_ADDRESS|27.4.92.24⟧ | Tọa độ GPS: ⟦LOCATION|20.9628, 106.9985⟧\n[Thong bao] ⟦NEG:non_dob_date|2026-04-12 08:15:42⟧ | Nguoi nhan: ⟦PERSON|Hoang Thi Tien⟧ | So dien thoai: ⟦PHONE|0964 829 120⟧ | Dia chi giao hang: ⟦ADDRESS|so 20 duong Cao Thang, phuong Viet Hung, tinh Quang Ninh⟧ | Ten tai khoan: ⟦USERNAME|tien_sg83⟧ | Hop thu dien tu: ⟦EMAIL|hoang.tien.83@yahoo.com⟧\n[Ghi nhận] ⟦NEG:non_dob_date|2026-04-12 08:47:19⟧ | Sự kiện: Khách hàng xác nhận theo dõi đơn tại khu vực ⟦NEG:place_name|Quảng Ninh⟧ | Địa chỉ IP: ⟦IP_ADDRESS|14.213.75.26⟧ | Phần đầu mã thiết bị: ⟦DEVICE_ID#b|3592 6550⟧ | Phần cuối mã thiết bị: ⟦DEVICE_ID#b|065 2785⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84792550839"
+        },
+        {
+          "ref": "b",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "359265500652785"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000303",
+      "persona_id": "p-01544",
+      "tagged_text": "AI oi check dum mk dong nay copy tu file Excel ra xem tinh thue quy 4 chot ⟦NEG:non_dob_date|31/12/2025⟧ co sai j ko nha ⟦PERSON|Bach van quy⟧ - ⟦JOB_TITLE|bao ve⟧ - ⟦SOCIAL_INSURANCE|790-606-0629⟧/⟦BANK_ACCOUNT|3971-6556-39450⟧ mk soi mai hok bit lech o dau lun ak",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000305",
+      "persona_id": "p-01272",
+      "tagged_text": "User: Hey, help me draft a unilateral divorce petition nha. E là ⟦PERSON|Vũ Ngọc Thanh Thêu⟧, sn e nè ⟦DATE_OF_BIRTH|03/03/1999⟧, hiện ⟦MARITAL_STATUS|đã kết hôn⟧ với ⟦PERSON#a|Vũ V. S.⟧ từ ⟦NEG:non_dob_date|15/06/2022⟧.\nAI: Got it, em gửi thêm ngày sinh của bé nhé.\nUser: Bé nhà e sn ⟦DATE_OF_BIRTH|04/04/2024⟧ nha, please add child custody giúp e.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000309",
+      "persona_id": "p-01653",
+      "tagged_text": "Ê bạn ơi tóm tắt giùm mk cái biên bản cuộc gọi này thành 3 ý ngắn gọn với nha, dài quá đọc muốn xỉu lun ak.\n⟦PERSON|Võ Phúc Vũ⟧, ⟦PHONE|+84 870 382 938⟧, ⟦OTHER_ID|CTO532205546⟧\nKhach goi len tong dai ⟦NEG:hotline|1900 1087⟧ hoi gay gat lam, noi la hom qua vua nap the ⟦NEG:amount|200k⟧ r ma sang nay van bi chan chieu goi di ko lien lac dc voi ai het. Khach bao truoc gio dung goi thang co ⟦NEG:amount|90k⟧ thui nen hok hieu sao he thong lai bao dang no toi ⟦FINANCIAL_INFO|1.450.000 dong⟧, doi ben mk tra soat lai ngay trong hom nay. Nhan vien co giai thich la khoan no nay tu 2 ky truoc chua thanh toan nhung khach van ko chiu, bao neu chieu nay chua mo lai mang thi huy dich vu lun. Nhờ bạn gom gọn lại thành ba gạch đầu dòng dễ hiểu để mk gửi báo cáo ca tối nha, cảm ơn nhìu nè.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000313",
+      "persona_id": "p-01269",
+      "tagged_text": "{\n  \"request_ref\": \"⟦NEG:ref_id|tx_20260415_904218⟧\",\n  \"timestamp\": \"⟦NEG:non_dob_date|2026-04-15t09:32:11z⟧\",\n  \"channel\": \"ewallet_gateway\",\n  \"partner_bank\": \"⟦NEG:provider_org|shb⟧\",\n  \"payload\": {\n    \"f1\": \"transfer_domestic\",\n    \"f2\": \"⟦NEG:placeholder|{{bank_account}}⟧\",\n    \"f3\": \"⟦PHONE|+84 320 720 049⟧\",\n    \"f4\": \"⟦NEG:placeholder|<ho_ten_nguoi_nhan>⟧\",\n    \"transfer_amount\": \"⟦NEG:amount|2500000 vnd⟧\",\n    \"otp_token\": \"⟦NEG:otp|482915⟧\"\n  },\n  \"error_report\": {\n    \"status\": \"validation_failed\",\n    \"summary\": \"he thong tra ve loi khi xu ly giao dich chuyen tien lien ngan hang. however, the signature verification passes on staging while the production handler rejects the request.\",\n    \"developer_note\": \"kinh nho tro ly kiem tra giup phan ma nguon xac thuc du lieu dau vao. we need to keep the real payload structure intact, nhung hien tai ham xu ly khong doc duoc truong so tien va ma xac thuc mot lan. please propose a clean fix de tranh loi tuong tu khi trien khai.\"\n  }\n}",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

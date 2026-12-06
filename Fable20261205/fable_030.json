@@ -1,0 +1,108 @@
+{
+ "records": [
+  {
+   "axis_card_id": "ac-seed-000628",
+   "persona_id": "p-01444",
+   "tagged_text": "Bạn ơi xem giúp mình bảng đối soát thu hộ này, đơn nào lệch nhé:\n⟦PERSON|Lê Như Hạnh⟧ - SĐT ⟦PHONE|0966.683.181⟧ - STK ACB ⟦BANK_ACCOUNT+PHONE|0966.683.181⟧ - thu hộ ⟦NEG:amount|1.250.000đ⟧ - đã chuyển ⟦NEG:amount|1.205.000đ⟧\n⟦PERSON|Đỗ Quang Vĩnh⟧ - SĐT ⟦PHONE|0347.915.268⟧ - STK MB ⟦BANK_ACCOUNT+PHONE|0347.915.268⟧ - thu hộ ⟦NEG:amount|480.000đ⟧ - đã chuyển ⟦NEG:amount|480.000đ⟧",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000630",
+   "persona_id": "p-01326",
+   "tagged_text": "a ơi e báo vụ kh ⟦FINANCIAL_INFO|nợ nhóm 3⟧ nha, xin a chỉ đạo giúp e. kh tên ⟦PERSON|nguyễn duy đông⟧, làm ⟦JOB_TITLE|dược sĩ⟧, mã vs số kh nè ⟦OTHER_ID|cif14088767⟧/⟦PHONE|+84706489017⟧. hd vay ⟦NEG:ref_id|0725/hdtd-cn⟧ du no con ⟦FINANCIAL_INFO|186tr⟧, qua han 97 ngay r a. e alo số này 4 lần r mà ko ai bắt máy, tin nhắc nợ hệ thống gửi tới ⟦PHONE#a|+84706***017⟧ cũng k thấy trl j. lan cuoi kh ⟦PERSON|dong⟧ nop dc ⟦NEG:amount|2tr5⟧ hom ⟦NEG:non_dob_date|18/9⟧ xong im lun. h e nên lm j tiếp ạ, gửi thông báo về chỗ làm hay chuyển hồ sơ qua tổ xử lý nợ lun a? e sợ để nữa nhảy nhóm 4 thì mệt lắm",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "masked",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "+84706489017"
+    }
+   ],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000632",
+   "persona_id": "p-00539",
+   "tagged_text": "⟦NEG:non_dob_date|2024-11-06 09:14:02⟧ [INFO] ekyc phiên=⟦NEG:ref_id|EKYC-20241106-58213⟧ IP=⟦IP_ADDRESS|116.29.159.138⟧ SĐT=⟦PHONE|0391 630 674⟧ bắt đầu mở tài khoản trực tuyến ⟦NEG:provider_org|SHB⟧\n2024-11-06 09:14:41 [INFO] nfc đọc chip CCCD thành công: CCCD=⟦NATIONAL_ID|014 179 915 704⟧ tên=\"⟦PERSON|Nguyễn Mai Giao⟧\" NS=⟦DATE_OF_BIRTH|17/09/1979⟧ GT=⟦GENDER|Nữ⟧\n2024-11-06 09:14:42 [INFO] nfc Đ/c=\"⟦ADDRESS|83 Điện Biên, phường Chiềng Lề, thành phố Sơn La, tỉnh Sơn La⟧\"\n2024-11-06 09:15:10 [INFO] face đối chiếu ⟦BIOMETRIC|ảnh khuôn mặt chụp trực tiếp⟧ với ⟦BIOMETRIC|ảnh chân dung trong chip⟧, độ khớp 96,4% -> ĐẠT\n2024-11-06 09:15:18 [INFO] liveness kiểm tra người thật trên ⟦BIOMETRIC|video khuôn mặt⟧: ĐẠT\n2024-11-06 09:15:55 [INFO] otp gửi mã xác thực tới email ⟦EMAIL|giaomnguyen1979@outlook.com⟧\n2024-11-06 09:16:30 [INFO] core tạo hồ sơ khách hàng cho CCCD đuôi ⟦NATIONAL_ID#a|5704⟧, mã yêu cầu ⟦NEG:ref_id|YC-7720418⟧, chờ duyệt",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "partial",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "014179915704"
+    }
+   ],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000634",
+   "persona_id": "p-01189",
+   "tagged_text": "customer: hi, this is ⟦PERSON|mai⟧. my sim is broken, i'll come ⟦NEG:name_as_word|ngay mai⟧ to replace it. what should i bring? phone ⟦PHONE|0912 940 992⟧, pls hold a slot.\nshop: hi ms ⟦PERSON|mai⟧, just bring your id card. slot booked for ⟦PHONE#a|0912 *** 992⟧, plan ⟦NEG:product_code|d159v⟧ stays.\ncustomer: ok, id no. ⟦NATIONAL_ID|049 173 664 188⟧.",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "masked",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "+84912940992"
+    }
+   ],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000640",
+   "persona_id": "p-00644",
+   "tagged_text": "Chào ngân hàng, e là ⟦PERSON|Trường⟧ đang làm bên ⟦NEG:place_name|Nhật⟧, e muốn gửi tiền về cho mẹ ở quê mà chưa rõ phí. Lần này e tính chuyển khoảng ⟦NEG:amount|40 triệu⟧ thì phí bao nhiêu ạ, có rẻ hơn lần trước ko (ma gd lan truoc la ⟦NEG:ref_id|FT25093618274⟧, bi tru ⟦NEG:amount|350k⟧ tien phi). Nguoi nhan la me e nha: ⟦PERSON|Nguyễn Thị Trang⟧, quốc tịch ⟦NATIONALITY|Việt Nam⟧. Nhà mẹ e hồi trước ghi là ⟦ADDRESS|số 13 đường Trần Phú, phường Thanh Miếu, thành phố Việt Trì, tỉnh Phú Thọ⟧, giờ sáp nhập xong giấy tờ mới ghi ⟦ADDRESS|số 13 đường Trần Phú, phường Thanh Miếu, tỉnh Phú Thọ⟧, e điền cái nào cho đúng ạ? Lan truoc ung dung hien ten nguoi nhan la ⟦PERSON#a|Nguyen Thi Tr***⟧ nen e ko chac he thong con luu thong tin cu ko. Số tk của mẹ e gửi sau nha.",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "masked",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": null
+    }
+   ],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000642",
+   "persona_id": "p-00783",
+   "tagged_text": "GIAY RA VlEN\n⟦NEG:provider_org|BENH VIEN BACH MAI⟧\nH0 TEN: ⟦PERSON|NGUYEN CONG KHANG⟧\nNAM SINH: ⟦DATE_OF_BIRTH|1997⟧ QUOC TICH: ⟦NATIONALITY|VIET NAM⟧\nSO THE BHYT: ⟦HEALTH_INSURANCE|DN4313116994697⟧\nChan doan: ⟦HEALTH|Viem ruot thua cap⟧\nGhi chu.: Da doi chieu the BHYT duoi ⟦HEALTH_INSURANCE#a|4697⟧ , con han su dung.\nRa vien ngay ⟦NEG:non_dob_date|14/10/2026⟧",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "partial",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "DN4313116994697"
+    }
+   ],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000644",
+   "persona_id": "p-00333",
+   "tagged_text": "Người nhà: Chị ơi e đăng ký khám cho mẹ e, first time here ạ. Thẻ bh của bà nè ⟦HEALTH_INSURANCE|HT3515188713273⟧\nQuầy: Ok đúng tuyến rooif, I've created the ticket ⟦NEG:ref_id|TD2612-0457⟧. Còn căn cước với địa chỉ thường trú của bà, can you send them khoong?\nNgười nhà: Dạ one sec, để e tìm.",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000648",
+   "persona_id": "p-00824",
+   "tagged_text": "# Lượt khám bị cổng giám định ⟦NEG:provider_org|BHXH Việt Nam⟧ từ chối (mã BN/thẻ BHYT)\nTU_CHOI = [\n    {\"luot\": \"⟦OTHER_ID|BN61608585⟧/⟦HEALTH_INSURANCE#a|HC4O1O124648163⟧\", \"email\": \"⟦EMAIL|kientmai1982@gmail.com⟧\"},  # gõ nhầm chữ O, thẻ đúng ⟦HEALTH_INSURANCE|HC4010124648163⟧\n    {\"luot\": \"⟦OTHER_ID|BN61607934⟧/⟦HEALTH_INSURANCE|GD4010122364125⟧\", \"email\": None},\n]\ndong_bo_lai(TU_CHOI)",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "obfuscated",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "HC4010124648163"
+    }
+   ],
+   "persona": null
+  }
+ ]
+}

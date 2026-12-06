@@ -1,0 +1,91 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000649",
+      "persona_id": "p-01176",
+      "tagged_text": "Chị ơi cho em hỏi chút ạ, em đang đặt lịch khám nội soi dạ dày định kỳ qua ứng dụng của bệnh viện mình vào sáng ngày ⟦NEG:non_dob_date|18/05/2026⟧. Em điền xong hết phần họ tên, ngày sinh, số điện thoại với mục tiền sử dị ứng thuốc em cũng đánh dấu không có rồi, nhưng tới bước nhập bảo hiểm y tế thì hệ thống cứ báo lỗi hoài không cho bấm tiếp tục á chị. Chị xem giùm em thử xem lỗi do đâu nha, ma the bao hiem cua e ne ⟦HEALTH_INSURANCE|HC4747419129614⟧. Tai e o duoi ⟦NEG:place_name|Long An⟧ len kham som nen muon dang ky truoc cho do mat thoi gian cho doi o quay tiep nhan, chi kiem tra giup e xem the nay co dang bi khoa hay het han ko a.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000665",
+      "persona_id": "p-01004",
+      "tagged_text": "{\n  \"báo_cáo\": \"nhân sự kiểm toán nội bộ\",\n  \"ngày_xuất\": \"⟦NEG:non_dob_date|14/04/2026⟧\",\n  \"bản_ghi\": {\n    \"q.tịch\": \"⟦NATIONALITY|việt nam⟧\",\n    \"trạng_thái\": \"đã rà soát\"\n  },\n  \"ghi_chú\": \"bản trích xuất đã ẩn mã nhân viên, tuổi, giới tính, chức danh, đơn vị và thông tin đảng viên\"\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000667",
+      "persona_id": "p-00027",
+      "tagged_text": "mã phiếu: ⟦NEG:ref_id|yc-20260419-0842⟧\nngày tạo: ⟦NEG:non_dob_date|19/04/2026⟧\nchủ đề: hỏi thủ tục mở tài khoản và thẻ cho người nước ngoài\nnội dung: chào bên ⟦NEG:provider_org|vietcombank⟧ ạ, mình gửi phiếu này hỏi giùm bạn đồng nghiệp muốn ra quầy mở tài khoản thanh toán với làm thẻ vào ngày ⟦NEG:non_dob_date|21/04/2026⟧ nhé. bạn tên ⟦PERSON|latsamy vongphachanh⟧, người ⟦NATIONALITY|lào⟧, đang làm việc tại ⟦NEG:place_name|việt nam⟧ có đủ thị thực với hợp đồng lao động rồi ạ. bên mình xem giúp mang bản gốc hộ chiếu đuôi ⟦PASSPORT#a|9016⟧ có dduowcj mở luôn trong ngày khoong nha, hay cần thêm giấy xác nhận tạm trú nữa ạ. chỗ bạn ấy ở hiện tại là ⟦ADDRESS|số 116 phố nguyễn phong sắc, phường nghĩa đô, hà nội⟧, còn số alo của bạn ấy nè ⟦PHONE|0366.196.283⟧ để ngân hàng gọi báo lịch hẹn nha. cảm ơn bên mình nhiều lắm ạ, mong sớm nhaanj phản hồi nhé.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "P7419016"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000671",
+      "persona_id": "p-00040",
+      "tagged_text": "Khach: ban oi dich giup mk thu xac nhan goi chuyen vung ⟦NEG:product_code|RX150⟧ sang tieng anh nha, ten voi ho chieu mk che bot roi.\ntro ly: Duoc nhe, ban gui noi dung di minh dich cho.\nKhach: u quoc tich mk ne ⟦NATIONALITY|An Do⟧, phan con lai mk gui tiep nha.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000673",
+      "persona_id": "p-01984",
+      "tagged_text": "Ê bro giúp mik viết lại bản sơ yếu lý lịch tự thuật này đc ko I need to submit it to my office today á\nHT: ⟦PERSON|Nguyễn Thị Kim Huệ⟧, SN-NVĐ: ⟦DATE_OF_BIRTH|09/08/2002⟧-⟦NEG:non_dob_date|15/06/2023⟧, DT/TG: ⟦ETHNICITY|Kinh⟧/⟦RELIGION|Cao Đài⟧, CT: ⟦POLITICAL_VIEW|Đảng viên⟧\nPlease make it neat and concise nha gấp lắm r nè",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000675",
+      "persona_id": "p-00537",
+      "tagged_text": "Hey, can you help me polish and format these scanned lines for my scholarship application? The scan missed the left column so I just pasted the raw entries straight from file ⟦NEG:ref_id|HS-2026-419⟧ ahead of the ⟦NEG:non_dob_date|30/05/2026⟧ deadline. I masked the first line with initials for now and will swap it back in later, please also tell me which details are better left out for an overseas scholarship form.\n\n⟦PERSON#a|Bui M. M.⟧\n⟦JOB_TITLE|undergraduate student⟧\n⟦ORGANIZATION|Dai hoc Thuong mai⟧\n⟦ADDRESS|so 160 ngach 14/25 pho Tan Mai, phuong Hoang Liet, Ha Noi⟧\n⟦ETHNICITY|Kinh⟧\n⟦RELIGION|Cao Dai⟧\n⟦POLITICAL_VIEW|Youth Union member, probationary Communist Party member⟧\n\nOh and if any part reads awkwardly in English, just suggest a cleaner phrasing, thanks a bunch!",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000677",
+      "persona_id": "p-01191",
+      "tagged_text": "Bot oi check giup mk case no ben bank ⟦FINANCIAL_INFO|45tr⟧ voi\nTen mk ne ⟦PERSON|Tran Thang⟧ nam nay mk ⟦AGE|31⟧ tuoi r\nMk nguoi ⟦ETHNICITY|Kinh⟧ ko phai dan toc thieu so thi co dc tro giup phap ly mien phi hok z hay van mat phi tu van ⟦NEG:amount|300k⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000679",
+      "persona_id": "p-01354",
+      "tagged_text": "Gửi: Tổ tiếp nhận\nTiêu đề: Hồ sơ công chức nộp ⟦NEG:provider_org|Sở Nội vụ⟧\n\nChị ơi em gửi nháp nộp ⟦NEG:non_dob_date|25/05/2026⟧ nha: HT: ⟦PERSON#a|Nguyễn H. X.⟧, DT: ⟦ETHNICITY|Kinh⟧, không có án tích. Bản quét lỗi chữ phần gia đình: HT bố: ⟦PERSON|Nguyễn Văn Trường⟧, NS bố: ⟦DATE_OF_BIRTH#b|l0/O2/l973⟧. Chị xem giúp em nha!\nCảm ơn chị ạ!",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": null
+        },
+        {
+          "ref": "b",
+          "form": "obfuscated",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "1973-02-10"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

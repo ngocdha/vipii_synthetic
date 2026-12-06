@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-astra-train-000021",
+      "persona_id": "p-01398",
+      "tagged_text": "Me: Did we ever get his age and family details for the defence file?\nColleague: Not yet. All I've put down is his ⟦CRIMINAL_RECORD|prior conviction for theft⟧. Let's ask him about the rest at our meeting on ⟦NEG:non_dob_date|07/08/2026⟧.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-astra-train-000022",
+      "persona_id": "p-01037",
+      "tagged_text": "dịch hộ mk lý lịch xin học bổng sang tiếng anh đc ko, ⟦NEG:non_dob_date|04/12/2026⟧ nộp r. tên mk ⟦PERSON|nguyễn diệu duyên⟧, dân tộc ⟦ETHNICITY|kinh⟧, đạo ⟦RELIGION|hồi giáo⟧, quê mk ở ⟦ADDRESS|số 46 đường ngô quyền, phường lý văn lâm, tỉnh cà mau⟧. bản quét có ô đoàn viên riêng, còn ⟦POLITICAL_VIEW|đảng viên dự bị⟧ dịch sao z",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-astra-train-000023",
+      "persona_id": "p-01760",
+      "tagged_text": "{\n  \"loai_yeu_cau\": \"Chuyển mạng giữ nguyên số\",\n  \"chu_thue_bao\": \"⟦PERSON|Hoang Thuy trang⟧\",\n  \"CCCD\": \"⟦NATIONAL_ID|095 180 203 454⟧\",\n  \"SĐT\": {\n    \"dau_so\": \"⟦PHONE#a|089⟧\",\n    \"phan_con_lai\": \"⟦PHONE#a|852 1829⟧\"\n  },\n  \"user\": \"⟦USERNAME|betrang80⟧\",\n  \"email\": \"⟦EMAIL|tranghoang80@outlook.com⟧\",\n  \"ma_TB\": \"⟦OTHER_ID|DNG657866730⟧\",\n  \"mang_cu\": \"⟦NEG:provider_org|MobiFone⟧\",\n  \"mang_tiep_nhan\": \"⟦NEG:provider_org|Viettel⟧\",\n  \"OTP\": \"⟦NEG:otp|500520⟧\",\n  \"trang_thai\": \"Chờ đối soát\",\n  \"ghi_chu\": \"Khách đã nhập mã xác nhận trên portal và muốn nhận thông báo qua email khi có kết quả. Trong thời gian chờ nhà mạng cũ phản hồi, khách tiếp tục dùng SIM hiện tại.\"\n}",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84898521829"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

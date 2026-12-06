@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000997",
+      "persona_id": "p-01418",
+      "tagged_text": "PHIẾU YÊU CẦU CHUYỂN ĐỔI THIẾT BỊ VÀ KÍCH HOẠT ESIM\nDEVICE MIGRATION AND ESIM ACTIVATION FORM\n\nNhà cung cấp dịch vụ: ⟦NEG:provider_org|VinaPhone⟧\nKhu vực tiếp nhận: ⟦NEG:place_name|Đà Nẵng⟧\nMã phiếu yêu cầu: ⟦NEG:ref_id|REQ-ESIM-20260818-4729⟧\nMã giao dịch: ⟦NEG:ref_id|TXN-VNP-83920415⟧\nNgày lập phiếu: ⟦NEG:non_dob_date|18/08/2026⟧\n\nBiểu mẫu này ghi nhận yêu cầu đổi điện thoại và kích hoạt eSIM của khách hàng, authorizing the carrier to retire the old SIM upon completion. Once verified, hệ thống sẽ gửi mã QR tới địa chỉ thư điện tử đã đăng ký.\n\nPHẦN I: THÔNG TIN CHỦ THUÊ BAO / SECTION I: SUBSCRIBER INFORMATION\n\nHọ và tên chủ thuê bao: ⟦PERSON|LÂM VĂN TÀI⟧\nNgày tháng năm sinh: ⟦DATE_OF_BIRTH|14/05/1968⟧\nTuổi: ⟦AGE|58⟧\nGiới tính: ⟦GENDER|Nam⟧\nQuốc tịch: ⟦NATIONALITY|Việt Nam⟧\nNghề nghiệp: ⟦JOB_TITLE|Kỹ sư kết cấu⟧\nĐơn vị công tác: ⟦ORGANIZATION|Công ty TNHH Kết cấu Thép Hải Vân⟧\nSố điện thoại thuê bao: ⟦PHONE|+84 857 867 303⟧\nSố điện thoại dự phòng: ⟦NEG:placeholder|+84xxxxxxxxx⟧\nMã thuê bao: ⟦OTHER_ID|DNG963683920⟧\nTên đăng nhập cổng khách hàng: ⟦USERNAME|lamvantai68⟧\nĐịa chỉ thư điện tử nhận mã QR: ⟦EMAIL|tai.lam@gmail.com⟧\nĐịa chỉ thư điện tử dự phòng: ⟦NEG:placeholder|<Chưa cập nhật>⟧\n\nPHẦN II: THÔNG TIN THIẾT BỊ MỚI / SECTION II: NEW DEVICE DETAILS\n\nThiết bị cũ: iPhone 13 Pro — physical SIM profile will be deactivated after cutover.\nThiết bị mới: iPhone 16 Pro (carrier-unlocked, eSIM supported) — sẵn sàng nhận cấu hình mạng.\nMã số thiết bị EID của điện thoại mới: ⟦DEVICE_ID|357086282877396⟧\nGói cước hiện tại: ⟦NEG:product_code|VD149S⟧ — remaining data and voice balances carry over seamlessly.\nPhí chuyển đổi eSIM: ⟦NEG:amount|25.000 VND⟧ (đã bao gồm thuế giá trị gia tăng, paid at counter).\nSố hóa đơn dịch vụ: ⟦NEG:ref_id|HD-2026-0059184⟧\nMã gói QR chờ cấp: ⟦NEG:placeholder|{{QR_ACTIVATION_PAYLOAD}}⟧\n\nPHAN III: BAN GHI HE THONG / SECTION III: SYSTEM PROVISIONING SUMMARY\n\nThoi gian dong bo: ⟦NEG:non_dob_date|18/08/2026 14:35:20⟧\nHo va ten chu thue bao: ⟦PERSON|LAM VAN TAI⟧\nSo dien thoai thue bao: ⟦PHONE#a|+84 857 *** 303⟧\nMa thue bao: ⟦OTHER_ID|DNG963683920⟧\nMa so thiet bi EID: ⟦DEVICE_ID#b|357086******396⟧\nDia chi thu dien tu nhan ma QR: ⟦EMAIL#c|ta****m@gmail.com⟧\nTrang thai: He thong da ghi nhan ma EID cua may moi va lien ket voi ho so thue bao, while the one-time QR email is queued for dispatch.\nHuong dan: Truoc khi quet ma QR, please connect the handset to stable Wi-Fi. If installation fails, khach hang vui long goi tong dai ⟦NEG:hotline|18001091⟧ de duoc ho tro.\n\nPHẦN IV: CAM KẾT VÀ XÁC NHẬN / SECTION IV: DECLARATION AND AUTHORIZATION\n\nTôi là Ông ⟦PERSON|LÂM VĂN TÀI⟧ xác nhận các thông tin kê khai trên là hoàn toàn chính xác. I hereby consent to the deactivation of my previous SIM card, đồng thời cam kết bảo mật mã QR sau khi nhận qua thư điện tử.\n\nNgười tiếp nhận hồ sơ: ⟦PERSON|TRẦN THỊ MINH NGỌC⟧\nChức danh: ⟦JOB_TITLE|Chuyên viên giao dịch⟧\nMã số nhân viên: ⟦OTHER_ID|NV-DNG-4821⟧\nSố điện thoại liên hệ: ⟦PHONE|+84 914 638 275⟧\nĐịa chỉ thư điện tử liên hệ: ⟦EMAIL|ngoc.tran.dng@vnpt.vn⟧\nChữ ký khách hàng: ⟦NEG:placeholder|[Ký và ghi rõ họ tên]⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84857867303"
+        },
+        {
+          "ref": "b",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "357086282877396"
+        },
+        {
+          "ref": "c",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "tai.lam@gmail.com"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

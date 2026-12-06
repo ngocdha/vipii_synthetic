@@ -1,0 +1,52 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8749276111, 8187995210. TAX_CODE, company: 3566068429, 3141572968. CARD_NUMBER: 9704167585060152 (domestic), 4698961451680120 (Visa).
+
+### Item ac-seed-000997
+Card:
+{
+ "axis_card_id": "ac-seed-000997",
+ "fmt": "form",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "upper",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "DEVICE_ID",
+  "EMAIL",
+  "PERSON",
+  "PHONE",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "placeholder",
+  "ref_id"
+ ],
+ "scenario": "Khách đổi sang điện thoại mới và kích hoạt eSIM, hệ thống ghi nhận mã EID của máy, số thuê bao và email nhận mã QR"
+}
+Persona (use it exactly):
+{"persona_id": "p-01418", "name": "Lâm Văn Tài", "gender": "male", "birth_year": 1968, "birth_province_code": "051", "carrier": "vinaphone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000997",
+ "DEVICE_ID": "357086282877396",
+ "EMAIL": "tai.lam@gmail.com",
+ "PHONE": "+84857867303",
+ "OTHER_ID": {
+  "kind": "mã thuê bao",
+  "value": "DNG963683920"
+ },
+ "notes": [
+  "The persona's part in this scene: eSIM customer."
+ ]
+}

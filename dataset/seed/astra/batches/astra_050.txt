@@ -1,0 +1,146 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8716784695, 8552525480. TAX_CODE, company: 4069178247, 3634759988. CARD_NUMBER: 9704377014872974 (domestic), 4992786309723175 (Visa).
+
+### Item ac-astra-train-000200
+Card:
+{
+ "axis_card_id": "ac-astra-train-000200",
+ "fmt": "chat_turn",
+ "domain": "hr",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "name_as_word",
+  "non_dob_date",
+  "hotline"
+ ],
+ "scenario": "Trợ lý AI giải thích sự khác nhau giữa hợp đồng thử việc và hợp đồng xác định thời hạn theo quy định chung, không có dữ liệu cá nhân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "12/10/2026", "hotline": "19002214"}
+
+### Item ac-astra-train-000202
+Card:
+{
+ "axis_card_id": "ac-astra-train-000202",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "scenario": "Người mua đặt quà tặng cho bạn ở thành phố khác, nhắn shop cả thông tin người mua lẫn người nhận và ghi lời chúc trên thiệp"
+}
+Persona (use it exactly):
+{"persona_id": "p-01679", "name": "Đoàn Văn Thông", "gender": "male", "birth_year": 1993, "birth_province_code": "001", "carrier": "itel", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000202",
+ "DATE_OF_BIRTH": "1993-07-19",
+ "PHONE": "+84872515493",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Tống Văn Toản",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1970-11-10",
+   "PHONE": "+84812541054"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: gift buyer.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-train-000203
+Card:
+{
+ "axis_card_id": "ac-astra-train-000203",
+ "fmt": "chat_turn",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "both",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "PHONE",
+  "NATIONAL_ID",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Người thuê dán toàn văn hợp đồng thuê nhà vào trợ lý AI, nhờ tóm tắt nghĩa vụ hai bên và chỉ ra điều khoản bất lợi về tiền cọc và phạt vi phạm"
+}
+Persona (use it exactly):
+{"persona_id": "p-01290", "name": "Đặng Văn Trọng", "gender": "male", "birth_year": 1988, "birth_province_code": "001", "carrier": "vinaphone", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000203",
+ "ADDRESS": {
+  "pre_2025": "số 284 phố Nguyễn Phong Sắc, phường Dịch Vọng, quận Cầu Giấy, Hà Nội",
+  "post_2025": "số 284 phố Nguyễn Phong Sắc, phường Nghĩa Đô, Hà Nội"
+ },
+ "PHONE": "+84814696685",
+ "NATIONAL_ID": "001088723945",
+ "LOOKALIKES": {
+  "ref_id": "HD2026197690",
+  "amount": "598.000đ"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Vũ Tường Diệu",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1970-06-08",
+   "PHONE": "+84782123395",
+   "NATIONAL_ID": "030170898552",
+   "ADDRESS": "tổ 15, 110 Bạch Đằng, phường Nam Đồng, TP. Hải Phòng"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: tenant reviewing lease.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

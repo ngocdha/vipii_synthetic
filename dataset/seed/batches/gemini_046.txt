@@ -1,0 +1,296 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8389271588, 8003928908. TAX_CODE, company: 0209687056, 3681084556. CARD_NUMBER: 9704034265105741 (domestic), 4193647977289393 (Visa).
+
+### Item ac-seed-000935
+Card:
+{
+ "axis_card_id": "ac-seed-000935",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "NATIONAL_ID",
+  "PHONE",
+  "ADDRESS",
+  "DATE_OF_BIRTH",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Khách mua hàng nhập khẩu bị hải quan yêu cầu bổ sung giấy tờ nhân thân, nhân viên sàn nhắn xin họ tên, ngày sinh, căn cước và địa chỉ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00771", "name": "Lê Văn Quang Hưng", "gender": "male", "birth_year": 2000, "birth_province_code": "094", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000935",
+ "NATIONAL_ID": "094200192839",
+ "PHONE": "+84357291835",
+ "ADDRESS": "ấp Hòa Mỹ, phường Mỹ Xuyên, TP. Cần Thơ",
+ "DATE_OF_BIRTH": "2000-06-11",
+ "notes": [
+  "The persona's part in this scene: importing customer."
+ ]
+}
+
+### Item ac-seed-000955
+Card:
+{
+ "axis_card_id": "ac-seed-000955",
+ "fmt": "support_ticket",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline",
+  "place_name",
+  "provider_org"
+ ],
+ "scenario": "Thông báo giấy dán tại cửa hàng về giờ làm việc dịp nghỉ lễ và danh sách dịch vụ chỉ làm trực tuyến, được quét thành văn bản"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "17/12/2026", "hotline": "19007318"}
+
+### Item ac-seed-000959
+Card:
+{
+ "axis_card_id": "ac-seed-000959",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "product_code",
+  "amount",
+  "placeholder"
+ ],
+ "scenario": "Chủ cửa hàng nhờ trợ lý AI dịch đoạn mô tả sản phẩm gối ngủ sang tiếng Anh, nội dung chỉ có tính năng và chất liệu"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "SP572-A", "amount": "629.000đ"}
+
+### Item ac-seed-000961
+Card:
+{
+ "axis_card_id": "ac-seed-000961",
+ "fmt": "chat_turn",
+ "domain": "hr",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "amount",
+  "provider_org",
+  "hotline"
+ ],
+ "scenario": "Trích quy chế công ty giải thích cách tính phép năm, nghỉ lễ và thưởng, người dùng hỏi chung qua chatbot nhân sự"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "15/03/2026", "amount": "40.500.000 VND", "hotline": "1900127749"}
+
+### Item ac-seed-000963
+Card:
+{
+ "axis_card_id": "ac-seed-000963",
+ "fmt": "sms_zalo",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "both",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "place_name",
+  "amount"
+ ],
+ "scenario": "Chị Giang quê Kiên Giang đặt bộ chăn ga, nhắn shop hỏi phí ship ra đặc khu Phú Quốc và cung cấp địa chỉ nhận hàng, số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-01393", "name": "Lê Minh Tú Giang", "gender": "female", "birth_year": 2000, "birth_province_code": "025", "carrier": "vinaphone", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000963",
+ "ADDRESS": {
+  "pre_2025": "số 219 đường Nguyễn Tất Thành, phường Nông Trang, thành phố Việt Trì, tỉnh Phú Thọ",
+  "post_2025": "số 219 đường Nguyễn Tất Thành, phường Nông Trang, tỉnh Phú Thọ"
+ },
+ "PHONE": "+84813291489",
+ "notes": [
+  "The persona's part in this scene: Ms Giang ordering bedding."
+ ]
+}
+
+### Item ac-seed-000965
+Card:
+{
+ "axis_card_id": "ac-seed-000965",
+ "fmt": "sms_zalo",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline",
+  "provider_org"
+ ],
+ "scenario": "Thông báo bảo trì hệ thống trợ lý AI nội bộ vào cuối tuần, gửi cho toàn bộ nhân viên, nêu khung giờ và tính năng bị ảnh hưởng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "15/11/2026", "hotline": "1900853893"}
+
+### Item ac-seed-000967
+Card:
+{
+ "axis_card_id": "ac-seed-000967",
+ "fmt": "email",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "ORGANIZATION",
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Công ty mới thành lập làm thủ tục mở tài khoản thanh toán, nộp giấy đăng ký doanh nghiệp, mã số thuế và thông tin người đại diện pháp luật"
+}
+Persona (use it exactly):
+{"persona_id": "p-00133", "name": "Ngô Thị Lệ", "gender": "female", "birth_year": 1968, "birth_province_code": "044", "carrier": "viettel", "bank": "OCB", "occupation": "luật sư", "employer": "Văn phòng Luật sư Tín Nghĩa"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000967",
+ "ORGANIZATION": "Văn phòng Luật sư Tín Nghĩa",
+ "TAX_CODE": "8200822114",
+ "ORG": {
+  "name": "Văn phòng Luật sư Tín Nghĩa",
+  "TAX_CODE": "3177554810",
+  "PHONE": "+842472265964",
+  "ADDRESS": "tổ 4, 198 Trần Đăng Ninh, phường Điện Biên Phủ, tỉnh Điện Biên"
+ },
+ "notes": [
+  "The persona's part in this scene: company legal representative.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-seed-000969
+Card:
+{
+ "axis_card_id": "ac-seed-000969",
+ "fmt": "sms_zalo",
+ "domain": "ecommerce",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "LOCATION",
+  "PERSON",
+  "PHONE",
+  "ADDRESS",
+  "DEVICE_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "place_name"
+ ],
+ "scenario": "Hệ thống theo dõi bưu kiện ghi tọa độ GPS từ máy quét của shipper mỗi lần quét, kèm người nhận, địa chỉ và số điện thoại trên đơn"
+}
+Persona (use it exactly):
+{"persona_id": "p-01649", "name": "Ngô Hoàng Hoàn", "gender": "male", "birth_year": 1995, "birth_province_code": "006", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000969",
+ "PHONE": "+84368940113",
+ "ADDRESS": "56 Nguyễn Kiệm, phường 10, quận Gò Vấp, TP. Hồ Chí Minh",
+ "DEVICE_ID": "865093427645949",
+ "notes": [
+  "The persona's part in this scene: parcel recipient.",
+  "Write these yourself, fitting the scenario: LOCATION."
+ ]
+}

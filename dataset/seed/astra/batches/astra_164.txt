@@ -1,0 +1,48 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8408070287, 8227308717. TAX_CODE, company: 0359297658, 4062250014. CARD_NUMBER: 9704492161617138 (domestic), 4887644784970472 (Visa).
+
+### Item ac-astra-train-000229
+Card:
+{
+ "axis_card_id": "ac-astra-train-000229",
+ "fmt": "support_ticket",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "USERNAME",
+  "EMAIL",
+  "IP_ADDRESS"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "ref_id"
+ ],
+ "scenario": "Game thủ nhờ trợ lý AI soạn đơn khiếu nại tài khoản game bị khóa oan, dán tên đăng nhập, email, địa chỉ IP, mã thiết bị và họ tên chủ tài khoản"
+}
+Persona (use it exactly):
+{"persona_id": "p-01466", "name": "Châu Thị Lan", "gender": "female", "birth_year": 2001, "birth_province_code": "012", "carrier": "mobifone", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000229",
+ "USERNAME": "lan.chau21",
+ "EMAIL": "lan.chau@icloud.com",
+ "IP_ADDRESS": "27.249.66.108",
+ "LOOKALIKES": {
+  "ref_id": "GD2026729904"
+ },
+ "notes": [
+  "The persona's part in this scene: game account owner."
+ ]
+}

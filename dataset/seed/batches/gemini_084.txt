@@ -1,0 +1,124 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8069303946, 8394069419. TAX_CODE, company: 3773576149, 0403622331. CARD_NUMBER: 9704156927087239 (domestic), 4612159979181589 (Visa).
+
+### Item ac-seed-000807
+Card:
+{
+ "axis_card_id": "ac-seed-000807",
+ "fmt": "llm_output",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "long",
+ "address_era": "both",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "LICENSE_PLATE",
+  "OTHER_ID",
+  "ADDRESS",
+  "NATIONAL_ID",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "amount",
+  "product_code"
+ ],
+ "scenario": "Người bán ô tô dán hợp đồng mua bán xe vào khung chat nhờ trợ lý AI kiểm tra xem đã đủ thông tin cho thủ tục sang tên hay chưa, hợp đồng có hai bên và biển số"
+}
+Persona (use it exactly):
+{"persona_id": "p-00501", "name": "Phan Kim Huệ", "gender": "female", "birth_year": 1979, "birth_province_code": "083", "carrier": "vinaphone", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000807",
+ "LICENSE_PLATE": "38G-292.14",
+ "OTHER_ID": {
+  "kind": "mã định danh điện tử",
+  "value": "4375211549"
+ },
+ "ADDRESS": {
+  "pre_2025": "tổ 15, 182 Xuân Diệu, phường Thạch Trung, thành phố Hà Tĩnh, tỉnh Hà Tĩnh",
+  "post_2025": "tổ 15, 182 Xuân Diệu, phường Trần Phú, tỉnh Hà Tĩnh"
+ },
+ "NATIONAL_ID": "083179553387",
+ "BANK_ACCOUNT": "57865353157125",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Bích Như Quỳnh",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2008-01-05",
+   "LICENSE_PLATE": "76-U6 799.68",
+   "NATIONAL_ID": "051308324129",
+   "BANK_ACCOUNT": "4253193712",
+   "bank": "VPBank",
+   "ADDRESS": "số 13 đường Lê Lợi, phường Trương Quang Trọng, tỉnh Quảng Ngãi"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: car seller.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000813
+Card:
+{
+ "axis_card_id": "ac-seed-000813",
+ "fmt": "form",
+ "domain": "insurance",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "intl",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "CARD_NUMBER",
+  "EMAIL",
+  "TAX_CODE",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount",
+  "provider_org"
+ ],
+ "scenario": "Khách đăng ký đóng phí bảo hiểm định kỳ bằng thẻ tín dụng, điền giấy ủy quyền trích nợ gồm họ tên, số thẻ, số điện thoại, mã số thuế cá nhân và email nhận hóa đơn"
+}
+Persona (use it exactly):
+{"persona_id": "p-00800", "name": "Võ Bích Phương Hạnh", "gender": "female", "birth_year": 2000, "birth_province_code": "049", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000813",
+ "CARD_NUMBER": "2543994879849853",
+ "EMAIL": "hanhvo00@yahoo.com",
+ "TAX_CODE": "8507372874",
+ "PHONE": "+84861688826",
+ "ORG": {
+  "name": "Công ty Cổ phần Nhựa Tân Tiến Phát",
+  "TAX_CODE": "0319302277",
+  "PHONE": "+842346540363",
+  "ADDRESS": "số 77 đường Nguyễn Chí Thanh, phường Quảng Phú, TP. Đà Nẵng"
+ },
+ "notes": [
+  "The persona's part in this scene: the policyholder paying premiums by credit card.",
+  "CARD_NUMBER is an international Mastercard card.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

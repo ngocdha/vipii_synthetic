@@ -1,0 +1,56 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8970012831, 8317171506. TAX_CODE, company: 4052193688, 0301105013. CARD_NUMBER: 9704374738166007 (domestic), 4417746358452628 (Visa).
+
+### Item ac-seed-000516
+Card:
+{
+ "axis_card_id": "ac-seed-000516",
+ "fmt": "llm_output",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "heavy",
+ "density": "dense",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ORGANIZATION",
+  "JOB_TITLE",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "scenario": "Nhân viên nhờ trợ lý AI viết lại đơn xin nghỉ việc cho lịch sự, dán nội dung gồm họ tên, chức danh, phòng ban và lý do cá nhân"
+}
+Persona (use it exactly):
+{"persona_id": "p-01752", "name": "Phạm Thúy Trúc", "gender": "female", "birth_year": 1981, "birth_province_code": "086", "carrier": "vinaphone", "bank": "HDBank", "occupation": "nhân viên kho", "employer": "Công ty TNHH Tư vấn Thiết kế Tâm Đức Việt"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000516",
+ "ORGANIZATION": "Công ty TNHH Tư vấn Thiết kế Tâm Đức Việt",
+ "JOB_TITLE": "nhân viên kho",
+ "OTHER_ID": {
+  "kind": "mã nhân viên",
+  "value": "NV23166"
+ },
+ "ORG": {
+  "name": "Công ty TNHH Tư vấn Thiết kế Tâm Đức Việt",
+  "TAX_CODE": "3754039910",
+  "PHONE": "+842836938614",
+  "ADDRESS": "số 191 đường Lý Thường Kiệt, phường Mỹ Tho, tỉnh Đồng Tháp"
+ },
+ "notes": [
+  "The persona's part in this scene: employee resigning.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

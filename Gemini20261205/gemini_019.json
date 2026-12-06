@@ -1,0 +1,91 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000373",
+      "persona_id": null,
+      "tagged_text": "THÔNG BÁO LỊCH LÀM VIỆC DỊP NGHỈ LỄ\n\nĐơn vị ban hành: ⟦NEG:provider_org|TỔNG CÔNG TY VIỄN THÔNG VIETTEL⟧\nKhu vực áp dụng: Các cửa hàng giao dịch tại ⟦NEG:place_name|Thành phố Hà Nội⟧\nNgày ban hành: ⟦NEG:non_dob_date|23/01/2026⟧\n\nGIỜ LÀM VIỆC TẠI CỬA HÀNG\nThời gian tạm nghỉ: Từ ngày ⟦NEG:non_dob_date|25/01/2026⟧ đến hết ngày ⟦NEG:non_dob_date|29/01/2026⟧\nNgày làm việc trở lại: ⟦NEG:non_dob_date|30/01/2026⟧\nGiờ mở cửa ngày thường: 08 giờ 00 đến 17 giờ 30\n\nDỊCH VỤ CHỈ THỰC HIỆN TRỰC TUYẾN\nKênh tiếp nhận: Ứng dụng chăm sóc khách hàng và cổng thông tin điện tử\nDanh mục áp dụng: Đăng ký gói cước di động, thanh toán cước viễn thông, tạm khóa chiều gọi đi và tra cứu hóa đơn điện tử\nTổng đài hỗ trợ: ⟦NEG:hotline|19001579⟧ (phục vụ xuyên suốt kỳ nghỉ lễ)\nLưu ý: Quý khách cần làm thủ tục bản giấy vui lòng đến trước thời gian nghỉ.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000375",
+      "persona_id": "p-00811",
+      "tagged_text": "chị ơi bố mik mới mất h mún hỏi rút sổ tiết kiệm bên ⟦NEG:provider_org|SHB⟧ nha ko bit phi lam giay to het ⟦NEG:amount|50k⟧ hok a gửi trc bố ⟦PERSON|Vũ Văn Hải⟧ với ⟦BANK_ACCOUNT#a|7405***5987⟧ còn mik ⟦PERSON|vu quynh han⟧ với ⟦BANK_ACCOUNT|0812 1131 60577⟧ và ⟦PHONE#b|o355.o26.989⟧ co j chi bao mik nha",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "74057515987"
+        },
+        {
+          "ref": "b",
+          "form": "obfuscated",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84355026989"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000377",
+      "persona_id": "p-01989",
+      "tagged_text": "Người nhà: Chị ơi em mới đưa bà quét bảo hiểm khám đúng tuyến ạ.\nNhân viên: Dạ thấy mã phiếu ⟦NEG:ref_id|PK260941⟧ rồi nha, địa chỉ thường trú bà còn giữ nguyên không, gửi e thêm căn cước nhé.\nNgười nhà: Dạ y cũ ạ, cc bà đây nè ⟦NATIONAL_ID|008 150 984 273⟧.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000379",
+      "persona_id": "p-01084",
+      "tagged_text": "nhờ bạn draft giùm phần tự nhận xét sơ yếu lý lịch mã ⟦NEG:ref_id|hs-2026-0842⟧ nha: name ⟦PERSON|lê khánh huế⟧, dob ⟦DATE_OF_BIRTH|18/02/1988⟧, ⟦POLITICAL_VIEW|đảng viên đảng cộng sản việt nam⟧ kết nạp ⟦NEG:non_dob_date|19/05/2015⟧, role ⟦JOB_TITLE|chuyên viên chính⟧ ở ⟦ORGANIZATION|sở nội vụ sơn la⟧ ạ.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000381",
+      "persona_id": "p-00110",
+      "tagged_text": "Cộng hòa Xã hội Chủ nghĩa Việt Nam\nĐộc lập - Tự do - Hạnh phúc\n\n⟦NEG:place_name|Hà Nội⟧, ngày ⟦NEG:non_dob_date|14/03/2026⟧\n\nĐơn đề nghị xác nhận lịch sử tín dụng\n\nKính gửi: ⟦NEG:provider_org|Trung tâm Thông tin tín dụng Quốc gia Việt Nam⟧\n\nTôi tên là: ⟦PERSON|Trần Văn Trọng⟧\nSố căn cước công dân: ⟦NATIONAL_ID|001-088-199-828⟧\nSố chứng minh nhân dân cũ: ⟦OLD_NATIONAL_ID|348-841-081⟧\nSố tài khoản ngân hàng: ⟦BANK_ACCOUNT|681-906-796-856-041⟧ (mở tại ⟦NEG:provider_org|Ngân hàng Thương mại Cổ phần Phát triển Thành phố Hồ Chí Minh⟧)\n\nTôi viết đơn này kính đề nghị quý trung tâm tra cứu, đối chiếu dữ liệu theo cả hai giấy tờ tùy thân và cấp giấy xác nhận lịch sử tín dụng, tình trạng nợ xấu của bản thân tôi. Văn bản xác nhận dùng để hoàn thiện hồ sơ đề nghị vay vốn mang mã ⟦NEG:ref_id|HS-2026-04819⟧.\n\nTôi xin gửi kèm bản sao giấy tờ cá nhân để đối chiếu và cam đoan thông tin kê khai là hoàn toàn chính xác. Kính mong quý trung tâm hỗ trợ giải quyết trước ngày ⟦NEG:non_dob_date|20/03/2026⟧.\n\nNgười làm đơn\n⟦PERSON|Trần Văn Trọng⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000385",
+      "persona_id": "p-01579",
+      "tagged_text": "[⟦NEG:non_dob_date|2026-04-11 14:22:08⟧] INFO [NOC-EXPORT] Bắt đầu trích xuất dữ liệu cuộc gọi bị rớt sang tệp báo cáo tại khu vực ⟦NEG:place_name|Nghệ An⟧; export batch initiated for dropped call root-cause analysis.\n[⟦NEG:non_dob_date|2026-04-11 14:22:14⟧] WARN [CALL-DROP] Mã trạm phát sóng: ⟦NEG:ref_id|BTS-NA-4021⟧ | Gói dịch vụ: ⟦NEG:product_code|V120B⟧ | Khách hàng: ⟦PERSON|Nguyễn Văn Lộc⟧ | Số điện thoại thuê bao: ⟦PHONE|+84368746903⟧ | Địa chỉ thư điện tử: ⟦EMAIL|locvnguyen1963@gmail.com⟧ | Số nhận dạng thiết bị (IMEI): tac=⟦DEVICE_ID#a|86406600⟧ snr=⟦DEVICE_ID#a|9026978⟧; radio link failure detected during handover.\n[⟦NEG:non_dob_date|2026-04-11 14:23:05⟧] INFO [CSV-WRITER] Da ghi ban ghi doi chieu cho thue bao ⟦PERSON|nguyen van loc⟧ voi cap dinh danh ⟦PHONE|+84368746903⟧/⟦EMAIL|locvnguyen1963@gmail.com⟧; row successfully appended to regional audit file.\n[⟦NEG:non_dob_date|2026-04-11 14:24:19⟧] WARN [CALL-DROP] Ma tram phat song: ⟦NEG:ref_id|BTS-NA-4025⟧ | Goi dich vu: ⟦NEG:product_code|SD90⟧ | So dien thoai thue bao: ⟦PHONE|+84564686752⟧ | Reason: signal degradation due to uplink interference, ticket logged under ⟦NEG:ref_id|INC-20260411-089⟧.\n[⟦NEG:non_dob_date|2026-04-11 14:25:02⟧] INFO [NOC-EXPORT] Hoàn tất tổng hợp tệp nhật ký lỗi kết nối; engineering team has been notified for cell site inspection.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "864066009026978"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000389",
+      "persona_id": "p-00772",
+      "tagged_text": "ê bạn ơi giúp mk sửa lỗi đoạn lệnh chuyển tiền ví điện tử này với nha chạy mãi k đc r nè sđt khách ⟦PHONE|0776.042.417⟧ gói dữ liệu {\"sđt\": \"⟦PHONE|0776042417⟧\", \"thư đt\": \"⟦EMAIL|van.vo65@outlook.com⟧\", \"đuôi imei\": \"⟦DEVICE_ID#a|214718⟧\", \"otp\": \"⟦NEG:otp|482915⟧\"} bít lỗi j chỉ mk lẹ nha",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "350988945214718"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000393",
+      "persona_id": "p-01238",
+      "tagged_text": "Overall, bản nháp của bạn đã đủ thông tin cần thiết, however the tone still feels slightly abrupt for a customer care message. Khi nhắc thanh toán cước, bạn nên dùng ngôn từ mềm mại hơn so that the customer feels respected rather than pressured.\n\nBelow is a more polite version you can send:\n\n\"Kính chào KH ⟦PERSON|Trần Thị Nhung⟧, ⟦NEG:provider_org|VinaPhone⟧ xin thông báo HĐ cước dịch vụ viễn thông tháng vừa qua với mức phí ⟦NEG:amount|245.000 đồng⟧ hiện đang chờ hoàn tất. Quý khách vui lòng thanh toán trước ngày ⟦NEG:non_dob_date|15/03/2026⟧ để duy trì liên lạc ổn định. Nếu Quý khách đã thanh toán trong ngày ⟦NEG:non_dob_date|10/03/2026⟧, xin bỏ qua tin nhắn này. Trân trọng cảm ơn!\"\n\nKey changes:\n- Tôi giữ cách viết tắt KH và HĐ để ngắn gọn, while softening the reminder into a polite notice.\n- Adding a short disclaimer helps avoid misunderstanding và giữ sự chuyên nghiệp cho bộ phận CSKH.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

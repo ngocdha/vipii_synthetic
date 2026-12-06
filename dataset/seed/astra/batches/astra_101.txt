@@ -1,0 +1,129 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8781553779, 8500146636. TAX_CODE, company: 4010958279, 0368184530. CARD_NUMBER: 9704161415931237 (domestic), 4057565857330787 (Visa).
+
+### Item ac-astra-test-000027
+Card:
+{
+ "axis_card_id": "ac-astra-test-000027",
+ "fmt": "sms_zalo",
+ "domain": "realestate_utilities",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date",
+  "hotline",
+  "provider_org"
+ ],
+ "scenario": "Ban quản lý thông báo lịch thu phí quản lý và phí gửi xe hằng tháng, hạn nộp và các kênh thanh toán, gửi chung cho toàn bộ cư dân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "353k", "non_dob_date": "24/11/2026", "hotline": "19001899"}
+
+### Item ac-astra-test-000030
+Card:
+{
+ "axis_card_id": "ac-astra-test-000030",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "placeholder"
+ ],
+ "scenario": "Chủ nhà trọ nhờ trợ lý AI soạn mẫu cam kết nhân thân cho người thuê, dán kèm phiếu lý lịch tư pháp có họ tên, căn cước, địa chỉ và án tích"
+}
+Persona (use it exactly):
+{"persona_id": "p-00584", "name": "Đỗ Minh Thắm", "gender": "female", "birth_year": 1987, "birth_province_code": "001", "carrier": "vinaphone", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000030",
+ "NATIONAL_ID": "001187962048",
+ "LOOKALIKES": {
+  "non_dob_date": "15/03/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: tenant giving criminal record certificate."
+ ]
+}
+
+### Item ac-astra-test-000031
+Card:
+{
+ "axis_card_id": "ac-astra-test-000031",
+ "fmt": "chat_turn",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "both",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Người thuê nhà dán hợp đồng thuê vào trợ lý AI nhờ tóm tắt điều khoản phạt cọc; hợp đồng có tên chủ nhà, căn cước, địa chỉ và tài khoản nhận tiền thuê"
+}
+Persona (use it exactly):
+{"persona_id": "p-01954", "name": "Huỳnh Văn Thắng", "gender": "male", "birth_year": 1989, "birth_province_code": "027", "carrier": "mobifone", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000031",
+ "ADDRESS": {
+  "pre_2025": "222 Đống Đa, phường Kim Long, thành phố Huế, tỉnh Thừa Thiên Huế",
+  "post_2025": "222 Đống Đa, phường Kim Long, TP. Huế"
+ },
+ "NATIONAL_ID": "027089259215",
+ "LOOKALIKES": {
+  "amount": "34.400.000 VND"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trần Minh Tùng",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1995-07-11",
+   "NATIONAL_ID": "066095274618",
+   "ADDRESS": "75 Y Jút, phường Ea Kao, tỉnh Đắk Lắk"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: landlord in lease contract.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

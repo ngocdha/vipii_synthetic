@@ -1,0 +1,136 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8095285362, 8308666647. TAX_CODE, company: 0536838509, 0552893867. CARD_NUMBER: 9704188261555604 (domestic), 4487040924566755 (Visa).
+
+### Item ac-astra-testood-000024
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000024",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "ADDRESS",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "name_as_word",
+  "non_dob_date"
+ ],
+ "scenario": "Anh Trung đi vắng nên nhờ bưu tá để hàng ở bưu cục gần trung tâm văn hóa phường, nhắn tên, số điện thoại và giờ có thể đến lấy"
+}
+Persona (use it exactly):
+{"persona_id": "p-00993", "name": "Nguyễn Văn Trung", "gender": "male", "birth_year": 1983, "birth_province_code": "066", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000024",
+ "PHONE": "+84398491164",
+ "ADDRESS": "tổ 19, 57 Y Jút, phường Tân Lập, thành phố Buôn Ma Thuột, tỉnh Đắk Lắk",
+ "OTHER_ID": {
+  "kind": "mã thành viên",
+  "value": "VIP6825280"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "11/11/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: Mr Trung parcel pickup."
+ ]
+}
+
+### Item ac-astra-testood-000025
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000025",
+ "fmt": "ocr",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Thí sinh khai hồ sơ đăng ký xét tuyển đại học, điền họ tên, căn cước, ngày sinh, dân tộc, khu vực ưu tiên và địa chỉ thường trú"
+}
+Persona (use it exactly):
+{"persona_id": "p-00949", "name": "Nguyễn Gia Mai Hân", "gender": "female", "birth_year": 2005, "birth_province_code": "079", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000025",
+ "DATE_OF_BIRTH": "2005-11-04",
+ "LOOKALIKES": {
+  "non_dob_date": "22/09/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: university applicant."
+ ]
+}
+
+### Item ac-astra-testood-000027
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000027",
+ "fmt": "chat_turn",
+ "domain": "insurance",
+ "register": "teencode_heavy",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "scenario": "Đại lý nhắn khách nhắc phí bảo hiểm sắp đến hạn đóng, nêu họ tên, số hợp đồng, số tiền cần đóng và nội dung chuyển khoản ghi số điện thoại của khách"
+}
+Persona (use it exactly):
+{"persona_id": "p-00973", "name": "Nguyễn Hải Phương Thanh", "gender": "female", "birth_year": 1997, "birth_province_code": "089", "carrier": "viettel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000027",
+ "PHONE": "+84360807818",
+ "LOOKALIKES": {
+  "amount": "897k",
+  "non_dob_date": "17/03/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: policyholder with premium due."
+ ]
+}

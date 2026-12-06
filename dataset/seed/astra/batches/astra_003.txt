@@ -1,0 +1,127 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8149340291, 8178465489. TAX_CODE, company: 0528684728, 3167803507. CARD_NUMBER: 9704432659266527 (domestic), 4888591853404280 (Visa).
+
+### Item ac-astra-train-000014
+Card:
+{
+ "axis_card_id": "ac-astra-train-000014",
+ "fmt": "table_csv",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "hotline",
+  "provider_org"
+ ],
+ "scenario": "Nhà mạng đăng bảng giá các gói data tháng này với dung lượng, thời hạn và cú pháp đăng ký, không kèm thông tin khách nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "361k", "product_code": "GOI754N", "hotline": "1800617732"}
+
+### Item ac-astra-train-000016
+Card:
+{
+ "axis_card_id": "ac-astra-train-000016",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "mixed",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "ORGANIZATION",
+  "PHONE",
+  "PERSON",
+  "ADDRESS",
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "product_code",
+  "amount"
+ ],
+ "scenario": "Nhân viên kinh doanh dán hợp đồng thuê bao doanh nghiệp vào trợ lý AI, nhờ trích danh sách SIM, người sử dụng và chức danh thành bảng"
+}
+Persona (use it exactly):
+{"persona_id": "p-01536", "name": "Nguyễn Thanh Duy Hiển", "gender": "male", "birth_year": 2002, "birth_province_code": "001", "carrier": "mobifone", "bank": "Techcombank", "occupation": "chuyên viên nhân sự", "employer": "Công ty CP May mặc Phú Quý Hưng"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000016",
+ "ORGANIZATION": "Công ty CP May mặc Phú Quý Hưng",
+ "PHONE": "+84705004477",
+ "ADDRESS": "P.407 tòa D4, số 291 Trần Phú, phường Dương Nội, Hà Nội",
+ "TAX_CODE": "8785079711",
+ "LOOKALIKES": {
+  "product_code": "GOI605-A",
+  "amount": "247k"
+ },
+ "notes": [
+  "The persona's part in this scene: employee in corporate SIM list."
+ ]
+}
+
+### Item ac-astra-train-000017
+Card:
+{
+ "axis_card_id": "ac-astra-train-000017",
+ "fmt": "llm_output",
+ "domain": "realestate_utilities",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "mixed",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "ADDRESS",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Người dùng dán đoạn tin nhắn Zalo thương lượng với môi giới nhờ trợ lý AI trích thành bảng: tên chủ nhà, số điện thoại, địa chỉ căn hộ, giá thuê và tiền cọc"
+}
+Persona (use it exactly):
+{"persona_id": "p-00107", "name": "Trần Văn Phú", "gender": "male", "birth_year": 1952, "birth_province_code": "079", "carrier": "vinaphone", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000017",
+ "PHONE": "+84919917408",
+ "ADDRESS": "319/11 Ba Tháng Hai, phường 15, quận 10, TP. Hồ Chí Minh",
+ "BANK_ACCOUNT": "762860244196",
+ "LOOKALIKES": {
+  "non_dob_date": "21/02/2026",
+  "ref_id": "HD2026443359"
+ },
+ "notes": [
+  "The persona's part in this scene: landlord in broker chat."
+ ]
+}

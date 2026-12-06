@@ -1,0 +1,110 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8393707002, 8843637679. TAX_CODE, company: 4015809961, 3726709698. CARD_NUMBER: 9704435155750951 (domestic), 4739989830858605 (Visa).
+
+### Item ac-astra-train-000204
+Card:
+{
+ "axis_card_id": "ac-astra-train-000204",
+ "fmt": "support_ticket",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Khách nhắn hotline ngân hàng vì chuyển nhầm tiền sang sai số tài khoản, đọc tên người nhận, số tài khoản và số tiền để nhờ thu hồi"
+}
+Persona (use it exactly):
+{"persona_id": "p-01451", "name": "Hoàng Thị Tiên", "gender": "female", "birth_year": 1983, "birth_province_code": "086", "carrier": "viettel", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000204",
+ "PHONE": "+84964829120",
+ "LOOKALIKES": {
+  "ref_id": "YC2026631282"
+ },
+ "notes": [
+  "The persona's part in this scene: customer who mis-transferred money."
+ ]
+}
+
+### Item ac-astra-train-000205
+Card:
+{
+ "axis_card_id": "ac-astra-train-000205",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "product_code",
+  "amount",
+  "placeholder"
+ ],
+ "scenario": "Chủ cửa hàng nhờ trợ lý AI dịch đoạn mô tả sản phẩm gối ngủ sang tiếng Anh, nội dung chỉ có tính năng và chất liệu"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "KM364", "amount": "457.000đ"}
+
+### Item ac-astra-train-000208
+Card:
+{
+ "axis_card_id": "ac-astra-train-000208",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONAL_ID",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "scenario": "Anh Long mua xe về từ Long An, làm thủ tục đăng ký xe tại công an phường nơi cư trú và đổi giấy phép lái xe; hồ sơ ghi biển số, số GPLX, số căn cước và địa chỉ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01170", "name": "Lương Khắc Long", "gender": "male", "birth_year": 1976, "birth_province_code": "075", "carrier": "vietnamobile", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000208",
+ "NATIONAL_ID": "075076953409",
+ "ADDRESS": "số 223 đường Phan Trung, phường Bửu Long, thành phố Biên Hòa, tỉnh Đồng Nai",
+ "notes": [
+  "The persona's part in this scene: Anh Long registering vehicle."
+ ]
+}

@@ -1,0 +1,132 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8999133571, 8090484798. TAX_CODE, company: 0432290384, 3141276077. CARD_NUMBER: 9704231766995386 (domestic), 4752244188955310 (Visa).
+
+### Item ac-astra-train-000270
+Card:
+{
+ "axis_card_id": "ac-astra-train-000270",
+ "fmt": "multi_turn",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONAL_ID",
+  "LICENSE_PLATE",
+  "PHONE",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "place_name",
+  "ref_id"
+ ],
+ "scenario": "Người thuê trọ nhắn chủ nhà gửi ảnh căn cước để làm hợp đồng thuê, kèm số điện thoại và biển số xe máy để đăng ký chỗ gửi xe trong khu trọ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01435", "name": "Vũ Văn Lợi", "gender": "male", "birth_year": 1977, "birth_province_code": "001", "carrier": "viettel", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000270",
+ "NATIONAL_ID": "001077463256",
+ "LICENSE_PLATE": "31F-841.06",
+ "PHONE": "+84376712416",
+ "ADDRESS": "số 153 ngách 11/27 phố Hai Bà Trưng, phường Hoàn Kiếm, Hà Nội",
+ "LOOKALIKES": {
+  "ref_id": "GD2026293893"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Võ Kim Lam",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1991-01-19",
+   "NATIONAL_ID": "079191232075",
+   "LICENSE_PLATE": "57M-135.61",
+   "PHONE": "+84796320089",
+   "ADDRESS": "119/53 Thành Thái, phường Vườn Lài, TP. Hồ Chí Minh"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: tenant of a boarding house.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-train-000271
+Card:
+{
+ "axis_card_id": "ac-astra-train-000271",
+ "fmt": "chat_turn",
+ "domain": "healthcare",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Bệnh nhân nhắn Zalo cho phòng khám nha khoa để đặt lịch nhổ răng khôn, được lễ tân hỏi họ tên, số điện thoại và ngày sinh để tạo hồ sơ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00343", "name": "Nguyễn Thu Hà Nguyệt", "gender": "female", "birth_year": 1993, "birth_province_code": "037", "carrier": "mobifone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000271",
+ "PHONE": "+84900959481",
+ "LOOKALIKES": {
+  "non_dob_date": "06/07/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: dental patient."
+ ]
+}
+
+### Item ac-astra-train-000272
+Card:
+{
+ "axis_card_id": "ac-astra-train-000272",
+ "fmt": "email",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "hotline",
+  "provider_org"
+ ],
+ "scenario": "Nhà mạng đăng bảng giá các gói data tháng này với dung lượng, thời hạn và cú pháp đăng ký, không kèm thông tin khách nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "209.000đ", "product_code": "ST299K", "hotline": "18001398"}

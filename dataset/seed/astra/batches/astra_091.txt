@@ -1,0 +1,149 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8771352671, 8589845173. TAX_CODE, company: 0140717774, 0473261600. CARD_NUMBER: 9704055975885512 (domestic), 4236614798837452 (Visa).
+
+### Item ac-astra-train-000364
+Card:
+{
+ "axis_card_id": "ac-astra-train-000364",
+ "fmt": "log",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BANK_ACCOUNT",
+  "PHONE",
+  "EMAIL",
+  "USERNAME",
+  "IP_ADDRESS",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Bị hại gửi đơn tố giác bị lừa đảo đầu tư qua mạng, kèm tên tài khoản mạng xã hội kẻ lừa đảo, số điện thoại, tài khoản nhận tiền và IP trong nhật ký"
+}
+Persona (use it exactly):
+{"persona_id": "p-00392", "name": "Đỗ Văn Đăng", "gender": "male", "birth_year": 1994, "birth_province_code": "030", "carrier": "vinaphone", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000364",
+ "BANK_ACCOUNT": "22601483943",
+ "PHONE": "+84825364302",
+ "EMAIL": "dangg94@gmail.com",
+ "USERNAME": "bedang94",
+ "IP_ADDRESS": "27.59.128.150",
+ "LOOKALIKES": {
+  "ref_id": "GD2026312846",
+  "amount": "750.000đ"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Hoàng Chi",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1991-05-16",
+   "BANK_ACCOUNT": "95196353236690",
+   "PHONE": "+84569745372",
+   "EMAIL": "chii91@gmail.com",
+   "USERNAME": "chi9112",
+   "IP_ADDRESS": "113.222.8.219",
+   "bank": "BIDV"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: online investment fraud victim.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-train-000367
+Card:
+{
+ "axis_card_id": "ac-astra-train-000367",
+ "fmt": "document",
+ "domain": "realestate_utilities",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PASSPORT"
+ ],
+ "negatives_required": [
+  "amount",
+  "ref_id"
+ ],
+ "scenario": "Việt kiều mua căn hộ chung cư, hợp đồng đặt cọc ghi hộ chiếu, quốc tịch, ngày sinh, địa chỉ ở nước ngoài và tài khoản chuyển tiền; môi giới gửi bản scan qua email"
+}
+Persona (use it exactly):
+{"persona_id": "p-01209", "name": "Trần Thị Mỹ", "gender": "female", "birth_year": 1980, "birth_province_code": "079", "carrier": "viettel", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000367",
+ "PASSPORT": "P8148107",
+ "ORG": {
+  "name": "Công ty Cổ phần Nội thất Lộc Phát Tài",
+  "TAX_CODE": "3146728016",
+  "PHONE": "+842830962658",
+  "ADDRESS": "55 hẻm 194 Lê Văn Sỹ, phường Bàn Cờ, TP. Hồ Chí Minh"
+ },
+ "LOOKALIKES": {
+  "amount": "508.000đ",
+  "ref_id": "GD2026687820"
+ },
+ "notes": [
+  "The persona's part in this scene: overseas Vietnamese apartment buyer.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-astra-train-000369
+Card:
+{
+ "axis_card_id": "ac-astra-train-000369",
+ "fmt": "table_csv",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline",
+  "place_name",
+  "provider_org"
+ ],
+ "scenario": "Thông báo giấy dán tại cửa hàng về giờ làm việc dịp nghỉ lễ và danh sách dịch vụ chỉ làm trực tuyến, được quét thành văn bản"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "06/12/2026", "hotline": "19007834"}

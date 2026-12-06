@@ -1,0 +1,85 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8267209494, 8960603137. TAX_CODE, company: 0430967085, 4050942606. CARD_NUMBER: 9704438099981831 (domestic), 4821155461769615 (Visa).
+
+### Item ac-seed-000036
+Card:
+{
+ "axis_card_id": "ac-seed-000036",
+ "fmt": "email",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Khách mua hàng nhập khẩu bị hải quan yêu cầu bổ sung giấy tờ nhân thân, nhân viên sàn nhắn xin họ tên, ngày sinh, căn cước và địa chỉ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00992", "name": "Phạm Thị Thêu", "gender": "female", "birth_year": 1986, "birth_province_code": "048", "carrier": "mobifone", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000036",
+ "NATIONAL_ID": "048186523810",
+ "notes": [
+  "The persona's part in this scene: importing customer."
+ ]
+}
+
+### Item ac-seed-000044
+Card:
+{
+ "axis_card_id": "ac-seed-000044",
+ "fmt": "support_ticket",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "USERNAME",
+  "IP_ADDRESS",
+  "EMAIL",
+  "DEVICE_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "otp"
+ ],
+ "scenario": "Lập trình viên dán log lỗi đăng nhập của ứng dụng di động vào trợ lý AI nhờ tìm nguyên nhân, log có tên đăng nhập, địa chỉ IP, IMEI và email"
+}
+Persona (use it exactly):
+{"persona_id": "p-01286", "name": "Nguyễn Khắc Phúc", "gender": "male", "birth_year": 1987, "birth_province_code": "074", "carrier": "vinaphone", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000044",
+ "USERNAME": "phucpro111",
+ "IP_ADDRESS": "14.141.178.114",
+ "EMAIL": "phuc.nguyen63@outlook.com",
+ "DEVICE_ID": "863500039149740",
+ "notes": [
+  "The persona's part in this scene: mobile app user."
+ ]
+}

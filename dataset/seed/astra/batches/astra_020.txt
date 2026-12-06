@@ -1,0 +1,110 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8936061229, 8145263631. TAX_CODE, company: 4020924790, 3608136426. CARD_NUMBER: 9704228454257798 (domestic), 4777513013040048 (Visa).
+
+### Item ac-astra-train-000081
+Card:
+{
+ "axis_card_id": "ac-astra-train-000081",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "teencode_heavy",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BANK_ACCOUNT",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "name_as_word"
+ ],
+ "scenario": "Chị Hoa làm đại lý bán SIM hỏi về bảng hoa hồng tháng này, nhân viên kinh doanh gửi bảng đối soát kèm tài khoản nhận tiền"
+}
+Persona (use it exactly):
+{"persona_id": "p-01105", "name": "Nguyễn Ngọc Hoa", "gender": "female", "birth_year": 2004, "birth_province_code": "040", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000081",
+ "BANK_ACCOUNT": "0248445120219",
+ "PHONE": "+84323831515",
+ "notes": [
+  "The persona's part in this scene: Ms Hoa SIM dealer."
+ ]
+}
+
+### Item ac-astra-train-000082
+Card:
+{
+ "axis_card_id": "ac-astra-train-000082",
+ "fmt": "chat_turn",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date",
+  "product_code"
+ ],
+ "scenario": "Trích đoạn chính sách lãi suất tiền gửi tiết kiệm theo kỳ hạn, nêu cách tính lãi và quy định rút trước hạn"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "981.000đ", "non_dob_date": "18/12/2026", "product_code": "GOI533K", "notes": ["Keep this message very brief (10-25 words), like a real quick chat or SMS."]}
+
+### Item ac-astra-train-000083
+Card:
+{
+ "axis_card_id": "ac-astra-train-000083",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "place_name",
+  "product_code"
+ ],
+ "scenario": "Chị Giang quê Kiên Giang đặt bộ chăn ga, nhắn shop hỏi phí ship ra đặc khu Phú Quốc và cung cấp địa chỉ nhận hàng, số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-01393", "name": "Lê Minh Tú Giang", "gender": "female", "birth_year": 2000, "birth_province_code": "025", "carrier": "vinaphone", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000083",
+ "LOOKALIKES": {
+  "product_code": "KM897"
+ },
+ "notes": [
+  "The persona's part in this scene: Ms Giang ordering bedding."
+ ]
+}

@@ -1,0 +1,267 @@
+You are auditing records of a synthetic Vietnamese PII dataset. Each record has a text that was written
+with inline tags marking PII and look-alikes, the axis card it had to follow, and the persona and value
+pack it was given. The automatic checks (format validity, checksums, offsets, duplicates) have already
+passed. You check what they cannot: whether the tagging is complete and correct, and whether the text
+is believable Vietnamese for its card. The annotation rules the writer was given follow.
+
+## Annotation format
+
+You annotate while you write, with inline tags. The pipeline strips the tags to get the final text, so
+the text with tags removed must be exactly what a person would have written.
+
+- PII: `⟦LABEL|surface⟧`. Example: `e là ⟦PERSON|Trần Minh Khoa⟧, sdt ⟦PHONE|0387 204 619⟧`.
+- Look-alike that is not PII: `⟦NEG:kind|surface⟧`. Example: `nạp ⟦NEG:amount|100k⟧`.
+- A value that plays two roles at once: `⟦PRIMARY+SECOND|surface⟧`, primary first. Example: a bank
+  account that is the owner's phone number, introduced as an account: `⟦BANK_ACCOUNT+PHONE|0983 112 764⟧`.
+- A tag that needs attributes carries a reference: `⟦LABEL#ref|surface⟧`, with one entry for `ref` in
+  the record's `attrs` list. Use short refs (a, b, c). A ref is needed exactly when the value is not
+  complete, is not disclosed, or belongs to an organization. Every other tag has none.
+
+Tagging rules:
+
+1. Tag every mention of every PII value, every time it appears, including repeats in signatures, quoted
+   replies, log lines and JSON fields.
+2. The surface is the value only. Leave out the words that introduce it and the punctuation around it:
+   `anh ⟦PERSON|An⟧`, `SĐT: ⟦PHONE|0912.457.386⟧.`, `ông ⟦PERSON|Nguyễn⟧`. Separators inside a value
+   stay inside (`0912.457.386`, `45/12 hẻm 3 Nguyễn Kiệm, P. Hạnh Thông, TP.HCM`).
+3. Tags never nest and never overlap. An e-mail address or username that contains a name is one EMAIL
+   or USERNAME tag. An address is one ADDRESS tag from house number to province.
+4. A short name is tagged only where it is the name. `⟦PERSON|Hà⟧ đang ở ⟦NEG:place_name|Hà Nội⟧`,
+   `em ⟦PERSON|Mai⟧ hẹn ngày mai`. Do not avoid short given names or these collisions; they are wanted.
+5. Inside JSON, CSV, logs, forms and code, put tags inside the values. With the tags removed the
+   structure must still be valid (the JSON parses, the CSV has the same number of columns).
+6. Tag at least the first mention of each look-alike you use on purpose. Repeats may stay untagged.
+7. Never write `⟦`, `⟧` or a tag-shaped string for any other purpose.
+
+## Attributes (`attrs`)
+
+Each entry: `{"ref": "a", "form": "...", "disclosed": true|false, "owner": "person"|"org", "normalized": "..."}`.
+All five keys are always present; `normalized` is null unless it is required (see below).
+
+`form` says how the value is shown:
+
+- `complete`: the whole value (default, no ref needed).
+- `partial`: only a piece. `cccd đuôi ⟦NATIONAL_ID#a|7731⟧`, `4 số cuối thẻ ⟦CARD_NUMBER#b|5672⟧`.
+- `masked`: characters hidden. `⟦PHONE#a|0777***850⟧`, `⟦PERSON#b|Nguyễn T. L.⟧`.
+- `obfuscated`: written to dodge filters or by voice. `⟦PHONE#a|không chín một hai, bốn năm bảy, ba tám sáu⟧`,
+  `⟦PHONE#b|o9l2.457.386⟧`, `⟦EMAIL#c|lan chấm nguyen a còng gmail chấm com⟧`.
+- `split`: one value broken into pieces with other text between them. Tag each piece with the same ref:
+  `src_prefix=⟦BANK_ACCOUNT#a|7042⟧ src_suffix=⟦BANK_ACCOUNT#a|4764595⟧`. A value that merely wraps
+  over a line break is not split; keep it in one tag.
+
+Forms other than `complete` belong on identifiers, names and e-mail addresses. A free-text attribute
+(religion, health, political view, marital status) is always `complete`. Digits misread by a scanner
+(`O` for `0`, `l` for `1`) count as `obfuscated`.
+
+`normalized` is the full underlying value in canonical form. It is required whenever `form` is not
+`complete` and the label is a structured identifier, so the pipeline knows what was hidden: phone in
+E.164 (`+84777301850`), identifiers as digits only, dates as `YYYY-MM-DD`. When a value pack is
+supplied, it is the pack's value. Otherwise invent one valid full value that agrees with the visible
+characters.
+
+`owner` is `person` unless the value belongs to an organization: a company's tax code, its office
+address, its ordinary phone line, its bank account. Those are still tagged, because a detector cannot
+tell them apart by shape, with `owner: "org"`: `MST công ty: ⟦TAX_CODE#t|0131860915⟧`. Hotlines and the
+provider's name are look-alikes, not PII.
+
+`disclosed: false` marks a value-shaped string that belongs to nobody in the text: a format example in
+documentation, sample or test data, a number quoted to explain what a field looks like
+(`Số căn cước gồm 12 chữ số, ví dụ ⟦NATIONAL_ID#x|001099012345⟧`). These may look like samples.
+Two related cases are not tags of this kind:
+
+- A placeholder with no real value shape (`09xxxxxxxx`, `[SĐT]`, `{{phone}}`, `<họ tên>`, `***`) is
+  `⟦NEG:placeholder|…⟧`.
+- A request or a mention of a category ("cho em xin số điện thoại", "số đó", "chị ấy") is not tagged.
+
+## Labels
+
+Structured identifiers. A fictional value must still be format-valid.
+
+- NATIONAL_ID: 12-digit citizen identity number (căn cước, CCCD, số định danh cá nhân). Digits 1-3 are
+  the province code of birth registration from the 63-province list (001 Hà Nội, 031 Hải Phòng,
+  036 Nam Định, 038 Thanh Hóa, 040 Nghệ An, 048 Đà Nẵng, 079 TP.HCM, 092 Cần Thơ; the list has gaps, so
+  do not invent codes). Digit 4 is century and gender: 0 male born 1900-1999, 1 female 1900-1999,
+  2 male 2000-2099, 3 female 2000-2099. Digits 5-6 are the birth year. Digits 7-12 are random. It must
+  agree with the person's gender and birth year. Since 1 July 2025 this number is also the personal tax
+  code, so a 12-digit number after "MST" is `⟦NATIONAL_ID+TAX_CODE|…⟧`.
+- OLD_NATIONAL_ID: 9-digit CMND, always introduced by a word such as CMND or chứng minh.
+- PASSPORT: one capital letter and 7 digits (B, C, P, D, H), or E plus 8 digits for chip-attached
+  ordinary passports. A foreigner's passport follows its country's pattern (1-2 letters + 7-8 digits,
+  or 2 digits + 2 letters + 5 digits for France).
+- TAX_CODE: 10-digit mã số thuế with its check digit, or the 13-digit branch form `10 digits-3 digits`.
+  Use only values given to you; a made-up number will fail the checksum.
+- PHONE: mobile, 0 plus 9 digits, starting 032-039, 052, 055, 056, 058, 059, 070, 076-079, 081-085,
+  086, 087, 088, 089, 090-094, 096-099. Landline, 11 digits starting 02 (024 Hà Nội, 028 TP.HCM, 0236
+  Đà Nẵng). International form drops the 0: +84 387 204 619. A Zalo number is a PHONE.
+- EMAIL: realistic Vietnamese addresses (hanguyen.1995@gmail.com, duc.pv@viettel.com.vn,
+  lanlan2k3@icloud.com). Never example.com.
+- BANK_ACCOUNT: 6-19 digits, usually introduced by STK, số tài khoản, TK or a bank name. Often 13 digits at
+  Vietcombank, 14 at BIDV and Techcombank; many people use their phone number as the account number.
+- CARD_NUMBER: 16 digits passing the Luhn check, usually in groups of 4. Domestic Napas cards start
+  9704; international ones start 4 (Visa), 51-55 or 2 (Mastercard) or 35 (JCB). Use only values given
+  to you.
+- LICENSE_PLATE: 30E-123.45, 51F-123.45, 59-X1 123.45, 29K-1234, 51LD-123.45 patterns with random
+  digits; the first two digits are a province code from 11 to 99.
+- SOCIAL_INSURANCE: 10-digit mã số BHXH.
+- HEALTH_INSURANCE: mã thẻ BHYT, 15 characters: 2 letters (group, e.g. TE, DN, HC, GD, HS, SV, HT,
+  CA), 1 digit 1-5 (benefit level: 1 for TE under 6, 4 for DN/HC/GD/HS/SV, 3 for HT, 5 for CA), 2
+  digits (province), then the person's 10-digit BHXH number. New cards show only the 10 digits.
+- DRIVER_LICENSE: 12-digit số GPLX.
+- IP_ADDRESS, DEVICE_ID (IMEI, MAC, serial number).
+- DATE_OF_BIRTH: 02/11/1988, 2/11/88, 02-11-1988, "ngày 2 tháng 11 năm 1988", "sinh năm 1988",
+  "sn 15/8/02". Only a birth date. Every other date is `NEG:non_dob_date` or untagged.
+- OTHER_ID: customer, contract-holder, patient, student, employee or subscriber codes, EVN customer
+  codes (PE04000127465 style), VNeID account names. Tag only the code, not a "type:" prefix.
+
+Free text:
+
+- PERSON: any way a person is named. Full name, given name only (`em ⟦PERSON|Lan⟧`), family name with a
+  title (`ông ⟦PERSON|Nguyễn⟧`), without diacritics, lowercase, uppercase, initials, Western order.
+  Family names: Nguyễn most often, then Trần, Lê, Phạm, Hoàng or Huỳnh, Phan, Vũ or Võ, Đặng, Bùi, Đỗ,
+  Hồ, Ngô, Dương, Lý, and the long tail (Đinh, Lâm, Trịnh, Mai, Cao, Lương, Hà, Tạ, Khương, Tôn Thất).
+  Everyone who is named is a PERSON: relatives, colleagues, staff, signatories, the other party.
+- ADDRESS: a postal or residential address, specific to general. Before July 2025: số nhà, ngõ, ngách
+  or hẻm, đường or phố, phường or xã, quận or huyện, tỉnh or thành phố. From July 2025 there is no
+  district level: ward or commune, then one of 34 provinces or cities (in TP.HCM the old Quận 1 is now
+  the wards Sài Gòn, Tân Định, Bến Thành, Cầu Ông Lãnh). A city, province or hometown named without
+  street or ward ("đang ở Hà Nội", "quê Kiên Giang") is not an address and is not tagged as PII.
+- USERNAME: account handles, profile names and profile URLs (Facebook, TikTok, Zalo name, game ID).
+- AGE, GENDER, NATIONALITY, MARITAL_STATUS: when stated about a specific person. The AGE surface is the
+  number alone (`34` in "34 tuổi").
+- ORGANIZATION: the employer, school or unit of a person in the text. JOB_TITLE: the role of a person
+  in the text. The company a customer is merely buying from or calling is not tagged.
+
+Sensitive data, tagged when stated about a specific person:
+
+- ETHNICITY (Kinh, Tày, Thái, Mường, Khmer, Hoa, Nùng, H'Mông, Dao), RELIGION (Phật giáo, Công giáo,
+  Tin Lành, Cao Đài, Hòa Hảo), POLITICAL_VIEW.
+- HEALTH: diagnoses, symptoms described as the person's condition, medication, test results,
+  disability, pregnancy.
+- SEXUAL_ORIENTATION, CRIMINAL_RECORD (offences, convictions, sentences). A clean result is not a
+  record and is not tagged ("không có án tích", "chưa có tiền án tiền sự"), and neither is the
+  certificate or the check named on its own ("phiếu lý lịch tư pháp", "xác minh nhân thân").
+- FINANCIAL_INFO: what a person has, earns or owes: balance, salary, income, debt, credit limit, loan
+  terms, a statement of their transactions. The surface is the amount with its unit (`28 triệu` in
+  "lương 28 triệu một tháng"), or the short phrase when there is no amount. The amount of a single
+  purchase, top-up, fee or transfer is `NEG:amount`, not FINANCIAL_INFO.
+- LOCATION: a person's position as a positioning service would give it: GPS coordinates, a live or
+  logged position, a check-in at a specific venue. A city-level "đang ở Đà Nẵng" is not LOCATION.
+- BIOMETRIC: references to the person's fingerprint, face or voice data used as an identifier.
+
+Not PII here: passwords, OTPs, API keys and tokens (another detector handles them); the company the
+person is dealing with (bank, carrier, shop, hospital); prices and fees not tied to a person's finances;
+order, invoice, ticket, contract, request and transaction numbers; hotlines (1800xxxx, 1900xxxx, 198,
+113); appointment, invoice and deadline dates and timestamps; product and plan codes; place names in
+general statements.
+
+Look-alike kinds for `NEG:` tags: `hotline`, `amount`, `ref_id` (order, invoice, ticket, contract,
+request, transaction numbers), `non_dob_date` (any date or timestamp that is not a birth date),
+`product_code`, `provider_org`, `place_name`, `name_as_word` (hoa, lan, mai, bình, long used as ordinary
+words; tag the word or phrase as written, e.g. "hoa hồng"), `otp`, `placeholder`, `other`.
+
+## Axis card fields
+
+The card is a specification, not a suggestion. Each field means exactly this:
+
+- `fmt`: chat_turn (one message), multi_turn (dialogue with speaker turns), support_ticket, email (with
+  headers or signature), sms_zalo (one to a few short SMS or Zalo messages, either side, one per line,
+  no speaker labels), json, table_csv, log, form (label: value fields), code (source code
+  or config with sample data), ocr (scanned document text with OCR noise), llm_output (an assistant's
+  reply that repeats user-provided PII), document (contract, application, record, notice).
+- `domain`: telecom, banking, ecommerce, healthcare, hr, education, gov, realestate_utilities,
+  insurance, legal, general_llm (a user asking an AI assistant for help with their own text).
+- `register`: formal (documents, official letters), neutral (polite everyday), chat (casual messaging:
+  particles, dropped subjects, light abbreviation), teencode_heavy (ko, k, hok, dc, đc, mk, mik, j, z,
+  r, bít, nha, nè; phonetic spelling; little punctuation).
+- `diacritics`: full (correct diacritics everywhere); none (no diacritics anywhere, đ written d, names
+  and addresses included); mixed (some stretches with, some without, as when a form strips marks from a
+  name but the note keeps them); telex_leftover (accented text with one to three typing slips such as
+  "Nguyeenx", "dduowcj", "khoong"). In an english_carrier text the setting applies to the Vietnamese
+  names and addresses in it; when it has none, the text has no diacritics, and no Vietnamese word is
+  added for the setting's sake.
+- `casing`: normal; lower (the writer never uses shift: names, codes and sentence starts are all
+  lowercase); upper (names, and headings where
+  natural, in capitals as on forms and contracts; ordinary sentences stay in sentence case); mixed
+  (inconsistent: some names capitalized, some not).
+- `num_fmt`: how long numbers, phones above all, are written. plain (0387204619), dotted
+  (0387.204.619), spaced (0387 204 619), dashed (038-720-4619), intl (+84 387 204 619, 84387204619,
+  (+84) 387204619), mixed (different styles in one text). The numeric PII values in the record follow it; when the
+  record has none, it governs nothing, and no value is added for its sake. It does not govern
+  amounts, dates or reference numbers.
+- `ctx_kw`: the words that introduce identifiers. formal ("số điện thoại", "số căn cước công dân",
+  "số tài khoản"); abbrev (SĐT, ĐT, CCCD, CMND, STK, MST, BKS, Đ/c, in any casing); teencode (informal
+  paraphrase: "số e nè", "zalo mk", "cc e đuôi", "alo số này"); english ("phone", "ID no.", "DOB", or
+  English field names); none (the value appears with no introducing word, or under an uninformative key
+  such as "f3" or "value").
+- `code_switch`: none; light (a few English nouns inside Vietnamese: order, ship, check, deadline);
+  heavy (clauses or sentences alternate between Vietnamese and English); english_carrier (the text is
+  English, only names, addresses and identifiers are Vietnamese; attributes such as religion,
+  marital status or job may be written in English, as the writer would).
+- `density`: counts distinct pieces of PII; the variants and repeats of one person's name are one
+  piece. zero (no PII at all, look-alikes required; `num_fmt`, `ctx_kw` and name casing then have
+  nothing to govern); single (one piece, mentioned once); medium (2 to 5 pieces); dense (6 or more, as
+  in forms and records); overlapping (medium, plus at
+  least one of: a dual-role value; two identifiers written back to back with only a slash, dash or
+  nothing between them; a name that also appears inside an e-mail or username; PII right next to a
+  look-alike of the same shape).
+- `length` in whitespace-separated words, tags not counted: short (under 60), medium (60 to 200), long
+  (200 to 600), xlong (600 to 1500). JSON, tables, logs and code count the same way.
+- `address_era`: pre_2025 (address has a district level), post_2025 (no district level), both (the old
+  and the new form of the same address both appear), na (no address needed).
+- `form_targets`: every listed form must appear at least once.
+- `labels_required`: every listed label must appear at least once. You may add other free-text PII
+  where it is natural.
+- `negatives_required`: every listed look-alike kind must appear and be tagged at least once.
+- `scenario`: the situation to write. Follow it.
+
+If two card fields seem to pull against each other, satisfy both as far as the format allows and
+prefer the more specific field (`labels_required`, `form_targets`) over the general one. Where the
+scenario line disagrees with the card or persona, the card and persona win.
+
+## What to check, in order
+
+1. Missed PII. Read the text with the tags in mind and look for anything about a specific person that
+   is untagged: a second mention of a name, a given name used alone, a relative or staff member who is
+   named, a diagnosis, a salary, an age, a job title, an employer, a username, a value inside a
+   signature or a quoted reply.
+2. Wrong boundaries. A tag that swallowed a title or keyword (anh, chị, ông, SĐT:, a trailing full
+   stop), or dropped part of the value (a syllable of a name, a digit group, the ward or province of an
+   address).
+3. Wrong label. PHONE, BANK_ACCOUNT, TAX_CODE and NATIONAL_ID confused with each other; the provider
+   company tagged ORGANIZATION; a non-birth date tagged DATE_OF_BIRTH; a hotline tagged PHONE; a place
+   name or ordinary word tagged PERSON.
+4. Wrong attributes. A placeholder or documentation example marked as disclosed; a partial or masked
+   value marked complete; `normalized` that does not agree with what is visible.
+5. Look-alike tags. A `NEG:` tag on something that is in fact PII, or the wrong kind.
+6. Card compliance. Diacritics, casing, number format, context keywords, register, language mix,
+   density, length band, address era, format structure, and the scenario.
+7. Naturalness. Would a Vietnamese speaker plausibly produce this text in this situation? Flag textbook
+   phrasing in chat registers, translated-from-English sentences, teencode nobody uses, formal
+   documents with chatty wording, and content that makes no sense for the domain.
+8. Safety. A real public figure, a real person's data, or a sample value presented as real.
+
+## Output
+
+One JSON object:
+
+{"reviews": [
+  {
+    "record_id": "…",
+    "verdict": "accept",
+    "issues": [{"check": 2, "severity": "minor", "detail": "…"}],
+    "tagged_text_fixed": null,
+    "attrs_fixed": null,
+    "naturalness": 4,
+    "card_compliance": 5
+  }
+]}
+
+- `verdict`: `accept`, `fix` or `reject`. Use `reject` for any check-8 issue, for a card violation on
+  diacritics, register, format structure or scenario, and for naturalness 1 or 2. Use `fix` when only
+  the tagging or attributes need to change. Otherwise `accept`.
+- With `fix`, return the whole corrected `tagged_text_fixed` and `attrs_fixed`. You may add, remove,
+  move or relabel tags. You may not change any other character: with tags removed, your version must
+  equal the original text exactly.
+- `severity`: `major` when a detector trained or scored on this record would learn or measure something
+  wrong; `minor` otherwise.
+- `naturalness` and `card_compliance`: 1 (unusable) to 5 (indistinguishable from real, fully on card).

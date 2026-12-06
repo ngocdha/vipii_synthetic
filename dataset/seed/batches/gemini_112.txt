@@ -1,0 +1,54 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8585664930, 8432004768. TAX_CODE, company: 3135350082, 0454605694. CARD_NUMBER: 9704491363448334 (domestic), 4646257855400154 (Visa).
+
+### Item ac-seed-000481
+Card:
+{
+ "axis_card_id": "ac-seed-000481",
+ "fmt": "llm_output",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "placeholder",
+  "non_dob_date"
+ ],
+ "scenario": "Chuyên viên nhân sự dán danh sách nhân viên mới vào khung chat, nhờ trợ lý AI chuẩn hóa họ tên, ngày sinh và chức danh thành bảng"
+}
+Persona (use it exactly):
+{"persona_id": "p-00554", "name": "Lý Hoàng Toàn", "gender": "male", "birth_year": 2004, "birth_province_code": "026", "carrier": "mobifone", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000481",
+ "DATE_OF_BIRTH": "2004-10-27",
+ "OTHER_ID": {
+  "kind": "mã nhân viên",
+  "value": "HR-26105"
+ },
+ "ORG": {
+  "name": "Công ty Cổ phần Dược phẩm Hưng Thịnh Phú",
+  "TAX_CODE": "3696789196",
+  "PHONE": "+842461628058",
+  "ADDRESS": "249 Hiến Giang, phường Tân Giang, tỉnh Cao Bằng"
+ },
+ "notes": [
+  "The persona's part in this scene: new employee in list.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

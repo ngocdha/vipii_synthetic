@@ -1,0 +1,319 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8686389896, 8314480577. TAX_CODE, company: 0416577534, 3784333194. CARD_NUMBER: 9704238854260110 (domestic), 4162639546242158 (Visa).
+
+### Item ac-seed-000332
+Card:
+{
+ "axis_card_id": "ac-seed-000332",
+ "fmt": "llm_output",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ORGANIZATION",
+  "BANK_ACCOUNT",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Kế toán dán danh sách chuyển lương hàng loạt cho nhân viên vào trợ lý AI và nhờ kiểm tra dòng nào thiếu hoặc trùng số tài khoản"
+}
+Persona (use it exactly):
+{"persona_id": "p-01309", "name": "Đoàn Kiều Dương", "gender": "female", "birth_year": 1975, "birth_province_code": "091", "carrier": "mobifone", "bank": "MSB", "occupation": "chuyên viên nhân sự", "employer": "Công ty Cổ phần May mặc Sông Hàn"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000332",
+ "ORGANIZATION": "Công ty Cổ phần May mặc Sông Hàn",
+ "BANK_ACCOUNT": "59399580038393",
+ "OTHER_ID": {
+  "kind": "số CIF",
+  "value": "174648601"
+ },
+ "ORG": {
+  "name": "Công ty Cổ phần May mặc Sông Hàn",
+  "TAX_CODE": "3608254596",
+  "PHONE": "+842839017361",
+  "ADDRESS": "104 đường Nguyễn Văn Đậu, phường Bình Quới, TP. Hồ Chí Minh"
+ },
+ "notes": [
+  "The persona's part in this scene: employee in payroll list.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-seed-000334
+Card:
+{
+ "axis_card_id": "ac-seed-000334",
+ "fmt": "multi_turn",
+ "domain": "gov",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONAL_ID",
+  "PASSPORT"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Cô Hà ở Hà Nội đi công tác gấp nên nhắn cán bộ xin rút ngắn thời gian cấp hộ chiếu, cung cấp số hộ chiếu cũ, số căn cước và địa chỉ nhận kết quả"
+}
+Persona (use it exactly):
+{"persona_id": "p-01876", "name": "Lê Bảo Hà", "gender": "female", "birth_year": 1999, "birth_province_code": "074", "carrier": "mobifone", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000334",
+ "NATIONAL_ID": "074199121239",
+ "PASSPORT": "P7462944",
+ "notes": [
+  "The persona's part in this scene: Co Ha rushing passport."
+ ]
+}
+
+### Item ac-seed-000338
+Card:
+{
+ "axis_card_id": "ac-seed-000338",
+ "fmt": "code",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "product_code"
+ ],
+ "scenario": "Người bán xuất danh sách đơn hàng trong ngày từ trang quản trị gian hàng ra file CSV để in phiếu giao, mỗi dòng có người nhận, điện thoại và địa chỉ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00853", "name": "Vũ Xuân Long", "gender": "male", "birth_year": 1998, "birth_province_code": "001", "carrier": "mobifone", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000338",
+ "PHONE": "+84793509028",
+ "notes": [
+  "The persona's part in this scene: typical order recipient."
+ ]
+}
+
+### Item ac-seed-000342
+Card:
+{
+ "axis_card_id": "ac-seed-000342",
+ "fmt": "sms_zalo",
+ "domain": "banking",
+ "register": "teencode_heavy",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "heavy",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "CARD_NUMBER",
+  "PHONE",
+  "EMAIL",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "amount",
+  "otp"
+ ],
+ "scenario": "Chị Trang nhập sai mã OTP trên trang web internet banking khi chuyển tiền học phí, nhắn nhân viên để được hướng dẫn kèm số thẻ và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-00657", "name": "Lê Hải Trang", "gender": "female", "birth_year": 1998, "birth_province_code": "091", "carrier": "vinaphone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000342",
+ "CARD_NUMBER": "9704373449596601",
+ "PHONE": "+84835418293",
+ "EMAIL": "lehtrang72@outlook.com",
+ "notes": [
+  "The persona's part in this scene: Ms Trang paying tuition.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO."
+ ]
+}
+
+### Item ac-seed-000344
+Card:
+{
+ "axis_card_id": "ac-seed-000344",
+ "fmt": "chat_turn",
+ "domain": "education",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dashed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date",
+  "hotline",
+  "provider_org"
+ ],
+ "scenario": "Nhà trường đăng thông báo mức học phí và hạn nộp năm học mới, trợ lý AI trả lời các câu hỏi chung của phụ huynh trong chat"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "266.000đ", "non_dob_date": "15/10/2026", "hotline": "18000778"}
+
+### Item ac-seed-000348
+Card:
+{
+ "axis_card_id": "ac-seed-000348",
+ "fmt": "document",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "product_code",
+  "amount",
+  "provider_org"
+ ],
+ "scenario": "Mô tả sản phẩm nồi chiên không dầu gồm dung tích, công suất, chất liệu và chế độ bảo hành, đăng trên trang gian hàng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "KM447N", "amount": "28.400.000 VND"}
+
+### Item ac-seed-000350
+Card:
+{
+ "axis_card_id": "ac-seed-000350",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "NATIONAL_ID",
+  "CRIMINAL_RECORD"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Luật sư dán bản án sơ thẩm của thân chủ vào trợ lý AI nhờ tóm tắt các tình tiết, bản án nêu họ tên bị cáo, án tích cũ, tội danh và nơi cư trú"
+}
+Persona (use it exactly):
+{"persona_id": "p-00360", "name": "Đinh Mỹ Gia My", "gender": "female", "birth_year": 1999, "birth_province_code": "030", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000350",
+ "DATE_OF_BIRTH": "1999-07-13",
+ "NATIONAL_ID": "030199086754",
+ "notes": [
+  "The persona's part in this scene: defendant in first-instance verdict.",
+  "Write these yourself, fitting the scenario: CRIMINAL_RECORD."
+ ]
+}
+
+### Item ac-seed-000356
+Card:
+{
+ "axis_card_id": "ac-seed-000356",
+ "fmt": "llm_output",
+ "domain": "healthcare",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PASSPORT",
+  "RELIGION",
+  "NATIONALITY"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "ref_id"
+ ],
+ "scenario": "Bệnh nhân người Hàn Quốc đến khám tổng quát, lễ tân nhập hộ chiếu, quốc tịch, tôn giáo vì chế độ ăn, ngày sinh, rồi nhờ AI dịch phiếu kết quả khám sang tiếng Hàn"
+}
+Persona (use it exactly):
+{"persona_id": "p-00026", "name": "Kang Tae-hyun", "gender": "male", "nationality": "Hàn Quốc", "birth_year": 1989, "carrier": "vietnamobile", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000356",
+ "PASSPORT": "M09445020",
+ "RELIGION": "Công giáo",
+ "NATIONALITY": "Hàn Quốc",
+ "notes": [
+  "The persona's part in this scene: Korean patient at checkup."
+ ]
+}

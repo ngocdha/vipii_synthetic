@@ -1,0 +1,122 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8508172437, 8637477194. TAX_CODE, company: 3549447032, 0413294520. CARD_NUMBER: 9704052325895853 (domestic), 4922660855922009 (Visa).
+
+### Item ac-astra-testood-000061
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000061",
+ "fmt": "ocr",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "PHONE",
+  "OLD_NATIONAL_ID",
+  "ADDRESS",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline"
+ ],
+ "scenario": "Con trai viết email xin chuyển quyền sử dụng số điện thoại của mẹ đã mất sang tên mình, đính kèm giấy chứng tử và giấy tờ của hai mẹ con"
+}
+Persona (use it exactly):
+{"persona_id": "p-00948", "name": "Lê Bảo Anh Thành", "gender": "male", "birth_year": 1999, "birth_province_code": "079", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000061",
+ "DATE_OF_BIRTH": "1999-03-03",
+ "PHONE": "+84327185308",
+ "OLD_NATIONAL_ID": "235422839",
+ "ADDRESS": "209/29 Lê Văn Sỹ, phường Nhiêu Lộc, TP. Hồ Chí Minh",
+ "NATIONAL_ID": "079099547924",
+ "LOOKALIKES": {
+  "non_dob_date": "24/10/2026",
+  "hotline": "1800823684"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "parent",
+   "name": "Phan Như",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1978-04-08",
+   "PHONE": "+84902326108",
+   "OLD_NATIONAL_ID": "209026477",
+   "NATIONAL_ID": "079178525695"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: son taking over mother's number.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-testood-000062
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000062",
+ "fmt": "code",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "mixed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "placeholder",
+  "product_code"
+ ],
+ "scenario": "Đoạn code mẫu tính lãi tiền gửi theo ngày với vài ca kiểm thử bằng số giả định, nhờ trợ lý AI giải thích từng bước",
+ "disclosed_example": true
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "8.400.000 VND", "product_code": "MX117", "notes": ["Include 1-2 format-example or sample-data PII-shaped values tagged disclosed: false (no disclosed PII)."]}
+
+### Item ac-astra-testood-000065
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000065",
+ "fmt": "ocr",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "provider_org",
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Mẫu hợp đồng thuê bao trả sau còn trống các ô họ tên, số giấy tờ và địa chỉ, in sẵn điều khoản và quyền lợi của khách"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "DH2026652431", "amount": "16.600.000 VND"}

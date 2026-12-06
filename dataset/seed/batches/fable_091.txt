@@ -1,0 +1,71 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8998739779, 8248879140. TAX_CODE, company: 0271081115, 3648372892. CARD_NUMBER: 9704266636221076 (domestic), 4135631543094405 (Visa).
+
+### Item ac-seed-000968
+Card:
+{
+ "axis_card_id": "ac-seed-000968",
+ "fmt": "multi_turn",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "product_code",
+  "amount"
+ ],
+ "scenario": "Khách nhắn shop xin đổi địa chỉ giao hàng của đơn vừa đặt vì chuyển nhà, đọc lại họ tên người nhận, số điện thoại và địa chỉ mới"
+}
+Persona (use it exactly):
+{"persona_id": "p-01848", "name": "Vương Thu Hường", "gender": "female", "birth_year": 2003, "birth_province_code": "020", "carrier": "viettel", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000968",
+ "ADDRESS": "tổ 20, 296 Nguyễn Trung Trực, phường An Bình, thành phố Rạch Giá, tỉnh Kiên Giang",
+ "PHONE": "+84862961489",
+ "notes": [
+  "The persona's part in this scene: online shopper."
+ ]
+}
+
+### Item ac-seed-000980
+Card:
+{
+ "axis_card_id": "ac-seed-000980",
+ "fmt": "log",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "otp",
+  "hotline",
+  "non_dob_date"
+ ],
+ "scenario": "Thông báo bảo trì cổng tự phục vụ nhân sự vào cuối tuần, nhân viên cần đổi mã xác thực sẽ thực hiện sau khi mở lại"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"otp": "760741", "hotline": "18002392", "non_dob_date": "08/11/2026"}

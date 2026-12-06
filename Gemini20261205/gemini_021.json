@@ -1,0 +1,75 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000417",
+      "persona_id": "p-00588",
+      "tagged_text": "{\n  \"ngan_hang\": \"⟦NEG:provider_org|TPBank⟧\",\n  \"trang_thai\": \"Hoan tat mo tai khoan\",\n  \"ho_va_ten\": \"⟦PERSON|Nguyen Van Tu⟧\",\n  \"so_can_cuoc_cong_dan_dau\": \"⟦NATIONAL_ID#a|079-092-488⟧\",\n  \"so_can_cuoc_cong_dan_cuoi\": \"⟦NATIONAL_ID#a|816⟧\",\n  \"sinh_trac_hoc\": \"⟦BIOMETRIC|dữ liệu khuôn mặt khớp ảnh chip⟧\",\n  \"ghi_chu\": \"Khách hàng mang số căn cước công dân đuôi ⟦NATIONAL_ID#b|488-816⟧ đạt kiểm tra liveness eKYC.\"\n}",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "079092488816"
+        },
+        {
+          "ref": "b",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "079092488816"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000421",
+      "persona_id": "p-00765",
+      "tagged_text": "# cau hinh giam sat hanh trinh gps cho phuong tien tham gia bao hiem xe tai\n# quy trinh tiep nhan log dinh vi theo quy dinh cua bo phan tham dinh rui ro\n# he thong chi luu tru du lieu phat sinh tu thiet bi hop le theo dung bks da dang ky\n\ncau_hinh_giam_sat:\n  ma_goi_bao_hiem: \"⟦NEG:product_code|bhxt-tn-2026⟧\"\n  ngay_hieu_luc: \"⟦NEG:non_dob_date|01/03/2026⟧\"\n  ngay_cap_nhat_config: \"⟦NEG:non_dob_date|15/06/2026⟧\"\n  bks: \"⟦LICENSE_PLATE|50a-484.19⟧\"\n  loai_phuong_tien: \"xe tai cho hang duong dai\"\n  tan_suat_gui_gps_giay: 30\n  muc_timeout_ket_noi_giay: 120\n  che_do_ghi_log: \"lien_tuc\"\n  truong_du_lieu_bat_buoc:\n    - toa_do_hanh_trinh\n    - ma_thiet_bi_dinh_vi\n    - ten_tai_xe_phu_trach\n    - dia_chi_ip_ket_noi\n  quy_tac_canh_bao:\n    toc_do_toi_da_kmh: 80\n    thoi_gian_dung_xe_toi_da_phut: 45\n    gui_canh_bao_mat_tin_hieu: \"bat\"\n    ghi_nhan_status_he_thong: \"hoat_dong\"\n  luu_y_van_hanh: \"du lieu duoc dong bo tu dong ve may chu nghiep vu de phuc vu cong tac giam dinh va boi thuong bao hiem theo dung quy trinh.\"",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000425",
+      "persona_id": "p-00910",
+      "tagged_text": "Chào anh chị, tôi là ⟦PERSON|Nguyễn Thị Thoa⟧, sinh ngày ⟦DATE_OF_BIRTH|23/04/1983⟧, số điện thoại ⟦PHONE|0933.670.702⟧, số giấy phép lái xe ⟦DRIVER_LICENSE|4611.9723.2141⟧. Tôi đổi bằng hạng B2, đã có giấy khám sức khỏe và ảnh, khoong biết còn thiếu gì để nộp dduowcj ạ? Gọi tổng đài ⟦NEG:hotline|1800 6842⟧ chưa thấy nghe máy.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000427",
+      "persona_id": "p-01330",
+      "tagged_text": "[⟦NEG:non_dob_date|12/04/2026 09:15:08⟧] [Ghi nhận] [Tổ tiếp nhận 1] Tiếp nhận phản ánh về đơn hàng giao lỗi thuộc mã đơn ⟦NEG:ref_id|ĐH-20260412-8491⟧, giá trị hàng hóa ⟦NEG:amount|1.450.000 đồng⟧. Chuyển hồ sơ sang tổ sau kiểm tra quy trình đóng gói.\n[12/04/2026 10:02:44] [Bàn giao] [Tổ đối soát 2] Đã đối chiếu biên bản kiểm kê theo mã phiếu ⟦NEG:ref_id|YC-40928⟧, xác nhận sai sót thuộc khâu phân loại. Thông tin họ tên và địa chỉ khách hàng được lưu riêng, chỉ chuyển kèm SĐT ⟦PHONE|0845 442 860⟧ để liên hệ xử lý.\n[12/04/2026 11:20:19] [Tiếp nhận] [Bộ phận đền bù] Đã tiếp nhận bàn giao từ hai tổ trước và lập phương án bồi thường mức ⟦NEG:amount|200.000 đồng⟧. Bộ phận đền bù chịu trách nhiệm gọi xác nhận và hoàn tất thủ tục hoàn tiền trong ngày.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000429",
+      "persona_id": "p-01801",
+      "tagged_text": "Thông báo xác nhận đặt lịch khám sức khỏe định kỳ\n\n⟦NEG:provider_org|Phòng khám Đa khoa Tâm An⟧ xác nhận đã tiếp nhận yêu cầu đặt lịch checkup sức khỏe định kỳ với chi phí ⟦NEG:amount|1.850.000 đồng⟧ mỗi suất. Thời gian khám dự kiến vào ngày ⟦NEG:non_dob_date|18/05/2026⟧ tại khu khám doanh nghiệp của phòng khám.\n\nHiện hệ thống mới ghi nhận trước một thành viên trong danh sách, KH: ⟦PERSON|Trần Văn Đông⟧, để giữ suất khám buổi sáng. Để chuẩn bị hồ sơ và xuất hóa đơn VAT kịp thời, Quý công ty vui lòng gửi file danh sách đầy đủ gồm họ tên, ngày sinh, chức danh qua email trước ngày ⟦NEG:non_dob_date|14/05/2026⟧.\n\nBộ phận kế toán của Quý công ty vui lòng gửi bổ sung MST và STK của đơn vị khi làm thủ tục thanh toán. Mức đặt cọc trước đợt khám là ⟦NEG:amount|5.000.000 đồng⟧, phần còn lại thanh toán sau khi nhận hóa đơn.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000433",
+      "persona_id": "p-01181",
+      "tagged_text": "Đề nghị trợ lý AI soạn draft phần tự nhận xét sơ yếu lý lịch theo form:\nMã HS: ⟦NEG:ref_id|SYLL-2026-0418⟧\nHọ tên/Email: ⟦PERSON|Trần Văn Lộc⟧/⟦EMAIL|loctran79@icloud.com⟧\nĐV công tác: ⟦ORGANIZATION|Công ty Luật TNHH Minh Chính⟧\nCV: ⟦JOB_TITLE|Luật sư⟧\nChính trị: ⟦POLITICAL_VIEW|Đảng viên Đảng Cộng sản Việt Nam⟧ (vào Đảng ⟦NEG:non_dob_date|19/05/2008⟧)",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000435",
+      "persona_id": null,
+      "tagged_text": "⟦NEG:provider_org|Ngân hàng Quân đội⟧ thông báo điều chỉnh giờ giao dịch tại các phòng giao dịch khu vực ⟦NEG:place_name|Hà Nội⟧ dịp nghỉ lễ ngày ⟦NEG:non_dob_date|02/09/2026⟧, đóng quầy từ 11 giờ 30 phút.\nGiao dịch trên ứng dụng vẫn hoạt động bình thường, khi cần hỗ trợ vui lòng gọi tổng đài ⟦NEG:hotline|1800747138⟧.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000439",
+      "persona_id": null,
+      "tagged_text": "TỜ KHAI YÊU CẦU CẤP PHIẾU LÝ LỊCH TƯ PHÁP\n(Dùng cho cá nhân có yêu cầu cấp phiếu tại ⟦NEG:provider_org|Trung tâm Lý lịch tư pháp quốc gia⟧)\n\nPHẦN I: THÔNG TIN CÁ NHÂN\nHọ và tên: ⟦NEG:placeholder|<HỌ VÀ TÊN>⟧\nNS: ⟦NEG:placeholder|<ngày/tháng/năm>⟧\nGiới tính: ⟦NEG:placeholder|[Nam/Nữ]⟧\nQuốc tịch: ⟦NEG:placeholder|<quốc tịch>⟧\nCCCD: ⟦NEG:placeholder|<12 chữ số CCCD>⟧\nSĐT: ⟦NEG:placeholder|[SĐT]⟧\nĐ/c thường trú: ⟦NEG:placeholder|<ghi rõ số nhà, đường, phường/xã, tỉnh/thành phố>⟧\nLoại phiếu yêu cầu: ⟦NEG:placeholder|[Phiếu số 1 / Phiếu số 2]⟧\n\nPHẦN II: HƯỚNG DẪN CÁCH ĐIỀN\nNgười yêu cầu điền đầy đủ thông tin bằng chữ in hoa có dấu tại mục họ và tên, không tẩy xóa trên tờ khai. Mục số giấy tờ tùy thân cần ghi chính xác theo thẻ đang còn hiệu lực. Nếu cần giải đáp về hồ sơ hoặc cách nộp trực tiếp, vui lòng liên hệ tổng đài hỗ trợ ⟦NEG:hotline|1800 782 223⟧ trong giờ hành chính.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

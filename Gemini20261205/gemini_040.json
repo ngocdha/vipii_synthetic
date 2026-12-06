@@ -1,0 +1,68 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000829",
+      "persona_id": "p-00784",
+      "tagged_text": "# Dependent family-deduction registration filing for tax authority portal\nfiling_date = \"⟦NEG:non_dob_date|2026-03-14⟧\"\neffective_date = \"⟦NEG:non_dob_date|2026-04-01⟧\"\n\nentry = {\n    \"filing_type\": \"dependent_deduction\",\n    \"relation_code\": \"CHILD\",\n    \"f3\": \"⟦NATIONAL_ID|031 325 345 919⟧\",\n}\n\ndispatch_registration(entry, filing_date, effective_date)",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000833",
+      "persona_id": null,
+      "tagged_text": "⟦NEG:provider_org|Viettel Telecom⟧ - Mau hop dong thue ba0 tra sau\nMa phieu: ⟦NEG:ref_id|YC2026752595⟧\nHo ten: ⟦NEG:placeholder|[Ho va ten]⟧ | CCCD: ⟦NEG:placeholder|<So CCCD>⟧\nD/c: ⟦NEG:placeholder|[Dia chi]⟧ | SDT: ⟦NEG:placeholder|09xxxxxxxx⟧\nQuyen loi: goi data toc do cao ⟦NEG:amount|493.000d⟧/thang, doi eSIM va check billing qua app. Khach harig carn ket thanh toan dung han.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000839",
+      "persona_id": null,
+      "tagged_text": "Chào bạn nha, nếu gặp va chạm thì nhớ giữ nguyên hiện trường, đừng di chuyển xe nhé. Ban chup anh hien truong roi goi hotline ⟦NEG:hotline|1900957786⟧ cua ⟦NEG:provider_org|Bảo Việt⟧ de ben minh check va tao claim trên app ạ. Dù ở ⟦NEG:place_name|Hà Nội⟧ hay ⟦NEG:place_name|Đà Nẵng⟧ đều có cứu hộ trực 24/7 nha!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000843",
+      "persona_id": "p-00705",
+      "tagged_text": "Tieu de: Bang ke chi tra boi thuong tuan 12\nTu: ⟦PERSON|le thi thu ha⟧\nDen: ⟦PERSON|Nguyen Minh Quan⟧\n\nAnh ⟦PERSON|Quan⟧ oi, em gui bang ke cong no boi thuong tuan nay de ben minh duyet chi tra nha. Cu the tung khoan duoc huong nhu duoi day a:\n\n- ⟦NEG:ref_id|HS2026031801⟧ / ⟦OTHER_ID|BH084588790⟧ / ⟦PERSON|Tran Dinh Binh⟧ / ⟦BANK_ACCOUNT|4620.2157.8757⟧ (⟦NEG:provider_org|VietinBank⟧) / ⟦FINANCIAL_INFO|14.500.000 dong⟧ - gui giay bao qua ⟦EMAIL#a|tran cham binh cham 95 a cong proton cham me⟧ (khach bao ghi vay cho khoi bi loc thu).\n- ⟦NEG:ref_id|HS2026031804⟧ / ⟦OTHER_ID|BH084589147⟧ / ⟦PERSON|pham thi ngoc lan⟧ / ⟦BANK_ACCOUNT|1903.4827.6510.14⟧ (⟦NEG:provider_org|Techcombank⟧) / ⟦FINANCIAL_INFO|8.200.000 dong⟧ - gui giay bao qua ⟦EMAIL|ngoclan.pham89@gmail.com⟧.\n- ⟦NEG:ref_id|HS2026031809⟧ / ⟦OTHER_ID|BH084589462⟧ / ⟦PERSON|Hoang van Tuan⟧ / ⟦BANK_ACCOUNT|2156.4839.7104.28⟧ (⟦NEG:provider_org|BIDV⟧) / ⟦FINANCIAL_INFO|21.650.000 dong⟧.\n\nRieng cua ⟦PERSON|Tran Dinh Binh⟧ con du han muc boi thuong nam nay la ⟦FINANCIAL_INFO|45.500.000 dong⟧ nhe anh. Co gi anh kiem tra lai roi duyet chi giup em som a.\n\nCam on anh,\n⟦PERSON|Ha⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "obfuscated",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "tran.binh.95@proton.me"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000845",
+      "persona_id": null,
+      "tagged_text": "{\n  \"san_giao_dich\": \"⟦NEG:provider_org|tiki⟧\",\n  \"ma_bieu_phi\": \"⟦NEG:product_code|st355⟧\",\n  \"ghi_chu\": \"bảng phí vận chuyển theo khu vực va trong luong kien hang\",\n  \"gia_tri_toi_da\": \"⟦NEG:amount|18.300.000 vnd⟧\",\n  \"bang_cuoc\": [\n    {\"khu_vuc\": \"⟦NEG:place_name|hà nội⟧\", \"trong_luong\": \"dưới 2 kg\", \"phi\": \"⟦NEG:amount|22.000 vnd⟧\"},\n    {\"khu_vuc\": \"⟦NEG:place_name|da nang⟧\", \"trong_luong\": \"2 den 5 kg\", \"phi\": \"⟦NEG:amount|35.000 vnd⟧\"}\n  ]\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000847",
+      "persona_id": "p-01947",
+      "tagged_text": "DON XIN NGHI CHE DO THEO QUY DINH\n\nMa ho so: ⟦NEG:ref_id|NS20260418⟧\nNgay lap don: ⟦NEG:non_dob_date|10/04/2026⟧\nKinh gui: Quan ly truc tiep va Bo phan Nhan su\nHo va ten nguoi lam don: ⟦PERSON|VO THI THUY⟧\nDon vi cong tac: Theo ho so quan ly nhan su hien hanh tai cong ty\nMa so bao hiem xa hoi: Cap nhat kem ban sao so khi nop ho so goc\nTinh trang hon nhan: Bo sung theo giay to kem theo khi doi chieu\nThoi gian xin nghi du kien: Tu ngay ⟦NEG:non_dob_date|01/05/2026⟧ den het ngay ⟦NEG:non_dob_date|31/10/2026⟧\nLy do: Xin nghi huong che do bao hiem xa hoi theo quy dinh hien hanh. Cac giay to xac nhan lien quan se duoc nop bo sung truoc ngay ⟦NEG:non_dob_date|25/04/2026⟧ de bo phan nhan su tong hop giai quyet quyen loi kip thoi.\nCam ket: Ban giao day du cong viec dang phu trach truoc thoi gian nghi va quay lai lam viec dung han.\n\nNguoi lam don\n(Ky ten)",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000851",
+      "persona_id": null,
+      "tagged_text": "⟦NEG:provider_org|Đại học Kinh tế Quốc dân⟧ - Huong dan cap lai bang t0t nghiep\nMa bieu mau: ⟦NEG:ref_id|YC2026341096⟧\nBuoc 1: Tai form va gui file scan qua portal online.\nBuoc 2: Đóng lệ phí ⟦NEG:amount|428.000đ⟧ tại quầy.\nNhận kết quả tại Phòng Dào tạo, nhà A1, co so ⟦NEG:place_name|Hà Nội⟧ (gio harh chinh).",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000853",
+      "persona_id": "p-01382",
+      "tagged_text": "CONG HOA XA HOI CHU NGHIA VIET NAM\nDoc lap - Tu do - Hanh phuc\n\n⟦NEG:place_name|Ca Mau⟧, ngay ⟦NEG:non_dob_date|15/05/2025⟧\n\nBIEN BAN TIEP NHAN HO SO NHAP HOC\nSo ho so: ⟦NEG:ref_id|HSNH-2025-0341⟧\n\nHom nay, ngay ⟦NEG:non_dob_date|15/05/2025⟧, tai ⟦ORGANIZATION|Truong Tieu hoc Hoa Thanh⟧, bo phan tuyen sinh da tiep nhan ho so nhap hoc cua hoc sinh nhu sau:\n\n1. Thong tin hoc sinh:\n- Ho ten: ⟦PERSON|TRAN QUYNH GIANG⟧; NS: ⟦DATE_OF_BIRTH|28/03/2018⟧; GT: ⟦GENDER|Nu⟧; Dan toc: ⟦ETHNICITY|Kinh⟧.\n- Que quan: ⟦NEG:place_name|Kien Giang⟧.\n- D/c: ⟦ADDRESS|to 11, 142 Nguyen Trai, xa Hoa Thanh, thanh pho Ca Mau, tinh Ca Mau⟧.\n\n2. Thong tin phu huynh:\n- Ong ⟦PERSON|TRAN VAN PHUC HUNG⟧ (cha cua em ⟦PERSON|GIANG⟧); NS: ⟦DATE_OF_BIRTH|01/12/1993⟧; SDT: ⟦PHONE|+84 376 444 240⟧.\n\nNha truong xac nhan da nhan du giay khai sinh ban sao va ho so lien quan. Phu huynh vui long theo doi thong bao xep lop du kien cong bo ngay ⟦NEG:non_dob_date|20/06/2025⟧.\n\nDai dien phu huynh: ⟦PERSON|TRAN VAN PHUC HUNG⟧\n⟦JOB_TITLE|Can bo tuyen sinh⟧: ⟦PERSON|NGUYEN THI BICH NGOC⟧",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

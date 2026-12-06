@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-astra-train-000018",
+      "persona_id": "p-01018",
+      "tagged_text": "cô ơi, em là ⟦PERSON|phạm kim nhàn⟧, mẹ cháu ⟦PERSON|nguyễn gia dương⟧ (⟦AGE|15⟧ tuổi, lớp 10a3). con bị ⟦HEALTH|sốt cao⟧ từ tối qua, em xin phép cho con nghỉ buổi sáng ⟦NEG:non_dob_date|26/09/2026⟧ để em đưa đi khám ạ.\nsđt ⟦PHONE#a|+84 849 *** 468⟧ trên sổ liên lạc là của cháu, cô cần trao đổi thì gọi sđt ⟦PHONE|+84 347 348 159⟧ của em nhé.\nà cô ơi, khoản học phí ⟦NEG:amount|8.200.000 đồng⟧ hôm trước cô nhắc, đầu tuần em ghé văn phòng đóng dduowcj không ạ?",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84849451468"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-astra-train-000019",
+      "persona_id": null,
+      "tagged_text": "Chủ đề: Hỏi về thanh toán khi nhận hàng\n\nChào trợ lý,\nThanh toán khi nhận hàng (COD) là gì vậy? Nếu đặt sản phẩm mã ⟦NEG:product_code|GOI607⟧ giá ⟦NEG:amount|553k⟧ trên ⟦NEG:provider_org|Shopee⟧ thì người mua có rủi ro gì khi phải trả tiền trước khi được mở gói hàng?\n\nCảm ơn bạn.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-astra-train-000020",
+      "persona_id": "p-01976",
+      "tagged_text": "{\n  \"request\": \"Bộ xử lý chuyển tiền từ chối dữ liệu thực tế dưới đây ở bước kiểm tra SĐT. Please fix the validation code without changing the incoming payload.\",\n  \"validation\": \"valid = payload['SĐT'].isdigit()\",\n  \"payload\": {\n    \"Mã GD\": \"⟦NEG:ref_id|GD2026383257⟧\",\n    \"SĐT\": \"⟦PHONE|0814 790 439⟧\",\n    \"IP\": \"⟦IP_ADDRESS|113.131.221.243⟧\",\n    \"Email\": \"⟦EMAIL|hau.tran@gmail.com⟧\"\n  }\n}",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

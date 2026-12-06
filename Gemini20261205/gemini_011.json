@@ -1,0 +1,76 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000203",
+      "persona_id": null,
+      "tagged_text": "Mục,Nội dung,Ghi chú\nMã mẫu,⟦NEG:ref_id|TK2026855992⟧,Thuê bao trả sau\nNhà mạng,⟦NEG:provider_org|VinaPhone⟧,Đơn vị cung cấp\nHọ và tên,⟦NEG:placeholder|<họ tên>⟧,Chưa điền\nSố căn cước,⟦NEG:placeholder|[số giấy tờ]⟧,Chưa điền\nĐịa chỉ,⟦NEG:placeholder|[địa chỉ]⟧,Chưa điền\nHạn mức cước,⟦NEG:amount|45.800.000 VND⟧,Mức tối đa\nQuyền lợi,Miễn phí nội mạng,Điều khoản sẵn",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000207",
+      "persona_id": "p-01289",
+      "tagged_text": "Duoi day la ban viet lai phan nhan xet cuoi hoc ky de thay co gui tin nhan cho phu huynh nhe nhang va khich le hon. Noi dung giu nguyen thong tin tu phieu tong ket ma ⟦NEG:ref_id|PNX20260118⟧ lap ngay ⟦NEG:non_dob_date|18/01/2026⟧:\n\nChao quy phu huynh, trong hoc ky vua qua con co nhieu co gang dang ghi nhan trong hoc tap va sinh hoat tren lop. Con moi ⟦AGE|9⟧ tuoi nhung tiep thu bai kha nhanh, le phep voi thay co va hoa dong cung cac ban. Tuy nhien, doi luc con van con hoi voi vang khi trinh bay bai toan nen con de sot chi tiet nho. Neu o nha gia dinh cung con luyen tap them thoi quen doc ky de va kiem tra lai bai sau khi lam, con se tien bo rat nhanh trong hoc ky toi. Cam on gia dinh da luon dong hanh cung nha truong.\n\nThay co co the dieu chinh them muc khen ngoi cu the neu can truoc khi gui.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000209",
+      "persona_id": null,
+      "tagged_text": "Ma phieu: ⟦NEG:ref_id|YC2026173434⟧\nTieu de: Loi API timeout dich vu tra cuu ty gia\nNội dung: Bên kỹ thuật check giúp em với ạ, log gọi tỷ giá ngân hàng lúc ⟦NEG:non_dob_date|12/04/2026 09:42⟧ báo lỗi 504 khi tính thử ⟦NEG:amount|854k⟧. Bản ghi chỉ để ⟦NEG:placeholder|<user_id>⟧, ko có dữ liệu khách nha.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000211",
+      "persona_id": "p-01900",
+      "tagged_text": "alo c ⟦PERSON|phan khánh nhung⟧ ơi we just checked the building system for your place at ⟦ADDRESS|số 287 ngõ 260 nguyễn thái học, phường trúc bạch, quận ba đình, hà nội⟧ á mà thấy bên c vẫn còn nợ mấy tháng rùi ko đóng j hết trơn, right now our system still flags the one ending in ⟦OTHER_ID#a|74066⟧ with an overdue balance of ⟦FINANCIAL_INFO|3,6 triệu⟧ nè c mỗi tháng phí quản lý chỉ có ⟦NEG:amount|1,2 triệu⟧ thui á, if you don't settle this before ⟦NEG:non_dob_date|25/05/2026⟧ thì bên bql sợ hok gia hạn đc thẻ xe cho nhà mk đâu nha nên c tranh thủ ck sớm giúp e nhé, please let us know once it's done or confirm lại qua ⟦PHONE|0967.415.328⟧ để e bít cập nhật cho c lun nha tks c nhìu nè",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "35239374066"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000213",
+      "persona_id": null,
+      "tagged_text": "ban xem huong dan dang ky bhyt ban dau va chuyen cap chuyen mon len ⟦NEG:provider_org|benh vien bach mai⟧ tren app nha, lich tiep nhan moi tu ⟦NEG:non_dob_date|14/11/2026⟧ do. di dung tuyen muc huong cao, phi kham tam ⟦NEG:amount|246k⟧ thoi a, can check them cu goi ⟦NEG:hotline|1800098866⟧ nhe.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000215",
+      "persona_id": "p-01384",
+      "tagged_text": "Phòng nhân sự ơi, em vừa gửi phiếu ⟦NEG:ref_id|YCBH20260419⟧ đăng ký thêm bé nhỏ vào gói bảo hiểm sức khỏe công ty ạ\nMoi nguoi doi chieu giup e nha, sn e ne ⟦DATE_OF_BIRTH|13/10/1996⟧, giay khai sinh cua be chieu e gui tiep a",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000221",
+      "persona_id": null,
+      "tagged_text": "MAU DON XIN VIEC\nDON VI TUYEN DUNG: ⟦NEG:provider_org|CONG TY CO PHAN TAP DOAN HOA PHAT⟧\n\nI. THONG TIN UNG VIEN\nHo va ten: ⟦NEG:placeholder|<Ho va ten>⟧\nNgay sinh: ⟦NEG:placeholder|[ngay/thang/nam]⟧\nCCCD: ⟦NEG:placeholder|00xxxxxxxxxx⟧\nSDT: ⟦NEG:placeholder|09xxxxxxxx⟧\nThu dien tu: ⟦NEG:placeholder|<Thu dien tu>⟧\nD/c hien tai: ⟦NEG:placeholder|[Dia chi cu tru]⟧\nVi tri ung tuyen: ⟦NEG:placeholder|[Vi tri]⟧\n\nII. TRINH DO VA KINH NGHIEM\nHoc van: ⟦NEG:placeholder|[Trinh do dao tao]⟧\nKinh nghiem cong tac: ⟦NEG:placeholder|[Tom tat qua trinh lam viec]⟧\n\nIII. HUONG DAN DIEN MAU\nUng vien dien day du thong tin bang chu in hoa ro rang, khong tay xoa. Cac muc co dau ngoac can thay bang thong tin thuc te truoc khi nop ve phong nhan su. Neu can ho tro ve cach nop ho so, vui long lien he tong dai tuyen dung ⟦NEG:hotline|19005379⟧ trong gio hanh chinh.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000225",
+      "persona_id": "p-01200",
+      "tagged_text": "Ad ơi cứu mk zới, mk là ⟦PERSON|Nguyễn Công Tài⟧, MSSV ⟦OTHER_ID|25140839⟧, TK LMS ⟦USERNAME|tainguyen_07⟧ bị quên pass hok vào đc á. Hệ thống báo gửi mã về mail ⟦EMAIL#a|tai***39@st.neu.edu.vn⟧ mà mk ko mở đc lun, nãy gửi phiếu ⟦NEG:ref_id|HT20264821⟧ rùi, ad reset giúp mk nha",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "tainc25140839@st.neu.edu.vn"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

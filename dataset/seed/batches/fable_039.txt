@@ -1,0 +1,327 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8401932639, 8121140528. TAX_CODE, company: 3142077726, 0593612459. CARD_NUMBER: 9704159809111705 (domestic), 4658568236993542 (Visa).
+
+### Item ac-seed-000818
+Card:
+{
+ "axis_card_id": "ac-seed-000818",
+ "fmt": "sms_zalo",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "intl",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "CARD_NUMBER",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Bộ phận thu hồi nợ nhắc khách về dư nợ thẻ tín dụng quá hạn, gửi tin nhắn tới khách và thư tới địa chỉ nhà, ghi lại trong nhật ký"
+}
+Persona (use it exactly):
+{"persona_id": "p-01909", "name": "Tăng Thị Lụa", "gender": "female", "birth_year": 1995, "birth_province_code": "001", "carrier": "vinaphone", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000818",
+ "CARD_NUMBER": "2437826938862528",
+ "PHONE": "+84837695986",
+ "notes": [
+  "The persona's part in this scene: credit card debtor.",
+  "CARD_NUMBER is an international Mastercard card."
+ ]
+}
+
+### Item ac-seed-000822
+Card:
+{
+ "axis_card_id": "ac-seed-000822",
+ "fmt": "chat_turn",
+ "domain": "insurance",
+ "register": "neutral",
+ "diacritics": "telex_leftover",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "product_code",
+  "hotline"
+ ],
+ "scenario": "Khách nhắn đại lý bảo hiểm nhân thọ muốn đổi người thụ hưởng hợp đồng sang vợ, gửi họ tên vợ, số căn cước hai người và số hợp đồng"
+}
+Persona (use it exactly):
+{"persona_id": "p-01020", "name": "Phùng Văn Vinh", "gender": "male", "birth_year": 1991, "birth_province_code": "092", "carrier": "vinaphone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000822",
+ "NATIONAL_ID": "092091073404",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "spouse",
+   "name": "Trần Thị Thu",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1991-08-01",
+   "NATIONAL_ID": "092191762452"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: man policyholder changing beneficiary to wife.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000824
+Card:
+{
+ "axis_card_id": "ac-seed-000824",
+ "fmt": "table_csv",
+ "domain": "insurance",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Đại lý nhắn khách nhắc phí bảo hiểm sắp đến hạn đóng, nêu họ tên, số hợp đồng, số tiền cần đóng và nội dung chuyển khoản ghi số điện thoại của khách"
+}
+Persona (use it exactly):
+{"persona_id": "p-00778", "name": "Quách Văn Hào", "gender": "male", "birth_year": 1984, "birth_province_code": "010", "carrier": "viettel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000824",
+ "PHONE": "+84340783694",
+ "notes": [
+  "The persona's part in this scene: policyholder with premium due."
+ ]
+}
+
+### Item ac-seed-000828
+Card:
+{
+ "axis_card_id": "ac-seed-000828",
+ "fmt": "code",
+ "domain": "education",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Log hệ thống LMS ghi nhiều lần đăng nhập sai của một tài khoản sinh viên, có tên đăng nhập, mã sinh viên, địa chỉ IP và mã thiết bị"
+}
+Persona (use it exactly):
+{"persona_id": "p-00949", "name": "Nguyễn Gia Mai Hân", "gender": "female", "birth_year": 2005, "birth_province_code": "079", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000828",
+ "OTHER_ID": {
+  "kind": "mã sinh viên",
+  "value": "18950830"
+ },
+ "notes": [
+  "The persona's part in this scene: student LMS account holder."
+ ]
+}
+
+### Item ac-seed-000830
+Card:
+{
+ "axis_card_id": "ac-seed-000830",
+ "fmt": "code",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "EMAIL",
+  "PHONE",
+  "USERNAME"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Phần mềm quản lý vụ việc của văn phòng luật xuất hồ sơ thân chủ ra JSON gồm mã vụ việc, họ tên, điện thoại, email và công ty đối tác"
+}
+Persona (use it exactly):
+{"persona_id": "p-00706", "name": "Tạ Thị Loan", "gender": "female", "birth_year": 1994, "birth_province_code": "049", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000830",
+ "EMAIL": "loanta94@gmail.com",
+ "PHONE": "+84979198697",
+ "USERNAME": "loanta_94",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Văn Phú",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1985-10-09",
+   "EMAIL": "phunguyen85@gmail.com",
+   "PHONE": "+84982939072",
+   "USERNAME": "bephu85"
+  },
+  {
+   "relation": "other",
+   "name": "Nguyễn Hoài Mai",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2003-06-12",
+   "EMAIL": "mai.nguyen42@yahoo.com.vn",
+   "PHONE": "+84946766492",
+   "USERNAME": "bemai03"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: law firm client.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000832
+Card:
+{
+ "axis_card_id": "ac-seed-000832",
+ "fmt": "table_csv",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "ref_id"
+ ],
+ "scenario": "Bảng khung lương theo cấp bậc của công ty xuất CSV, chỉ có tên bậc, mức tối thiểu và tối đa, không gắn với cá nhân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "537k", "product_code": "ST597N", "ref_id": "HD2026537502"}
+
+### Item ac-seed-000834
+Card:
+{
+ "axis_card_id": "ac-seed-000834",
+ "fmt": "ocr",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "place_name",
+  "hotline",
+  "provider_org"
+ ],
+ "scenario": "Thông báo dán ở bưu cục về lịch nghỉ lễ và thời gian nhận kiện hàng, được quét thành văn bản"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "17/12/2026", "hotline": "19007747"}
+
+### Item ac-seed-000836
+Card:
+{
+ "axis_card_id": "ac-seed-000836",
+ "fmt": "support_ticket",
+ "domain": "insurance",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "place_name",
+  "ref_id"
+ ],
+ "scenario": "Anh Thái bị tai nạn xe máy ở Thái Bình, nộp hồ sơ bồi thường TNDS gồm biên bản, biển số, giấy phép lái xe, vị trí và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-00968", "name": "Lê Thế Thái", "gender": "male", "birth_year": 1975, "birth_province_code": "075", "carrier": "viettel", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000836",
+ "PHONE": "+84364406950",
+ "notes": [
+  "The persona's part in this scene: Thai, man in motorbike accident."
+ ]
+}

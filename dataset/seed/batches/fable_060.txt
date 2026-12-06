@@ -1,0 +1,108 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8934451689, 8778691546. TAX_CODE, company: 0458778144, 3621707358. CARD_NUMBER: 9704372854838961 (domestic), 4188149862152593 (Visa).
+
+### Item ac-seed-000238
+Card:
+{
+ "axis_card_id": "ac-seed-000238",
+ "fmt": "multi_turn",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "hotline",
+  "product_code"
+ ],
+ "scenario": "Chị Ngân đến ngân hàng nhờ giao dịch viên cập nhật số điện thoại nhận tin nhắn biến động số dư, phải đọc số tài khoản và giấy tờ tùy thân"
+}
+Persona (use it exactly):
+{"persona_id": "p-01524", "name": "Trần Thị Ngân", "gender": "female", "birth_year": 2005, "birth_province_code": "083", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000238",
+ "PHONE": "+84358542797",
+ "notes": [
+  "The persona's part in this scene: Ms Ngan."
+ ]
+}
+
+### Item ac-seed-000256
+Card:
+{
+ "axis_card_id": "ac-seed-000256",
+ "fmt": "log",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "split"
+ ],
+ "labels_required": [
+  "BANK_ACCOUNT",
+  "PERSON",
+  "OTHER_ID",
+  "EMAIL",
+  "FINANCIAL_INFO",
+  "USERNAME",
+  "IP_ADDRESS"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Log payroll ghi lỗi chuyển khoản lương hàng loạt, một số dòng sai số tài khoản ngân hàng, có mã nhân viên và số tiền cần chuyển"
+}
+Persona (use it exactly):
+{"persona_id": "p-01432", "name": "Nghiêm Gia Tiên", "gender": "female", "birth_year": 1978, "birth_province_code": "051", "carrier": "mobifone", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000256",
+ "BANK_ACCOUNT": "2096553134",
+ "OTHER_ID": {
+  "kind": "mã nhân viên",
+  "value": "NV77356"
+ },
+ "EMAIL": "nghiem.tien.78@gmail.com",
+ "USERNAME": "tien.nghiem99",
+ "IP_ADDRESS": "222.246.112.42",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Thái Thị Lài",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1967-10-09",
+   "BANK_ACCOUNT": "629100270186",
+   "EMAIL": "thai.lai.67@icloud.com",
+   "USERNAME": "lai6795",
+   "IP_ADDRESS": "123.82.222.77",
+   "bank": "VietinBank"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: employee in payroll log.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

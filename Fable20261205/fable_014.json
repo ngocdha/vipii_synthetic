@@ -1,0 +1,63 @@
+{"records": [
+{
+"axis_card_id": "ac-seed-000286",
+"persona_id": "p-00364",
+"tagged_text": "Mã yêu cầu: ⟦NEG:ref_id|TG-2612-04881⟧\nNgày gửi: ⟦NEG:non_dob_date|03/12/2026⟧\nChủ đề: Tố giác bị lừa đầu tư qua mạng\n\nNội dung khách gửi:\nAnh chị ơi giúp em với ạ, em là ⟦PERSON|Nguyễn Luân⟧, em bị lừa vụ đầu tư trên mạng. Bên đó rủ em vào nhóm nạp tiền làm nhiệm vụ, hôm ⟦NEG:non_dob_date|28/11⟧ em chuyển 3 lần tổng cộng ⟦NEG:amount|85 triệu⟧ từ tài khoản Sacombank của em (số tài khoản đuôi ⟦BANK_ACCOUNT#a|6111⟧) sang số tài khoản ⟦BANK_ACCOUNT|5378327802037⟧ Vietcombank, tên người nhận là ⟦PERSON|Mạc Phương Út⟧. Chuyển xong tụi nó chặn em luôn, số điện thoại bên đó em chỉ còn thấy ⟦PHONE#b|0868***274⟧ trong ảnh chụp màn hình thôi. Tên tài khoản mạng xã hội với IP trong nhật ký đăng nhập em gửi file kèm sau nha. Giờ em muốn nộp đơn tố giác thì cần giấy tờ gì, nộp ở đâu ạ? Em cảm ơn.\n\nPhản hồi: Chào anh ⟦PERSON|Luân⟧, bên em nhận thông tin rồi nha, anh giữ nguyên sao kê với ảnh chụp, chiều nay có luật sư gọi hướng dẫn anh làm đơn ạ.",
+"attrs": [
+{"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "180058476111"},
+{"ref": "b", "form": "masked", "disclosed": true, "owner": "person", "normalized": "+84868531274"}
+],
+"persona": null
+},
+{
+"axis_card_id": "ac-seed-000288",
+"persona_id": "p-00460",
+"tagged_text": "Dưới đây là thông tin người nhận đã chuyển sang dạng dùng cho đơn hàng quốc tế ⟦NEG:ref_id|ORD-7739420158⟧, bạn đối chiếu lại nhé.\n\nBản gốc bạn gửi:\n⟦PERSON|Nguyễn Thị Thêu⟧\n⟦ADDRESS|21 Lê Hồng Phong, phường Quy Nhơn Tây, tỉnh Gia Lai⟧\n⟦PHONE|+84 832 001 251⟧\n⟦NATIONAL_ID|077168364869⟧\n⟦DATE_OF_BIRTH|14/09/1968⟧\n⟦EMAIL|theunguyen.qn68@gmail.com⟧\n\nBản điền vào ô người nhận và tờ khai hải quan (không dấu, tên theo thứ tự quốc tế):\n⟦PERSON|Thi Theu Nguyen⟧\n⟦ADDRESS|21 Le Hong Phong, Phuong Quy Nhon Tay, Tinh Gia Lai⟧, ⟦NEG:place_name|Viet Nam⟧\n⟦PHONE|+84832001251⟧\n⟦NATIONAL_ID|077168364869⟧\n⟦DATE_OF_BIRTH|1968-09-14⟧\n⟦EMAIL|theunguyen.qn68@gmail.com⟧\n\nLưu ý: phần địa chỉ nên giữ nguyên tên phường, tỉnh bằng tiếng Việt không dấu để bưu tá trong nước dễ đọc. Ở mục mô tả hàng hóa, mã sản phẩm ⟦NEG:product_code|HB-2207X⟧ ghi kèm số lượng và giá trị, chọn mục đích dùng cá nhân. Dãy 12 số ở dòng thứ tư dùng để thông quan, bạn nhập liền, không thêm dấu cách.",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-seed-000290",
+"persona_id": "p-00095",
+"tagged_text": "Tom tat mail nay de em bao giam doc nha:\n\nTieu de: Xac minh ung vien\nChi oi, ung vien ⟦PERSON|Kim Van Dinh⟧ (dia chi email ⟦EMAIL|dinhvkim1969@gmail.com⟧) xong roi a. Phieu ly lich tu phap cap ⟦NEG:non_dob_date|18/11/2026⟧: ⟦CRIMINAL_RECORD|khong co an tich⟧. Cong ty cu ⟦ORGANIZATION|Co khi Dai Thanh⟧ xac nhan nghi dung quy dinh.\n⟦PERSON|Thao⟧ (Nhan su)",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-seed-000292",
+"persona_id": null,
+"tagged_text": "khách: shop ơi gói ⟦NEG:product_code|st321-a⟧ của mình còn bao nhiêu data 4g, tra sao ạ\ncskh: dạ bạn soạn kttk gửi ⟦NEG:other|191⟧ hoặc mở app xem mục dung lượng nha\nkhách: hết data thì mua thêm được ko\ncskh: được ạ, gói thêm ⟦NEG:amount|38k⟧, cần hỗ trợ bạn gọi ⟦NEG:hotline|19009417⟧ nhé",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-seed-000298",
+"persona_id": null,
+"tagged_text": "Mn ơi mk tổng hợp lại vụ BHYT cho ai chưa bít nè. Đầu tiên là đk nơi khám chữa bệnh ban đầu, thường là trạm y tế hay bv cấp ban đầu gần nhà, mún đổi thì đổi dc vào đầu mỗi quý nha. Đi khám đúng nơi đk thì thẻ thường dc hưởng 80%, còn tự lên bv cấp chuyên sâu mà k có giấy chuyển thì hưởng ít hơn nhìu lắm á. Mún chuyển cơ sở thì xin giấy chuyển ở nơi khám ban đầu r mang theo thẻ là ok. Vd ca mổ hết ⟦NEG:amount|25.500.000 VND⟧ mà đi đúng quy định thì mk chỉ trả phần cùng chi trả thui, đỡ lắm lun. Thẻ hộ gia đình đợt này hạn tới ⟦NEG:non_dob_date|19/12/2026⟧, nhớ gia hạn trước ngày đó nha, k là mất quyền lợi 5 năm liên tục đó. Có j hok hỉu thì gọi tổng đài ⟦NEG:provider_org|BHXH Việt Nam⟧ ⟦NEG:hotline|1800943395⟧ hỏi cho chắc nhé, miễn phí á",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-seed-000300",
+"persona_id": "p-01412",
+"tagged_text": "Em bàn giao ca chiều ⟦NEG:non_dob_date|05/12⟧ nhé chị, còn 3 khách đang chờ xử lý ạ.\n1. Chị ⟦PERSON|Nguyễn Thúy Ngân⟧, mã khách hàng ⟦OTHER_ID|KH210598341⟧, số điện thoại liên hệ ⟦PHONE|+84 775 433 359⟧. Chị ⟦PERSON|Ngân⟧ là ⟦JOB_TITLE|nhân viên marketing⟧, cần đăng ký thêm 5 sim data cho đội chạy sự kiện, em đã tạo phiếu ⟦NEG:ref_id|YC-2612-00478⟧, chị gọi lại xác nhận gói cước giúp em trước 15h.\n2. Khách có số điện thoại đuôi ⟦PHONE#a|4127⟧ báo mất sóng từ sáng, kỹ thuật hẹn kiểm tra trạm, chị theo dõi phiếu ⟦NEG:ref_id|SC-2612-01933⟧ rồi nhắn kết quả cho khách.\n3. Khách thứ ba chưa để lại tên, đổi sim tại quầy nhưng hệ thống treo, em ghi lại ở phiếu ⟦NEG:ref_id|YC-2612-00481⟧, khách hẹn quay lại sau 14h ạ.\nEm cảm ơn chị.",
+"attrs": [
+{"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "+84913684127"}
+],
+"persona": null
+},
+{
+"axis_card_id": "ac-seed-000304",
+"persona_id": null,
+"tagged_text": "{\n  \"source\": \"bms-gateway\",\n  \"site\": \"tower a, tầng hầm b2\",\n  \"export_date\": \"⟦NEG:non_dob_date|09/08/2026⟧\",\n  \"events\": [\n    {\n      \"event_id\": \"⟦NEG:ref_id|gd2026021525⟧\",\n      \"time\": \"⟦NEG:non_dob_date|09/08/2026 02:14:37⟧\",\n      \"device\": \"⟦NEG:other|pump-b2-03⟧\",\n      \"model\": \"⟦NEG:product_code|km137⟧\",\n      \"sensor\": \"pressure\",\n      \"value_bar\": 1.8,\n      \"threshold_bar\": 3.2,\n      \"severity\": \"warning\",\n      \"message\": \"low pressure on booster pump line, standby pump started automatically\"\n    },\n    {\n      \"event_id\": \"⟦NEG:ref_id|gd2026021526⟧\",\n      \"time\": \"⟦NEG:non_dob_date|09/08/2026 02:31:05⟧\",\n      \"device\": \"⟦NEG:other|lift-02⟧\",\n      \"sensor\": \"door_interlock\",\n      \"fault_code\": \"e41\",\n      \"severity\": \"error\",\n      \"message\": \"elevator no. 2 stopped between floors 3 and 4, car empty, switched to maintenance mode\"\n    },\n    {\n      \"event_id\": \"⟦NEG:ref_id|gd2026021527⟧\",\n      \"time\": \"⟦NEG:non_dob_date|09/08/2026 02:52:48⟧\",\n      \"device\": \"pump-b2-03\",\n      \"model\": \"km137\",\n      \"sensor\": \"pressure\",\n      \"value_bar\": 3.4,\n      \"severity\": \"info\",\n      \"message\": \"pressure back above threshold, warning cleared\"\n    }\n  ],\n  \"note\": \"equipment codes and timestamps only, no resident data in this feed\"\n}",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-seed-000306",
+"persona_id": "p-01160",
+"tagged_text": "Mã phiếu: ⟦NEG:ref_id|XM-2026-1187⟧\nNgày tiếp nhận: ⟦NEG:non_dob_date|02/12/2026⟧\nNội dung: Phòng Đào tạo xác nhận văn bằng của cựu sinh viên nêu trong công văn đính kèm (NS: ⟦DATE_OF_BIRTH|22/06/1996⟧) là hợp lệ, đã dduowcj đối chiếu với sổ gốc. Kính đề nghị Quý Công ty phanr hồi nếu cần bản có dấu.",
+"attrs": [],
+"persona": null
+}
+]}

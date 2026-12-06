@@ -1,0 +1,62 @@
+{"records": [
+  {
+    "axis_card_id": "ac-seed-000332",
+    "persona_id": "p-01309",
+    "tagged_text": "I have reviewed the bulk salary transfer list you pasted for ⟦ORGANIZATION|Công ty Cổ phần May mặc Sông Hàn⟧ (batch ref ⟦NEG:ref_id|PAYR-2611-00483⟧, 46 lines). My findings are as follows.\n\n1. Duplicate account number: lines 12 and 31 both carry account no. ⟦BANK_ACCOUNT|5939 9580 0383 93⟧ at ⟦NEG:provider_org|MSB⟧. Line 12 lists the beneficiary as ⟦PERSON|Đoàn Kiều Dương⟧ (CIF no. ⟦OTHER_ID|174 648 601⟧), while line 31 lists ⟦PERSON|Tạ Quốc Vinh⟧ with the CIF field left empty. Since the CIF on record matches Ms. ⟦PERSON|Dương⟧, line 31 was most likely filled by copying the row above. Please confirm Mr. ⟦PERSON|Vinh⟧'s correct account before submitting.\n\n2. Missing account number: line 27 has a beneficiary name, but the account field is blank.\n\n3. No other duplicates or blanks were found. Please note that the bank charges ⟦NEG:amount|3,300 VND⟧ per line, so a rejected line that is resubmitted separately will incur the fee again.\n\nWould you like me to return the corrected list in the same column order?",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000334",
+    "persona_id": "p-01876",
+    "tagged_text": "⟦PERSON|Hà⟧: A ơi e ⟦PERSON|Lê Bảo Hà⟧ nè, e đi công tác gấp, làm hộ chiếu nhanh dc ko ạ\nCán bộ: Đc e, gửi a thông tin nha\n⟦PERSON|Hà⟧: E ở ⟦NEG:place_name|Hà Nội⟧ ạ. ⟦PASSPORT|P7462944⟧ cuốn cũ, ⟦NATIONAL_ID|074.199.121.239⟧ nha a\nCán bộ: Ok ⟦PERSON|Hà⟧, phí ⟦NEG:amount|200k⟧, mai qua nộp nha",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000338",
+    "persona_id": "p-00853",
+    "tagged_text": "# Xuất order trong ngày ra file CSV để in phiếu giao\nimport csv\n\nFIELDS = [\"Mã sản phẩm\", \"Số điện thoại\"]\n\ndef export_orders(orders, path=\"don_hom_nay.csv\"):\n    with open(path, \"w\", newline=\"\", encoding=\"utf-8-sig\") as f:\n        w = csv.DictWriter(f, fieldnames=FIELDS)\n        w.writeheader()\n        w.writerows(orders)\n\nexport_orders([{\"Mã sản phẩm\": \"⟦NEG:product_code|AF55L-BK⟧\", \"Số điện thoại\": \"⟦PHONE|0793 509 028⟧\"}])",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000342",
+    "persona_id": "p-00657",
+    "tagged_text": "b ơi mk nhập sai otp trên web ibanking r, dang ck hoc phi cho e trai ma no bao invalid code, what should i do now\nmã gửi về ⟦NEG:otp|482917⟧ mà mk gõ lộn sao á, typed it wrong 3 times r bị lock lun\ninfo mk nè: ⟦PERSON|lê hải trang⟧, ⟦CARD_NUMBER|9704.3734.4959.6601⟧, ⟦PHONE|0835.418.293⟧, ⟦EMAIL|lehtrang72@outlook.com⟧\nkhoan do ⟦NEG:amount|12tr5⟧ hoc phi ki 1 cua ⟦PERSON|lê hải đăng⟧ ⟦OTHER_ID|21520734⟧, deadline is tomorrow nên mk hơi rén\nbtw app van hien so du ⟦FINANCIAL_INFO|31tr2⟧, so the money hasn't been deducted yet đúng hok\ndạ chào chị ⟦PERSON|trang⟧, e la ⟦PERSON|vy⟧ ben ⟦NEG:provider_org|hdbank⟧ ạ. c wait 30 mins roi login lai nha, system se tu unlock, k can ra quay dau a\noki tks e nhìu, will try again tối nay",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000344",
+    "persona_id": null,
+    "tagged_text": "dạ học phí năm học mới là ⟦NEG:amount|266.000đ⟧/tháng ạ, hạn nộp đến hết ngày ⟦NEG:non_dob_date|15/10/2026⟧ nha anh chị. mình nộp qua app ⟦NEG:provider_org|bidv⟧ hoặc tại phòng tài vụ của trường đều được ạ. cần hỗ trợ thêm thì anh chị gọi tổng đài ⟦NEG:hotline|18000778⟧ nhé",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000348",
+    "persona_id": null,
+    "tagged_text": "NỒI CHIÊN KHÔNG DẦU KẾT HỢP LÒ NƯỚNG HƠI NƯỚC ⟦NEG:provider_org|SUNHOUSE⟧ ⟦NEG:product_code|KM447N⟧\n\nTHÔNG SỐ KỸ THUẬT\n- Dung tích: 25 lít, phù hợp gia đình 6 đến 8 người hoặc quán ăn nhỏ.\n- Công suất: 2400 W, điện áp 220 V/50 Hz.\n- Chất liệu: vỏ thép không gỉ 304, lồng chiên phủ chống dính, cửa kính hai lớp chịu nhiệt.\n- Chức năng: 12 chế độ nấu cài sẵn, hẹn giờ đến 120 phút, nhiệt độ từ 40 đến 230 độ C.\n\nGIÁ BÁN\nGiá niêm yết: ⟦NEG:amount|28.400.000 VND⟧ (đã gồm thuế giá trị gia tăng). Miễn phí giao hàng và lắp đặt trong nội thành.\n\nCHẾ ĐỘ BẢO HÀNH\nBảo hành chính hãng 24 tháng tại các trung tâm bảo hành của ⟦NEG:provider_org|Sunhouse⟧ trên toàn quốc. Đổi mới trong 7 ngày nếu sản phẩm lỗi do nhà sản xuất. Quý khách vui lòng giữ phiếu bảo hành và hóa đơn mua hàng để được hỗ trợ.\n\nLƯU Ý SỬ DỤNG\nKhông rửa lồng chiên khi còn nóng. Đặt nồi cách tường tối thiểu 15 cm để thoát nhiệt.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000350",
+    "persona_id": "p-00360",
+    "tagged_text": "Tóm tắt giúp mình bản án sơ thẩm ngày ⟦NEG:non_dob_date|18/9/2026⟧ nhé. Bị cáo ⟦PERSON|Đinh Mỹ Gia My⟧, sn ⟦DATE_OF_BIRTH|13/7/1999⟧, cc số ⟦NATIONAL_ID#a|030.199.***.754⟧, tội ⟦CRIMINAL_RECORD|lừa đảo chiếm đoạt tài sản⟧, trước có án tích ⟦CRIMINAL_RECORD|trộm cắp tài sản, 9 tháng tù treo⟧ chưa xóa. Mình dán nội dung bên dưới nha.",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "030199086754"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000356",
+    "persona_id": "p-00026",
+    "tagged_text": "Tôi đã nhận phiếu kết quả khám tổng quát số ⟦NEG:ref_id|KQ-2612-004713⟧ của ⟦NEG:provider_org|Bệnh viện Đa khoa Hồng Ngọc⟧ và sẽ dịch sang tiếng Hàn. Trước khi dịch, nhờ bạn kiểm tra lại phần hành chính mà tôi sẽ giữ nguyên như sau:\n\n- Họ tên: ⟦PERSON|Kang Tae-hyun⟧ (giữ dạng Latin theo hộ chiếu, không tự chuyển sang Hangul)\n- NS: ⟦DATE_OF_BIRTH|22/03/1989⟧\n- QT: ⟦NATIONALITY|Hàn Quốc⟧\n- Số HC: ⟦PASSPORT|M09445020⟧\n- Tôn giáo: ⟦RELIGION|Công giáo⟧ (ghi ở mục lưu ý suất ăn)\n\nMột số lưu ý:\n1. Tên xét nghiệm và đơn vị đo tôi giữ nguyên ký hiệu quốc tế, chỉ dịch phần diễn giải và kết luận của bác sĩ.\n2. Ở trang 2, dòng xác nhận người nhận kết quả chỉ ghi HC đuôi ⟦PASSPORT#a|5020⟧, khớp với số ở trang 1 nên tôi dịch đúng như bản gốc.\n3. Nếu anh ⟦PERSON|Kang⟧ cần bản dịch để nộp cho công ty bảo hiểm bên nước mình, bạn nên xin thêm dấu xác nhận của bệnh viện.\n\nBạn xác nhận giúp, tôi sẽ gửi bản dịch đầy đủ ngay.",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "M09445020"}
+    ],
+    "persona": null
+  }
+]}

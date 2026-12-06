@@ -1,0 +1,104 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8992326711, 8303720971. TAX_CODE, company: 4065906985, 0434785329. CARD_NUMBER: 9704498667057687 (domestic), 4091946777223153 (Visa).
+
+### Item ac-seed-000494
+Card:
+{
+ "axis_card_id": "ac-seed-000494",
+ "fmt": "multi_turn",
+ "domain": "gov",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dashed",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "NATIONAL_ID",
+  "PASSPORT"
+ ],
+ "negatives_required": [
+  "hotline",
+  "non_dob_date"
+ ],
+ "scenario": "Người dân hỏi cán bộ qua chat cách làm hộ chiếu mới vì hộ chiếu cũ sắp hết hạn, đọc số hộ chiếu cũ, số căn cước và ngày sinh để cán bộ kiểm tra"
+}
+Persona (use it exactly):
+{"persona_id": "p-01733", "name": "Nguyễn Thị Thơ", "gender": "female", "birth_year": 2008, "birth_province_code": "004", "carrier": "viettel", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000494",
+ "PHONE": "+84988688360",
+ "NATIONAL_ID": "004308320087",
+ "PASSPORT": "B4018122",
+ "notes": [
+  "The persona's part in this scene: citizen renewing passport."
+ ]
+}
+
+### Item ac-seed-000514
+Card:
+{
+ "axis_card_id": "ac-seed-000514",
+ "fmt": "json",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "mixed",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "split"
+ ],
+ "labels_required": [
+  "DEVICE_ID",
+  "PHONE",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "placeholder",
+  "otp"
+ ],
+ "scenario": "Khách đổi sang điện thoại mới và kích hoạt eSIM, hệ thống ghi nhận mã EID của máy, số thuê bao và email nhận mã QR"
+}
+Persona (use it exactly):
+{"persona_id": "p-01983", "name": "Nguyễn Thanh Anh Bảo", "gender": "male", "birth_year": 1998, "birth_province_code": "038", "carrier": "viettel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000514",
+ "DEVICE_ID": "352760284486803",
+ "PHONE": "+84339003620",
+ "OTHER_ID": {
+  "kind": "mã thuê bao",
+  "value": "HPG284053267"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trương Văn Đạt",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1944-02-16",
+   "DEVICE_ID": "359135710906240",
+   "PHONE": "+84360424724"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: eSIM customer.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

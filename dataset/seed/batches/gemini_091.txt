@@ -1,0 +1,93 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8823456392, 8506086398. TAX_CODE, company: 3790682316, 0498948346. CARD_NUMBER: 9704072264368001 (domestic), 4316642598173599 (Visa).
+
+### Item ac-seed-000971
+Card:
+{
+ "axis_card_id": "ac-seed-000971",
+ "fmt": "llm_output",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "amount",
+  "placeholder"
+ ],
+ "scenario": "Kế toán dán danh sách chuyển lương hàng loạt cho nhân viên vào trợ lý AI và nhờ kiểm tra dòng nào thiếu hoặc trùng số tài khoản"
+}
+Persona (use it exactly):
+{"persona_id": "p-01182", "name": "Nguyễn Thị Giang", "gender": "female", "birth_year": 1979, "birth_province_code": "086", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000971",
+ "BANK_ACCOUNT": "22016969932611",
+ "notes": [
+  "The persona's part in this scene: employee in payroll list."
+ ]
+}
+
+### Item ac-seed-000975
+Card:
+{
+ "axis_card_id": "ac-seed-000975",
+ "fmt": "document",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "intl",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "long",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "PHONE",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Người nước ngoài làm việc tại Việt Nam đến mở tài khoản và thẻ, xuất trình hộ chiếu, thị thực và hợp đồng lao động"
+}
+Persona (use it exactly):
+{"persona_id": "p-00037", "name": "Julien Martin", "gender": "male", "nationality": "Pháp", "birth_year": 1974, "carrier": "vinaphone", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000975",
+ "DATE_OF_BIRTH": "1974-02-06",
+ "PHONE": "+84815374287",
+ "ADDRESS": "240 hẻm 67 Lạc Long Quân, phường Bảy Hiền, TP. Hồ Chí Minh",
+ "ORG": {
+  "name": "Công ty Cổ phần Truyền thông Khánh An Việt",
+  "TAX_CODE": "0530136479",
+  "PHONE": "+842861724549",
+  "ADDRESS": "125 Nam Kỳ Khởi Nghĩa, phường Đạo Thạnh, tỉnh Đồng Tháp"
+ },
+ "notes": [
+  "The persona's part in this scene: foreign worker opening account.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

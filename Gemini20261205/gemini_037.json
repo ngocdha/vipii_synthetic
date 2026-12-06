@@ -1,0 +1,100 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000745",
+      "persona_id": "p-00632",
+      "tagged_text": "User: Check gium mk ban an o ⟦NEG:place_name|Dong Nai⟧ nha: ⟦PERSON|Tran Xuan Ba Thai⟧, NS ⟦DATE_OF_BIRTH|14/05/1998⟧, CCCD ⟦NATIONAL_ID|079.098.123.951⟧, ⟦CRIMINAL_RECORD|toi danh bac an treo 12 thang⟧. Does this hurt my job hunt k, apply co bi loai hok?\nAI: Het thoi han r thi ko sao. With CCCD ⟦NATIONAL_ID#a|079.098.***.951⟧, you can apply normally.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "079098123951"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000757",
+      "persona_id": "p-00345",
+      "tagged_text": "A oi mk la ⟦PERSON|Luu Duc Tien Long⟧ moi mua xe tu ⟦NEG:place_name|Long An⟧ ve mun dky xe cong an phuong voi doi bang lai ne. Bang lai voi bien so mk ⟦DRIVER_LICENSE|452 249 857 540⟧/⟦LICENSE_PLATE|74C-605.69⟧ mk sinh ⟦DATE_OF_BIRTH|25/01/2004⟧. Ko bit phi tam ⟦NEG:amount|150k⟧ dung hok a, thieu j chieu mk nop sau nha",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000763",
+      "persona_id": "p-01595",
+      "tagged_text": "mã phiếu hỗ trợ: ⟦NEG:ref_id|ht-2026-04918⟧\nchuyên mục: cấp đổi giấy phép lái xe\nnội dung: kính gửi quý cơ quan, tôi làm phiếu này để đề nghị hướng dẫn thủ tục cấp đổi bằng lái hạng b2 do sắp hết hạn vào ngày ⟦NEG:non_dob_date|18/08/2026⟧. hiện tại tôi đã chuẩn bị đơn đề nghị theo mẫu, giấy khám sức khỏe điện tử của cơ sở y tế đủ điều kiện và ảnh chân dung nền xanh theo quy định. gplx của tôi là ⟦DRIVER_LICENSE|791.267.967.901⟧. qua tìm hiểu trên cổng dịch vụ công, tôi thấy mức lệ phí thực hiện trực tuyến là ⟦NEG:amount|135.000 đồng⟧. trước đó tôi có liên hệ tổng đài ⟦NEG:hotline|18001096⟧ nhưng đường truyền bận nên chưa được giải đáp chi tiết. kính nhờ cán bộ kiểm tra giúp xem với các giấy tờ đã nộp nêu trên thì hồ sơ của tôi còn thiếu thành phần nào hay không, và thời gian nhận kết quả dự kiến là bao lâu. tôi xin trân trọng cảm ơn sự hỗ trợ của quý cơ quan.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000775",
+      "persona_id": "p-01625",
+      "tagged_text": "Anh oi em la ⟦PERSON|Nguyen Duy Tam⟧ o gan ⟦NEG:name_as_word|trung tam⟧ thuong mai, moi dat lap camera voi khoa ⟦NEG:product_code|K800Pro⟧ cho can ho a. Anh check gium so con cam e ne ⟦DEVICE_ID|359658300995216⟧, con ⟦BIOMETRIC|mau van tay ngon tro phai FP84291⟧ em da quet tren app roi nha anh",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000779",
+      "persona_id": "p-00384",
+      "tagged_text": "Khách: A ơi giúp mik mở tài khoản trực tuyến bên ⟦NEG:provider_org|HDBank⟧ với nè. Mik là ⟦PERSON|Đinh Gia Quốc⟧, SĐT ⟦PHONE|+84 816 118 580⟧. Nãy mik quét căn cước gắn chip xong r mà tới bước quay mặt kiểm tra người thật nó cứ báo lỗi hoài ko bít bị j lun á\nNV: Chào bạn ⟦PERSON|Quốc⟧ nha, để bên mình xem lại SĐT ⟦PHONE#a|+84 816 *** 580⟧ xem hệ thống nhận đc chưa nhé. Bạn thấy tin nhắn gửi mã xác thực về máy chưa z?\nKhách: Có r nha, nãy máy báo mã ⟦NEG:otp|583914⟧ mik nhập xong hết r á. Xong nó hiện đã ghi nhận ⟦BIOMETRIC|dữ liệu sinh trắc khuôn mặt⟧ mà màn hình đứng yên ko chạy tiếp đc lun, h phải làm sao z a?\nNV: Bên mình thấy hệ thống duyệt xong hết r nha, do mạng hơi chậm xíu thui. Bạn thoát ra vào lại ứng dụng là dùng đc liền nha!",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84816118580"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000783",
+      "persona_id": "p-00499",
+      "tagged_text": "Hi team, for the 9-digit to 12-digit resident record update in ⟦NEG:place_name|Cao Bang⟧, please cross-check this row: ⟦PERSON|Nguyen Van Tai⟧, ⟦OLD_NATIONAL_ID|291.606.408⟧/⟦NATIONAL_ID|004 063 771 714⟧. The printed slip only showed the last four digits ⟦NATIONAL_ID#a|1714⟧, so kindly confirm the full pair before we submit it.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "004063771714"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000785",
+      "persona_id": "p-00563",
+      "tagged_text": "mã ticket: ⟦NEG:ref_id|tk-884192⟧\ntiêu đề: xin chuyển tên sđt ⟦PHONE#a|+84 529 *** 382⟧ của mẹ sang tên em\nnội dung: chào anh chị bên ⟦NEG:provider_org|vietnamobile⟧ ạ, em gửi ticket này nhờ hỗ trợ chuyển quyền sử dụng thuê bao của mẹ em sang tên em với ạ. mẹ em là ⟦PERSON|nguyễn thị lài⟧ (ns ⟦DATE_OF_BIRTH|07/02/1964⟧, cccd ⟦NATIONAL_ID|020164854109⟧, cmnd cũ ⟦OLD_NATIONAL_ID|269670088⟧, sđt ⟦PHONE|+84 529 945 382⟧) mới mất ngày ⟦NEG:non_dob_date|14/09/2026⟧. thông tin người nhận chuyển là em ⟦PERSON|trần văn đại⟧, ns ⟦DATE_OF_BIRTH|07/02/1990⟧, cccd ⟦NATIONAL_ID|020090142424⟧, cmnd cũ ⟦OLD_NATIONAL_ID|088129500⟧, sđt liên hệ ⟦PHONE|+84 979 691 777⟧, email ⟦EMAIL|tranvdai71@outlook.com⟧, đ/c ⟦ADDRESS|tổ 8, 308 bà triệu, phường tam thanh, tỉnh lạng sơn⟧. em đã đính kèm file scan giấy chứng tử với giấy tờ hai mẹ con rồi nhé, anh chị check giúp xem cần bổ sung thêm gì không ạ. cảm ơn anh chị nhiều nha!",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84529945382"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000787",
+      "persona_id": "p-00863",
+      "tagged_text": "ticket: ⟦NEG:ref_id|ec-492017⟧\nngười bán: ⟦PERSON|ngô văn hoàng⟧\nold id: ⟦OLD_NATIONAL_ID#a|23l-6o9-539⟧\nid no.: ⟦NATIONAL_ID|079-053-923-668⟧\nnội dung: hồ sơ mở shop dùng chứng minh 9 số đã hết hạn và viết lách lọc nên bị từ chối. đề nghị chú chụp căn cước mới và xác nhận địa chỉ kinh doanh để sàn verify.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "obfuscated",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "231609539"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

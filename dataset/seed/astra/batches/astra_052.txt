@@ -1,0 +1,134 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8658512763, 8221992484. TAX_CODE, company: 3595830627, 3600308867. CARD_NUMBER: 9704263986715138 (domestic), 4083945186726046 (Visa).
+
+### Item ac-astra-train-000209
+Card:
+{
+ "axis_card_id": "ac-astra-train-000209",
+ "fmt": "form",
+ "domain": "healthcare",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "heavy",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "non_dob_date"
+ ],
+ "scenario": "Người nhà đưa cụ bà đi khám, nhân viên quầy tiếp đón nhập thẻ BHYT để đăng ký đúng tuyến và hỏi thêm căn cước, địa chỉ thường trú"
+}
+Persona (use it exactly):
+{"persona_id": "p-01756", "name": "Nguyễn Như Hằng", "gender": "female", "birth_year": 1946, "birth_province_code": "086", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000209",
+ "LOOKALIKES": {
+  "non_dob_date": "09/11/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: elderly woman patient."
+ ]
+}
+
+### Item ac-astra-train-000212
+Card:
+{
+ "axis_card_id": "ac-astra-train-000212",
+ "fmt": "email",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "EMAIL",
+  "ADDRESS",
+  "MARITAL_STATUS",
+  "NATIONAL_ID",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "amount",
+  "product_code"
+ ],
+ "scenario": "Hai vợ chồng trao đổi với cán bộ tư vấn về khoản vay mua nhà đứng tên chung, khai tình trạng hôn nhân, thu nhập hai người và giấy tờ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01748", "name": "Phạm Văn Lộc", "gender": "male", "birth_year": 1969, "birth_province_code": "080", "carrier": "viettel", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000212",
+ "DATE_OF_BIRTH": "1969-05-21",
+ "EMAIL": "loc.pham69@gmail.com",
+ "ADDRESS": "số nhà 56, ấp Chánh, xã An Ninh, tỉnh Tây Ninh",
+ "MARITAL_STATUS": "Đã kết hôn",
+ "NATIONAL_ID": "080069968435",
+ "LOOKALIKES": {
+  "amount": "158.000đ",
+  "product_code": "SP437"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "spouse",
+   "name": "Nguyễn Thị Lam",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1969-12-03",
+   "EMAIL": "lamnguyen69@gmail.com",
+   "NATIONAL_ID": "080169327162"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: spouse co-borrower buying home.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-train-000213
+Card:
+{
+ "axis_card_id": "ac-astra-train-000213",
+ "fmt": "table_csv",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Báo cáo quý của văn phòng luật thống kê số vụ việc theo loại án và tỷ lệ thắng kiện, không nêu tên đương sự nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "18.600.000 VND", "non_dob_date": "18/03/2026", "ref_id": "YC2026998402"}

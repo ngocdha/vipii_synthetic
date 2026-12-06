@@ -1,0 +1,117 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8079757427, 8516188060. TAX_CODE, company: 3137196365, 0587654556. CARD_NUMBER: 9704164316150121 (domestic), 4492879155690153 (Visa).
+
+### Item ac-seed-000136
+Card:
+{
+ "axis_card_id": "ac-seed-000136",
+ "fmt": "support_ticket",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "long",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "ADDRESS",
+  "EMAIL",
+  "LOCATION",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "product_code",
+  "place_name"
+ ],
+ "scenario": "Gia đình đăng ký lắp internet cáp quang cho căn hộ chung cư, kỹ thuật viên gửi tin nhắn hẹn giờ và ghim vị trí nhà trên bản đồ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01761", "name": "Nguyễn Đức Luân", "gender": "male", "birth_year": 1997, "birth_province_code": "058", "carrier": "viettel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000136",
+ "PHONE": "+84320281632",
+ "ADDRESS": "tổ 15, 258 Phan Trung, phường Hố Nai, tỉnh Đồng Nai",
+ "EMAIL": "luan.nguyen@yahoo.com.vn",
+ "OTHER_ID": {
+  "kind": "mã khách hàng",
+  "value": "KH992178353"
+ },
+ "notes": [
+  "The persona's part in this scene: household internet subscriber.",
+  "Write these yourself, fitting the scenario: LOCATION."
+ ]
+}
+
+### Item ac-seed-000150
+Card:
+{
+ "axis_card_id": "ac-seed-000150",
+ "fmt": "table_csv",
+ "domain": "education",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OTHER_ID",
+  "EMAIL",
+  "DATE_OF_BIRTH",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "product_code",
+  "ref_id"
+ ],
+ "scenario": "Giảng viên viết script Python đọc file CSV danh sách sinh viên để chạy thử, mỗi dòng có mã sinh viên, họ tên, ngày sinh và email"
+}
+Persona (use it exactly):
+{"persona_id": "p-00794", "name": "Lê Nhân", "gender": "male", "birth_year": 2003, "birth_province_code": "089", "carrier": "viettel", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000150",
+ "OTHER_ID": {
+  "kind": "mã sinh viên",
+  "value": "22934130"
+ },
+ "EMAIL": "nhan.le@gmail.com",
+ "DATE_OF_BIRTH": "2003-04-19",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Huỳnh Như Nhàn",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2003-09-05",
+   "EMAIL": "nhan.huynh@gmail.com"
+  },
+  {
+   "relation": "other",
+   "name": "Ngô Viết Đức",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1998-11-15",
+   "EMAIL": "vduc.ngo@fpt.vn"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: student row in CSV.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

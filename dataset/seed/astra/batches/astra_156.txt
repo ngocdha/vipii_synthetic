@@ -1,0 +1,66 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8417874541, 8828318759. TAX_CODE, company: 3692467769, 4019180956. CARD_NUMBER: 9704182336251729 (domestic), 4668621575567340 (Visa).
+
+### Item ac-astra-train-000183
+Card:
+{
+ "axis_card_id": "ac-astra-train-000183",
+ "fmt": "json",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "split"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Người con ở nước ngoài gửi tiền cho mẹ ở quê, viết email cho ngân hàng hỏi phí chuyển và cung cấp thông tin người nhận để làm lệnh"
+}
+Persona (use it exactly):
+{"persona_id": "p-01251", "name": "Lê Bảo Khuê", "gender": "female", "birth_year": 1968, "birth_province_code": "079", "carrier": "viettel", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000183",
+ "BANK_ACCOUNT": "602444518",
+ "LOOKALIKES": {
+  "ref_id": "HD2026828705",
+  "amount": "44.600.000 VND"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "child",
+   "name": "Phạm Văn Tùng",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1993-07-22",
+   "BANK_ACCOUNT": "4915827260032",
+   "bank": "Vietcombank"
+  },
+  {
+   "relation": "other",
+   "name": "Phạm Thùy Thanh",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1990-06-24",
+   "BANK_ACCOUNT": "86413202222",
+   "bank": "TPBank"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: mother receiving remittance.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

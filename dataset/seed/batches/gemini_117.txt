@@ -1,0 +1,49 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8428572743, 8978594003. TAX_CODE, company: 0582806043, 0512338391. CARD_NUMBER: 9704411069270980 (domestic), 4586325843860011 (Visa).
+
+### Item ac-seed-000725
+Card:
+{
+ "axis_card_id": "ac-seed-000725",
+ "fmt": "multi_turn",
+ "domain": "legal",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "POLITICAL_VIEW",
+  "ORGANIZATION",
+  "JOB_TITLE",
+  "SOCIAL_INSURANCE"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "non_dob_date"
+ ],
+ "scenario": "Luật sư công đoàn soạn đơn khiếu nại quyết định sa thải một đoàn viên, nêu chức vụ, đơn vị, ngày vào Đảng, ngày vào công đoàn và mã BHXH"
+}
+Persona (use it exactly):
+{"persona_id": "p-01569", "name": "Lê Mỹ Uyên", "gender": "female", "birth_year": 1995, "birth_province_code": "001", "carrier": "viettel", "bank": "SHB", "occupation": "nhân viên chăm sóc khách hàng", "employer": "Công ty TNHH Xây dựng Bảo Tín Minh"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000725",
+ "ORGANIZATION": "Công ty TNHH Xây dựng Bảo Tín Minh",
+ "JOB_TITLE": "nhân viên chăm sóc khách hàng",
+ "SOCIAL_INSURANCE": "0100247520",
+ "notes": [
+  "The persona's part in this scene: dismissed union member.",
+  "Write these yourself, fitting the scenario: POLITICAL_VIEW."
+ ]
+}

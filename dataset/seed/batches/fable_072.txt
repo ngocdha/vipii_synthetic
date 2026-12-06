@@ -1,0 +1,69 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8611305063, 8332402331. TAX_CODE, company: 3522818177, 4089561384. CARD_NUMBER: 9704418220575876 (domestic), 4227436718862647 (Visa).
+
+### Item ac-seed-000520
+Card:
+{
+ "axis_card_id": "ac-seed-000520",
+ "fmt": "form",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline",
+  "place_name",
+  "provider_org"
+ ],
+ "scenario": "Thông báo giấy dán tại cửa hàng về giờ làm việc dịp nghỉ lễ và danh sách dịch vụ chỉ làm trực tuyến, được quét thành văn bản"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "16/04/2026", "hotline": "1800748984"}
+
+### Item ac-seed-000542
+Card:
+{
+ "axis_card_id": "ac-seed-000542",
+ "fmt": "llm_output",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Chuyên viên pháp chế nhờ trợ lý AI dịch hợp đồng tín dụng sang tiếng Anh, bản gốc ghi bên vay, giấy tờ, địa chỉ và tài khoản giải ngân"
+}
+Persona (use it exactly):
+{"persona_id": "p-01892", "name": "Nguyễn Phương Phượng", "gender": "female", "birth_year": 1993, "birth_province_code": "079", "carrier": "viettel", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000542",
+ "BANK_ACCOUNT": "22140650731",
+ "notes": [
+  "The persona's part in this scene: borrower in credit contract."
+ ]
+}

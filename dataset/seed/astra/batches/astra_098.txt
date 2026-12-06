@@ -1,0 +1,154 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8073909419, 8102593829. TAX_CODE, company: 0420400610, 0484689892. CARD_NUMBER: 9704033996961281 (domestic), 4529669115846186 (Visa).
+
+### Item ac-astra-test-000018
+Card:
+{
+ "axis_card_id": "ac-astra-test-000018",
+ "fmt": "llm_output",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BANK_ACCOUNT",
+  "OTHER_ID",
+  "ORGANIZATION",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "placeholder"
+ ],
+ "scenario": "Kế toán dán danh sách chuyển lương hàng loạt cho nhân viên vào trợ lý AI và nhờ kiểm tra dòng nào thiếu hoặc trùng số tài khoản",
+ "disclosed_example": true
+}
+Persona (use it exactly):
+{"persona_id": "p-00594", "name": "Dương Chí Quý", "gender": "male", "birth_year": 1993, "birth_province_code": "060", "carrier": "itel", "bank": "HDBank", "occupation": "chuyên viên nhân sự", "employer": "Công ty Cổ phần Du lịch An Phát"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000018",
+ "BANK_ACCOUNT": "796201963606221",
+ "OTHER_ID": {
+  "kind": "mã khách hàng",
+  "value": "CIF73790030"
+ },
+ "ORGANIZATION": "Công ty Cổ phần Du lịch An Phát",
+ "ORG": {
+  "name": "Công ty Cổ phần Du lịch An Phát",
+  "TAX_CODE": "4093148324",
+  "PHONE": "+842469207707",
+  "ADDRESS": "tổ 11, 244 Lê Thanh Nghị, phường Thạch Khôi, TP. Hải Phòng"
+ },
+ "LOOKALIKES": {
+  "ref_id": "TK2026555859"
+ },
+ "notes": [
+  "The persona's part in this scene: employee in payroll list.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true."
+ ]
+}
+
+### Item ac-astra-test-000019
+Card:
+{
+ "axis_card_id": "ac-astra-test-000019",
+ "fmt": "json",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "LOCATION",
+  "ADDRESS",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Hệ thống theo dõi bưu kiện ghi tọa độ GPS từ máy quét của shipper mỗi lần quét, kèm người nhận, địa chỉ và số điện thoại trên đơn"
+}
+Persona (use it exactly):
+{"persona_id": "p-01786", "name": "Trần Thị Thêu", "gender": "female", "birth_year": 1993, "birth_province_code": "019", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000019",
+ "ADDRESS": "51 Lương Ngọc Quyến, phường Tích Lương, tỉnh Thái Nguyên",
+ "PHONE": "+84867275494",
+ "LOOKALIKES": {
+  "non_dob_date": "14/11/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Thái Ngọc Thi",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1995-09-22",
+   "PHONE": "+84961928905",
+   "ADDRESS": "226 Pasteur, phường Bến Thành, TP. Hồ Chí Minh"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: parcel recipient.",
+  "Write these yourself, fitting the scenario: LOCATION.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-test-000020
+Card:
+{
+ "axis_card_id": "ac-astra-test-000020",
+ "fmt": "sms_zalo",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "scenario": "Cháu Khánh ở Khánh Hòa nhập sai mã PUK nhiều lần nên nhờ chú nhắn tổng đài hỏi cách mở khóa SIM, chú gửi giúp họ tên, ngày sinh và số căn cước của Khánh là chủ thuê bao"
+}
+Persona (use it exactly):
+{"persona_id": "p-00495", "name": "Nguyễn Đình Minh Khánh", "gender": "male", "birth_year": 2000, "birth_province_code": "072", "carrier": "vinaphone", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000020",
+ "notes": [
+  "The persona's part in this scene: young nephew Khanh owning SIM."
+ ]
+}

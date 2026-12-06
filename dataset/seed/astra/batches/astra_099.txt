@@ -1,0 +1,152 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8042381506, 8718310193. TAX_CODE, company: 4003230129, 0307665501. CARD_NUMBER: 9704230012744168 (domestic), 4283635956850708 (Visa).
+
+### Item ac-astra-test-000021
+Card:
+{
+ "axis_card_id": "ac-astra-test-000021",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "ETHNICITY",
+  "RELIGION",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "scenario": "Một viên chức dán bản sơ yếu lý lịch tự thuật của mình vào khung chat, nhờ trợ lý AI viết lại gọn gàng; bản này có dân tộc, tôn giáo, ngày vào Đảng và nơi công tác"
+}
+Persona (use it exactly):
+{"persona_id": "p-01787", "name": "Vũ Khắc Vương", "gender": "male", "birth_year": 1995, "birth_province_code": "082", "carrier": "viettel", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000021",
+ "ADDRESS": "51 Lương Ngọc Quyến, phường Quang Trung, thành phố Thái Nguyên, tỉnh Thái Nguyên",
+ "ETHNICITY": "Kinh",
+ "RELIGION": "Phật giáo Hòa Hảo",
+ "DATE_OF_BIRTH": "1995-09-04",
+ "LOOKALIKES": {
+  "non_dob_date": "04/03/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: civil servant with self-written CV."
+ ]
+}
+
+### Item ac-astra-test-000022
+Card:
+{
+ "axis_card_id": "ac-astra-test-000022",
+ "fmt": "table_csv",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OLD_NATIONAL_ID",
+  "PHONE",
+  "NATIONAL_ID",
+  "ADDRESS",
+  "EMAIL",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "non_dob_date"
+ ],
+ "scenario": "Bác lớn tuổi vẫn dùng chứng minh nhân dân 9 số để đăng ký SIM từ lâu, nhân viên đối chiếu và cập nhật sang căn cước gắn chip"
+}
+Persona (use it exactly):
+{"persona_id": "p-01710", "name": "Hoàng Thị Thương", "gender": "female", "birth_year": 1953, "birth_province_code": "001", "carrier": "viettel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000022",
+ "OLD_NATIONAL_ID": "340868308",
+ "PHONE": "+84395507428",
+ "NATIONAL_ID": "001153302471",
+ "ADDRESS": "số 33 phố Tây Sơn, phường Láng, Hà Nội",
+ "EMAIL": "thuonghoang53@gmail.com",
+ "LOOKALIKES": {
+  "non_dob_date": "21/12/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Khánh Tươi",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1970-02-05",
+   "OLD_NATIONAL_ID": "127241743",
+   "PHONE": "+84345343693",
+   "NATIONAL_ID": "079170124639",
+   "EMAIL": "ktuoi.nguyen@gmail.com",
+   "ADDRESS": "39/24/7 Lâm Văn Bền, phường Tân Mỹ, TP. Hồ Chí Minh"
+  },
+  {
+   "relation": "other",
+   "name": "Nguyễn Kiều Sen",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2004-03-09",
+   "PHONE": "+84347426298",
+   "NATIONAL_ID": "001304273214",
+   "EMAIL": "sennguyen04@yahoo.com",
+   "ADDRESS": "P.2107 tòa B3, số 50 Lĩnh Nam, phường Định Công, Hà Nội"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: elderly SIM owner.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-test-000023
+Card:
+{
+ "axis_card_id": "ac-astra-test-000023",
+ "fmt": "support_ticket",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "product_code",
+  "non_dob_date"
+ ],
+ "scenario": "Log lỗi timeout của cổng kết nối mô hình AI ghi mã lỗi, độ trễ và tên dịch vụ, hoàn toàn không có dữ liệu người dùng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "YC2026388551", "product_code": "SP283N", "non_dob_date": "17/10/2026"}

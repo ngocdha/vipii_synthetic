@@ -1,0 +1,242 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8187408825, 8199137947. TAX_CODE, company: 0350218845, 0158335913. CARD_NUMBER: 9704322839740972 (domestic), 4382406779359792 (Visa).
+
+### Item ac-seed-000896
+Card:
+{
+ "axis_card_id": "ac-seed-000896",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "placeholder",
+  "product_code"
+ ],
+ "scenario": "Đoạn code mẫu tính cước cuộc gọi theo block sáu giây, có hằng số đơn giá và vài ca kiểm thử dùng số giả định"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "389.000đ", "product_code": "GOI143-A"}
+
+### Item ac-seed-000900
+Card:
+{
+ "axis_card_id": "ac-seed-000900",
+ "fmt": "support_ticket",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline",
+  "place_name",
+  "provider_org"
+ ],
+ "scenario": "Thông báo giấy dán tại cửa hàng về giờ làm việc dịp nghỉ lễ và danh sách dịch vụ chỉ làm trực tuyến, được quét thành văn bản"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "03/04/2026", "hotline": "19001299"}
+
+### Item ac-seed-000904
+Card:
+{
+ "axis_card_id": "ac-seed-000904",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "teencode",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "provider_org",
+  "hotline"
+ ],
+ "scenario": "Trích đoạn chính sách quy định về chuẩn hóa thông tin thuê bao, nêu thời hạn bổ sung giấy tờ và các trường hợp bị tạm khóa dịch vụ"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "23/01/2026", "hotline": "1800516110"}
+
+### Item ac-seed-000916
+Card:
+{
+ "axis_card_id": "ac-seed-000916",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "non_dob_date",
+  "amount"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI mẫu email xin nghỉ phép lịch sự, chỉ yêu cầu khung câu chữ với chỗ trống để tự điền"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "02/03/2026", "amount": "600.000đ"}
+
+### Item ac-seed-000922
+Card:
+{
+ "axis_card_id": "ac-seed-000922",
+ "fmt": "chat_turn",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "hotline"
+ ],
+ "scenario": "Anh Tài báo tài khoản bị khóa sau khi nhập sai mật khẩu nhiều lần, nhân viên hỏi họ tên và số điện thoại đăng ký để xác minh trước khi mở"
+}
+Persona (use it exactly):
+{"persona_id": "p-00596", "name": "Nguyễn Văn Tài", "gender": "male", "birth_year": 1974, "birth_province_code": "048", "carrier": "mobifone", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000922",
+ "BANK_ACCOUNT": "0962494509991",
+ "notes": [
+  "The persona's part in this scene: Mr Tai locked out."
+ ]
+}
+
+### Item ac-seed-000924
+Card:
+{
+ "axis_card_id": "ac-seed-000924",
+ "fmt": "document",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "dotted",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "provider_org",
+  "hotline"
+ ],
+ "scenario": "Ngân hàng công bố biểu phí chuyển khoản liên ngân hàng theo từng mức giá trị và kênh giao dịch, không có thông tin khách hàng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "10.800.000 VND", "product_code": "MX773-A", "hotline": "19007859"}
+
+### Item ac-seed-000926
+Card:
+{
+ "axis_card_id": "ac-seed-000926",
+ "fmt": "sms_zalo",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "name_as_word"
+ ],
+ "scenario": "Người dùng tên Hải nhờ trợ lý AI lên kế hoạch đi Hải Phòng cuối tuần, tiết lộ cả nhà vắng nhà vào hôm đó, địa chỉ nhà và khách sạn đang check-in"
+}
+Persona (use it exactly):
+{"persona_id": "p-01455", "name": "Đặng Hồng Hải", "gender": "male", "birth_year": 1996, "birth_province_code": "025", "carrier": "viettel", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000926",
+ "ADDRESS": "tổ 23, 1 Hùng Vương, phường Vân Phú, thành phố Việt Trì, tỉnh Phú Thọ",
+ "notes": [
+  "The persona's part in this scene: Hai, user planning trip."
+ ]
+}
+
+### Item ac-seed-000928
+Card:
+{
+ "axis_card_id": "ac-seed-000928",
+ "fmt": "sms_zalo",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "place_name",
+  "provider_org",
+  "hotline"
+ ],
+ "scenario": "Thông báo bảo trì hệ thống mạng vào đêm cuối tuần tại một số tỉnh, dịch vụ có thể gián đoạn khoảng hai tiếng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "23/05/2026", "hotline": "19000430"}

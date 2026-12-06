@@ -1,0 +1,100 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000767",
+      "persona_id": "p-01377",
+      "tagged_text": "Chao anh can bo a, em nho anh check giup ho so doi bang B2 sap het han voi. Em la ⟦PERSON|Nguyen Van Chinh⟧, lam ⟦JOB_TITLE|tai xe⟧, SN ⟦DATE_OF_BIRTH|01/09/1976⟧, SDT ⟦PHONE|055-174-6511⟧, D/c ⟦ADDRESS|so 258 duong Hung Vuong, phuong Ban Thach, TP. Da Nang⟧. GPLX cu cua em la ⟦DRIVER_LICENSE|490-227-169-290⟧, han den ngay ⟦NEG:non_dob_date|20/06/2026⟧ nen em muon lam som cho kip chay chuyen. Hom qua em di kham suc khoe het ⟦NEG:amount|320k⟧, bac si ghi bi ⟦HEALTH|can thi nhe 0.75 do⟧ nhung van dat tieu chuan lai xe. Em da scan file giay kham suc khoe voi up anh nen xanh len cong dich vu cong online roi, le phi ⟦NEG:amount|115.000d⟧ em cung nop xong luon. Anh xem giup em ho so nhu vay da du chua hay con thieu giay to gi de em bo sung som a, cam on anh nhieu nha.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000781",
+      "persona_id": "p-01245",
+      "tagged_text": "anh ơi em lắp xong khóa vân tay với camera căn hộ cho kh ⟦PERSON|viên viết tâm⟧ gần ⟦NEG:name_as_word|trung tâm thương mại⟧ nha. d/c ⟦ADDRESS|so 124 pho kim nguu, phuong vinh tuy, ha noi⟧, he thong luu ma vt/yc ⟦BIOMETRIC|vt49281703⟧/⟦NEG:ref_id|yc49281912⟧, tk khoa ⟦USERNAME|tamvien86⟧, anh ⟦PERSON|tâm⟧ thử ổn rồi ạ.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000789",
+      "persona_id": "p-01559",
+      "tagged_text": "Chị check giúp em mục của anh ⟦PERSON|Lê Mạnh Hiển⟧ trong file ⟦NEG:ref_id|DS-04189⟧ nha, số định danh cá nhân mới đã update là ⟦NATIONAL_ID|022 085 256 884⟧ còn số chứng minh nhân dân cũ chỉ hiện đuôi ⟦OLD_NATIONAL_ID#a|7645⟧, tổ công tác có cần đối chiếu lại không ạ?",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "045377645"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000791",
+      "persona_id": "p-00957",
+      "tagged_text": "PHIẾU CẬP NHẬT THÔNG TIN SIM\nKH: ⟦PERSON|NGÔ THỊ UYÊN⟧\nCMND cũ/CCCD gắn chip: ⟦OLD_NATIONAL_ID|190.127.469⟧/⟦NATIONAL_ID|001.151.106.816⟧\nThư ĐT (khách đọc): ⟦EMAIL#a|ngo chấm uyen chấm 51 a còng gmail chấm com⟧\nNgày đối chiếu: ⟦NEG:non_dob_date|14/05/2026⟧\nGhi chú: Đã chuyển thông tin thuê bao ⟦NEG:provider_org|VinaPhone⟧ từ CMND 9 số sang CCCD mới.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "obfuscated",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "ngo.uyen.51@gmail.com"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000793",
+      "persona_id": "p-00815",
+      "tagged_text": "Chào bn nha, h mk nt hỏi kỹ lại vụ vay mua nhà đứng tên chung bên ⟦NEG:provider_org|VIB⟧ gói ⟦NEG:product_code|VAY26B⟧ nè. Hôm trước bn bảo cọc trước khoảng ⟦NEG:amount|150 triệu⟧ r làm hồ sơ, phí thẩm định đâu tầm ⟦NEG:amount|2 triệu⟧ đúng ko ạ. Mk gửi trước thông tin bên mk để bn lập hồ sơ nháp nha, tại giấy tờ hồi xưa còn dính cả bộ 9 số cũ lẫn 12 số mới nên mk gõ luôn cả 2, mk gõ lách chữ sợ bị ẩn số nha: ⟦PERSON|Huỳnh Ngọc Viết Hải⟧, ⟦OLD_NATIONAL_ID|345 238 204⟧/⟦NATIONAL_ID#a|o75 o96 l55 o42⟧, ⟦ADDRESS|246 Phan Trung, phường Bửu Long, thành phố Biên Hòa, tỉnh Đồng Nai⟧. Còn người đứng tên chung là vk mk ⟦PERSON|Lê Bảo Cẩm Tươi⟧ nha bn, giấy tờ của vk với giấy đăng ký kết hôn và bảng sao kê thu nhập 2 đứa thì cuối tuần mk mới gom đủ đc. Ko bít h nộp trước nhiu đây thì có kịp giữ ưu đãi lãi suất gói ⟦NEG:product_code|VAY26B⟧ hok bn, có j bn nhắn lại giúp mk nha.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "obfuscated",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "075096155042"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000797",
+      "persona_id": "p-01631",
+      "tagged_text": "Ma phieu: ⟦NEG:ref_id|HS-4082⟧\nTieu de: Khieu nai sa thai (ma so bao hiem xa hoi duoi ⟦SOCIAL_INSURANCE#a|0089⟧)\nKính gửi ⟦NEG:provider_org|Văn phòng Luật sư Công đoàn⟧, đề nghị soạn đơn khiếu nại cho ông ⟦PERSON|Trần Văn Thuận⟧, ⟦JOB_TITLE|tổ trưởng⟧ tại ⟦ORGANIZATION|Công ty TNHH Tân An⟧, ⟦POLITICAL_VIEW|đảng viên⟧, mã số bảo hiểm xã hội ⟦SOCIAL_INSURANCE|793 235 0089⟧.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "7932350089"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000799",
+      "persona_id": "p-01518",
+      "tagged_text": "{\n  \"tên biểu mẫu\": \"Bản kết xuất dữ liệu bảng lương tháng 4 năm 2026\",\n  \"mã chứng từ\": \"⟦NEG:ref_id|BL-202604-089⟧\",\n  \"ngày kết xuất\": \"⟦NEG:non_dob_date|05/05/2026⟧\",\n  \"định mức phụ cấp ăn trưa chung\": \"⟦NEG:amount|730.000 đồng⟧\",\n  \"phí giao dịch chi trả qua ngân hàng\": \"⟦NEG:amount|11.000 đồng⟧\",\n  \"danh sách nhân sự\": [\n    {\n      \"họ và tên\": \"⟦PERSON|Hà Thị Huệ⟧\",\n      \"mã nhân viên\": \"⟦OTHER_ID|NV41523⟧\",\n      \"mã số bảo hiểm xã hội\": \"⟦SOCIAL_INSURANCE|300-007-3303⟧\",\n      \"mã số thuế cá nhân\": \"Chưa cập nhật trên hệ thống kế toán\",\n      \"số tài khoản ngân hàng\": \"Đang chờ xác minh lại với ngân hàng thụ hưởng\",\n      \"lương thực nhận\": \"⟦FINANCIAL_INFO|18.650.000 đồng⟧\",\n      \"trạng thái hồ sơ\": \"Đã hoàn tất đối chiếu dữ liệu bảo hiểm và chờ phê duyệt chi trả\"\n    }\n  ]\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000801",
+      "persona_id": "p-00936",
+      "tagged_text": "chào phòng nhân sự, i still haven't got my closed book after leaving last month, nhờ bên mình kiểm tra mã ⟦NEG:ref_id|hr-8421⟧ sao chưa dduowcj chốt khi em chuyeenr việc ạ. em là ⟦PERSON|phạm văn lợi⟧, ngày sinh ⟦DATE_OF_BIRTH|19/10/1990⟧, mã số bảo hiểm xã hội ⟦SOCIAL_INSURANCE#a|368-926-3l6l⟧, please check and update me soon.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "obfuscated",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "3689263161"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

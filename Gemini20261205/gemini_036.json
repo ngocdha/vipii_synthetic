@@ -1,0 +1,83 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000741",
+      "persona_id": "p-01871",
+      "tagged_text": "ê coi giúp mk nha mk ⟦PERSON|nguyễn mai đan⟧ dán bản án cũ hỏi xin việc có ảnh hưởng j ko: ⟦PERSON#a|nguyễn m. đ.⟧ sn ⟦DATE_OF_BIRTH|21/02/1997⟧/⟦NATIONAL_ID|075 197 218 468⟧ ngày ⟦NEG:non_dob_date|14/05/2019⟧ ⟦CRIMINAL_RECORD|bị phạt 9 tháng tù treo tội đánh bạc⟧ cc mk đuôi ⟦NATIONAL_ID#b|8468⟧ z có bị tra đc hok",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": null
+        },
+        {
+          "ref": "b",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "075197218468"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000743",
+      "persona_id": "p-00468",
+      "tagged_text": "{\n  \"document_type\": \"Bản scan Phiếu lý lịch tư pháp số 2\",\n  \"issuing_authority\": \"⟦NEG:provider_org|Sở Tư pháp tỉnh Thanh Hóa⟧\",\n  \"certificate_no\": \"⟦NEG:ref_id|3825-LLTP-04918⟧\",\n  \"issue_date\": \"⟦NEG:non_dob_date|15/09/2025⟧\",\n  \"citizen\": {\n    \"full_name\": \"⟦PERSON|Ngô Thị Hà⟧\",\n    \"gender\": \"⟦GENDER|Nữ⟧\",\n    \"dob\": \"⟦DATE_OF_BIRTH|14/04/1954⟧\",\n    \"old_cmnd_id\": \"⟦OLD_NATIONAL_ID|096 010 688⟧\",\n    \"permanent_address\": \"⟦ADDRESS|số nhà 69, thôn Đông Thành, xã Hoằng Tiến, tỉnh Thanh Hóa⟧\",\n    \"username\": \"⟦USERNAME|hango_54⟧\",\n    \"email\": \"⟦EMAIL|ngotha50@gmail.com⟧\"\n  },\n  \"criminal_record\": {\n    \"verdict_no\": \"⟦NEG:ref_id|42/2008/HSST⟧\",\n    \"verdict_date\": \"⟦NEG:non_dob_date|18/06/2008⟧\",\n    \"conviction_detail\": \"⟦CRIMINAL_RECORD|Tội cố ý gây thương tích, phạt 18 tháng tù cho hưởng án treo, đã được xóa án tích⟧\",\n    \"expungement_date\": \"⟦NEG:non_dob_date|20/06/2012⟧\"\n  },\n  \"authorized_proxy\": {\n    \"full_name\": \"⟦PERSON|Phạm Thị Hoa⟧\",\n    \"dob\": \"⟦DATE_OF_BIRTH|14/02/1981⟧\",\n    \"old_cmnd_id_masked\": \"⟦OLD_NATIONAL_ID#a|150 *** 087⟧\",\n    \"username\": \"⟦USERNAME|phamhoa.1981⟧\",\n    \"email\": \"⟦EMAIL|pham.hoa.81@gmail.com⟧\",\n    \"address\": \"⟦ADDRESS|75 hẻm 76 Nguyễn Văn Đậu, phường Bình Quới, TP. Hồ Chí Minh⟧\"\n  },\n  \"scan_note\": \"Dữ liệu trích xuất từ file scan gốc trên hệ thống portal hành chính công.\"\n}",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "150157087"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000747",
+      "persona_id": "p-01643",
+      "tagged_text": "Từ: Bộ phận Tuyển dụng - Phòng Nhân sự\nĐến: Hội đồng Tuyển dụng, ⟦NEG:provider_org|Ngân hàng TMCP Hàng Hải Việt Nam⟧\nNgày gửi: ⟦NEG:non_dob_date|18/11/2025⟧\nTiêu đề: Báo cáo kiểm tra hồ sơ ứng viên mã ⟦NEG:ref_id|TD20250418⟧\n\nKính gửi Hội đồng Tuyển dụng,\n\nPhòng Nhân sự kính báo cáo kết quả kiểm tra hồ sơ ứng viên giao dịch viên mang mã ⟦NEG:ref_id|TD20250418⟧.\n\nQua đối chiếu bản khai sơ yếu lý lịch, giấy tờ cá nhân và phiếu lý lịch tư pháp cấp ngày ⟦NEG:non_dob_date|10/11/2025⟧, bộ phận thẩm định ghi nhận trên phiếu có ⟦CRIMINAL_RECORD|án phạt 12 tháng cải tạo không giam giữ về tội tiêu thụ tài sản do người khác phạm tội mà có⟧. Các giấy tờ cá nhân và văn bằng còn lại đều đầy đủ theo quy định tuyển dụng.\n\nPhòng Nhân sự kính trình Hội đồng xem xét và cho ý kiến trước ngày ⟦NEG:non_dob_date|22/11/2025⟧ để thực hiện bước xử lý tiếp theo.\n\nTrân trọng,\nPhòng Nhân sự",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000755",
+      "persona_id": "p-00532",
+      "tagged_text": "Chao em oi, anh ⟦PERSON|Long⟧ moi mua lai chiec xe tu ⟦NEG:place_name|Long An⟧ mang ve, dang tinh lam thu tuc dang ky xe tai cong an noi cu tru voi doi lai bang lai luon cho gon. Anh gui may thong tin duoi day nho em nhap truoc ho anh nha:\n- ⟦PERSON|Dinh Van Long⟧\n- ⟦DATE_OF_BIRTH|07/09/1966⟧\n- ⟦NATIONAL_ID|082 066 468 518⟧\n- ⟦DRIVER_LICENSE|120 237 455 071⟧\n- ⟦LICENSE_PLATE|25-T4 557.59⟧\n- ⟦ADDRESS|so 183 duong Nguyen Huu Tho, xa Sung Phai, thanh pho Lai Chau, tinh Lai Chau⟧\nHom truoc anh dong le phi het ⟦NEG:amount|450k⟧ voi phi doi bang ⟦NEG:amount|135k⟧ roi ma chua thay bao ngay len ky nhan. Em xem gium coi con thieu giay to gi thi nhan lai cho anh biet voi nha, cam on em nhieu nhe.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000759",
+      "persona_id": "p-01278",
+      "tagged_text": "Chào anh/chị, em đang làm thủ tục đổi giấy phép lái xe hạng B2 trực tuyến vì bằng sắp hết hạn vào ngày ⟦NEG:non_dob_date|28/12/2025⟧. Thông tin GPLX của em là ⟦DRIVER_LICENSE|250.256.265.779⟧.\n\nEm da upload file scan giay kham suc khoe dien tu kham ngay ⟦NEG:non_dob_date|04/12/2025⟧ cung anh chan dung nen xanh len he thong roi, va cung thanh toan xong le phi ⟦NEG:amount|115.000 dong⟧ kem cuoc chuyen phat ⟦NEG:amount|30.000 dong⟧.\n\nNhờ anh/chị check giúp em xem hồ sơ online như vậy đã đủ chưa hay còn thiếu giấy tờ bản cứng nào cần bổ sung không ạ? Nếu cần nộp thêm bản photo hoặc mang bằng cũ ra đối chiếu trực tiếp thì báo giúp em với để em chuẩn bị sớm. Em cảm ơn anh/chị nhiều ạ.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000769",
+      "persona_id": "p-01740",
+      "tagged_text": "Phòng Cảnh sát giao thông\nSố thông báo: ⟦NEG:ref_id|TB-2025/08419⟧\nNgày ban hành: ⟦NEG:non_dob_date|20/10/2025⟧\n\nThông báo vi phạm hành chính qua hệ thống giám sát\n\nKính gửi: Chủ phương tiện liên quan đến hồ sơ vi phạm mã ⟦NEG:ref_id|VPGT-492018⟧\n\nQua hệ thống camera giám sát trật tự, an toàn giao thông trên tuyến Quốc lộ 3, lực lượng chức năng ghi nhận phương tiện vi phạm quy định về tốc độ vào lúc ⟦NEG:non_dob_date|09:42 ngày 14/10/2025⟧. Thông tin biển kiểm soát cùng file hình ảnh và video vi phạm đã được đồng bộ trên ứng dụng VNeID và gửi qua đường bưu điện.\n\nĐể phục vụ xác minh người điều khiển phương tiện, đề nghị chủ xe mang theo giấy đăng ký xe, giấy tờ tùy thân và bản gốc giấy phép lái xe để đối chiếu:\n- Số GPLX: ⟦DRIVER_LICENSE|920-244-721-514⟧\n\nĐề nghị chủ phương tiện liên hệ giải quyết tại trụ sở đơn vị hoặc nộp phạt online trên Cổng dịch vụ công trước ngày ⟦NEG:non_dob_date|05/11/2025⟧.\n\nPhòng Cảnh sát giao thông",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000773",
+      "persona_id": "p-00676",
+      "tagged_text": "Em ơi a ⟦PERSON|Tâm⟧ gần ⟦NEG:name_as_word|trung tâm thương mại⟧ ⟦NEG:place_name|Bắc Ninh⟧ nè, lắp khóa căn hộ á. tên a ⟦PERSON|lê quang bảo tâm⟧, nhà ở ⟦ADDRESS|tổ 2, 118 lý thái tổ, phường Suối Hoa, thành phố Bắc Ninh, tỉnh Bắc Ninh⟧, mã khóa nè: ⟦BIOMETRIC|dữ liệu vân tay ngón trỏ VT8314⟧, máy nè ⟦DEVICE_ID|354219475627327⟧ nha.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000777",
+      "persona_id": "p-01767",
+      "tagged_text": "# danh sách kiểm toán nội bộ về kích hoạt sim nghi vấn\naudit_case = {\n    \"mã hồ sơ\": \"⟦NEG:ref_id|kt2025091842⟧\",\n    \"mô tả\": \"phát hiện hành vi dùng giấy tờ người khác kích hoạt sim hàng loạt tại điểm bán\",\n    \"dữ liệu sinh trắc học\": \"⟦BIOMETRIC|ảnh nhận diện khuôn mặt mã km84920173⟧\",\n    \"status\": \"nghi vấn\"\n}",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

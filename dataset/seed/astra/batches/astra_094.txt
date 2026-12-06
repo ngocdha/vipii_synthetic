@@ -1,0 +1,138 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8774497428, 8959327115. TAX_CODE, company: 0586996645, 0362817057. CARD_NUMBER: 9704072135626066 (domestic), 4695427069613948 (Visa).
+
+### Item ac-astra-test-000001
+Card:
+{
+ "axis_card_id": "ac-astra-test-000001",
+ "fmt": "form",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "otp",
+  "ref_id"
+ ],
+ "scenario": "Khách mất SIM nên đến đổi số điện thoại nhận mã xác thực ngân hàng, đồng thời đăng ký thiết bị mới và nhập lại số thẻ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00395", "name": "Lê Văn Bảo", "gender": "male", "birth_year": 1955, "birth_province_code": "027", "carrier": "vinaphone", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000001",
+ "NATIONAL_ID": "027055498625",
+ "LOOKALIKES": {
+  "otp": "565341",
+  "ref_id": "DH2026507914"
+ },
+ "notes": [
+  "The persona's part in this scene: customer who lost SIM."
+ ]
+}
+
+### Item ac-astra-test-000004
+Card:
+{
+ "axis_card_id": "ac-astra-test-000004",
+ "fmt": "document",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Hợp đồng thuê căn hộ giữa chủ nhà và người thuê ghi họ tên, số căn cước, địa chỉ căn hộ, mã số thuế chủ nhà, tiền cọc và tài khoản nhận tiền thuê hằng tháng"
+}
+Persona (use it exactly):
+{"persona_id": "p-01454", "name": "Võ Gia Quốc", "gender": "male", "birth_year": 1994, "birth_province_code": "074", "carrier": "itel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000004",
+ "TAX_CODE": "8864919882",
+ "LOOKALIKES": {
+  "ref_id": "DH2026690550",
+  "amount": "29.700.000 VND"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Thị Nhàn",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1965-04-25",
+   "TAX_CODE": "8083415715"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: apartment tenant.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-test-000005
+Card:
+{
+ "axis_card_id": "ac-astra-test-000005",
+ "fmt": "sms_zalo",
+ "domain": "hr",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ORGANIZATION",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "scenario": "Nhân viên tuyển dụng nhắn Zalo hẹn ứng viên đến phỏng vấn vòng hai, xác nhận họ tên, số điện thoại và vị trí ứng tuyển"
+}
+Persona (use it exactly):
+{"persona_id": "p-01639", "name": "Vi Mỹ Tường Giao", "gender": "female", "birth_year": 1995, "birth_province_code": "092", "carrier": "viettel", "bank": "Agribank", "occupation": "điều dưỡng", "employer": "Bệnh viện Đa khoa Tâm Đức"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000005",
+ "ORGANIZATION": "Bệnh viện Đa khoa Tâm Đức",
+ "PHONE": "+84362326401",
+ "notes": [
+  "The persona's part in this scene: interview candidate."
+ ]
+}

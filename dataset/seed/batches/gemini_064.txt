@@ -1,0 +1,92 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8209470121, 8769622419. TAX_CODE, company: 4049100997, 0215012421. CARD_NUMBER: 9704169530219396 (domestic), 4431647033654988 (Visa).
+
+### Item ac-seed-000423
+Card:
+{
+ "axis_card_id": "ac-seed-000423",
+ "fmt": "multi_turn",
+ "domain": "realestate_utilities",
+ "register": "teencode_heavy",
+ "diacritics": "mixed",
+ "casing": "mixed",
+ "num_fmt": "mixed",
+ "ctx_kw": "teencode",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date",
+  "provider_org"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI cách đọc hóa đơn tiền điện tính theo bậc thang và vì sao cùng số điện nhưng tiền khác nhau giữa các tháng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "35.200.000 VND", "non_dob_date": "24/01/2026"}
+
+### Item ac-seed-000431
+Card:
+{
+ "axis_card_id": "ac-seed-000431",
+ "fmt": "json",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "dense",
+ "length": "long",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete",
+  "masked",
+  "split"
+ ],
+ "labels_required": [
+  "ORGANIZATION",
+  "TAX_CODE",
+  "EMAIL",
+  "ADDRESS",
+  "USERNAME",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "product_code",
+  "ref_id"
+ ],
+ "scenario": "Kế toán công ty xin xuất hóa đơn VAT cho gói cước doanh nghiệp, gửi thông tin pháp nhân, mã số thuế và người nhận hóa đơn"
+}
+Persona (use it exactly):
+{"persona_id": "p-01970", "name": "Hoàng Thanh Dung", "gender": "female", "birth_year": 1991, "birth_province_code": "035", "carrier": "viettel", "bank": "TPBank", "occupation": "nhân viên kho", "employer": "Công ty CP Dịch vụ An Phát"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000431",
+ "ORGANIZATION": "Công ty CP Dịch vụ An Phát",
+ "TAX_CODE": "8954686833",
+ "EMAIL": "hoangtdung68@gmail.com",
+ "ADDRESS": "tổ 7, 231 3 Tháng 2, phường Chiềng Sinh, tỉnh Sơn La",
+ "USERNAME": "dung_dn91",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Mai Hà Nương",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2003-03-20",
+   "TAX_CODE": "8200190088",
+   "EMAIL": "maihnuong66@outlook.com",
+   "USERNAME": "nuongmai_03",
+   "ADDRESS": "110 hẻm 52 Tô Hiến Thành, phường Hòa Hưng, TP. Hồ Chí Minh"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: company invoice recipient.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

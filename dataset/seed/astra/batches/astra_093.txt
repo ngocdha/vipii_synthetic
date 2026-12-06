@@ -1,0 +1,103 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8849213468, 8134737142. TAX_CODE, company: 3125903348, 4080477233. CARD_NUMBER: 9704156046574489 (domestic), 4270867474545966 (Visa).
+
+### Item ac-astra-train-000374
+Card:
+{
+ "axis_card_id": "ac-astra-train-000374",
+ "fmt": "log",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONAL_ID",
+  "DATE_OF_BIRTH",
+  "EMAIL",
+  "USERNAME"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "placeholder"
+ ],
+ "scenario": "Lập trình viên dán đoạn SQL lỗi kèm vài dòng khách hàng mẫu vào trợ lý AI nhờ gỡ lỗi, các cột có họ tên, email, căn cước, ngày sinh và IP đăng ký"
+}
+Persona (use it exactly):
+{"persona_id": "p-01811", "name": "Phạm Bảo Hào", "gender": "male", "birth_year": 2002, "birth_province_code": "083", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000374",
+ "NATIONAL_ID": "083202462472",
+ "DATE_OF_BIRTH": "2002-05-22",
+ "EMAIL": "haoo02@outlook.com",
+ "USERNAME": "behao02",
+ "LOOKALIKES": {
+  "ref_id": "GD2026094603"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trần Ngọc Hoàn",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2000-10-22",
+   "NATIONAL_ID": "075200269682",
+   "EMAIL": "hoann00@hotmail.com",
+   "USERNAME": "behoan00"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: sample customer in SQL table.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-train-000375
+Card:
+{
+ "axis_card_id": "ac-astra-train-000375",
+ "fmt": "chat_turn",
+ "domain": "healthcare",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "HEALTH"
+ ],
+ "negatives_required": [
+  "placeholder"
+ ],
+ "scenario": "Người dùng dán hồ sơ bệnh án của bố vào khung chat và nhờ trợ lý AI tóm tắt chẩn đoán, thuốc đang dùng và lịch tái khám"
+}
+Persona (use it exactly):
+{"persona_id": "p-00330", "name": "Trần Phúc Bảo", "gender": "male", "birth_year": 1959, "birth_province_code": "079", "carrier": "viettel", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000375",
+ "DATE_OF_BIRTH": "1959-08-18",
+ "notes": [
+  "The persona's part in this scene: father whose record is pasted.",
+  "Write these yourself, fitting the scenario: HEALTH."
+ ]
+}

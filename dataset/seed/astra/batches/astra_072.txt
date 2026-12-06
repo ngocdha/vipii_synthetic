@@ -1,0 +1,124 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8134163811, 8709532697. TAX_CODE, company: 3522444193, 3134760054. CARD_NUMBER: 9704377540556356 (domestic), 4348502786994614 (Visa).
+
+### Item ac-astra-train-000291
+Card:
+{
+ "axis_card_id": "ac-astra-train-000291",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "heavy",
+ "density": "single",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Ba nhân viên chăm sóc khách chat nội bộ bàn giao một đơn hàng lỗi, nêu tên khách, địa chỉ, điện thoại và ai đang xử lý phần đền bù"
+}
+Persona (use it exactly):
+{"persona_id": "p-01704", "name": "Nguyễn Hồng Phong", "gender": "male", "birth_year": 1997, "birth_province_code": "012", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000291",
+ "ADDRESS": "số 212 đường Trần Phú, xã Sùng Phài, thành phố Lai Châu, tỉnh Lai Châu",
+ "LOOKALIKES": {
+  "ref_id": "GD2026422583",
+  "amount": "32.500.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: customer with faulty order."
+ ]
+}
+
+### Item ac-astra-train-000292
+Card:
+{
+ "axis_card_id": "ac-astra-train-000292",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "scenario": "Cô Hà ở Hà Nội đi công tác gấp nên nhắn cán bộ xin rút ngắn thời gian cấp hộ chiếu, cung cấp số hộ chiếu cũ, số căn cước và địa chỉ nhận kết quả"
+}
+Persona (use it exactly):
+{"persona_id": "p-01394", "name": "Đặng Minh Hà", "gender": "female", "birth_year": 1980, "birth_province_code": "074", "carrier": "vinaphone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000292",
+ "PHONE": "+84835922822",
+ "notes": [
+  "The persona's part in this scene: Co Ha rushing passport."
+ ]
+}
+
+### Item ac-astra-train-000293
+Card:
+{
+ "axis_card_id": "ac-astra-train-000293",
+ "fmt": "form",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Cán bộ nhờ trợ lý AI soạn phần tự nhận xét trong sơ yếu lý lịch, có ngày vào Đảng, chức vụ, cơ quan công tác, ngày sinh và họ tên"
+}
+Persona (use it exactly):
+{"persona_id": "p-00320", "name": "Vũ Thị Hoài", "gender": "female", "birth_year": 1967, "birth_province_code": "019", "carrier": "mobifone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000293",
+ "DATE_OF_BIRTH": "1967-08-16",
+ "LOOKALIKES": {
+  "non_dob_date": "05/09/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: Party member civil servant."
+ ]
+}

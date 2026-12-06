@@ -1,0 +1,160 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8891842847, 8371101017. TAX_CODE, company: 4093289910, 0317857019. CARD_NUMBER: 9704034743372483 (domestic), 4420530981893969 (Visa).
+
+### Item ac-astra-train-000097
+Card:
+{
+ "axis_card_id": "ac-astra-train-000097",
+ "fmt": "log",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BANK_ACCOUNT",
+  "EMAIL",
+  "USERNAME",
+  "NATIONAL_ID",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "placeholder",
+  "product_code"
+ ],
+ "scenario": "Lập trình viên ngân hàng viết script nạp dữ liệu giả vào cơ sở dữ liệu kiểm thử, mỗi dòng có tên, số tài khoản, số thẻ, email và căn cước"
+}
+Persona (use it exactly):
+{"persona_id": "p-01997", "name": "Nguyễn Văn Quân", "gender": "male", "birth_year": 1992, "birth_province_code": "010", "carrier": "vinaphone", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000097",
+ "BANK_ACCOUNT": "857905024699",
+ "EMAIL": "quan.nguyen28@outlook.com",
+ "USERNAME": "quannguyen_92",
+ "NATIONAL_ID": "010092933824",
+ "PHONE": "+84858685940",
+ "LOOKALIKES": {
+  "product_code": "MX258K"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trần Anh Lợi",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1999-05-21",
+   "BANK_ACCOUNT": "6330004282889",
+   "EMAIL": "loitran99@proton.me",
+   "USERNAME": "loipro622",
+   "NATIONAL_ID": "086099868272",
+   "PHONE": "+84988706772",
+   "bank": "Agribank"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: customer row in test data.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-train-000102
+Card:
+{
+ "axis_card_id": "ac-astra-train-000102",
+ "fmt": "multi_turn",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount",
+  "product_code"
+ ],
+ "scenario": "Đơn thu hộ COD bị từ chối nhận, người nhà nhận hộ lại nói không đặt hàng, shop nhắn khách để xác minh người đặt và nơi giao"
+}
+Persona (use it exactly):
+{"persona_id": "p-01212", "name": "Võ Văn Hào", "gender": "male", "birth_year": 2000, "birth_province_code": "066", "carrier": "vinaphone", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000102",
+ "PHONE": "+84834325443",
+ "LOOKALIKES": {
+  "amount": "469.000đ",
+  "product_code": "MX339K"
+ },
+ "notes": [
+  "The persona's part in this scene: person named as COD orderer."
+ ]
+}
+
+### Item ac-astra-train-000103
+Card:
+{
+ "axis_card_id": "ac-astra-train-000103",
+ "fmt": "llm_output",
+ "domain": "healthcare",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OTHER_ID",
+  "DATE_OF_BIRTH",
+  "AGE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "scenario": "Người dùng dán hồ sơ bệnh án của bố vào khung chat và nhờ trợ lý AI tóm tắt chẩn đoán, thuốc đang dùng và lịch tái khám"
+}
+Persona (use it exactly):
+{"persona_id": "p-01239", "name": "Nguyễn Thành Quý", "gender": "male", "birth_year": 1968, "birth_province_code": "079", "carrier": "mobifone", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000103",
+ "OTHER_ID": {
+  "kind": "số hồ sơ bệnh án",
+  "value": "35/035292"
+ },
+ "DATE_OF_BIRTH": "1968-06-03",
+ "AGE": "58",
+ "LOOKALIKES": {
+  "non_dob_date": "15/02/2026",
+  "amount": "40.200.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: father whose record is pasted."
+ ]
+}

@@ -1,0 +1,68 @@
+{"records": [
+  {
+    "axis_card_id": "ac-seed-000768",
+    "persona_id": "p-01170",
+    "tagged_text": "Mã hồ sơ,Họ và tên,Số giấy phép lái xe,Biển số xe,Địa chỉ cư trú,Ghi chú\n⟦NEG:ref_id|DKX-2026-004417⟧,⟦PERSON|Luong Khac Long⟧,⟦DRIVER_LICENSE|750129270479⟧,⟦LICENSE_PLATE|60H-120.95⟧,\"⟦ADDRESS|số 223 đường Phan Trung, phường Biên Hòa, tỉnh Đồng Nai⟧\",Xe mua từ ⟦NEG:place_name|Long An⟧; ông ⟦PERSON|Long⟧ đổi giấy phép lái xe số ⟦DRIVER_LICENSE|7501 2927 0479⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000782",
+    "persona_id": "p-01712",
+    "tagged_text": "Subject: [Internal Audit] SIM kích hoạt nghi vấn - case ⟦NEG:ref_id|AUD-2611-0387⟧\n\nHi team,\n\nQuick update nha. Sáng nay bên audit chạy lại batch activation tháng 11 thì thấy một pattern khá lạ: 37 SIM ⟦NEG:provider_org|Vietnamobile⟧ đều dduowcj kích hoạt bằng cùng một bộ giấy tờ. The owner on file is chị ⟦PERSON|Nguyễn Mỹ Út⟧, số căn cước công dân ⟦NATIONAL_ID|001 185 627 501⟧, but she confirmed over the phone that she only ever registered one SIM. ⟦BIOMETRIC|Ảnh khuôn mặt⟧ của chị ấy bị reuse y chang ở cả 37 hồ sơ, same background, same timestamp trong metadata, so clearly khoong phải chụp live.\n\nAll 37 activations came from one seller account, bạn ⟦PERSON|Nguyễn Văn Nam⟧ bên đại lý (số căn cước công dân có 4 số cuối ⟦NATIONAL_ID#a|9057⟧, full số mình để trong file cho an toàn). Mình attach danh sách nghi vấn dạng Excel, mọi người review giúp trước thứ Sáu nhé. Please don't forward ra ngoài team, data nhạy cảm lắm.\n\nThanks cả nhà,\nInternal Audit team",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "079095119057"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000784",
+    "persona_id": "p-00174",
+    "tagged_text": "Chị ơi e hỏi xíu về gói vay mua nhà ⟦NEG:product_code|HL-UD24⟧ hôm bữa c tư vấn nha\n2 vk ck e tính đứng tên chung á c, hồ sơ thu nhập 2 đứa e chụp r mà chưa bít gửi qua đâu\ngiấy tờ thì e mới tìm đc cái cũ thui, cmnd cũ của e nè ⟦OLD_NATIONAL_ID|277-247-289⟧, còn căn cước mới e để ở quê chưa lấy lên kịp\nDạ c nhận đc r nha. cm cũ thì bên c vẫn đối chiếu đc nhưng lúc ký hợp đồng phải có căn cước bản gốc á e\nok c, z thứ 7 ngày ⟦NEG:non_dob_date|12/12⟧ 2 đứa e qua chi nhánh nộp bản gốc lun dc hok c\nĐc e nha, sáng t7 c có ở quầy, e nhớ mang thêm giấy xác nhận cư trú nữa nè",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000786",
+    "persona_id": "p-01041",
+    "tagged_text": "CSKH: Chu ⟦PERSON|An⟧ oi, gian hang goi ⟦NEG:product_code|SB-BASIC⟧ cua chu dang ky bang so chung minh nhan dan ⟦OLD_NATIONAL_ID|263.040.886⟧ het hieu luc roi a. Chu chup the can cuoc moi giup chau nhe.\nNguoi ban: Chu gui roi do, so can cuoc cong dan duoi ⟦NATIONAL_ID#a|0055⟧.\nCSKH: Da chau nhan roi a.",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "040064730055"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000790",
+    "persona_id": "p-00065",
+    "tagged_text": "TONG CONG TY DICH VU VIEN THONG ⟦NEG:provider_org|VINAPHONE⟧\nPHIEU TIEP NHAN DE NGHI CHUYEN QUYEN SU DUNG THUE BAO\nSo phieu: ⟦NEG:ref_id|CQ-2612-00458⟧\nNgay tiep nhan: ⟦NEG:non_dob_date|03/12/2026⟧\n\n1. THUE BAO DE NGHI CHUYEN QUYEN\nSDT: ⟦PHONE|+84 911 274 758⟧\nChu thue bao: Ba ⟦PERSON|VU TU THANH⟧ (da mat ngay ⟦NEG:non_dob_date|17/09/2026⟧, theo ban sao giay chung tu kem theo).\n\n2. NGUOI DE NGHI NHAN CHUYEN QUYEN\nHo ten: Ong ⟦PERSON|MAI QUOC GIA KIEN⟧, la con trai cua chu thue bao.\nNgay sinh: ⟦DATE_OF_BIRTH|02/06/1997⟧\nCMND: ⟦OLD_NATIONAL_ID#a|2025***02⟧ (da doi chieu ban goc tai quay giao dich).\n\n3. HO SO KEM THEO\nBan sao giay chung tu, giay khai sinh cua nguoi de nghi va giay to tuy than cua hai me con.\n\nNguoi de nghi cam ket cac thong tin ke khai la dung su that va chiu trach nhiem truoc phap luat. Ket qua xu ly se duoc thong bao trong vong 05 ngay lam viec ke tu ngay tiep nhan.",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "202521402"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000794",
+    "persona_id": "p-01636",
+    "tagged_text": "chi oi e ⟦PERSON|nguyen⟧ ne, e chuyen cty 2 thang roi ma so bhxh van chua chot\nchi check giup e: full name ⟦PERSON|tran dinh phuc nguyen⟧, dob ⟦DATE_OF_BIRTH|16/07/1996⟧, insurance no. ⟦SOCIAL_INSURANCE|4265.277.549⟧\ne goi hotline ⟦NEG:hotline|19009068⟧ ma ko ai nghe may\nok e, ma duoi ⟦SOCIAL_INSURANCE#a|7549⟧ dung ko, chi check roi bao nha",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "4265277549"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000796",
+    "persona_id": "p-01440",
+    "tagged_text": "STT,NỘI DUNG ĐỐI CHIẾU,THÔNG TIN TRÊN THẺ,THÔNG TIN TRÊN CỔNG GIÁM ĐỊNH,KẾT QUẢ\n1,Họ và tên,⟦PERSON|CHU VĂN HÒA⟧,⟦PERSON|CHU VĂN HÒA⟧,Khớp\n2,Ngày tháng năm sinh,⟦DATE_OF_BIRTH|13/04/1988⟧,⟦DATE_OF_BIRTH|13/04/1988⟧,Khớp\n3,Mã thẻ bảo hiểm y tế,⟦HEALTH_INSURANCE|HC4.40.4028.106.063⟧,⟦HEALTH_INSURANCE|HC4.40.4028.106.063⟧,Khớp\n4,Mã số bảo hiểm xã hội,⟦SOCIAL_INSURANCE|4028.106.063⟧,⟦SOCIAL_INSURANCE#a|4028.***.063⟧,Khớp (cổng che 3 số giữa)\n5,Hạn sử dụng thẻ,⟦NEG:non_dob_date|01/01/2026⟧ - ⟦NEG:non_dob_date|31/12/2026⟧,⟦NEG:non_dob_date|01/01/2026⟧ - ⟦NEG:non_dob_date|31/12/2026⟧,Còn hạn\n6,Mức hưởng,80%,80%,Khớp\n7,Mã lượt khám,⟦NEG:ref_id|KB2612004471⟧,⟦NEG:ref_id|KB2612004471⟧,Khớp\n8,Tổng chi phí đợt khám,⟦NEG:amount|1.250.000 đ⟧,,BHYT chi trả ⟦NEG:amount|1.000.000 đ⟧; người bệnh cùng chi trả ⟦NEG:amount|250.000 đ⟧\n9,Ghi chú,,,\"Nhân viên viện phí đã đối chiếu thẻ với cổng giám định lúc 09:42 ngày ⟦NEG:non_dob_date|04/12/2026⟧; bệnh nhân ⟦PERSON|CHU VĂN HÒA⟧ khám đúng tuyến, đủ điều kiện hưởng 80% chi phí trong phạm vi bảo hiểm y tế\"",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "4028106063"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000800",
+    "persona_id": "p-01230",
+    "tagged_text": "ad oi extract giup e ra json voi, hd lao dong scan bi dinh chu: ⟦PERSON|tu ha tuyet ut⟧, chuc danh ⟦JOB_TITLE|huong dan vien du lich⟧, luong ⟦FINANCIAL_INFO|11tr5⟧/thang, so bh voi so hd dinh nhau ne ⟦SOCIAL_INSURANCE|0182115304⟧/⟦NEG:ref_id|2611004583⟧, mst mo e ko doc dc. khoan coc dong phuc ⟦NEG:amount|500k⟧ thi bo qua nha",
+    "attrs": [],
+    "persona": null
+  }
+]}

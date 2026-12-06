@@ -1,0 +1,47 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8252523563, 8780605544. TAX_CODE, company: 0584732478, 3676600653. CARD_NUMBER: 9704496582985818 (domestic), 4265442762202550 (Visa).
+
+### Item ac-seed-000643
+Card:
+{
+ "axis_card_id": "ac-seed-000643",
+ "fmt": "document",
+ "domain": "healthcare",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "HEALTH_INSURANCE",
+  "DATE_OF_BIRTH",
+  "ORGANIZATION"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Bác sĩ chuyển tuyến lập giấy chuyển viện cho bệnh nhân lên bệnh viện tuyến trên, ghi họ tên, ngày sinh, thẻ BHYT, chẩn đoán và chức danh người ký"
+}
+Persona (use it exactly):
+{"persona_id": "p-00758", "name": "Nguyễn Văn Tín", "gender": "male", "birth_year": 1990, "birth_province_code": "031", "carrier": "viettel", "bank": "MSB", "occupation": "trưởng phòng kỹ thuật", "employer": "Công ty TNHH Du lịch Minh Long"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000643",
+ "HEALTH_INSURANCE": "DN4313174766949",
+ "DATE_OF_BIRTH": "1990-08-13",
+ "ORGANIZATION": "Công ty TNHH Du lịch Minh Long",
+ "notes": [
+  "The persona's part in this scene: patient being transferred."
+ ]
+}

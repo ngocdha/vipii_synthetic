@@ -1,0 +1,158 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8791568661, 8963325336. TAX_CODE, company: 3714019107, 0108641802. CARD_NUMBER: 9704031132079026 (domestic), 4473690613694346 (Visa).
+
+### Item ac-astra-train-000161
+Card:
+{
+ "axis_card_id": "ac-astra-train-000161",
+ "fmt": "form",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE",
+  "JOB_TITLE",
+  "EMAIL",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "name_as_word",
+  "amount"
+ ],
+ "scenario": "Freelancer tên Trang nhờ trợ lý AI kiểm tra số liệu quyết toán thuế thu nhập từ thiết kế trang web, dán mã số thuế cá nhân, doanh thu và tài khoản nhận tiền"
+}
+Persona (use it exactly):
+{"persona_id": "p-01284", "name": "Nguyễn Trang", "gender": "female", "birth_year": 1973, "birth_province_code": "079", "carrier": "vinaphone", "bank": "Techcombank", "occupation": "tư vấn bảo hiểm", "employer": "Tổng đại lý Bảo hiểm Tâm An"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000161",
+ "TAX_CODE": "8746215625",
+ "JOB_TITLE": "tư vấn bảo hiểm",
+ "EMAIL": "trang.n@taman.com.vn",
+ "BANK_ACCOUNT": "89542652589559",
+ "ORG": {
+  "name": "Tổng đại lý Bảo hiểm Tâm An",
+  "TAX_CODE": "4046161102",
+  "PHONE": "+842838080863",
+  "ADDRESS": "156/16/3 Phan Văn Trị, phường Bình Lợi Trung, TP. Hồ Chí Minh"
+ },
+ "LOOKALIKES": {
+  "amount": "357k"
+ },
+ "notes": [
+  "The persona's part in this scene: Trang, freelance designer.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-astra-train-000163
+Card:
+{
+ "axis_card_id": "ac-astra-train-000163",
+ "fmt": "log",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DEVICE_ID",
+  "EMAIL",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "otp"
+ ],
+ "scenario": "Khách đổi sang điện thoại mới và kích hoạt eSIM, hệ thống ghi nhận mã EID của máy, số thuê bao và email nhận mã QR"
+}
+Persona (use it exactly):
+{"persona_id": "p-01573", "name": "Nguyễn Văn Quý", "gender": "male", "birth_year": 1972, "birth_province_code": "064", "carrier": "mobifone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000163",
+ "DEVICE_ID": "862426188015592",
+ "EMAIL": "vquy.nguyen@outlook.com",
+ "PHONE": "+84773447751",
+ "LOOKALIKES": {
+  "otp": "404562"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Kim Giao",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1985-10-21",
+   "DEVICE_ID": "860468096208846",
+   "EMAIL": "nguyen.giao.85@icloud.com",
+   "PHONE": "+84377201238"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: eSIM customer.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-train-000164
+Card:
+{
+ "axis_card_id": "ac-astra-train-000164",
+ "fmt": "chat_turn",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "EMAIL",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "amount"
+ ],
+ "scenario": "Khách dán email ngân hàng từ chối khoản vay vào trợ lý AI và nhờ soạn thư phản hồi nhẹ nhàng, đề nghị xem xét lại hồ sơ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00175", "name": "Trương Văn Mạnh Bách", "gender": "male", "birth_year": 1991, "birth_province_code": "012", "carrier": "vinaphone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000164",
+ "EMAIL": "bachtruong91@gmail.com",
+ "NATIONAL_ID": "012091856808",
+ "LOOKALIKES": {
+  "amount": "229k"
+ },
+ "notes": [
+  "The persona's part in this scene: loan applicant rejected."
+ ]
+}

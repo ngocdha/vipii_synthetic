@@ -1,0 +1,65 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8297772062, 8516443426. TAX_CODE, company: 0577988045, 0489643411. CARD_NUMBER: 9704321662366160 (domestic), 4634387851660651 (Visa).
+
+### Item ac-astra-testood-000031
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000031",
+ "fmt": "multi_turn",
+ "domain": "insurance",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "mixed",
+ "num_fmt": "intl",
+ "ctx_kw": "none",
+ "code_switch": "heavy",
+ "density": "dense",
+ "length": "xlong",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "ADDRESS",
+  "HEALTH_INSURANCE",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "place_name",
+  "ref_id"
+ ],
+ "scenario": "Ông An ở An Giang gửi ticket cho công ty bảo hiểm hỏi về hợp đồng bảo hiểm sức khỏe của vợ, đọc số hợp đồng, mã thẻ BHYT và số điện thoại liên hệ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00703", "name": "Kiều Văn An", "gender": "male", "birth_year": 1970, "birth_province_code": "068", "carrier": "mobifone", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000031",
+ "PHONE": "+84765269483",
+ "ADDRESS": "tổ 3, 149 Bà Triệu, phường An Cựu, TP. Huế",
+ "HEALTH_INSURANCE": "DN4464689259692",
+ "OTHER_ID": {
+  "kind": "mã khách hàng",
+  "value": "BH829949758"
+ },
+ "LOOKALIKES": {
+  "ref_id": "TK2026503820"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "spouse",
+   "name": "Nguyễn Thị Thanh",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1973-07-27",
+   "PHONE": "+84870209698",
+   "HEALTH_INSURANCE": "GD4383829287900"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: An, man asking about wife's insurance.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

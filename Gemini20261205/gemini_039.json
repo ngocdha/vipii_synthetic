@@ -1,0 +1,99 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000805",
+      "persona_id": "p-00809",
+      "tagged_text": "Ba mk ⟦PERSON|Vu Van Hai⟧ uy quyen cho ⟦PERSON|Vu Quynh Han⟧ di linh bao hiem mot lan r ne\nSo bao hiem voi ⟦NEG:provider_org|SHB⟧ ba ne ⟦SOCIAL_INSURANCE#a|3l77.84o.621⟧/⟦BANK_ACCOUNT|7405 751 5987⟧\nKo dc thi gui qua so ⟦NEG:provider_org|Vietcombank⟧ mk nha ⟦BANK_ACCOUNT|0812113160577⟧\nHen ⟦NEG:non_dob_date|18/05/2026⟧ cam can cuoc hai cha con ra lam z nha hok quen dc dau",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "obfuscated",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "3177840621"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000809",
+      "persona_id": "p-00207",
+      "tagged_text": "User: AI ơi check giùm mk sao kê thẻ ⟦NEG:provider_org|SHB⟧ nha, ST: ⟦CARD_NUMBER|9704431270098954⟧, bill trà sữa ⟦NEG:amount|65k⟧, ăn trưa ⟦NEG:amount|140k⟧.\nAI: Đc nha b, mk thấy 2 bill ăn uống r, còn khoản j nữa ko nè?\nUser: Hết r, gộp nhóm giúp mk nha!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000811",
+      "persona_id": "p-00991",
+      "tagged_text": "Chào em, chị ⟦PERSON|Trang⟧ đây. Vừa nãy chuyển học phí trên ⟦NEG:name_as_word|trang web⟧ ngân hàng trực tuyến ⟦NEG:provider_org|Agribank⟧, chi nhap sai ma OTP ⟦NEG:otp|482915⟧ nen bi loi. Em huong dan mo lai giup chi nhe. Số thẻ và số điện thoại của ⟦PERSON|Phan Kim Trang⟧: ⟦CARD_NUMBER#a|97o4 o549 26l3 l332⟧/⟦PHONE|+84 896 678 326⟧.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "obfuscated",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "9704054926131332"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000815",
+      "persona_id": "p-01584",
+      "tagged_text": "Trời ơi thẻ tín dụng Visa ⟦NEG:provider_org|Vietcombank⟧ mk nè ⟦CARD_NUMBER|4352 5402 4786 9473⟧ bị khóa r, bảo giao dịch nước ngoài j đó hok bít nữa. Họ gửi xác minh mã OTP ⟦NEG:otp|639042⟧ về số mk ⟦PHONE|+84 840 387 322⟧, ghi log từ ⟦IP_ADDRESS|113.30.115.6⟧, check xem mở đc ko nha",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000821",
+      "persona_id": "p-01601",
+      "tagged_text": "Chào shop ơi, I just tried to pay for my order on your website nhưng màn hình cứ báo payment failed hoài à. Mình có gửi kèm ảnh chụp màn hình lỗi cho bên chăm sóc khách hàng kiểm tra giúp nhé. The checkout page keeps rejecting my domestic card even though số dư tài khoản ⟦NEG:provider_org|BIDV⟧ của mình còn tận ⟦FINANCIAL_INFO|35 triệu đồng⟧, đủ dư để trả đơn hàng trị giá ⟦NEG:amount|2.450.000 VNĐ⟧ này luôn. Mã đơn hàng là ⟦NEG:ref_id|DH20260914-8821⟧ nha. On the error screenshot it shows số thẻ là ⟦CARD_NUMBER#a|9704 18** **** 4835⟧, tức là thẻ có 4 số cuối ⟦CARD_NUMBER#b|4835⟧ đó ạ. Here are my details so your team can look into it quickly: họ và tên ⟦PERSON|Phạm Phúc Khang⟧, số điện thoại ⟦PHONE|+84 763 436 447⟧ và địa chỉ email ⟦EMAIL|phampkhang45@gmail.com⟧. Please check sớm giúp mình vì mình cần nhận hàng trong tuần này nhé!",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "9704183373224835"
+        },
+        {
+          "ref": "b",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "9704183373224835"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000823",
+      "persona_id": null,
+      "tagged_text": "{\n  \"service\": \"he_thong_boi_thuong\",\n  \"event_date\": \"⟦NEG:non_dob_date|13/10/2026⟧\",\n  \"ref_id\": \"⟦NEG:ref_id|TK2026503105⟧\",\n  \"service_code\": \"⟦NEG:product_code|ST096K⟧\",\n  \"error_code\": \"LOI_504\",\n  \"message\": \"Mat ket noi toi dich vu cham diem rui ro bao hiem, khong co du lieu khach hang.\"\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000825",
+      "persona_id": "p-01144",
+      "tagged_text": "[⟦NEG:non_dob_date|14/08/2026 10:25:11⟧] [Hệ thống] Quản trị viên mở phiếu yêu cầu xóa tài khoản học trực tuyến của sinh viên đã tốt nghiệp.\n[⟦NEG:non_dob_date|14/08/2026 10:25:19⟧] [Xác nhận] Đã duyệt xóa dữ liệu đăng nhập và thư điện tử trường đối với MSV ⟦OTHER_ID|25814981⟧ sau khi đối chiếu mã OTP ⟦NEG:otp|517408⟧.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000827",
+      "persona_id": "p-01115",
+      "tagged_text": "[⟦NEG:non_dob_date|04/11/2026 08:15:02⟧] [Tiep nhan] Cong dich vu tiep nhan don to giac lua dao dau tu qua mang, ma ho so ⟦NEG:ref_id|HS-TG-2026-41908⟧.\n[⟦NEG:non_dob_date|04/11/2026 08:15:14⟧] [Ho so] Ghi nhan thong tin bi hai ba ⟦PERSON|Phan Thi Huong⟧, SDT ⟦PHONE|+84 354 522 719⟧, thu dien tu ⟦EMAIL|huongphan67@icloud.com⟧.\n[⟦NEG:non_dob_date|04/11/2026 08:16:03⟧] [Chung cu] Trich xuat du lieu doi tuong nghi van tu tin nhan bi hai cung cap, TK/SDT ⟦USERNAME|tram.nguyen29⟧/⟦PHONE#a|+84 372 ol3 l7l⟧ (doi tuong co tinh thay ky tu de tranh bo loc).\n[⟦NEG:non_dob_date|04/11/2026 08:16:40⟧] [Xac minh] Bi hai trinh bay bi loi keo tham gia san dau tu tai chinh gia mao va da chuyen tien qua tai khoan nhan tien do doi tuong chi dinh.\n[⟦NEG:non_dob_date|04/11/2026 08:17:12⟧] [Chuyen xu ly] Da lap phieu yeu cau cung cap sao ke ngan hang va nhat ky dia chi mang cho ho so ⟦NEG:ref_id|HS-TG-2026-41908⟧ cua ba ⟦PERSON|Phan Thi Huong⟧, chuyen co quan dieu tra thu ly theo tham quyen.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "obfuscated",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84372013171"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

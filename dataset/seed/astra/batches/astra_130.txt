@@ -1,0 +1,58 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8910000373, 8024032076. TAX_CODE, company: 3641957740, 3548649050. CARD_NUMBER: 9704167303829557 (domestic), 4650398689873811 (Visa).
+
+### Item ac-astra-train-000040
+Card:
+{
+ "axis_card_id": "ac-astra-train-000040",
+ "fmt": "support_ticket",
+ "domain": "legal",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BANK_ACCOUNT",
+  "ADDRESS",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "name_as_word",
+  "hotline"
+ ],
+ "scenario": "Công ty luật gửi thư nhắc nợ cho ông Công về khoản vay quá hạn, nêu số tiền gốc lãi, tài khoản nhận trả nợ, địa chỉ và email người nhận",
+ "disclosed_example": true
+}
+Persona (use it exactly):
+{"persona_id": "p-01371", "name": "Nguyễn Hữu Công", "gender": "male", "birth_year": 1995, "birth_province_code": "066", "carrier": "vinaphone", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000040",
+ "BANK_ACCOUNT": "0720284755458",
+ "ADDRESS": "số 168 đường Lê Duẩn, phường Tân Lập, tỉnh Đắk Lắk",
+ "EMAIL": "cong.nh@tinnghia.vn",
+ "ORG": {
+  "name": "Văn phòng Luật sư Tín Nghĩa",
+  "TAX_CODE": "4064149517",
+  "PHONE": "+842346782699",
+  "ADDRESS": "K82/47 Hoàng Văn Thái, phường Hòa Khánh, TP. Đà Nẵng"
+ },
+ "LOOKALIKES": {
+  "hotline": "19000589"
+ },
+ "notes": [
+  "The persona's part in this scene: Cong, man with overdue loan.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true."
+ ]
+}

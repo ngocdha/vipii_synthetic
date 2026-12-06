@@ -1,0 +1,102 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8232206929, 8658821761. TAX_CODE, company: 0505579406, 0294610559. CARD_NUMBER: 9704162915968562 (domestic), 4475488790699560 (Visa).
+
+### Item ac-seed-000331
+Card:
+{
+ "axis_card_id": "ac-seed-000331",
+ "fmt": "log",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "BIOMETRIC",
+  "EMAIL",
+  "PERSON",
+  "USERNAME",
+  "IP_ADDRESS",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "product_code"
+ ],
+ "scenario": "Log hệ thống chấm công bằng khuôn mặt ghi lượt check-in lúc đầu giờ, có mã nhân viên, họ tên và điểm tương đồng khuôn mặt"
+}
+Persona (use it exactly):
+{"persona_id": "p-01628", "name": "Phạm Văn Nhân", "gender": "male", "birth_year": 1994, "birth_province_code": "019", "carrier": "mobifone", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000331",
+ "EMAIL": "nhan.pv@dongduongviet.vn",
+ "USERNAME": "nhanpham_94",
+ "IP_ADDRESS": "222.34.34.209",
+ "OTHER_ID": {
+  "kind": "mã nhân viên",
+  "value": "HR-07918"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Khánh Bích",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2003-12-25",
+   "EMAIL": "bich.nguyen@icloud.com",
+   "USERNAME": "bich0395",
+   "IP_ADDRESS": "14.138.216.185"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: employee checking in by face.",
+  "Write these yourself, fitting the scenario: BIOMETRIC.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000359
+Card:
+{
+ "axis_card_id": "ac-seed-000359",
+ "fmt": "email",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "provider_org"
+ ],
+ "scenario": "Nhân viên văn phòng nhờ trợ lý AI viết lại email xin nghỉ phép gửi trưởng phòng cho lịch sự hơn, có tên, chức danh, mã nhân viên và lý do bệnh"
+}
+Persona (use it exactly):
+{"persona_id": "p-01879", "name": "Hồ Văn Thắng", "gender": "male", "birth_year": 1993, "birth_province_code": "027", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000359",
+ "notes": [
+  "The persona's part in this scene: office employee asking leave."
+ ]
+}

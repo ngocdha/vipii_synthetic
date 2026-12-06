@@ -1,0 +1,51 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8319118353, 8722013210. TAX_CODE, company: 0162833943, 3736671355. CARD_NUMBER: 9704321918449935 (domestic), 4525974238428258 (Visa).
+
+### Item ac-astra-train-000318
+Card:
+{
+ "axis_card_id": "ac-astra-train-000318",
+ "fmt": "multi_turn",
+ "domain": "education",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Sinh viên dán bảng điểm vào chat và nhờ trợ lý AI tính điểm trung bình tích lũy, xếp loại tốt nghiệp, có kèm mã sinh viên"
+}
+Persona (use it exactly):
+{"persona_id": "p-01648", "name": "Ngô Minh Dung", "gender": "female", "birth_year": 2003, "birth_province_code": "091", "carrier": "gmobile", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000318",
+ "DATE_OF_BIRTH": "2003-11-15",
+ "OTHER_ID": {
+  "kind": "mã sinh viên",
+  "value": "24571379"
+ },
+ "LOOKALIKES": {
+  "ref_id": "HD2026707700",
+  "non_dob_date": "09/07/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: student asking GPA."
+ ]
+}

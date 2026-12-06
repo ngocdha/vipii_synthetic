@@ -1,0 +1,47 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8212607739, 8194775311. TAX_CODE, company: 0442684564, 3603863153. CARD_NUMBER: 9704071172073109 (domestic), 4897679330132878 (Visa).
+
+### Item ac-seed-000369
+Card:
+{
+ "axis_card_id": "ac-seed-000369",
+ "fmt": "llm_output",
+ "domain": "healthcare",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "SEXUAL_ORIENTATION",
+  "HEALTH"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline"
+ ],
+ "scenario": "Một bạn trẻ nhắn cho chuyên viên tư vấn tâm lý trực tuyến, tự giới thiệu là người đồng tính đang lo âu vì áp lực gia đình; chuyên viên nhờ trợ lý AI ghi lại tóm tắt buổi tư vấn"
+}
+Persona (use it exactly):
+{"persona_id": "p-01702", "name": "Trần Thi", "gender": "female", "birth_year": 1999, "birth_province_code": "022", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000369",
+ "PHONE": "+84332419851",
+ "notes": [
+  "The persona's part in this scene: young gay person seeking counseling.",
+  "Write these yourself, fitting the scenario: SEXUAL_ORIENTATION, HEALTH."
+ ]
+}

@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-astra-train-000002",
+      "persona_id": null,
+      "tagged_text": "⟦NEG:product_code|sp888-a⟧ giá ⟦NEG:amount|667.000đ⟧ còn nguyên tem, đổi trả trong 7 ngày thì ai chịu phí ship ạ? goi ⟦NEG:hotline|1900 0711⟧ duoc khong?",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-astra-train-000012",
+      "persona_id": "p-01583",
+      "tagged_text": "Em: chị ơi e ⟦PERSON|Tô Văn Đại⟧ đây, mã e nè ⟦OTHER_ID|NV44037⟧. e gửi kèm phiếu lương tháng trước r á, sao lại có dòng trừ tạm ứng z chị? e có ứng đâu ạ\nNhân sự: ⟦PERSON|đại⟧ ơi e còn giữ hóa đơn mua máy in hôm bữa k, gửi chị dò thử nha\nEm: dạ hóa đơn ⟦NEG:ref_id|HD2026651560⟧ nè chị, tiền mua máy là ⟦NEG:amount|34.800.000 VND⟧, bên mình trả thẳng cho cửa hàng chứ e có cầm tiền đâu. chị coi lại r hoàn phần trừ nhầm về số này giùm e nha ⟦BANK_ACCOUNT|28404637645163⟧ bên ⟦NEG:provider_org|MSB⟧ á",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-astra-train-000013",
+      "persona_id": "p-01310",
+      "tagged_text": "Tiêu đề: Nhờ mở lại ⟦NEG:name_as_word|tài khoản⟧\nTrạng thái: Chờ xác minh\nKhách nhắn: Em ⟦PERSON|Tài⟧ đây ạ. Em nhập sai mật khẩu mấy lần nên bị khóa mất rồi. Em gọi ⟦NEG:hotline|18009571⟧ mà chưa gặp được ai.\nHỗ trợ phản hồi: Anh cho em xin họ tên với số anh dùng lúc đăng ký để bên em đối chiếu trước khi mở lại nhé. Anh gõ số liền nhau giúp em, ví dụ ⟦PHONE#a|0936825714⟧ ạ.\nKhách bổ sung: Dạ em là ⟦PERSON|Nguyễn Tiến Tài⟧, số em nè ⟦PHONE|0981259510⟧. Em sinh ⟦DATE_OF_BIRTH|16/05/2006⟧, tên em dùng để đăng nhập là ⟦USERNAME|tai0664⟧, hòm thư của em là ⟦EMAIL|tai.nguyen70@outlook.com⟧. Còn số em dùng nhận tiền bên ⟦NEG:provider_org|LPBank⟧ là ⟦BANK_ACCOUNT|443530481734⟧ ạ.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "complete",
+          "disclosed": false,
+          "owner": "person",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

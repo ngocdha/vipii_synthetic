@@ -1,0 +1,64 @@
+{"records": [
+  {
+    "axis_card_id": "ac-seed-000518",
+    "persona_id": "p-01845",
+    "tagged_text": "Below are the fields I extracted from the OCR text of the front and back of your ID card, formatted as JSON for the online declaration form.\n\n```json\n{\n  \"full_name\": \"⟦PERSON|Bùi Bích Phượng⟧\",\n  \"id_no\": \"⟦NATIONAL_ID|036180126980⟧\",\n  \"date_of_birth\": \"⟦NEG:placeholder|DD/MM/YYYY⟧\",\n  \"sex\": \"⟦GENDER|Nữ⟧\",\n  \"nationality\": \"⟦NATIONALITY|Việt Nam⟧\",\n  \"place_of_residence\": \"⟦ADDRESS|tổ 20, 296 Nguyễn Trung Trực, phường Rạch Giá, tỉnh An Giang⟧\",\n  \"date_of_issue\": \"⟦NEG:non_dob_date|14/08/2025⟧\"\n}\n```\n\nNotes for your review:\n1. ID no.: the OCR text shows the number with spaces (⟦NATIONAL_ID|036 180 126 980⟧); I removed them. Please confirm that the last four digits printed on the card are ⟦NATIONAL_ID#a|6980⟧.\n2. Date of birth: this line was not legible in the pasted text, so I left the placeholder ⟦NEG:placeholder|DD/MM/YYYY⟧. Please enter it exactly as printed.\n3. Date of issue (⟦NEG:non_dob_date|14/08/2025⟧) was read from the back of the card.\n4. Sex and nationality are kept in Vietnamese, as the form expects the wording on the card.",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "036180126980"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000522",
+    "persona_id": "p-01924",
+    "tagged_text": "User: check giúp mình GPA tích lũy với ạ, NS ⟦DATE_OF_BIRTH|26/07/2007⟧, bảng điểm tới ⟦NEG:non_dob_date|12/11/2026⟧: Triết 3TC 7.5, Giải tích 4TC 8.0, Anh văn 3TC 9.0\nAI: GPA tích lũy của bạn là 8.15 trên 10 tín chỉ, đang ở mức xếp loại Giỏi nhé. Giữ phong độ này là ổn nha!",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000526",
+    "persona_id": "p-00508",
+    "tagged_text": "ticket #⟦NEG:ref_id|hr-20417⟧: xin nghỉ ốm dài ngày\nngười gửi: ⟦PERSON|nguyễn thị thương⟧, email ⟦EMAIL|thuongg93@yahoo.com⟧\nem xin nghỉ từ ⟦NEG:non_dob_date|08/12⟧ đến ⟦NEG:non_dob_date|05/01⟧ do ⟦HEALTH|phẫu thuật u xơ tử cung⟧, đã attach giấy ra viện. ms bhxh: ⟦SOCIAL_INSURANCE|2726 007 088⟧, nhờ hr làm hồ sơ chế độ ốm đau. hóa đơn viện phí ⟦NEG:amount|14.600.000đ⟧ em gửi sau ạ.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000528",
+    "persona_id": "p-01192",
+    "tagged_text": "Chi oi, ⟦NEG:name_as_word|ngay mai⟧ chi qua van phong ky ho so khoi kien ⟦NEG:ref_id|HS-0462/2026⟧ nha. Chi mang can cuoc, giay xac nhan cu tru. So can cuoc cong dan em ghi trong don la ⟦NATIONAL_ID|075.163.125.682⟧, chi xem dung chua, tien nhan em so dien thoai lien he luon nhe.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000530",
+    "persona_id": "p-01433",
+    "tagged_text": "chào ngân hàng, tôi là ⟦PERSON|võ thanh phú⟧, chủ stk ⟦BANK_ACCOUNT|38778361728705⟧ mở ở quê tôi tại ⟦NEG:place_name|phú yên⟧. sáng ⟦NEG:non_dob_date|03/12⟧ tôi nạp ⟦NEG:amount|2.000.000đ⟧ vào ví điện tử (tên đăng nhập ví ⟦USERNAME|phuvo79ty⟧) nhưng tài khoản bị trừ tiền hai lần, mã gd ⟦NEG:ref_id|ft26337518402⟧ và ⟦NEG:ref_id|ft26337518977⟧, trong khi ví chỉ cộng một lần. trước khi nạp số dư là ⟦FINANCIAL_INFO|9.450.000đ⟧, giờ chỉ còn ⟦FINANCIAL_INFO|5.450.000đ⟧, tôi đã gửi ảnh chụp sao kê ở trên. số cif của tôi là ⟦OTHER_ID|778523997⟧, sđt đăng ký ⟦PHONE|+84 372 820 223⟧. nhờ ngân hàng kiểm tra và hoàn lại khoản trừ thừa giúp tôi, cần gì thêm cứ gọi tôi theo sđt trên. xin cảm ơn.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000532",
+    "persona_id": "p-01494",
+    "tagged_text": "Mẹ bé: pk ơi e ⟦PERSON|mai⟧ nè, e ⟦AGE|24⟧t nuôi con đầu nên lo quá. bé ⟦AGE|4⟧t ⟦HEALTH|sốt cao 3 ngày⟧ r, ⟦NEG:name_as_word|ngày mai⟧ khám dc k ạ. alo số e nha ⟦PHONE|0558.621.617⟧\nPK: dạ đc chị ⟦PERSON|Mai⟧, 8h ⟦NEG:name_as_word|sáng mai⟧ nha, phí khám ⟦NEG:amount|150k⟧. có j pk gọi ⟦PHONE|0558621617⟧ ạ",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000534",
+    "persona_id": "p-00791",
+    "tagged_text": "SÀN TMĐT CHỢ VIỆT ONLINE\nPHIẾU YÊU CẦU BỒ SUNG HỒ SƠ GIAN HÀNG\nMã yêu cầu: ⟦NEG:ref_id|YC-2024-058813⟧   Ngày: ⟦NEG:non_dob_date|l7/06/2024⟧\nGói gian hàng: ⟦NEG:product_code|GH-CB12⟧\n\nNgười bán: ⟦PERSON|NGUYỄN MINH HÀ⟧\nCMND đã khai: ⟦OLD_NATIONAL_ID#c|l35l8872O⟧ (hết hiệu Iực)\nSĐT: ⟦PHONE|0396337233⟧\nĐ/c kinh doanh: ⟦ADDRESS|số 35 đường Trần Phú, phường Thạch Quý, thành phố Hà Tĩnh, tỉnh Hà Tĩnh⟧\n\nNội dung: CMND 9 số bà khai khi đăng ký gian hàng đã hết hiệu lực nên hồ sơ chưa được duyệt. Đề nghị bà ⟦PERSON|NGUYỄN MINH HÀ⟧ chụp rõ 2 mặt thẻ CCCD mới và tải lên trong 7 ngày. Số CCCD bà báo qua tổng đài là ⟦NATIONAL_ID|042145520484⟧, bà kiểm tra lại, nhất là 4 số cuối ⟦NATIONAL_ID#a|0484⟧, cho khớp với thẻ. Bà xác nhận lại Đ/c kinh doanh ở trên có đúng là nơi lấy hàng không , nếu sai thì báo nhân viên sàn qua SĐT đã đăng ký (đuôi ⟦PHONE#b|7233⟧).\n\nNHÂN VIÊN XỬ LÝ\n(đã ký)",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "042145520484"},
+      {"ref": "b", "form": "partial", "disclosed": true, "owner": "person", "normalized": "+84396337233"},
+      {"ref": "c", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "135188720"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000536",
+    "persona_id": "p-00871",
+    "tagged_text": "Ticket #⟦NEG:ref_id|SV-88213⟧ | Zalo | ⟦NEG:provider_org|ACB⟧ Vinh branch\nHi, my dad ⟦PERSON|Nguyễn Phước Khắc Lực⟧ (DOB ⟦DATE_OF_BIRTH|25/03/1963⟧) just passed away and left a savings book at your branch. I'm his daughter ⟦PERSON|Nguyễn Phước Thu Mai Vy⟧, DOB ⟦DATE_OF_BIRTH|04/02/1992⟧. What papers do I need to withdraw it? Thanks so much!",
+    "attrs": [],
+    "persona": null
+  }
+]}

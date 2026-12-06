@@ -1,0 +1,58 @@
+{"records": [
+  {
+    "axis_card_id": "ac-seed-000714",
+    "persona_id": "p-01282",
+    "tagged_text": "Thank you for sharing your wife's ultrasound report. I have restated the details you pasted so that you can confirm I read them correctly.\n\nPatient: Mrs. ⟦PERSON|Nguyễn Thúy Anh⟧\nPatient ID / Report no.: ⟦OTHER_ID|BN34729592⟧ / ⟦NEG:ref_id|SA26110847⟧\nAge: ⟦AGE|36⟧ | Sex: ⟦GENDER|Female⟧ | Marital status: ⟦MARITAL_STATUS|Married⟧\nScan date: ⟦NEG:non_dob_date|14/11/2026⟧\n\nAccording to the report, Mrs. ⟦PERSON|Thúy Anh⟧ is ⟦HEALTH|22 weeks 3 days pregnant⟧ with a single fetus. The measurements (⟦HEALTH|BPD 54 mm⟧, ⟦HEALTH|FL 38 mm⟧, ⟦HEALTH|fetal heart rate 148 bpm⟧, ⟦HEALTH|estimated fetal weight 498 g⟧) all fall within the usual range for this gestational age. Because she is ⟦AGE|36⟧, her doctor may recommend closer monitoring, which is routine at that age rather than a sign of a problem.\n\nThe ⟦NEG:amount|350,000 VND⟧ printed at the bottom is only the scan fee and has no clinical meaning. Please note that I cannot replace an obstetrician; kindly bring the report to the follow-up visit on ⟦NEG:non_dob_date|12/12/2026⟧ and ask the doctor to confirm these findings.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000716",
+    "persona_id": "p-00744",
+    "tagged_text": "// bộ đọc bản quét giấy chứng nhận quyền sử dụng đất mẫu cũ\n// dữ liệu kiểm thử lấy từ một hồ sơ đã số hóa\n// thứ tự trường: họ tên chủ đất, ngày sinh, cmnd, hôn nhân, thư điện tử\nconst ban_ghi = {\n  so_phat_hanh: \"⟦NEG:ref_id|bt 482917⟧\",\n  so_vao_so: \"⟦NEG:ref_id|ch01736⟧\",\n  noi_cap: \"⟦NEG:place_name|kiên giang⟧\",\n  f1: \"⟦PERSON|nguyễn mai khuê⟧\",\n  f2: \"⟦DATE_OF_BIRTH|09/11/1985⟧\",\n  f3: \"⟦OLD_NATIONAL_ID|101 880 478⟧\",\n  f4: \"⟦MARITAL_STATUS|đã kết hôn⟧\",\n  f5: \"⟦EMAIL|khuee85@yahoo.com.vn⟧\",\n};\n\nfunction kiem_tra(b) {\n  // giấy cấp chung cho vợ chồng nên trường hôn nhân không được để trống\n  if (!b.f4) return false;\n  // bỏ khoảng trắng rồi mới đếm đủ chín chữ số\n  return b.f3.replace(/ /g, \"\").length === 9;\n}\n\nconsole.log(kiem_tra(ban_ghi));",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000720",
+    "persona_id": "p-00894",
+    "tagged_text": "subject: quyet dinh thoi viec\n\nchao chi ⟦PERSON|phuong⟧,\n\nem gui quyet dinh thoi viec va bien ban ban giao. so bao hiem xa hoi so ⟦SOCIAL_INSURANCE|4041 906 585⟧ da chot, phi ship ⟦NEG:amount|35.000d⟧ cong ty chiu. chi la ⟦POLITICAL_VIEW|dang vien⟧, nho chuyen sinh hoat dang. luong thang cuoi chot truoc deadline ⟦NEG:non_dob_date|10/12⟧.\n\n⟦PERSON|thu ha⟧ (nhan su)",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000722",
+    "persona_id": "p-01615",
+    "tagged_text": "⟦ORGANIZATION|Công ty Cổ phần Tư vấn Thiết kế Trường Hải Nam⟧\nPhòng Tố chức cán bộ            Số: ⟦NEG:ref_id|147/NX-TCCB⟧\n⟦NEG:place_name|Hà Nội⟧, ⟦NEG:non_dob_date|ngày 18 tháng 11 năm 2026⟧\n\nBẢN NHẬN XÉT CÁN BỘ ĐỀ NGHỊ BỔ NHIỆM\n(kèm hồ sơ bổ nhiệm; bản scan lưu trong file của phòng)\n\n1. Họ và tên: ⟦PERSON|Lê Văn Bình⟧ . Sinh năm: ⟦DATE_OF_BIRTH|1987⟧\n2. Chức vụ đề nghị bổ nhiệm: ⟦JOB_TITLE|Phó Trưởng phòng Thiết kế kết cấu⟧\n3. Sức khoẻ: ⟦NEG:name_as_word|bình thường⟧, đủ điều kiện công tác theo kểt luận khám định kỳ.\n4. Chính trị: là ⟦POLITICAL_VIEW|Đảng viên Đảng Cộng sản Việt Nam⟧, kết nạp ngày ⟦NEG:non_dob_date|19/05/2014⟧, đang sinh hoạt tại chi bộ khối kỹ thuật; phẩm chất chính trị vững vàng.\n5. Lý lịch gia đình: bố mẹ là cán bộ hưu trí, gia đình chấp hành tốt chủ trương, chính sách; khóng có vấn đề cần xem xét thêm.\nNhận xét chung: ông ⟦PERSON|Bình⟧ hoàn thành tốt nhiệrn vụ, đủ tiêu chuẩn theo Quyết định số ⟦NEG:ref_id|62/QĐ-HĐQT⟧.\n\nT/M PHÒNG TỔ CHỨC CÁN BỘ\nTrưởng phòng\n(đã ký)",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000724",
+    "persona_id": "p-00413",
+    "tagged_text": "Party Activity Transfer - Intake Form\nReceiving body: Party Committee of ⟦NEG:place_name|Phu An⟧ ward\nIntroduction letter no.: ⟦NEG:ref_id|214-GGT/DU⟧\nDate received: ⟦NEG:non_dob_date|02/12/2026⟧\nFull name: ⟦PERSON|Vo Bao Cong⟧\nParty card no. / Citizen ID no.: ⟦OTHER_ID|87 042 913⟧ / ⟦NATIONAL_ID|074 094 851 265⟧\nPlace of birth: ⟦NEG:place_name|Binh Duong⟧\nMembership status: ⟦POLITICAL_VIEW|full member of the Communist Party of Vietnam⟧, admitted ⟦NEG:non_dob_date|03/02/2019⟧\nNew residence address: ⟦ADDRESS|so 111 duong Le Hong Phong, phuong Phu An, TP. Ho Chi Minh⟧\nSame address before the 2025 merger (as printed on the letter): ⟦ADDRESS|so 111 duong Le Hong Phong, phuong Phu Hoa, thanh pho Thu Dau Mot, tinh Binh Duong⟧\nNote on letter: \"dong chi ⟦PERSON|Cong⟧ dang ⟦NEG:name_as_word|cong tac⟧ tai ⟦NEG:name_as_word|cong an⟧ phuong, de nghi chuyen sinh hoat Dang ve noi cu tru moi\"\nRequested action: assign the member to a residential Party cell and confirm receipt to the sending committee\nStatus: pending review",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000726",
+    "persona_id": "p-00405",
+    "tagged_text": "Kính gửi anh/chị điều phối viên,\n\nDưới đây là bản tóm tắt nhật ký trò chuyện nhóm ngày ⟦NEG:non_dob_date|28/11/2026⟧ mà anh/chị đã gửi:\n\n1. Thành viên ⟦PERSON|Hoàng Thế Khắc Tín⟧ (tài khoản Zalo: ⟦USERNAME|tinhoang_96⟧) chia sẻ rằng anh là người ⟦SEXUAL_ORIENTATION|đồng tính nam⟧ và vừa công khai với gia đình. Nguyên văn trong nhật ký (không dấu): \"minh la ⟦PERSON|Tin⟧, minh la ⟦SEXUAL_ORIENTATION|gay⟧, tuan truoc minh da noi voi bo me roi\".\n2. Anh ⟦PERSON|Tín⟧ đề nghị được trao đổi riêng và để lại số điện thoại ⟦PHONE|+84 811 477 062⟧.\n3. Chị ⟦PERSON|Diệu⟧ trả lời: \"cam on ⟦PERSON|Tin⟧ da chia se, ca nhom luon o ben ban\", đồng thời nhắc buổi sinh hoạt tiếp theo vào ngày ⟦NEG:non_dob_date|06/12/2026⟧.\n\nLưu ý: bản tóm tắt này vẫn giữ tên thật, tài khoản Zalo và xu hướng tính dục của thành viên. Trước khi chia sẻ ra ngoài nhóm, anh/chị nên thay các thông tin đó bằng ký hiệu như ⟦NEG:placeholder|[tên thành viên]⟧ hoặc ⟦NEG:placeholder|[SĐT]⟧.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000728",
+    "persona_id": "p-01225",
+    "tagged_text": "Ticket #⟦NEG:ref_id|TV-20893⟧ - đường dây ⟦NEG:hotline|18006245⟧\nNgười gọi: anh ⟦PERSON|Thân Chí Phú⟧, ⟦AGE|49⟧ tuổi, ở ⟦NEG:place_name|Huế⟧, SĐT ⟦PHONE|0948912537⟧\nGhi chú: anh ⟦PERSON|Phú⟧ tự nhận ⟦SEXUAL_ORIENTATION|đồng tính⟧, đang bị gia đình ép cưới ạ. Hẹn gọi lại ⟦PHONE|0948.912.537⟧ tối mai nha. Nhờ trợ lý tóm tắt thành biên bản nội bộ giúp em với ạ.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000734",
+    "persona_id": "p-01536",
+    "tagged_text": "Hi, I need help planning a move. I'm ⟦PERSON|Nguyễn Thanh Duy Hiển⟧, ⟦AGE|24⟧, and my partner is ⟦PERSON|nguyễn duy quang⟧, ⟦AGE|28⟧. We're a ⟦SEXUAL_ORIENTATION|gay⟧ couple, both officially ⟦MARITAL_STATUS|single⟧ on paper since we can't get married here, so I guess the lease should list us as two co-tenants? The place we want is ⟦ADDRESS|P.407 tòa D4, số 291 Trần Phú, phường Dương Nội, Hà Nội⟧, rent is ⟦NEG:amount|9.5 million VND⟧ a month plus a two-month deposit. My salary is ⟦FINANCIAL_INFO|17 million VND⟧ a month and ⟦PERSON|quang⟧ makes around ⟦FINANCIAL_INFO|26 million VND⟧, he's relocating from ⟦NEG:place_name|đà nẵng⟧ so his income might dip for a bit. Lease would start ⟦NEG:non_dob_date|15/12/2026⟧ and we'd move in by ⟦NEG:non_dob_date|01/01/2027⟧. Can you draft a monthly budget, a fair way to split rent and bills, and a checklist of what to ask the landlord before we sign? Thanks, ⟦PERSON|Hiển⟧",
+    "attrs": [],
+    "persona": null
+  }
+]}

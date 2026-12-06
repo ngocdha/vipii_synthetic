@@ -1,0 +1,136 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8611390929, 8780164924. TAX_CODE, company: 3125499894, 4040014359. CARD_NUMBER: 9704165091766627 (domestic), 4808390474955110 (Visa).
+
+### Item ac-astra-train-000085
+Card:
+{
+ "axis_card_id": "ac-astra-train-000085",
+ "fmt": "json",
+ "domain": "healthcare",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "ref_id"
+ ],
+ "scenario": "Bảng giá dịch vụ xét nghiệm và chẩn đoán hình ảnh của bệnh viện xuất dạng CSV, gồm mã dịch vụ, tên dịch vụ và đơn giá"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "466k", "product_code": "KM858", "ref_id": "HD2026206564"}
+
+### Item ac-astra-train-000086
+Card:
+{
+ "axis_card_id": "ac-astra-train-000086",
+ "fmt": "sms_zalo",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "BANK_ACCOUNT",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "name_as_word",
+  "amount"
+ ],
+ "scenario": "Chủ nhà trọ nhờ trợ lý AI soạn thông báo tăng giá thuê gửi người thuê tên Bình, nói giữ mức bình thường nếu đóng sớm, kèm địa chỉ phòng và tài khoản nhận tiền"
+}
+Persona (use it exactly):
+{"persona_id": "p-01044", "name": "Trịnh Tiến Bình", "gender": "male", "birth_year": 2000, "birth_province_code": "079", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000086",
+ "ADDRESS": "281/32/6 Võ Văn Tần, phường Nhiêu Lộc, TP. Hồ Chí Minh",
+ "BANK_ACCOUNT": "71250514214779",
+ "PHONE": "+84974618450",
+ "LOOKALIKES": {
+  "amount": "552.000đ"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Ngô Nhật Tâm",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1990-02-05",
+   "BANK_ACCOUNT": "42522865366783",
+   "PHONE": "+84972373920",
+   "bank": "Techcombank",
+   "ADDRESS": "số 194 ngách 80/11 phố Hai Bà Trưng, phường An Biên, TP. Hải Phòng"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: Binh, boarding house tenant.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-train-000087
+Card:
+{
+ "axis_card_id": "ac-astra-train-000087",
+ "fmt": "email",
+ "domain": "hr",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "name_as_word",
+  "non_dob_date"
+ ],
+ "scenario": "Chị Hoa phòng kinh doanh hỏi kế toán khi nào được nhận hoa hồng quý này, kế toán trả lời bằng mã nhân viên và số tiền trong bảng lương"
+}
+Persona (use it exactly):
+{"persona_id": "p-01262", "name": "Nguyễn Bích Hải Hoa", "gender": "female", "birth_year": 1992, "birth_province_code": "068", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000087",
+ "ORG": {
+  "name": "Tổng đại lý Bảo hiểm Tâm An",
+  "TAX_CODE": "0508955867",
+  "PHONE": "+842869788264",
+  "ADDRESS": "số 122 đường Lý Thường Kiệt, phường Mỹ Phong, tỉnh Đồng Tháp"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "28/11/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: Chi Hoa in sales.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

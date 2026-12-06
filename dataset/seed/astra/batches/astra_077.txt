@@ -1,0 +1,147 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8706131489, 8300375766. TAX_CODE, company: 3782587771, 0363453814. CARD_NUMBER: 9704438409390426 (domestic), 4926292737286282 (Visa).
+
+### Item ac-astra-train-000309
+Card:
+{
+ "axis_card_id": "ac-astra-train-000309",
+ "fmt": "document",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "EMAIL",
+  "DATE_OF_BIRTH",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Ứng viên gửi CV qua email ứng tuyển vị trí kế toán, trong CV có ngày sinh, địa chỉ, số điện thoại, trường đã học; nhà tuyển dụng nhờ AI tóm tắt"
+}
+Persona (use it exactly):
+{"persona_id": "p-01004", "name": "Tống Thị Oanh", "gender": "female", "birth_year": 1984, "birth_province_code": "001", "carrier": "vinaphone", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000309",
+ "EMAIL": "oanhh84@gmail.com",
+ "DATE_OF_BIRTH": "1984-03-23",
+ "PHONE": "+84827649198",
+ "ORG": {
+  "name": "Công ty TNHH Nhựa Lộc Phát Tài",
+  "TAX_CODE": "3180677604",
+  "PHONE": "+842436957505",
+  "ADDRESS": "tổ 17, 264 Phai Vệ, phường Kỳ Lừa, tỉnh Lạng Sơn"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "22/12/2026",
+  "ref_id": "YC2026853445"
+ },
+ "notes": [
+  "The persona's part in this scene: job applicant.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-astra-train-000311
+Card:
+{
+ "axis_card_id": "ac-astra-train-000311",
+ "fmt": "multi_turn",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OLD_NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Đợt đổi CMND 9 số sang thẻ căn cước, tổ công tác xuất danh sách đối chiếu số CMND cũ với số định danh mới của từng người trong khu phố"
+}
+Persona (use it exactly):
+{"persona_id": "p-00661", "name": "Trần Xuân Viết Duy", "gender": "male", "birth_year": 1995, "birth_province_code": "079", "carrier": "mobifone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000311",
+ "OLD_NATIONAL_ID": "066080983",
+ "LOOKALIKES": {
+  "non_dob_date": "23/08/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: resident on ID conversion list."
+ ]
+}
+
+### Item ac-astra-train-000312
+Card:
+{
+ "axis_card_id": "ac-astra-train-000312",
+ "fmt": "form",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "GENDER",
+  "DATE_OF_BIRTH",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "placeholder"
+ ],
+ "scenario": "Nhân viên văn phòng luật nhập hồ sơ thân chủ mới vào phần mềm theo biểu mẫu tiếp nhận: họ tên, giới tính, ngày sinh, nghề nghiệp, nơi làm việc"
+}
+Persona (use it exactly):
+{"persona_id": "p-01426", "name": "Diệp Thị Lam", "gender": "female", "birth_year": 1986, "birth_province_code": "011", "carrier": "mobifone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000312",
+ "GENDER": "Nữ",
+ "DATE_OF_BIRTH": "1986-01-02",
+ "EMAIL": "lamm86@gmail.com",
+ "ORG": {
+  "name": "Công ty CP Công nghệ Lộc Phát Tài",
+  "TAX_CODE": "0532342251",
+  "PHONE": "+842435727509",
+  "ADDRESS": "số 208 ngõ 169 Bà Triệu, phường Cửa Nam, Hà Nội"
+ },
+ "notes": [
+  "The persona's part in this scene: new law firm client.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

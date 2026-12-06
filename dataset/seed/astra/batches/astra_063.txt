@@ -1,0 +1,122 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8590549002, 8267901899. TAX_CODE, company: 0413120771, 3572598079. CARD_NUMBER: 9704326998483019 (domestic), 4175255222938178 (Visa).
+
+### Item ac-astra-train-000254
+Card:
+{
+ "axis_card_id": "ac-astra-train-000254",
+ "fmt": "form",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Phòng nhân sự ngân hàng kiểm tra hồ sơ ứng viên giao dịch viên, gồm phiếu lý lịch tư pháp, bản khai sơ yếu lý lịch và giấy tờ cá nhân"
+}
+Persona (use it exactly):
+{"persona_id": "p-01628", "name": "Phạm Văn Nhân", "gender": "male", "birth_year": 1994, "birth_province_code": "019", "carrier": "mobifone", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000254",
+ "DATE_OF_BIRTH": "1994-02-02",
+ "NATIONAL_ID": "019094867014",
+ "ORG": {
+  "name": "Công ty Luật Hợp danh Đông Dương Việt",
+  "TAX_CODE": "0270890762",
+  "PHONE": "+842430593344",
+  "ADDRESS": "tổ 24, 241 Bạch Đằng, phường Tứ Minh, TP. Hải Phòng"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "24/08/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: bank teller job candidate.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-astra-train-000255
+Card:
+{
+ "axis_card_id": "ac-astra-train-000255",
+ "fmt": "email",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "placeholder",
+  "product_code"
+ ],
+ "scenario": "Hệ thống chăm sóc khách gửi mã voucher sinh nhật cho thành viên, lấy tên, ngày sinh, email và số điện thoại từ bảng khách hàng"
+}
+Persona (use it exactly):
+{"persona_id": "p-01194", "name": "Tống Thị Thúy", "gender": "female", "birth_year": 1972, "birth_province_code": "044", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000255",
+ "PHONE": "+84388980706",
+ "LOOKALIKES": {
+  "product_code": "SP953-A"
+ },
+ "notes": [
+  "The persona's part in this scene: loyalty member."
+ ]
+}
+
+### Item ac-astra-train-000256
+Card:
+{
+ "axis_card_id": "ac-astra-train-000256",
+ "fmt": "chat_turn",
+ "domain": "hr",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "place_name",
+  "non_dob_date",
+  "hotline"
+ ],
+ "scenario": "Công ty đăng tin tuyển dụng nhân viên kinh doanh với mô tả công việc, quyền lợi và khung lương chung, trợ lý AI trả lời các câu hỏi thường gặp"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "21.300.000 VND", "non_dob_date": "03/10/2026", "hotline": "1800813876"}

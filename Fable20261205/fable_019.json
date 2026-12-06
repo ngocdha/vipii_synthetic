@@ -1,0 +1,61 @@
+{"records": [
+  {
+    "axis_card_id": "ac-seed-000398",
+    "persona_id": null,
+    "tagged_text": "Phiếu hỗ trợ ⟦NEG:ref_id|HD2026086643⟧ – Lỗi timeout dịch vụ tra cứu tỷ giá\nMức độ: Cao\nMô tả: Lúc ⟦NEG:non_dob_date|09:42:17 ngày 03/12/2026⟧, API /fx/rates trả mã lỗi 504 GATEWAY_TIMEOUT sau 30 giây. Trường người dùng để trống (⟦NEG:placeholder|{{customer_id}}⟧), không có dữ liệu khách hàng. Giao dịch thử ⟦NEG:amount|104k⟧ không bị trừ tiền. Đề nghị kiểm tra.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000400",
+    "persona_id": "p-01760",
+    "tagged_text": "Bạn ơi tóm tắt giúp mình sao kê tháng 11 với, chia theo nhóm ăn uống, shopping, bill điện nước nha, mình paste bên dưới:\nSAO KE TAI KHOAN - STK: ⟦BANK_ACCOUNT|6299 6507 378 406⟧ - ⟦NEG:provider_org|BIDV⟧\n⟦NEG:non_dob_date|02/11⟧ GD ⟦NEG:ref_id|FT26306418823⟧ THANH TOAN SHOPEE -⟦NEG:amount|385.000⟧\n⟦NEG:non_dob_date|05/11⟧ GD ⟦NEG:ref_id|FT26309772154⟧ TIEN DIEN T10 -⟦NEG:amount|612.400⟧\n⟦NEG:non_dob_date|09/11⟧ GD ⟦NEG:ref_id|FT26313085917⟧ HIGHLANDS COFFEE -⟦NEG:amount|89.000⟧\n⟦NEG:non_dob_date|14/11⟧ GD ⟦NEG:ref_id|FT26318640271⟧ GRAB FOOD -⟦NEG:amount|146.000⟧\n⟦NEG:non_dob_date|21/11⟧ GD ⟦NEG:ref_id|FT26325931406⟧ SIEU THI COOPMART -⟦NEG:amount|1.240.500⟧\nMấy dòng nào bạn không chắc thuộc nhóm nào thì cứ để mục khác, mình check lại sau. Khỏi cần tính số dư nhé.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000404",
+    "persona_id": "p-00449",
+    "tagged_text": "Tiêu đề: Trao đổi tỷ lệ hoa hồng khi chốt khách thuê căn hộ\n\nChào anh,\n\nTôi là ⟦PERSON|Hoa⟧, hôm thứ Ba có nhắn Zalo cho anh từ số điện thoại đuôi ⟦PHONE#a|0176⟧. Tôi đang có một khách muốn thuê dài hạn căn hộ anh rao ở ⟦NEG:place_name|Cầu Giấy⟧ với giá ⟦NEG:amount|14 triệu/tháng⟧: anh ⟦PERSON|Trần Văn Tài⟧, hiện làm việc tại ⟦NEG:place_name|Việt Trì⟧, đầu tháng sau chuyển về ⟦NEG:place_name|Hà Nội⟧. Số điện thoại của khách tôi xin phép che bớt cho đến khi hai bên thống nhất: ⟦PHONE#b|+84 371 *** 015⟧.\n\nAnh cho tôi hỏi nếu chốt được hợp đồng 12 tháng thì ⟦NEG:name_as_word|hoa hồng⟧ anh chi là một tháng tiền thuê hay 50%? Nếu anh đồng ý, hợp đồng môi giới bản giấy anh gửi giúp về địa chỉ: ⟦ADDRESS|số 265 ngách 58/21 phố Láng Hạ, phường Đội Cấn, quận Ba Đình, Hà Nội⟧.\n\nTrân trọng,\n⟦PERSON|Nguyễn Tường Hoa⟧\nSố điện thoại: ⟦PHONE|+84 982 850 176⟧",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "+84982850176"},
+      {"ref": "b", "form": "masked", "disclosed": true, "owner": "person", "normalized": "+84371559015"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000408",
+    "persona_id": "p-00260",
+    "tagged_text": "{\n  \"mã yêu cầu\": \"⟦NEG:ref_id|cmgs-20261203-58142⟧\",\n  \"họ và tên chủ thuê bao\": \"⟦PERSON|lê thị tâm⟧\",\n  \"số điện thoại chuyển mạng\": \"⟦PHONE|0869.952.872⟧\",\n  \"nhà mạng cũ\": \"⟦NEG:provider_org|viettel⟧\",\n  \"nhà mạng mới\": \"⟦NEG:provider_org|vinaphone⟧\",\n  \"mã xác nhận\": \"⟦NEG:otp|482913⟧\",\n  \"nhân viên tiếp nhận\": \"⟦PERSON|nguyễn thị thu⟧\",\n  \"số điện thoại nhân viên\": \"⟦PHONE|0978.409.580⟧\",\n  \"trạng thái\": \"chờ xử lý\"\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000410",
+    "persona_id": "p-01258",
+    "tagged_text": "Trich giup minh ho ten, chuc danh, luong, MST, ma BHXH ra JSON nha. Doan hop dong quet ne: Ben B: ba ⟦PERSON|Nguyen Hong Sen⟧, chuc danh: ⟦JOB_TITLE|Tro ly phap ly⟧, luong co ban ⟦FINANCIAL_INFO|9.500.000 dong⟧/thang, MST/BHXH: ⟦TAX_CODE|8534.610.599⟧/⟦SOCIAL_INSURANCE|9184.163.194⟧. Con dong phi cong chung ⟦NEG:amount|50k⟧ thi bo qua nha.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000412",
+    "persona_id": "p-00851",
+    "tagged_text": "Chị ơi cứu e vs ạ, e bị lừa ck tiền đầu tư trên mạng r huhu. E tên ⟦PERSON|Trần Thanh Nhung⟧, sđt e ⟦PHONE|+84 390 463 710⟧. Hôm ⟦NEG:non_dob_date|28/11⟧ có ng tên ⟦PERSON|Bùi Ngọc Mạnh⟧ kb zalo vs e, sđt ⟦PHONE|+84 818 949 643⟧, rủ e đầu tư j mà lãi 20% 1 tuần. E ngu quá nên ck 2 lần, lần đầu ⟦NEG:amount|15tr⟧, hôm ⟦NEG:non_dob_date|30/11⟧ ck thêm ⟦NEG:amount|42tr⟧ nữa. H nó chặn e r, gọi k dc lun. Chị phong tỏa giúp e cái tk nhận dc k ạ, ảnh ck e gửi kèm bên dưới nè. E có cần lên công an làm đơn tố cáo trc k hay ngân hàng xử lý lun dc z? Mong chị trả lời sớm chứ e rối quá r, mất ngủ mấy bữa nay lun.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000414",
+    "persona_id": null,
+    "tagged_text": "POSTPAID SUBSCRIPTION CONTRACT\nProvider: ⟦NEG:provider_org|VinaPhone⟧\nForm no.: ⟦NEG:ref_id|TK2026859985⟧\nFull name: ⟦NEG:placeholder|[HỌ VÀ TÊN]⟧\nID no.: ⟦NEG:placeholder|____________⟧\nAddress: ⟦NEG:placeholder|[ĐỊA CHỈ]⟧\nPhone: ⟦NEG:placeholder|09xxxxxxxx⟧\nPlan: ⟦NEG:product_code|VD149⟧\nCompensation cap: ⟦NEG:amount|45.100.000 VND⟧\nTerms: The customer may cancel anytime after settling outstanding charges. Benefits: free itemised bills.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000416",
+    "persona_id": "p-01594",
+    "tagged_text": "⟦NEG:non_dob_date|2026-12-04 08:15:32⟧ INFO [ho-tro-thuedientu] tiep nhan yeu cau ⟦NEG:ref_id|YC-20261204-07731⟧ loai=quen_mat_khau\n⟦NEG:non_dob_date|2026-12-04 08:15:33⟧ INFO gui ma xac thuc kenh=sms f2=⟦PHONE|0704.449.210⟧ ket_qua=thanh_cong\n⟦NEG:non_dob_date|2026-12-04 08:17:05⟧ WARN yeu cau ⟦NEG:ref_id|YC-20261204-07731⟧ nhap sai ma lan 1\n⟦NEG:non_dob_date|2026-12-04 08:18:41⟧ INFO yeu cau ⟦NEG:ref_id|YC-20261204-07731⟧ dat lai mat khau thanh cong",
+    "attrs": [],
+    "persona": null
+  }
+]}

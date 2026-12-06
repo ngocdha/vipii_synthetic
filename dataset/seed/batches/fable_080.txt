@@ -1,0 +1,96 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8207980776, 8485298832. TAX_CODE, company: 3173440072, 0504165674. CARD_NUMBER: 9704370972973272 (domestic), 4849953532030407 (Visa).
+
+### Item ac-seed-000718
+Card:
+{
+ "axis_card_id": "ac-seed-000718",
+ "fmt": "json",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "MARITAL_STATUS"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "provider_org"
+ ],
+ "scenario": "Hồ sơ vay mua nhà gửi ngân hàng gồm họ tên hai vợ chồng đồng sở hữu, tình trạng hôn nhân, nơi làm việc, chức vụ, thu nhập và số căn cước của từng người"
+}
+Persona (use it exactly):
+{"persona_id": "p-01502", "name": "Võ Viết Nhật", "gender": "male", "birth_year": 1993, "birth_province_code": "079", "carrier": "viettel", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000718",
+ "MARITAL_STATUS": "Đã kết hôn",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "spouse",
+   "name": "Lê Tú Thảo",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1991-05-14"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: co-owner spouse applying for home loan.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000732
+Card:
+{
+ "axis_card_id": "ac-seed-000732",
+ "fmt": "multi_turn",
+ "domain": "education",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "SEXUAL_ORIENTATION",
+  "AGE",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Giáo viên chủ nhiệm nhờ trợ lý AI tóm tắt ghi chú tư vấn của một học sinh tự nhận mình đồng tính, kèm họ tên, tuổi và lớp để lưu hồ sơ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01823", "name": "Nguyễn Hoài Xuân Yến", "gender": "female", "birth_year": 2009, "birth_province_code": "075", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000732",
+ "AGE": "17",
+ "OTHER_ID": {
+  "kind": "mã học sinh",
+  "value": "HS03377276"
+ },
+ "notes": [
+  "The persona's part in this scene: student self-identified as gay.",
+  "Write these yourself, fitting the scenario: SEXUAL_ORIENTATION."
+ ]
+}

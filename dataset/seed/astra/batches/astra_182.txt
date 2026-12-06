@@ -1,0 +1,71 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8763433782, 8151347840. TAX_CODE, company: 3516219094, 0292381374. CARD_NUMBER: 9704480639759202 (domestic), 4543424406572972 (Visa).
+
+### Item ac-astra-train-000324
+Card:
+{
+ "axis_card_id": "ac-astra-train-000324",
+ "fmt": "support_ticket",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "long",
+ "address_era": "both",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BANK_ACCOUNT",
+  "PHONE",
+  "ADDRESS",
+  "EMAIL",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "scenario": "Nạn nhân bị lừa chuyển tiền đầu tư qua mạng viết đơn tố cáo gửi ngân hàng để đề nghị phong tỏa tài khoản nhận, kể lại số tiền đã chuyển"
+}
+Persona (use it exactly):
+{"persona_id": "p-01301", "name": "Hoàng Văn Đăng", "gender": "male", "birth_year": 1988, "birth_province_code": "020", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000324",
+ "BANK_ACCOUNT": "420995452296343",
+ "PHONE": "+84397339541",
+ "ADDRESS": {
+  "pre_2025": "số 159 đường Bắc Sơn, phường Hoàng Văn Thụ, thành phố Lạng Sơn, tỉnh Lạng Sơn",
+  "post_2025": "số 159 đường Bắc Sơn, phường Kỳ Lừa, tỉnh Lạng Sơn"
+ },
+ "EMAIL": "hoangvdang02@gmail.com",
+ "LOOKALIKES": {
+  "non_dob_date": "17/01/2026",
+  "amount": "42.600.000 VND"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Vũ Văn Công",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1988-07-15",
+   "BANK_ACCOUNT": "5630899769188",
+   "PHONE": "+84591563448",
+   "EMAIL": "vcong.vu@gmail.com",
+   "bank": "Agribank",
+   "ADDRESS": "số 104 phố Kim Đồng, phường Vĩnh Hưng, Hà Nội"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: investment scam victim.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

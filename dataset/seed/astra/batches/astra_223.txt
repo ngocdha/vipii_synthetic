@@ -1,0 +1,56 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8058525908, 8527480934. TAX_CODE, company: 3689791243, 3618500240. CARD_NUMBER: 9704322162155053 (domestic), 4585370701022701 (Visa).
+
+### Item ac-astra-train-000143
+Card:
+{
+ "axis_card_id": "ac-astra-train-000143",
+ "fmt": "llm_output",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "FINANCIAL_INFO",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Trưởng ca dán biên bản cuộc gọi khiếu nại của khách vào trợ lý AI để tóm tắt thành ba ý, biên bản có tên khách, số thuê bao và khoản nợ cước",
+ "disclosed_example": true
+}
+Persona (use it exactly):
+{"persona_id": "p-01420", "name": "Lâm Bá Lợi", "gender": "male", "birth_year": 1993, "birth_province_code": "051", "carrier": "viettel", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000143",
+ "PHONE": "+84349447989",
+ "OTHER_ID": {
+  "kind": "mã thuê bao",
+  "value": "HPG563957119"
+ },
+ "LOOKALIKES": {
+  "ref_id": "YC2026844903",
+  "amount": "663.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: complaining customer.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+  "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true."
+ ]
+}

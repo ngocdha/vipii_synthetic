@@ -1,0 +1,119 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8917820216, 8939121973. TAX_CODE, company: 3725879104, 3621980050. CARD_NUMBER: 9704414189217188 (domestic), 4076691117483872 (Visa).
+
+### Item ac-astra-train-000341
+Card:
+{
+ "axis_card_id": "ac-astra-train-000341",
+ "fmt": "multi_turn",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Điều phối viên nhóm hỗ trợ cộng đồng LGBT dán nhật ký trò chuyện nhóm vào trợ lý AI nhờ tóm tắt, nhật ký có tên thật, nick Zalo và xu hướng tình dục thành viên"
+}
+Persona (use it exactly):
+{"persona_id": "p-01017", "name": "Phạm Kim Nhàn", "gender": "female", "birth_year": 1986, "birth_province_code": "067", "carrier": "viettel", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000341",
+ "PHONE": "+84347348159",
+ "LOOKALIKES": {
+  "non_dob_date": "10/01/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: LGBT support group member."
+ ]
+}
+
+### Item ac-astra-train-000342
+Card:
+{
+ "axis_card_id": "ac-astra-train-000342",
+ "fmt": "llm_output",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "hotline",
+  "amount"
+ ],
+ "scenario": "Trưởng ca dán biên bản cuộc gọi khiếu nại của khách vào trợ lý AI để tóm tắt thành ba ý, biên bản có tên khách, số thuê bao và khoản nợ cước"
+}
+Persona (use it exactly):
+{"persona_id": "p-00764", "name": "Trần Gia Kiên", "gender": "male", "birth_year": 1978, "birth_province_code": "001", "carrier": "viettel", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000342",
+ "PHONE": "+84329483465",
+ "OTHER_ID": {
+  "kind": "mã thuê bao",
+  "value": "HCM890180512"
+ },
+ "LOOKALIKES": {
+  "hotline": "1800792795",
+  "amount": "920.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: complaining customer."
+ ]
+}
+
+### Item ac-astra-train-000343
+Card:
+{
+ "axis_card_id": "ac-astra-train-000343",
+ "fmt": "form",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "mixed",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "ref_id",
+  "provider_org",
+  "amount"
+ ],
+ "scenario": "Mẫu phiếu đổi trả hàng còn trống các ô họ tên, địa chỉ lấy hàng và số tài khoản hoàn tiền, in sẵn hướng dẫn đóng gói"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "YC2026667978", "amount": "136.000đ"}

@@ -1,0 +1,124 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8427367011, 8238660906. TAX_CODE, company: 3192531737, 3199470829. CARD_NUMBER: 9704232130935686 (domestic), 4928676489381358 (Visa).
+
+### Item ac-astra-train-000069
+Card:
+{
+ "axis_card_id": "ac-astra-train-000069",
+ "fmt": "support_ticket",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "mixed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "NATIONAL_ID",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Người bán mới xác minh danh tính trên sàn bằng căn cước và video khuôn mặt, đồng thời khai tài khoản ngân hàng nhận tiền và mã số thuế",
+ "disclosed_example": true
+}
+Persona (use it exactly):
+{"persona_id": "p-01703", "name": "Nguyễn Thanh Mỹ", "gender": "female", "birth_year": 1993, "birth_province_code": "012", "carrier": "viettel", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000069",
+ "ADDRESS": "261 Điện Biên Phủ, phường Đông Phong, thành phố Lai Châu, tỉnh Lai Châu",
+ "NATIONAL_ID": "012193492459",
+ "BANK_ACCOUNT": "64464660544",
+ "ORG": {
+  "name": "Công ty TNHH Nhựa Đông Á Phát",
+  "TAX_CODE": "3104037176",
+  "PHONE": "+842461193382",
+  "ADDRESS": "274 Hoàng Văn Thụ, phường Thịnh Đán, thành phố Thái Nguyên, tỉnh Thái Nguyên"
+ },
+ "LOOKALIKES": {
+  "ref_id": "TK2026601842"
+ },
+ "notes": [
+  "The persona's part in this scene: new marketplace seller.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true."
+ ]
+}
+
+### Item ac-astra-train-000071
+Card:
+{
+ "axis_card_id": "ac-astra-train-000071",
+ "fmt": "multi_turn",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "heavy",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "product_code"
+ ],
+ "scenario": "Khách làm mất điện thoại trên xe buýt nên nhắn tổng đài nhờ khóa SIM và chặn IMEI, đọc số IMEI chép từ hộp máy"
+}
+Persona (use it exactly):
+{"persona_id": "p-00369", "name": "Thái Văn Tiến Thạch", "gender": "male", "birth_year": 1994, "birth_province_code": "064", "carrier": "vietnamobile", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000071",
+ "PHONE": "+84584706749",
+ "LOOKALIKES": {
+  "product_code": "SP015-A"
+ },
+ "notes": [
+  "The persona's part in this scene: customer who lost phone."
+ ]
+}
+
+### Item ac-astra-train-000072
+Card:
+{
+ "axis_card_id": "ac-astra-train-000072",
+ "fmt": "sms_zalo",
+ "domain": "education",
+ "register": "teencode_heavy",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "otp",
+  "hotline",
+  "non_dob_date"
+ ],
+ "scenario": "Thông báo bảo trì hệ thống LMS tối thứ bảy, người dùng chưa nhận mã xác thực đăng nhập sẽ thử lại sau khi hệ thống mở lại"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"otp": "941459", "hotline": "19009988", "non_dob_date": "23/10/2026"}

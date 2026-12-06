@@ -1,0 +1,81 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8513793990, 8217390800. TAX_CODE, company: 0193282559, 3744462588. CARD_NUMBER: 9704267052776460 (domestic), 4614047570436429 (Visa).
+
+### Item ac-seed-000898
+Card:
+{
+ "axis_card_id": "ac-seed-000898",
+ "fmt": "support_ticket",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "otp",
+  "hotline",
+  "non_dob_date"
+ ],
+ "scenario": "Thông báo bảo trì cổng tự phục vụ nhân sự vào cuối tuần, nhân viên cần đổi mã xác thực sẽ thực hiện sau khi mở lại"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"otp": "494359", "hotline": "18009749", "non_dob_date": "02/04/2026"}
+
+### Item ac-seed-000902
+Card:
+{
+ "axis_card_id": "ac-seed-000902",
+ "fmt": "email",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "EMAIL",
+  "ORGANIZATION",
+  "OTHER_ID",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "otp"
+ ],
+ "scenario": "Khách làm thủ tục chuyển mạng giữ nguyên số, hệ thống nhà mạng mới ghi nhận yêu cầu gồm thông tin chủ thuê bao, nhà mạng cũ và mã xác nhận"
+}
+Persona (use it exactly):
+{"persona_id": "p-00846", "name": "Trần Hữu Phú", "gender": "male", "birth_year": 1990, "birth_province_code": "031", "carrier": "wintel", "bank": "MSB", "occupation": "trưởng phòng kinh doanh", "employer": "Công ty CP Thực phẩm Tâm Đức Việt"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000902",
+ "PHONE": "+84556729633",
+ "EMAIL": "phuhtran1990@gmail.com",
+ "ORGANIZATION": "Công ty CP Thực phẩm Tâm Đức Việt",
+ "OTHER_ID": {
+  "kind": "mã thuê bao",
+  "value": "CTO841977061"
+ },
+ "NATIONAL_ID": "031090537456",
+ "notes": [
+  "The persona's part in this scene: customer porting number."
+ ]
+}

@@ -1,0 +1,78 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8900091011, 8669533194. TAX_CODE, company: 0503389978, 0243484916. CARD_NUMBER: 9704432643570000 (domestic), 4400136622873990 (Visa).
+
+### Item ac-seed-000493
+Card:
+{
+ "axis_card_id": "ac-seed-000493",
+ "fmt": "email",
+ "domain": "healthcare",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "NATIONALITY"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "amount"
+ ],
+ "scenario": "Bệnh nhân người Hàn Quốc đến khám tổng quát, lễ tân nhập hộ chiếu, quốc tịch, tôn giáo vì chế độ ăn, ngày sinh, rồi nhờ AI dịch phiếu kết quả khám sang tiếng Hàn"
+}
+Persona (use it exactly):
+{"persona_id": "p-00034", "name": "Yoon Su-bin", "gender": "female", "nationality": "Hàn Quốc", "birth_year": 1971, "carrier": "viettel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000493",
+ "NATIONALITY": "Hàn Quốc",
+ "notes": [
+  "The persona's part in this scene: Korean patient at checkup."
+ ]
+}
+
+### Item ac-seed-000497
+Card:
+{
+ "axis_card_id": "ac-seed-000497",
+ "fmt": "document",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "non_dob_date"
+ ],
+ "scenario": "Tư vấn viên đường dây hỗ trợ tâm lý nhờ trợ lý AI tóm tắt ghi chú cuộc gọi thành biên bản nội bộ; người gọi tự nhận đồng tính, bị gia đình ép cưới, ghi tuổi và tỉnh"
+}
+Persona (use it exactly):
+{"persona_id": "p-00341", "name": "Ngô Thị Ngọc", "gender": "female", "birth_year": 1967, "birth_province_code": "010", "carrier": "mobifone", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000497",
+ "notes": [
+  "The persona's part in this scene: caller to counselling line."
+ ]
+}

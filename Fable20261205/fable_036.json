@@ -1,0 +1,67 @@
+{"records": [
+{
+"axis_card_id": "ac-seed-000744",
+"persona_id": "p-00918",
+"tagged_text": "STT,TRƯỜNG THÔNG TIN,NỘI DUNG NHẬN DẠNG,GHI CHÚ\n1,CƠ QUAN CẤP,⟦NEG:provider_org|SỞ TƯ PHÁP TỈNH HÀ GIANG⟧,Quốc hiệu và tiêu ngữ đọc rõ\n2,SỐ PHIẾU,⟦NEG:ref_id|1287/STP-LLTP⟧,Phiếu lý lịch tư pháp số 2\n3,HỌ VÀ TÊN,⟦PERSON|PHAM VAN PHUC⟧,Máy quét bỏ dấu; bản gốc ghi ⟦PERSON|PHẠM VĂN PHÚC⟧\n4,NGÀY THÁNG NĂM SINH,⟦DATE_OF_BIRTH|14/03/1967⟧,\n5,SỐ CHỨNG MINH NHÂN DÂN,⟦OLD_NATIONAL_ID#a|3l2 389 385⟧,Chữ số thứ hai bị nhòe; cán bộ đối chiếu lại là ⟦OLD_NATIONAL_ID|312389385⟧\n6,TINH TRANG AN TICH,\"⟦CRIMINAL_RECORD|Da duoc xoa an tich⟧: ban an so ⟦NEG:ref_id|42/2009/HSST⟧ ngay ⟦NEG:non_dob_date|18/06/2009⟧, ⟦CRIMINAL_RECORD|toi trom cap tai san⟧, phat ⟦CRIMINAL_RECORD|18 thang tu⟧\",Dòng này máy quét mất dấu\n7,NGÀY CẤP PHIẾU,⟦NEG:non_dob_date|22/08/2019⟧,Bản quét lưu kèm hồ sơ",
+"attrs": [
+{"ref": "a", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "312389385"}
+],
+"persona": null
+},
+{
+"axis_card_id": "ac-seed-000748",
+"persona_id": "p-01456",
+"tagged_text": "bạn ơi giúp mình vieets một đoạn giải trình trong cover letter với. mình tên ⟦PERSON|mạc phương út⟧, sn ⟦DATE_OF_BIRTH|1991⟧, hiện là ⟦JOB_TITLE|phó giám đốc⟧ ⟦ORGANIZATION|công ty tnhh mtv bao bì bảo tín minh⟧, đang apply vị trí trưởng phòng vận hành cho một cty nhựa ở ⟦NEG:place_name|bình dương⟧, thấy tin trên ⟦NEG:provider_org|vietnamworks⟧, deadline nộp là ⟦NEG:non_dob_date|18/12⟧. chuyện là năm ⟦NEG:non_dob_date|2016⟧ mình bị tòa xử ⟦CRIMINAL_RECORD|18 tháng tù treo⟧ vì ⟦CRIMINAL_RECORD|tội vi phạm quy định về tham gia giao thông đường bộ⟧ (gây tai nạn lúc lái xe), đã chấp hành xong và ⟦CRIMINAL_RECORD|được xóa án tích⟧ từ ⟦NEG:non_dob_date|2019⟧. chị ⟦PERSON|diệp⟧ bên hr bảo cứ khai thật trong thư nên mình khoong muốn giấu, nhưng cũng đừng viết nặng nề quá. giọng lịch sự, ngắn gọn tầm 5 6 câu, nhấn là mình đã rút kinh nghiệm và 7 năm nay làm việc đàng hoàng. cuối thư ghi giúp tên mình với email ⟦EMAIL|ut.mp@baobibaotinminh.vn⟧ để bên đó check rồi phản hồi nha",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-seed-000762",
+"persona_id": "p-00516",
+"tagged_text": "PHIẾU TIẾP NHẬN HỒ SƠ / VEHICLE REGISTRATION INTAKE\nF1: ⟦PERSON|KHONG VAN LONG⟧\nNội dung / Request: đăng ký xe mua lại, vehicle transferred from ⟦NEG:place_name|Long An⟧; kèm đổi GPLX\nLệ phí / Fee: ⟦NEG:amount|150.000đ⟧, paid in cash\nTrạng thái / Status: pending review, hẹn trả kết quả sau 2 ngày làm việc",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-seed-000764",
+"persona_id": "p-01577",
+"tagged_text": "From: ⟦PERSON|Lò Thị Nhung⟧ <⟦EMAIL|nhung.lo@luatdongtam.vn⟧>\nTo: ⟦PERSON|Tạ Đức Quân⟧ <⟦EMAIL|quan.td@luatdongtam.vn⟧>\nCc: ⟦EMAIL|thaimdoan2008@gmail.com⟧\nSubject: Fwd: biên bản vụ tai nạn ở phường ⟦NEG:place_name|Thái Bình⟧ - case ⟦NEG:ref_id|TB-2611/DS⟧\n\nAnh ⟦PERSON|Quân⟧ ơi,\n\nEm tóm tắt lại biên bản cho anh dễ check nha, bản scan em đính kèm rồi ạ.\n\n- Nạn nhân: em ⟦PERSON|Đoàn Minh Thái⟧ (DOB ⟦DATE_OF_BIRTH|2008⟧), bị ⟦HEALTH|gãy xương đòn trái⟧ với ⟦HEALTH|xây xát đầu gối⟧, đang nằm viện ⟦HEALTH|bó bột⟧, bác sĩ hẹn 6 tuần tái khám\n- Plate: ⟦LICENSE_PLATE|76-P4 817.44⟧ (xe của ⟦PERSON|Thái⟧)\n- License no.: ⟦DRIVER_LICENSE|5122 6251 4123⟧, trong biên bản công an chỉ ghi ⟦DRIVER_LICENSE#a|5122 **** 4123⟧ thôi anh ạ\n- Insurance card no.: ⟦HEALTH_INSURANCE|HS 4 51 5157985139⟧, viện phí đợt 1 em đối chiếu theo thẻ đuôi ⟦HEALTH_INSURANCE#b|5139⟧ là khớp\n- Email: ⟦EMAIL|thaimdoan2008@gmail.com⟧\n- Bên gây tai nạn đồng ý bồi thường ⟦NEG:amount|45.000.000đ⟧, đã ứng trước ⟦NEG:amount|10 triệu⟧\n\n⟦PERSON|Thái⟧ nhờ là có gì anh cứ mail trực tiếp cho em ấy, em cc sẵn rồi. ⟦NEG:name_as_word|Mai⟧ em qua viện lấy thêm giấy ra viện nhé.\n\n⟦PERSON|Nhung⟧",
+"attrs": [
+{"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "512262514123"},
+{"ref": "b", "form": "partial", "disclosed": true, "owner": "person", "normalized": "HS4515157985139"}
+],
+"persona": null
+},
+{
+"axis_card_id": "ac-seed-000766",
+"persona_id": "p-00873",
+"tagged_text": "ê t dính phạt nguội r nè\nvneid báo biển/bằng lái t ⟦LICENSE_PLATE|12-z9 230.69⟧/⟦DRIVER_LICENSE|203217545141⟧ vượt đèn đỏ, cam ghi ở ⟦LOCATION|ngã tư trần đăng ninh - lê lợi⟧ lúc ⟦NEG:non_dob_date|7h12 2/12⟧, phạt ⟦NEG:amount|5tr⟧ lun\nm bít nộp sao ko, alo t số ⟦PHONE#a|+84 chín bốn sáu 766 492⟧ nha",
+"attrs": [
+{"ref": "a", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "+84946766492"}
+],
+"persona": null
+},
+{
+"axis_card_id": "ac-seed-000770",
+"persona_id": "p-00893",
+"tagged_text": "⟦NEG:non_dob_date|2026-12-03 09:14:02⟧ info kyc-svc ⟦IP_ADDRESS|171.108.182.143⟧ ⟦PERSON|le van ngoc⟧ uploaded ⟦BIOMETRIC|face video⟧, ⟦BIOMETRIC|face match 0.93⟧ vs id photo\n2026-12-03 09:14:40 info kyc-svc otp ⟦NEG:otp|482913⟧ verified\n2026-12-03 09:15:21 info payout-svc ⟦NEG:provider_org|msb⟧ val=⟦BANK_ACCOUNT|1579 9670 4399 98⟧ linked, display=⟦BANK_ACCOUNT#a|1579 **** **99 98⟧\n2026-12-03 09:15:22 warn kyc-svc tax code not submitted, seller status pending",
+"attrs": [
+{"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "15799670439998"}
+],
+"persona": null
+},
+{
+"axis_card_id": "ac-seed-000772",
+"persona_id": "p-00567",
+"tagged_text": "Dựa trên dữ liệu kiểm toán bạn gửi, mình tóm tắt trường hợp nghi vấn nổi bật nhất như sau:\n\n**1. Chủ giấy tờ bị dùng trái phép**\n- Họ tên: ⟦PERSON|Nguyễn Văn Tài⟧, sinh năm ⟦DATE_OF_BIRTH|1961⟧\n- CCCD: ⟦NATIONAL_ID|079061975491⟧\n- SĐT: ⟦PHONE|+84 818 059 016⟧ (thuê bao ⟦NEG:provider_org|VinaPhone⟧, mã TB ⟦OTHER_ID|CTO773564832⟧, tài khoản ứng dụng ⟦USERNAME|tainguyen_61⟧)\n- Dấu hiệu: ⟦BIOMETRIC|ảnh khuôn mặt⟧ của ông ⟦PERSON|Tài⟧ trong hồ sơ gốc bị dùng lại để kích hoạt 14 SIM khác trong ngày ⟦NEG:non_dob_date|17/11/2026⟧, đều là ảnh chụp lại từ màn hình.\n\n**2. Nhân viên thực hiện**\n- ⟦PERSON|Trần Văn Thuận⟧, ⟦JOB_TITLE|nhân viên bán SIM⟧, tài khoản đăng nhập ⟦USERNAME|thuanpro429⟧\n- CCCD: ⟦NATIONAL_ID|072079319743⟧, SĐT: ⟦PHONE|+84 988 953 245⟧\n- Cả 14 lượt kích hoạt đều đi từ tài khoản này, trong khung 20h-22h.\n\nĐề xuất: tạm khóa tài khoản ⟦USERNAME|thuanpro429⟧, liên hệ ông ⟦PERSON|Tài⟧ qua SĐT ⟦PHONE|+84 818 059 016⟧ để xác nhận ông không đăng ký các SIM trên, và hoàn tất biên bản trước ⟦NEG:non_dob_date|10/12/2026⟧.",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-seed-000778",
+"persona_id": "p-01874",
+"tagged_text": "{\n  \"ma_yeu_cau\": \"⟦NEG:ref_id|KYC-20261204-58213⟧\",\n  \"don_vi_cung_cap\": \"Vi dien tu ⟦NEG:provider_org|MoMo⟧\",\n  \"loai_yeu_cau\": \"Nang han muc giao dich\",\n  \"trang_thai\": \"Da duyet\",\n  \"cac_buoc\": [\n    {\"ma_buoc\": \"B1\", \"ket_qua\": \"Dat\", \"ghi_chu\": \"Anh mat truoc va mat sau cua giay to ro net, con han su dung\"},\n    {\"ma_buoc\": \"B2\", \"ket_qua\": \"Dat\", \"ghi_chu\": \"⟦BIOMETRIC|Video khuon mat⟧ cua khach hang khop voi anh tren giay to, khong phat hien gia mao\"},\n    {\"ma_buoc\": \"B3\", \"ket_qua\": \"Dat\", \"ghi_chu\": \"So dien thoai lien ket da xac thuc qua tin nhan, khong luu trong ban ghi nay\"}\n  ],\n  \"thoi_gian_xu_ly\": \"⟦NEG:non_dob_date|2026-12-04T10:32:15+07:00⟧\",\n  \"thong_bao\": \"Quy khach da nang han muc thanh cong. Neu can ho tro vui long goi tong dai ⟦NEG:hotline|1900545441⟧.\"\n}",
+"attrs": [],
+"persona": null
+}
+]}

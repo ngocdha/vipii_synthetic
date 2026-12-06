@@ -1,0 +1,67 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8607122324, 8581939655. TAX_CODE, company: 4007880713, 0208348068. CARD_NUMBER: 9704433710548606 (domestic), 4164563984129230 (Visa).
+
+### Item ac-astra-train-000252
+Card:
+{
+ "axis_card_id": "ac-astra-train-000252",
+ "fmt": "multi_turn",
+ "domain": "ecommerce",
+ "register": "teencode_heavy",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "xlong",
+ "address_era": "both",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "ADDRESS",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "product_code"
+ ],
+ "scenario": "Đơn thu hộ COD bị từ chối nhận, người nhà nhận hộ lại nói không đặt hàng, shop nhắn khách để xác minh người đặt và nơi giao"
+}
+Persona (use it exactly):
+{"persona_id": "p-01637", "name": "Võ Mai Thảo", "gender": "female", "birth_year": 1999, "birth_province_code": "042", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000252",
+ "PHONE": "+84340615207",
+ "ADDRESS": {
+  "pre_2025": "30 Hải Thượng Lãn Ông, phường Thạch Hưng, thành phố Hà Tĩnh, tỉnh Hà Tĩnh",
+  "post_2025": "30 Hải Thượng Lãn Ông, phường Thành Sen, tỉnh Hà Tĩnh"
+ },
+ "OTHER_ID": {
+  "kind": "mã khách hàng",
+  "value": "KH86978948"
+ },
+ "LOOKALIKES": {
+  "ref_id": "GD2026802345",
+  "product_code": "KM826-A"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "relative",
+   "name": "Võ Mạnh Kỳ",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2001-03-12",
+   "PHONE": "+84334793913",
+   "ADDRESS": "tổ 17, 228 Nguyễn Ái Quốc, phường Biên Hòa, tỉnh Đồng Nai"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: person named as COD orderer.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

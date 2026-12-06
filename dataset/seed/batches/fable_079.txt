@@ -1,0 +1,92 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8132041374, 8068934554. TAX_CODE, company: 3723146944, 0118553016. CARD_NUMBER: 9704414692539334 (domestic), 4637554023589970 (Visa).
+
+### Item ac-seed-000686
+Card:
+{
+ "axis_card_id": "ac-seed-000686",
+ "fmt": "multi_turn",
+ "domain": "legal",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ETHNICITY",
+  "ADDRESS",
+  "AGE",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "hotline"
+ ],
+ "scenario": "Người dân tộc thiểu số nhắn chatbot trợ giúp pháp lý về khoản nợ ngân hàng, trợ lý AI nhắc lại tuổi, nơi ở, thu nhập để hướng dẫn thủ tục"
+}
+Persona (use it exactly):
+{"persona_id": "p-01918", "name": "Lê Thị Giang", "gender": "female", "birth_year": 1971, "birth_province_code": "038", "carrier": "viettel", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000686",
+ "ETHNICITY": "Kinh",
+ "ADDRESS": "thôn 5, xã Hoằng Lộc, tỉnh Thanh Hóa",
+ "AGE": "55",
+ "notes": [
+  "The persona's part in this scene: ethnic minority person with bank debt.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO."
+ ]
+}
+
+### Item ac-seed-000708
+Card:
+{
+ "axis_card_id": "ac-seed-000708",
+ "fmt": "email",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "MARITAL_STATUS",
+  "EMAIL",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "product_code"
+ ],
+ "scenario": "Khách hàng làm hồ sơ vay tiêu dùng, điền đơn gồm nơi làm việc, chức danh, thu nhập hằng tháng, tình trạng hôn nhân và địa chỉ thường trú"
+}
+Persona (use it exactly):
+{"persona_id": "p-01685", "name": "Nguyễn Phúc Chí Lộc", "gender": "male", "birth_year": 1999, "birth_province_code": "079", "carrier": "itel", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000708",
+ "MARITAL_STATUS": "Độc thân",
+ "EMAIL": "pcloc.nguyen@yahoo.com.vn",
+ "NATIONAL_ID": "079099396969",
+ "notes": [
+  "The persona's part in this scene: consumer loan applicant."
+ ]
+}

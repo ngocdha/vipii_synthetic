@@ -1,0 +1,73 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8210359463, 8932298386. TAX_CODE, company: 3158158868, 3694214562. CARD_NUMBER: 9704323804053342 (domestic), 4185533682268304 (Visa).
+
+### Item ac-seed-000819
+Card:
+{
+ "axis_card_id": "ac-seed-000819",
+ "fmt": "email",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PHONE",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Thanh toán thẻ trên website bán hàng bị lỗi, khách chụp màn hình báo lỗi gửi chăm sóc khách hàng, có số thẻ che một phần, tên và email"
+}
+Persona (use it exactly):
+{"persona_id": "p-00475", "name": "Nguyễn Xuân Lâm", "gender": "male", "birth_year": 1975, "birth_province_code": "019", "carrier": "mobifone", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000819",
+ "CARD_NUMBER": "9704235738131624",
+ "PHONE": "+84781379420",
+ "EMAIL": "lamxnguyen1975@icloud.com",
+ "notes": [
+  "The persona's part in this scene: customer with card payment error."
+ ]
+}
+
+### Item ac-seed-000831
+Card:
+{
+ "axis_card_id": "ac-seed-000831",
+ "fmt": "ocr",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "mixed",
+ "num_fmt": "dotted",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Mẫu hợp đồng lao động để trống các ô họ tên, căn cước, mức lương, chỉ in sẵn các điều khoản chung về thử việc và nghỉ phép"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "TK2026676004", "amount": "506k"}

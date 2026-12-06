@@ -1,0 +1,56 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8252091867, 8415940894. TAX_CODE, company: 0506942767, 0170515630. CARD_NUMBER: 9704324475001883 (domestic), 4483974020171843 (Visa).
+
+### Item ac-astra-train-000358
+Card:
+{
+ "axis_card_id": "ac-astra-train-000358",
+ "fmt": "json",
+ "domain": "education",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Học bạ số của học sinh tiểu học có họ tên, ngày sinh, mã định danh học sinh, nơi ở, họ tên cha mẹ và nhận xét cuối năm"
+}
+Persona (use it exactly):
+{"persona_id": "p-01428", "name": "Đinh Thùy Bích Ly", "gender": "female", "birth_year": 2015, "birth_province_code": "011"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000358",
+ "DATE_OF_BIRTH": "2015-08-28",
+ "LOOKALIKES": {
+  "ref_id": "DH2026535364",
+  "non_dob_date": "12/07/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "parent",
+   "name": "Diệp Thị Lam",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1986-01-02",
+   "PHONE": "+84776288285"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: primary school pupil.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+  "The persona is 11 years old. The parent writes or is the contact; the parent's phone is there if the text needs one."
+ ]
+}

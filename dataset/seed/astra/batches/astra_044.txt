@@ -1,0 +1,136 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8022323619, 8212579224. TAX_CODE, company: 0260800752, 0343467689. CARD_NUMBER: 9704075148002902 (domestic), 4179786202218245 (Visa).
+
+### Item ac-astra-train-000178
+Card:
+{
+ "axis_card_id": "ac-astra-train-000178",
+ "fmt": "llm_output",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "both",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "PHONE",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "product_code",
+  "amount"
+ ],
+ "scenario": "Người mua hàng quốc tế nhờ trợ lý AI dịch sang tiếng Anh thông tin người nhận và khai báo hải quan, có tên, địa chỉ, điện thoại và căn cước"
+}
+Persona (use it exactly):
+{"persona_id": "p-01655", "name": "Lê Văn Trí", "gender": "male", "birth_year": 1968, "birth_province_code": "019", "carrier": "itel", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000178",
+ "ADDRESS": {
+  "pre_2025": "tổ 19, 317 Bắc Kạn, phường Thịnh Đán, thành phố Thái Nguyên, tỉnh Thái Nguyên",
+  "post_2025": "tổ 19, 317 Bắc Kạn, phường Quyết Thắng, tỉnh Thái Nguyên"
+ },
+ "PHONE": "+84872695115",
+ "NATIONAL_ID": "019068439750",
+ "LOOKALIKES": {
+  "product_code": "GOI043N",
+  "amount": "426k"
+ },
+ "notes": [
+  "The persona's part in this scene: international buyer."
+ ]
+}
+
+### Item ac-astra-train-000179
+Card:
+{
+ "axis_card_id": "ac-astra-train-000179",
+ "fmt": "support_ticket",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Nạn nhân bị lừa chuyển tiền đầu tư qua mạng viết đơn tố cáo gửi ngân hàng để đề nghị phong tỏa tài khoản nhận, kể lại số tiền đã chuyển"
+}
+Persona (use it exactly):
+{"persona_id": "p-01701", "name": "Võ Chí Khải", "gender": "male", "birth_year": 2001, "birth_province_code": "079", "carrier": "mobifone", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000179",
+ "PHONE": "+84786081057",
+ "LOOKALIKES": {
+  "non_dob_date": "09/08/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: investment scam victim."
+ ]
+}
+
+### Item ac-astra-train-000180
+Card:
+{
+ "axis_card_id": "ac-astra-train-000180",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "DEVICE_ID"
+ ],
+ "negatives_required": [
+  "hotline"
+ ],
+ "scenario": "Khách làm mất điện thoại trên xe buýt nên nhắn tổng đài nhờ khóa SIM và chặn IMEI, đọc số IMEI chép từ hộp máy"
+}
+Persona (use it exactly):
+{"persona_id": "p-00523", "name": "Nguyễn Phúc Bách", "gender": "male", "birth_year": 1996, "birth_province_code": "001", "carrier": "vietnamobile", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000180",
+ "PHONE": "+84562368851",
+ "DEVICE_ID": "351308059052235",
+ "LOOKALIKES": {
+  "hotline": "19003901"
+ },
+ "notes": [
+  "The persona's part in this scene: customer who lost phone."
+ ]
+}

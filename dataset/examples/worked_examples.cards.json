@@ -1,0 +1,221 @@
+[
+ {
+  "axis_card_id": "ex-A",
+  "form_targets": [
+   "complete"
+  ],
+  "negatives_required": [
+   "amount",
+   "product_code"
+  ],
+  "scenario": "Khách nhắn tổng đài vì nạp tiền chưa được cộng",
+  "fmt": "chat_turn",
+  "domain": "telecom",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "labels_required": [
+   "PERSON",
+   "PHONE"
+  ]
+ },
+ {
+  "axis_card_id": "ex-B",
+  "form_targets": [
+   "complete"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "amount"
+  ],
+  "scenario": "Payload đơn hàng COD; tên bị hệ thống bỏ dấu và viết thường",
+  "fmt": "json",
+  "domain": "ecommerce",
+  "register": "neutral",
+  "diacritics": "mixed",
+  "casing": "lower",
+  "num_fmt": "intl",
+  "ctx_kw": "english",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "post_2025",
+  "labels_required": [
+   "PERSON",
+   "PHONE",
+   "ADDRESS"
+  ]
+ },
+ {
+  "axis_card_id": "ex-C",
+  "form_targets": [
+   "complete",
+   "partial"
+  ],
+  "negatives_required": [],
+  "scenario": "Nhắn shop xác nhận danh tính bằng 4 số cuối cccd",
+  "fmt": "sms_zalo",
+  "domain": "ecommerce",
+  "register": "teencode_heavy",
+  "diacritics": "none",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "labels_required": [
+   "PERSON",
+   "NATIONAL_ID",
+   "DATE_OF_BIRTH"
+  ]
+ },
+ {
+  "axis_card_id": "ex-D",
+  "form_targets": [],
+  "negatives_required": [
+   "hotline",
+   "amount",
+   "non_dob_date",
+   "ref_id",
+   "provider_org"
+  ],
+  "scenario": "Thông báo cước, không có thông tin cá nhân",
+  "fmt": "support_ticket",
+  "domain": "telecom",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "labels_required": []
+ },
+ {
+  "axis_card_id": "ex-E",
+  "form_targets": [
+   "complete"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "scenario": "Trích hợp đồng lao động ký năm 2023; có mã số thuế của công ty",
+  "fmt": "document",
+  "domain": "hr",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "upper",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "pre_2025",
+  "labels_required": [
+   "PERSON",
+   "DATE_OF_BIRTH",
+   "NATIONAL_ID",
+   "ADDRESS",
+   "TAX_CODE",
+   "BANK_ACCOUNT",
+   "ORGANIZATION",
+   "JOB_TITLE"
+  ]
+ },
+ {
+  "axis_card_id": "ex-F",
+  "form_targets": [
+   "complete"
+  ],
+  "negatives_required": [
+   "place_name"
+  ],
+  "scenario": "Người tên Hà ở Hà Nội dùng số điện thoại làm số tài khoản",
+  "fmt": "chat_turn",
+  "domain": "banking",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "short",
+  "address_era": "na",
+  "labels_required": [
+   "PERSON",
+   "EMAIL",
+   "BANK_ACCOUNT",
+   "PHONE"
+  ]
+ },
+ {
+  "axis_card_id": "ex-G",
+  "form_targets": [
+   "complete",
+   "masked",
+   "obfuscated"
+  ],
+  "negatives_required": [
+   "placeholder"
+  ],
+  "scenario": "Trợ lý AI soạn lại tin nhắn cho người dùng và giải thích định dạng số căn cước",
+  "fmt": "llm_output",
+  "domain": "general_llm",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "labels_required": [
+   "PERSON",
+   "PHONE",
+   "NATIONAL_ID",
+   "EMAIL"
+  ]
+ },
+ {
+  "axis_card_id": "ex-H",
+  "form_targets": [
+   "complete",
+   "split"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "amount"
+  ],
+  "scenario": "Log dịch vụ chuyển tiền tách số tài khoản thành hai trường",
+  "fmt": "log",
+  "domain": "banking",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "english_carrier",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "labels_required": [
+   "PERSON",
+   "PHONE",
+   "IP_ADDRESS",
+   "BANK_ACCOUNT"
+  ]
+ }
+]

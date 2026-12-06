@@ -1,0 +1,68 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8346699107, 8633917775. TAX_CODE, company: 0492184609, 4098487458. CARD_NUMBER: 9704378435556857 (domestic), 4447218731935012 (Visa).
+
+### Item ac-seed-000761
+Card:
+{
+ "axis_card_id": "ac-seed-000761",
+ "fmt": "llm_output",
+ "domain": "insurance",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "xlong",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DRIVER_LICENSE",
+  "LICENSE_PLATE",
+  "ADDRESS",
+  "LOCATION"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Nhân viên bồi thường dán hai bản tường trình tai nạn của hai tài xế vào trợ lý AI nhờ tóm tắt khác biệt, bản tường trình có tên, biển số, giấy phép lái xe, vị trí và thương tích"
+}
+Persona (use it exactly):
+{"persona_id": "p-00734", "name": "Đặng Văn Công", "gender": "male", "birth_year": 1992, "birth_province_code": "075", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000761",
+ "DRIVER_LICENSE": "750260625062",
+ "LICENSE_PLATE": "39-M7 000.75",
+ "ADDRESS": "181 Nguyễn Ái Quốc, phường Long Bình, tỉnh Đồng Nai",
+ "ORG": {
+  "name": "Công ty TNHH MTV Dịch vụ Sông Hàn",
+  "TAX_CODE": "0411252839",
+  "PHONE": "+842834467671",
+  "ADDRESS": "109 đường Trần Hưng Đạo, phường Cái Khế, TP. Cần Thơ"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Lê Văn Bình",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1987-01-03",
+   "DRIVER_LICENSE": "010208925033",
+   "LICENSE_PLATE": "33-P9 844.79",
+   "ADDRESS": "P.1003 tòa C2, số 256 Trường Chinh, phường Kim Liên, Hà Nội"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: driver in accident.",
+  "Write these yourself, fitting the scenario: LOCATION.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

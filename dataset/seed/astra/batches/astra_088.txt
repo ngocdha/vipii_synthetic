@@ -1,0 +1,120 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8009229127, 8743587897. TAX_CODE, company: 0365334523, 0256332974. CARD_NUMBER: 9704489017706032 (domestic), 4591667452114914 (Visa).
+
+### Item ac-astra-train-000353
+Card:
+{
+ "axis_card_id": "ac-astra-train-000353",
+ "fmt": "document",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "dotted",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "product_code",
+  "amount",
+  "non_dob_date",
+  "provider_org"
+ ],
+ "scenario": "Thông báo chương trình giảm giá ngày đôi trên sàn, nêu khung giờ săn mã, điều kiện áp dụng và cách dùng voucher"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "ST863-A", "amount": "904.000đ", "non_dob_date": "10/11/2026"}
+
+### Item ac-astra-train-000354
+Card:
+{
+ "axis_card_id": "ac-astra-train-000354",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Ba nhân viên chăm sóc khách chat nội bộ bàn giao một đơn hàng lỗi, nêu tên khách, địa chỉ, điện thoại và ai đang xử lý phần đền bù"
+}
+Persona (use it exactly):
+{"persona_id": "p-00482", "name": "Mai Thị Vân", "gender": "female", "birth_year": 1956, "birth_province_code": "062", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000354",
+ "PHONE": "+84347742708",
+ "LOOKALIKES": {
+  "non_dob_date": "27/08/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: customer with faulty order."
+ ]
+}
+
+### Item ac-astra-train-000355
+Card:
+{
+ "axis_card_id": "ac-astra-train-000355",
+ "fmt": "multi_turn",
+ "domain": "legal",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "FINANCIAL_INFO",
+  "ADDRESS",
+  "ETHNICITY",
+  "AGE"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "amount"
+ ],
+ "scenario": "Người dân tộc thiểu số nhắn chatbot trợ giúp pháp lý về khoản nợ ngân hàng, trợ lý AI nhắc lại tuổi, nơi ở, thu nhập để hướng dẫn thủ tục"
+}
+Persona (use it exactly):
+{"persona_id": "p-00716", "name": "Nguyễn Thanh Loan", "gender": "female", "birth_year": 2006, "birth_province_code": "001", "carrier": "mobifone", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000355",
+ "ADDRESS": "P.1207 tòa B5, số 211 Kim Ngưu, phường Minh Khai, quận Hai Bà Trưng, Hà Nội",
+ "ETHNICITY": "Kinh",
+ "AGE": "20",
+ "LOOKALIKES": {
+  "amount": "669k"
+ },
+ "notes": [
+  "The persona's part in this scene: ethnic minority person with bank debt.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO."
+ ]
+}

@@ -1,0 +1,123 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8321999229, 8829386896. TAX_CODE, company: 0125541614, 3722723395. CARD_NUMBER: 9704435579061308 (domestic), 4581241149081852 (Visa).
+
+### Item ac-astra-train-000249
+Card:
+{
+ "axis_card_id": "ac-astra-train-000249",
+ "fmt": "email",
+ "domain": "education",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "EMAIL",
+  "BANK_ACCOUNT",
+  "OTHER_ID",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Phòng tài chính nhắn sinh viên nhắc nợ học phí học kỳ trước, nêu mã sinh viên, số tiền còn nợ và số tài khoản nhận"
+}
+Persona (use it exactly):
+{"persona_id": "p-01542", "name": "Bùi Hà Chi", "gender": "female", "birth_year": 2006, "birth_province_code": "022", "carrier": "mobifone", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000249",
+ "EMAIL": "hchi.bui@gmail.com",
+ "BANK_ACCOUNT": "7993498520330",
+ "OTHER_ID": {
+  "kind": "mã sinh viên",
+  "value": "24813958"
+ },
+ "LOOKALIKES": {
+  "ref_id": "YC2026115431",
+  "amount": "905.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: student owing tuition.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO."
+ ]
+}
+
+### Item ac-astra-train-000250
+Card:
+{
+ "axis_card_id": "ac-astra-train-000250",
+ "fmt": "table_csv",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "otp"
+ ],
+ "scenario": "Hệ thống gửi OTP xác thực đổi SIM ghi lại dòng log gồm số thuê bao, mã IMEI của máy đang dùng và địa chỉ IP của yêu cầu"
+}
+Persona (use it exactly):
+{"persona_id": "p-01621", "name": "Phùng Văn Phúc", "gender": "male", "birth_year": 1980, "birth_province_code": "008", "carrier": "itel", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000250",
+ "PHONE": "+84879894874",
+ "LOOKALIKES": {
+  "otp": "737326"
+ },
+ "notes": [
+  "The persona's part in this scene: SIM owner."
+ ]
+}
+
+### Item ac-astra-train-000253
+Card:
+{
+ "axis_card_id": "ac-astra-train-000253",
+ "fmt": "table_csv",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "ref_id",
+  "provider_org",
+  "amount"
+ ],
+ "scenario": "Mẫu phiếu đổi trả hàng còn trống các ô họ tên, địa chỉ lấy hàng và số tài khoản hoàn tiền, in sẵn hướng dẫn đóng gói"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "YC2026655642", "amount": "220k"}

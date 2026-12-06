@@ -1,0 +1,150 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8458695693, 8243822542. TAX_CODE, company: 3681071821, 0176490823. CARD_NUMBER: 9704166779149466 (domestic), 4177039167092623 (Visa).
+
+### Item ac-astra-testood-000057
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000057",
+ "fmt": "ocr",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Người mua xe máy mới nộp hồ sơ đăng ký xe lần đầu, khai họ tên chủ xe, số căn cước, địa chỉ, số khung, số máy; cán bộ cấp biển số sau khi kiểm tra"
+}
+Persona (use it exactly):
+{"persona_id": "p-00913", "name": "Nguyễn Văn Phú", "gender": "male", "birth_year": 1987, "birth_province_code": "026", "carrier": "vinaphone", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000057",
+ "NATIONAL_ID": "026087952659",
+ "ORG": {
+  "name": "Công ty TNHH Điện tử Phú Quý Hưng",
+  "TAX_CODE": "3787171953",
+  "PHONE": "+842837077515",
+  "ADDRESS": "tổ 4, 83 Bùi Văn Hòa, phường Long Hưng, tỉnh Đồng Nai"
+ },
+ "LOOKALIKES": {
+  "amount": "440k"
+ },
+ "notes": [
+  "The persona's part in this scene: new motorbike owner.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-astra-testood-000059
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000059",
+ "fmt": "chat_turn",
+ "domain": "insurance",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "mixed",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "EMAIL",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "scenario": "Khách mua bảo hiểm du lịch quốc tế điền hộ chiếu, ngày sinh, quốc tịch, email và số điện thoại, kèm tên người đi cùng và lịch trình chuyến bay"
+}
+Persona (use it exactly):
+{"persona_id": "p-01839", "name": "Mai Lợi", "gender": "male", "birth_year": 2006, "birth_province_code": "001", "carrier": "itel", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000059",
+ "EMAIL": "loi.mai@gmail.com",
+ "PHONE": "+84875487481",
+ "LOOKALIKES": {
+  "amount": "96k",
+  "non_dob_date": "13/05/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trần Thi",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1999-10-07",
+   "EMAIL": "thii99@gmail.com",
+   "PHONE": "+84332419851"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: travel insurance buyer.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-testood-000060
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000060",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Nhân viên đi công tác nhờ trợ lý AI viết email gửi lãnh sự quán báo mất hộ chiếu, nêu số hộ chiếu cũ, nơi bị mất, chức danh, số điện thoại và email"
+}
+Persona (use it exactly):
+{"persona_id": "p-00126", "name": "Nguyễn Gia Xuân", "gender": "female", "birth_year": 1993, "birth_province_code": "045", "carrier": "vinaphone", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000060",
+ "PHONE": "+84835890439",
+ "EMAIL": "xuann93@gmail.com",
+ "LOOKALIKES": {
+  "non_dob_date": "06/09/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: employee who lost passport."
+ ]
+}

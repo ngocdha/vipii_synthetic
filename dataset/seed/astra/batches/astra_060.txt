@@ -1,0 +1,101 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8579556831, 8319124540. TAX_CODE, company: 0401048866, 3564891228. CARD_NUMBER: 9704235280756505 (domestic), 4951904050235161 (Visa).
+
+### Item ac-astra-train-000241
+Card:
+{
+ "axis_card_id": "ac-astra-train-000241",
+ "fmt": "chat_turn",
+ "domain": "hr",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "teencode",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "place_name",
+  "non_dob_date",
+  "hotline"
+ ],
+ "scenario": "Công ty đăng tin tuyển dụng nhân viên kinh doanh với mô tả công việc, quyền lợi và khung lương chung, trợ lý AI trả lời các câu hỏi thường gặp"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "35.900.000 VND", "non_dob_date": "25/01/2026", "hotline": "1800806332"}
+
+### Item ac-astra-train-000242
+Card:
+{
+ "axis_card_id": "ac-astra-train-000242",
+ "fmt": "form",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "short",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Du học sinh nhờ trợ lý AI điền biểu mẫu xin visa, cung cấp số hộ chiếu, ngày sinh, quốc tịch, địa chỉ thường trú và email để tự động điền"
+}
+Persona (use it exactly):
+{"persona_id": "p-01313", "name": "Vũ Ngọc Đình Lợi", "gender": "male", "birth_year": 2006, "birth_province_code": "014", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000242",
+ "ADDRESS": "tổ 13, 97 3 Tháng 2, phường Quyết Thắng, thành phố Sơn La, tỉnh Sơn La",
+ "EMAIL": "vu.loi.06@outlook.com",
+ "LOOKALIKES": {
+  "non_dob_date": "22/07/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: international student applying for visa."
+ ]
+}
+
+### Item ac-astra-train-000243
+Card:
+{
+ "axis_card_id": "ac-astra-train-000243",
+ "fmt": "chat_turn",
+ "domain": "healthcare",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "name_as_word",
+  "hotline",
+  "non_dob_date"
+ ],
+ "scenario": "Trợ lý AI trả lời câu hỏi chung về cách phòng ngừa sốt xuất huyết và các dấu hiệu cần đến viện, không hỏi thông tin cá nhân nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"hotline": "19008713", "non_dob_date": "09/04/2026"}

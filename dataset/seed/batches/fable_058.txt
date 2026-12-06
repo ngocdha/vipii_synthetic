@@ -1,0 +1,91 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8079077245, 8053076399. TAX_CODE, company: 4060159923, 0371295294. CARD_NUMBER: 9704369252008361 (domestic), 4163720175870748 (Visa).
+
+### Item ac-seed-000206
+Card:
+{
+ "axis_card_id": "ac-seed-000206",
+ "fmt": "email",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "USERNAME",
+  "PHONE",
+  "EMAIL",
+  "DEVICE_ID",
+  "IP_ADDRESS"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "otp"
+ ],
+ "scenario": "Khách báo tài khoản sàn thương mại bị người lạ đăng nhập, gửi email kèm tên đăng nhập, địa chỉ IP lạ và mã thiết bị trong thông báo bảo mật"
+}
+Persona (use it exactly):
+{"persona_id": "p-00070", "name": "Bùi Mai Tươi", "gender": "female", "birth_year": 1989, "birth_province_code": "017", "carrier": "vinaphone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000206",
+ "USERNAME": "tuoixinh320",
+ "PHONE": "+84913317895",
+ "EMAIL": "tuoi.bui@yahoo.com",
+ "DEVICE_ID": "353075392668732",
+ "IP_ADDRESS": "42.151.20.54",
+ "notes": [
+  "The persona's part in this scene: marketplace account owner."
+ ]
+}
+
+### Item ac-seed-000212
+Card:
+{
+ "axis_card_id": "ac-seed-000212",
+ "fmt": "document",
+ "domain": "insurance",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "HEALTH"
+ ],
+ "negatives_required": [
+  "amount",
+  "provider_org"
+ ],
+ "scenario": "Khách bị từ chối bồi thường dán email của công ty bảo hiểm vào trợ lý AI, nhờ soạn thư khiếu nại, email nêu tên, số hợp đồng, chẩn đoán và số tiền yêu cầu"
+}
+Persona (use it exactly):
+{"persona_id": "p-01034", "name": "Vũ Phúc Đông", "gender": "male", "birth_year": 1995, "birth_province_code": "010", "carrier": "vietnamobile", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000212",
+ "PHONE": "+84586960507",
+ "notes": [
+  "The persona's part in this scene: claimant rejected by insurer.",
+  "Write these yourself, fitting the scenario: HEALTH."
+ ]
+}

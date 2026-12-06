@@ -1,0 +1,57 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8538653480, 8975189416. TAX_CODE, company: 0226597194, 3570082546. CARD_NUMBER: 9704372715003268 (domestic), 4673352096503100 (Visa).
+
+### Item ac-seed-000906
+Card:
+{
+ "axis_card_id": "ac-seed-000906",
+ "fmt": "support_ticket",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id",
+  "placeholder"
+ ],
+ "scenario": "Log hệ thống lõi ngân hàng ghi sự kiện bảo trì và khởi động lại dịch vụ lúc nửa đêm, không có dữ liệu giao dịch của khách"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "25/06/2026", "ref_id": "YC2026954176"}
+
+### Item ac-seed-000914
+Card:
+{
+ "axis_card_id": "ac-seed-000914",
+ "fmt": "form",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "upper",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Mẫu hợp đồng lao động để trống các ô họ tên, căn cước, mức lương, chỉ in sẵn các điều khoản chung về thử việc và nghỉ phép"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "HD2026967175", "amount": "677k"}

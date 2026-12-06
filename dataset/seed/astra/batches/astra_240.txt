@@ -1,0 +1,49 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8387255326, 8849730610. TAX_CODE, company: 0121502780, 3648770702. CARD_NUMBER: 9704056873351045 (domestic), 4035661932795602 (Visa).
+
+### Item ac-astra-test-000003
+Card:
+{
+ "axis_card_id": "ac-astra-test-000003",
+ "fmt": "multi_turn",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "teencode",
+ "code_switch": "heavy",
+ "density": "dense",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "CRIMINAL_RECORD",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "place_name"
+ ],
+ "scenario": "Người dùng dán bản án sơ thẩm cũ của mình vào trợ lý AI hỏi có ảnh hưởng gì khi xin việc không; bản án nêu họ tên, ngày sinh, căn cước và án tích"
+}
+Persona (use it exactly):
+{"persona_id": "p-00541", "name": "Nguyễn Mai Giao", "gender": "female", "birth_year": 2007, "birth_province_code": "014", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000003",
+ "DATE_OF_BIRTH": "2007-01-10",
+ "NATIONAL_ID": "014307853307",
+ "LOOKALIKES": {
+  "non_dob_date": "14/05/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: user with old verdict.",
+  "Write these yourself, fitting the scenario: CRIMINAL_RECORD."
+ ]
+}

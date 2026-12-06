@@ -1,0 +1,77 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8214106921, 8242666770. TAX_CODE, company: 0389900182, 0530760493. CARD_NUMBER: 9704033879615475 (domestic), 4040065848676067 (Visa).
+
+### Item ac-seed-000437
+Card:
+{
+ "axis_card_id": "ac-seed-000437",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE",
+  "BANK_ACCOUNT",
+  "SOCIAL_INSURANCE",
+  "JOB_TITLE",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "amount",
+  "ref_id"
+ ],
+ "scenario": "Kế toán dán bảng lương xuất từ Excel vào trợ lý AI nhờ kiểm tra sai sót thuế, có nhân viên tên Quý, mã số thuế, mã BHXH, số tài khoản và lương quý IV"
+}
+Persona (use it exactly):
+{"persona_id": "p-00579", "name": "Nguyễn Hoàng Quý", "gender": "male", "birth_year": 1975, "birth_province_code": "074", "carrier": "viettel", "bank": "Techcombank", "occupation": "nhân viên kinh doanh", "employer": "Công ty TNHH Thiết bị Y tế An Phát"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000437",
+ "TAX_CODE": "8365540961",
+ "BANK_ACCOUNT": "90400015328129",
+ "SOCIAL_INSURANCE": "7411692834",
+ "JOB_TITLE": "nhân viên kinh doanh",
+ "notes": [
+  "The persona's part in this scene: Quy, employee on payroll.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO."
+ ]
+}
+
+### Item ac-seed-000445
+Card:
+{
+ "axis_card_id": "ac-seed-000445",
+ "fmt": "json",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "ref_id",
+  "otp"
+ ],
+ "scenario": "File cấu hình cổng tuyển sinh dùng giá trị mẫu cho email gửi thông báo và chuỗi giữ chỗ cho số báo danh khi kiểm thử"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "DH2026699737", "otp": "844690"}

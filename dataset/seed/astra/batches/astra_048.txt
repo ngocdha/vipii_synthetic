@@ -1,0 +1,125 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8889764302, 8752427272. TAX_CODE, company: 0371015010, 3559265401. CARD_NUMBER: 9704220796748493 (domestic), 4342393075456481 (Visa).
+
+### Item ac-astra-train-000192
+Card:
+{
+ "axis_card_id": "ac-astra-train-000192",
+ "fmt": "sms_zalo",
+ "domain": "realestate_utilities",
+ "register": "teencode_heavy",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "hotline"
+ ],
+ "scenario": "Ban quản lý chung cư nhắn cư dân nhắc phí quản lý còn nợ nhiều tháng, nêu tên chủ hộ, mã căn hộ, số tiền nợ và số điện thoại để liên hệ thanh toán"
+}
+Persona (use it exactly):
+{"persona_id": "p-00771", "name": "Lê Văn Quang Hưng", "gender": "male", "birth_year": 2000, "birth_province_code": "094", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000192",
+ "LOOKALIKES": {
+  "ref_id": "HD2026528771",
+  "hotline": "1900567706"
+ },
+ "notes": [
+  "The persona's part in this scene: apartment household head owing fees."
+ ]
+}
+
+### Item ac-astra-train-000194
+Card:
+{
+ "axis_card_id": "ac-astra-train-000194",
+ "fmt": "log",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "otp",
+  "hotline",
+  "non_dob_date"
+ ],
+ "scenario": "Thông báo bảo trì hệ thống LMS tối thứ bảy, người dùng chưa nhận mã xác thực đăng nhập sẽ thử lại sau khi hệ thống mở lại"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"otp": "623481", "hotline": "1800202283", "non_dob_date": "11/06/2026"}
+
+### Item ac-astra-train-000195
+Card:
+{
+ "axis_card_id": "ac-astra-train-000195",
+ "fmt": "support_ticket",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "product_code",
+  "ref_id"
+ ],
+ "scenario": "Người mẹ đặt sữa cho bé nhưng hộp giao sai loại, bé đang dị ứng đạm sữa bò, mẹ nhắn shop gấp kèm tuổi bé và địa chỉ nhận"
+}
+Persona (use it exactly):
+{"persona_id": "p-01093", "name": "Mai Thu Hoài", "gender": "female", "birth_year": 2002, "birth_province_code": "084", "carrier": "mobifone", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000195",
+ "ADDRESS": "71 Lò Văn Hặc, phường Điện Biên Phủ, tỉnh Điện Biên",
+ "PHONE": "+84792773044",
+ "LOOKALIKES": {
+  "product_code": "GOI821",
+  "ref_id": "YC2026921851"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "child",
+   "name": "Phạm Xuân Thiện",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2024-01-05"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: mother ordering baby formula.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

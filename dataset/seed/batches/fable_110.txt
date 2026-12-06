@@ -1,0 +1,46 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8876665223, 8076644979. TAX_CODE, company: 0340931912, 3524092148. CARD_NUMBER: 9704157056476805 (domestic), 4884231301310961 (Visa).
+
+### Item ac-seed-000562
+Card:
+{
+ "axis_card_id": "ac-seed-000562",
+ "fmt": "multi_turn",
+ "domain": "banking",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BANK_ACCOUNT",
+  "NATIONAL_ID",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "product_code"
+ ],
+ "scenario": "Chị Ngân đến ngân hàng nhờ giao dịch viên cập nhật số điện thoại nhận tin nhắn biến động số dư, phải đọc số tài khoản và giấy tờ tùy thân"
+}
+Persona (use it exactly):
+{"persona_id": "p-00574", "name": "Phan Hải Ngân", "gender": "female", "birth_year": 2007, "birth_province_code": "026", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000562",
+ "BANK_ACCOUNT": "815637716113684",
+ "NATIONAL_ID": "026307157298",
+ "PHONE": "+84987732313",
+ "notes": [
+  "The persona's part in this scene: Ms Ngan."
+ ]
+}

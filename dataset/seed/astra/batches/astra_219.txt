@@ -1,0 +1,73 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8720077628, 8972011833. TAX_CODE, company: 0351069145, 0576484750. CARD_NUMBER: 9704222135708642 (domestic), 4527313619643748 (Visa).
+
+### Item ac-astra-train-000089
+Card:
+{
+ "axis_card_id": "ac-astra-train-000089",
+ "fmt": "document",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ORGANIZATION",
+  "PHONE",
+  "NATIONAL_ID",
+  "JOB_TITLE",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "amount",
+  "ref_id"
+ ],
+ "scenario": "Khách mua điện thoại trả góp qua công ty tài chính, nộp hồ sơ gồm căn cước, nơi làm việc, thu nhập và số điện thoại người thân tham chiếu"
+}
+Persona (use it exactly):
+{"persona_id": "p-01607", "name": "Ngô Văn Trung", "gender": "male", "birth_year": 1970, "birth_province_code": "077", "carrier": "viettel", "bank": "SHB", "occupation": "trưởng phòng kinh doanh", "employer": "Công ty Cổ phần Vận tải Bảo Tín Minh"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000089",
+ "ORGANIZATION": "Công ty Cổ phần Vận tải Bảo Tín Minh",
+ "PHONE": "+84323620824",
+ "NATIONAL_ID": "077070654855",
+ "JOB_TITLE": "trưởng phòng kinh doanh",
+ "ORG": {
+  "name": "Công ty Cổ phần Vận tải Bảo Tín Minh",
+  "TAX_CODE": "4075057970",
+  "PHONE": "+842477258546",
+  "ADDRESS": "số 133 phố Văn Cao, phường Gia Viên, TP. Hải Phòng"
+ },
+ "LOOKALIKES": {
+  "amount": "263k",
+  "ref_id": "YC2026038080"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "relative",
+   "name": "Ngô Văn Bảo",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1987-09-09",
+   "PHONE": "+84967435994",
+   "NATIONAL_ID": "079087908636"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: installment phone buyer.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

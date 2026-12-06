@@ -1,0 +1,51 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8056783004, 8240646232. TAX_CODE, company: 3571905016, 0375654674. CARD_NUMBER: 9704075478216783 (domestic), 4925617868355095 (Visa).
+
+### Item ac-astra-train-000110
+Card:
+{
+ "axis_card_id": "ac-astra-train-000110",
+ "fmt": "email",
+ "domain": "education",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PASSPORT",
+  "DATE_OF_BIRTH",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "provider_org"
+ ],
+ "scenario": "Lưu học sinh Lào nộp hồ sơ nhập học, nhà trường nhập hộ chiếu, visa, quốc tịch, ngày sinh và mã sinh viên"
+}
+Persona (use it exactly):
+{"persona_id": "p-00027", "name": "Latsamy Vongphachanh", "gender": "female", "nationality": "Lào", "birth_year": 2004, "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000110",
+ "PASSPORT": "P7419016",
+ "DATE_OF_BIRTH": "2004-12-21",
+ "OTHER_ID": {
+  "kind": "mã sinh viên",
+  "value": "24641863"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "01/02/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: Lao international student."
+ ]
+}

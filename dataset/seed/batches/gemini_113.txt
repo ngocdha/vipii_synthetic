@@ -1,0 +1,30 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8088150734, 8812733622. TAX_CODE, company: 4070622996, 0255604992. CARD_NUMBER: 9704379211999261 (domestic), 4620155187135177 (Visa).
+
+### Item ac-seed-000507
+Card:
+{
+ "axis_card_id": "ac-seed-000507",
+ "fmt": "llm_output",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "name_as_word",
+  "non_dob_date",
+  "hotline"
+ ],
+ "scenario": "Trợ lý AI giải thích sự khác nhau giữa hợp đồng thử việc và hợp đồng xác định thời hạn theo quy định chung, không có dữ liệu cá nhân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "04/11/2026", "hotline": "19007033"}

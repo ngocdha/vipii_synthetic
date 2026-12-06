@@ -1,0 +1,91 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000315",
+      "persona_id": "p-01499",
+      "tagged_text": "Nhan vien: Chi oi e ⟦PERSON|Nguyen Hong Van⟧ chuyen cty r ma ko thay chot so z, duoi bh mik ⟦SOCIAL_INSURANCE#a|6077⟧ ne\nNhan su: E gui du so voi sn chi xem dc k\nNhan vien: So bh e ne ⟦SOCIAL_INSURANCE|0157.366.077⟧, e sinh ⟦DATE_OF_BIRTH|14/9/1995⟧\nNhan su: Uk bit r, gap thi goi ⟦NEG:hotline|19009068⟧ nha",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "0157366077"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000317",
+      "persona_id": null,
+      "tagged_text": "chị ơi em gửi lại phần chính sách chuẩn hóa thông tin thuê bao của ⟦NEG:provider_org|VinaPhone⟧ để chị xem cho tiện nha. theo quy định mới thì tất cả thuê bao có thông tin chưa khớp với Cơ sở dữ liệu quốc gia về dân cư đều phải update lại CCCD chính chủ trước hạn ⟦NEG:non_dob_date|26/11/2026⟧ đó ạ. sau ngày này mà khách chưa bổ sung giấy tờ hợp lệ thì hệ thống sẽ tạm khóa 1 chiều gọi đi, quá thêm 15 ngày không xử lý sẽ khóa cả 2 chiều và có thể thu hồi sim luôn nha chị. Ngoài ra các trường hợp dùng giấy tờ hết hạn, ảnh chụp mờ không đối chiếu được hoặc đăng ký quá số lượng sim quy định cũng bị tạm ngưng dịch vụ nhé. chị có thể check trạng thái SĐT trực tiếp trên app chính thức của nhà mạng hoặc mang CCCD ra cửa hàng gần nhất để cập nhật online cho nhanh, cần hỏi thêm gì thì cứ gọi tổng đài ⟦NEG:hotline|1800930439⟧ miễn phí để bên CSKH hỗ trợ ạ!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000319",
+      "persona_id": "p-00446",
+      "tagged_text": "Chào bộ phận chăm sóc khách hàng, tôi là ⟦PERSON|Phạm Văn Long⟧. Mấy hôm trước tôi có chuyến về quê ở ⟦NEG:place_name|Long An⟧, lúc trở lên thành phố thì thấy thông báo cước dữ liệu di động tháng này tăng vọt bất thường dù tôi vẫn đang dùng gói cước ⟦NEG:product_code|HD90⟧ như mọi tháng. Trên tin nhắn tóm tắt cước hệ thống hiển thị mã thuê bao là ⟦OTHER_ID#a|HPG618***409⟧, còn số điện thoại đăng ký chính chủ của tôi là ⟦PHONE|079-308-7887⟧. Nhờ nhân viên kiểm tra giúp tôi chi tiết các phiên truy cập mạng trong tuần vừa rồi xem có bị phát sinh cước ngoài gói hay trừ nhầm dịch vụ nào không. Nếu cần đối chiếu thêm thông tin thuê bao thì nhờ anh chị nhắn lại giúp tôi, tôi tên ⟦PERSON|Long⟧ ạ. Xin cảm ơn bộ phận hỗ trợ rất nhiều.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "HPG618170409"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000321",
+      "persona_id": "p-00665",
+      "tagged_text": "STT,MÃ HS,HỌ TÊN,CD,MNV,ĐOÀN/ĐẢNG,NGÀY VÀO,GHI CHÚ\n1,⟦NEG:ref_id|CĐ20260412⟧,⟦PERSON|HUỲNH THÀNH TIẾN⟧,⟦JOB_TITLE|Giáo viên⟧,⟦OTHER_ID|NV14086⟧,⟦POLITICAL_VIEW|Đảng viên Đảng Cộng sản Việt Nam⟧,⟦NEG:non_dob_date|19/05/2018⟧,Tổng hợp lập bảng đóng đoàn phí công đoàn quý một\n2,⟦NEG:ref_id|CĐ20260413⟧,⟦PERSON|DƯƠNG VĂN PHÚC⟧,Đang cập nhật,Đang chờ cấp,Đang rà soát hồ sơ,Chưa có,Mới chuyển đơn vị nên chờ bổ sung thông tin đóng phí",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000323",
+      "persona_id": "p-00883",
+      "tagged_text": "# cau hinh ho so thanh vien tren san thuong mai dien tu\n# quy trinh xac thuc thong tin co ban de cap phieu uu dai sinh nhat\n\nmember_profile = {\n    \"full_name\": \"⟦PERSON|bui van nam⟧\",\n    \"username\": \"⟦USERNAME|buivannam88⟧\",\n    \"gender\": \"⟦GENDER|nam⟧\",\n    \"dob_and_phone\": \"⟦DATE_OF_BIRTH|1988-03-11⟧/⟦PHONE|0837.721.692⟧\",\n    \"issue_date\": \"⟦NEG:non_dob_date|2026-03-11⟧\",\n    \"expiry_date\": \"⟦NEG:non_dob_date|2026-03-31⟧\",\n    \"product_code\": \"⟦NEG:product_code|sp-sn-8803⟧\",\n    \"note\": \"thành viên đăng ký nhận phiếu ưu đãi mừng sinh nhật theo chương trình tri ân khách hàng thân thiết\",\n    \"delivery_preference\": \"giao hàng tiêu chuẩn trong giờ hành chính theo cài đặt mặc định của tài khoản\",\n}\n\ndef validate_member_record(record):\n    # kiểm tra đầy đủ các trường bắt buộc trước khi kích hoạt mã ưu đãi cho khách hàng\n    required_fields = [\"full_name\", \"username\", \"gender\", \"dob_and_phone\", \"product_code\"]\n    for field in required_fields:\n        if not record.get(field):\n            return 0\n    return 1\n\nstatus = validate_member_record(member_profile)",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000325",
+      "persona_id": null,
+      "tagged_text": "Dạ mọi người ơi, em gửi lại cảnh báo mới nhất từ bên ⟦NEG:provider_org|Techcombank⟧ để cả nhà mình cẩn thận nhé. Dạo này xuất hiện nhiều đối tượng giả mạo nhân viên ngân hàng gọi điện hoặc nhắn tin thông báo nâng hạn mức thẻ, khóa tài khoản rồi gửi đường link giả mạo để dẫn dụ đăng nhập app đó ạ. Mọi người nhớ kỹ là nhân viên ngân hàng không bao giờ yêu cầu khách bấm vào link lạ hay đọc mã xác thực như dạng 6 số ⟦NEG:otp|517514⟧ gửi về tin nhắn đâu nha. Kể cả khi bên kia gọi nói chuyện rất chuyên nghiệp, tự xưng bộ phận hỗ trợ xử lý giao dịch lỗi thì cũng tuyệt đối không đọc mã OTP, mật khẩu hay cài app ngoài cửa hàng chính thức nhé. Nếu thấy cuộc gọi hay tin nhắn khả nghi, mọi người cứ tắt máy rồi chủ động gọi trực tiếp tổng đài chính thức ⟦NEG:hotline|1800457517⟧ để check lại thông tin cho chắc chắn ạ!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000327",
+      "persona_id": "p-01899",
+      "tagged_text": "dd truong: ban giao ca dem ⟦NEG:non_dob_date|14/03/2026⟧ nha, giuong 12 bn ⟦PERSON|mai khac giap⟧ nho xem phieu di ung, so ng nha ne ⟦PHONE#a|090-***-8481⟧\ndd truc: dạ em nhận ca ạ, có phải ca theo ⟦RELIGION|công giáo⟧ xin gặp linh mục, đuôi số ⟦PHONE#b|0276⟧ không chị\ndd truong: ừ đúng rồi, số bn nè ⟦PHONE|081-232-0276⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84905898481"
+        },
+        {
+          "ref": "b",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84812320276"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000329",
+      "persona_id": null,
+      "tagged_text": "Alo mng ơi nhà mạng mới tung deal tặng thêm gấp đôi dung lượng data dịp lễ siêu hời nè ai chưa bít thì xem liền kẻo lỡ nha. Chỉ cần TB trả trước đang hoạt động bình thường ko bị khóa chiều và nạp tối thiểu ⟦NEG:amount|34k⟧ là đc nhận ưu đãi r đó. Chương trình áp dụng tới hết ngày ⟦NEG:non_dob_date|02/08/2026⟧ thui z nên mng đừng chần chừ kẻo hết hạn tiếc lắm lun á. Cách đk dễ ợt à mng chỉ cần bật gói ⟦NEG:product_code|ST229-A⟧ trên app hoặc soạn SMS theo cú pháp DK kèm mã gói là hệ thống tự cộng data xài tẹt ga hok lo gián đoạn j hết. Lưu ý là mỗi TB chỉ đc hưởng một lần dịp lễ này thui nha hết dung lượng tốc độ cao hệ thống tự ngắt khỏi lo phát sinh phí. Bạn nào cần check điều kiện sim hay hỏi j thêm cứ gọi tổng đài CSKH ⟦NEG:hotline|1800847010⟧ hỗ trợ miễn phí nha!",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

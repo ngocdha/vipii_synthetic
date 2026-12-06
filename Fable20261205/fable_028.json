@@ -1,0 +1,65 @@
+{"records": [
+  {
+    "axis_card_id": "ac-seed-000588",
+    "persona_id": "p-00741",
+    "tagged_text": "{\n  \"job\": \"nap_du_lieu_kiem_thu\",\n  \"Ghi_chu\": \"bản ghi khách hàng giả cho môi trường kiểm thử, cột tên, thẻ, email và CCCD nạp ở bước sau\",\n  \"rows\": [\n    {\"STK\": \"⟦BANK_ACCOUNT|76534740543⟧\", \"ngan_hang\": \"⟦NEG:provider_org|tpbank⟧\", \"ma_gd\": \"⟦NEG:ref_id|FT26338407915⟧\", \"trang_thai\": \"Hoạt động\"}\n  ]\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000590",
+    "persona_id": null,
+    "tagged_text": "cả nhà ơi báo trước nha, đêm chủ nhật ⟦NEG:non_dob_date|13/12/2026⟧ bên ⟦NEG:provider_org|viettel⟧ bảo trì hệ thống mạng ở mấy tỉnh ⟦NEG:place_name|nghệ an⟧, ⟦NEG:place_name|hà tĩnh⟧ với ⟦NEG:place_name|quảng trị⟧ ạ\nkhoảng từ 23h đến 1h sáng, tầm hai tiếng thôi, trong lúc đó 4g với wifi có thể chập chờn hoặc mất hẳn, gọi điện nhắn tin cũng dễ bị gián đoạn nha\nai cần chuyển khoản hay làm gì gấp trên mạng thì tranh thủ làm trước giờ đó nhé, xong bảo trì mạng tự có lại, không cần khởi động lại máy đâu ạ\ncó gì thắc mắc cứ alo tổng đài ⟦NEG:hotline|19002733⟧ hỏi nha, bên đó trực cả đêm, mọi người thông cảm giúp ạ",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000592",
+    "persona_id": "p-01339",
+    "tagged_text": "Subject: Payroll bị trừ sai\nRequester: ⟦PERSON|Nguyễn Văn Hào⟧\n\nHi HR team, payslip tháng 11 của em bị trừ 2 ngày unpaid leave, but em ddax có đơn nghỉ phép dduowcj approved rồi. Please check lại và refund vào bank account em đăng ký nhé, payslip attach bên dưới. Em cần trước ⟦NEG:non_dob_date|10/12/2026⟧ ạ.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000594",
+    "persona_id": "p-01975",
+    "tagged_text": "Tieu de: Xin chi dao xu ly khach hang ⟦FINANCIAL_INFO|no nhom 3⟧ - HDTD ⟦NEG:ref_id|2025/TD-HK/04417⟧\n\nKinh gui chi Truong phong Khach hang ca nhan,\n\nEm xin bao cao truong hop khach hang ⟦PERSON|Nguyen Tu Sen⟧, hop dong tin dung so ⟦NEG:ref_id|2025/TD-HK/04417⟧. Khoan vay da chuyen ⟦FINANCIAL_INFO|no nhom 3⟧ tu ngay ⟦NEG:non_dob_date|28/11/2026⟧, du no goc con lai la ⟦FINANCIAL_INFO|186.500.000 dong⟧.\n\nEm da goi so dien thoai ⟦PHONE|+84 988 751 515⟧ ba lan nhung khach khong nghe may. Tren core, so dien thoai nhan OTP cua khach co duoi ⟦PHONE#a|1515⟧, trung voi so tren. Email nhac no tu dong gui den dia chi thu dien tu ⟦EMAIL#b|s***03@icloud.com⟧ chua co phan hoi, em da gui them thu truc tiep toi ⟦EMAIL|senn03@icloud.com⟧.\n\nKinh xin chi chi dao: tiep tuc nhac no hay chuyen ho so sang bo phan xu ly no truoc deadline ⟦NEG:non_dob_date|15/12/2026⟧.\n\nTran trong,\nGiao dich vien quay 03",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "+84988751515"},
+      {"ref": "b", "form": "masked", "disclosed": true, "owner": "person", "normalized": "senn03@icloud.com"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000596",
+    "persona_id": "p-01965",
+    "tagged_text": "khách: shop oi e vua dat don ⟦NEG:ref_id|dh2612057743⟧ cai ⟦NEG:product_code|ak-2207⟧ á, ma e moi chuyen nha r, doi dc giao dc hok z\nshop: dạ đc nha a, đơn chưa đóng gói nè. a cho shop xin tên ng nhận vs đc mới nha\nkhách: ten ⟦PERSON|nguyen van huy⟧ nha, alo so nay ⟦PHONE|0347.295.088⟧, dc moi la ⟦ADDRESS|k162/43 ho nghinh, phuong tho quang, quan son tra, tp. da nang⟧\nkhách: ma kh cua e la ⟦OTHER_ID|kh40318501⟧ nè, shop ktra giùm\nshop: dạ shop sửa r nha. giao cho a ⟦PERSON|huy⟧, số ⟦PHONE#a|0347.***.088⟧, về ⟦ADDRESS|k162/43 hồ nghinh, phường thọ quang, quận sơn trà, tp. đà nẵng⟧ đúng hok ạ\nkhách: chuan r, bao h giao z\nshop: tầm 2 3 hôm nữa nha a, có j shop nhắn lại\nkhách: uh cam on shop nha",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "+84347295088"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000598",
+    "persona_id": "p-01837",
+    "tagged_text": "-- nạp dữ liệu mẫu cho bảng hợp đồng bảo hiểm (ngày sinh, giới tính, cccd, sđt bổ sung ở tệp sau)\ninsert into hop_dong_bh (so_hd, ten_kh, ma_sp, trang_thai)\nvalues ('⟦NEG:ref_id|hd-2026-004718⟧', '⟦PERSON|mai văn dũng⟧', '⟦NEG:product_code|nt-antam-25⟧', 'hiệu lực');",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000600",
+    "persona_id": "p-01351",
+    "tagged_text": "THÔNG BÁO SỰ KIỆN BẢO HIỂM\nKính gừi: Bộ phận Claim\n\nTôi là con gái ông ⟦PERSON|Nguyễn Văn Trường⟧, người được bảo hiềm theo hợp đồng số ⟦NEG:ref_id|0074215836-NT⟧. Bố tôi vừa qua đời. Kính đề nghị hưóng dẫn thủ tục nhận quyền lợi tử vong; giấy chứng tử gửi kèm form này.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000602",
+    "persona_id": "p-01840",
+    "tagged_text": "Subject: Nho viet don xin xoa an tich cho con trai\n\nHi ban,\n\nMinh can ban help mot viec, please draft giup minh mot la don de nghi xoa an tich nha. Con trai minh la ⟦PERSON|Mai Nhan⟧, nam nay ⟦AGE|24⟧ tuoi, tinh trang hon nhan: ⟦MARITAL_STATUS|da ket hon⟧, vo no vua sinh em be nen ca nha depend on no. Nam 2023 no bi xu ⟦CRIMINAL_RECORD|9 thang tu treo ve toi co y gay thuong tich⟧, ban an so ⟦NEG:ref_id|87/2023/HS-ST⟧ ngay ⟦NEG:non_dob_date|20/06/2023⟧. No da chap hanh xong thoi gian thu thach tu ⟦NEG:non_dob_date|20/12/2024⟧, since then khong vi pham gi them, but cong ty moi van require ly lich clean.\n\nDia chi thuong tru cua no: ⟦ADDRESS|so 33 pho Hang Bai, phuong Cua Nam, quan Hoan Kiem, Ha Noi⟧. Dia chi email cua no, minh viet kieu nay cho khoi bi spam: ⟦EMAIL#a|mainhan60 a cong icloud cham com⟧.\n\nBan viet formal giup minh, keep it short thoi, co gi thieu thi tell me nha. Thanks ban nhieu!\n\n⟦PERSON|Pham Hong Hien⟧",
+    "attrs": [
+      {"ref": "a", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "mainhan60@icloud.com"}
+    ],
+    "persona": null
+  }
+]}

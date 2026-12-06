@@ -1,0 +1,153 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8703727040, 8672967353. TAX_CODE, company: 3701401478, 0208680996. CARD_NUMBER: 9704372117755432 (domestic), 4964581335964289 (Visa).
+
+### Item ac-astra-train-000370
+Card:
+{
+ "axis_card_id": "ac-astra-train-000370",
+ "fmt": "sms_zalo",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "dashed",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OTHER_ID",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Khách nhắn tổng đài vì nạp thẻ 100k chưa được cộng tiền, đọc họ tên và số thuê bao để nhân viên tra soát giao dịch"
+}
+Persona (use it exactly):
+{"persona_id": "p-01114", "name": "Đặng Xuân Hà", "gender": "female", "birth_year": 2006, "birth_province_code": "079", "carrier": "viettel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000370",
+ "OTHER_ID": {
+  "kind": "mã thuê bao",
+  "value": "DNG191980544"
+ },
+ "PHONE": "+84967276872",
+ "LOOKALIKES": {
+  "amount": "945.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: customer topping up phone."
+ ]
+}
+
+### Item ac-astra-train-000372
+Card:
+{
+ "axis_card_id": "ac-astra-train-000372",
+ "fmt": "form",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "ORGANIZATION",
+  "EMAIL",
+  "POLITICAL_VIEW",
+  "JOB_TITLE",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Cán bộ nhờ trợ lý AI soạn phần tự nhận xét trong sơ yếu lý lịch, có ngày vào Đảng, chức vụ, cơ quan công tác, ngày sinh và họ tên"
+}
+Persona (use it exactly):
+{"persona_id": "p-01879", "name": "Hồ Văn Thắng", "gender": "male", "birth_year": 1993, "birth_province_code": "027", "carrier": "viettel", "bank": "HDBank", "occupation": "công an", "employer": "UBND phường Vũ Ninh"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000372",
+ "DATE_OF_BIRTH": "1993-02-17",
+ "ORGANIZATION": "UBND phường Vũ Ninh",
+ "EMAIL": "hovthang92@gmail.com",
+ "JOB_TITLE": "công an",
+ "PHONE": "+84350996531",
+ "LOOKALIKES": {
+  "ref_id": "TK2026776403",
+  "non_dob_date": "21/08/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: Party member civil servant.",
+  "Write these yourself, fitting the scenario: POLITICAL_VIEW."
+ ]
+}
+
+### Item ac-astra-train-000373
+Card:
+{
+ "axis_card_id": "ac-astra-train-000373",
+ "fmt": "llm_output",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE",
+  "BANK_ACCOUNT",
+  "ORGANIZATION",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "scenario": "Một nhân viên văn phòng dán số liệu thu nhập cả năm vào trợ lý AI nhờ tính thuế thu nhập cá nhân khi quyết toán, có mã số thuế, người phụ thuộc và tài khoản nhận hoàn thuế"
+}
+Persona (use it exactly):
+{"persona_id": "p-00899", "name": "Đinh Thị Nguyệt", "gender": "female", "birth_year": 1984, "birth_province_code": "001", "carrier": "vinaphone", "bank": "VPBank", "occupation": "công chức", "employer": "UBND phường Ba Đình"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000373",
+ "TAX_CODE": "8450418338",
+ "BANK_ACCOUNT": "1350088546",
+ "ORGANIZATION": "UBND phường Ba Đình",
+ "PHONE": "+84841812877",
+ "LOOKALIKES": {
+  "amount": "419.000đ",
+  "non_dob_date": "10/07/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: office employee doing tax settlement."
+ ]
+}

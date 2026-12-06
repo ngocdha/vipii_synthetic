@@ -1,0 +1,81 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8335878665, 8357919259. TAX_CODE, company: 0412177493, 3546832773. CARD_NUMBER: 9704322460291543 (domestic), 4517440135356125 (Visa).
+
+### Item ac-seed-000505
+Card:
+{
+ "axis_card_id": "ac-seed-000505",
+ "fmt": "table_csv",
+ "domain": "education",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "product_code",
+  "ref_id"
+ ],
+ "scenario": "Giảng viên viết script Python đọc file CSV danh sách sinh viên để chạy thử, mỗi dòng có mã sinh viên, họ tên, ngày sinh và email"
+}
+Persona (use it exactly):
+{"persona_id": "p-01743", "name": "Đoàn Thành Nhật", "gender": "male", "birth_year": 2007, "birth_province_code": "004", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000505",
+ "OTHER_ID": {
+  "kind": "mã sinh viên",
+  "value": "23648556"
+ },
+ "notes": [
+  "The persona's part in this scene: student row in CSV."
+ ]
+}
+
+### Item ac-seed-000509
+Card:
+{
+ "axis_card_id": "ac-seed-000509",
+ "fmt": "document",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "scenario": "Ngân hàng gửi sao kê tài khoản cuối quý cho khách theo yêu cầu làm hồ sơ xin visa, có tên chủ tài khoản, địa chỉ, số dư và các giao dịch"
+}
+Persona (use it exactly):
+{"persona_id": "p-00716", "name": "Nguyễn Thanh Loan", "gender": "female", "birth_year": 2006, "birth_province_code": "001", "carrier": "mobifone", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000509",
+ "notes": [
+  "The persona's part in this scene: account holder applying for visa."
+ ]
+}

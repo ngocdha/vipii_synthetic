@@ -1,0 +1,146 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8658870871, 8955128038. TAX_CODE, company: 0218954396, 3116289770. CARD_NUMBER: 9704494524227811 (domestic), 4119731620206003 (Visa).
+
+### Item ac-astra-test-000013
+Card:
+{
+ "axis_card_id": "ac-astra-test-000013",
+ "fmt": "chat_turn",
+ "domain": "legal",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "BANK_ACCOUNT",
+  "NATIONAL_ID",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Người thuê nhà dán hợp đồng thuê vào trợ lý AI nhờ tóm tắt điều khoản phạt cọc; hợp đồng có tên chủ nhà, căn cước, địa chỉ và tài khoản nhận tiền thuê"
+}
+Persona (use it exactly):
+{"persona_id": "p-00581", "name": "Vũ Thị Diệu", "gender": "female", "birth_year": 1990, "birth_province_code": "001", "carrier": "vinaphone", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000013",
+ "ADDRESS": "P.1211 tòa D1, số 127 Khuất Duy Tiến, phường Thanh Xuân, Hà Nội",
+ "BANK_ACCOUNT": "0431397762982",
+ "NATIONAL_ID": "001190503832",
+ "LOOKALIKES": {
+  "ref_id": "TK2026148571",
+  "non_dob_date": "21/09/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Phúc Hải",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2006-03-24",
+   "BANK_ACCOUNT": "611611210037",
+   "NATIONAL_ID": "001206714803",
+   "bank": "VietinBank",
+   "ADDRESS": "số 110 ngách 46/12 phố Tràng Thi, phường Cửa Nam, Hà Nội"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: landlord in lease contract.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-test-000015
+Card:
+{
+ "axis_card_id": "ac-astra-test-000015",
+ "fmt": "chat_turn",
+ "domain": "hr",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "JOB_TITLE"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "scenario": "Nhân viên tuyển dụng nhắn Zalo hẹn ứng viên đến phỏng vấn vòng hai, xác nhận họ tên, số điện thoại và vị trí ứng tuyển"
+}
+Persona (use it exactly):
+{"persona_id": "p-00413", "name": "Võ Bảo Công", "gender": "male", "birth_year": 1994, "birth_province_code": "074", "carrier": "itel", "bank": "Techcombank", "occupation": "nhân viên kho", "employer": "Công ty TNHH Công nghệ Trí Việt Phát"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000015",
+ "PHONE": "+84874810289",
+ "JOB_TITLE": "nhân viên kho",
+ "notes": [
+  "The persona's part in this scene: interview candidate."
+ ]
+}
+
+### Item ac-astra-test-000016
+Card:
+{
+ "axis_card_id": "ac-astra-test-000016",
+ "fmt": "multi_turn",
+ "domain": "general_llm",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Người dùng dán bản án sơ thẩm cũ của mình vào trợ lý AI hỏi có ảnh hưởng gì khi xin việc không; bản án nêu họ tên, ngày sinh, căn cước và án tích"
+}
+Persona (use it exactly):
+{"persona_id": "p-00657", "name": "Lê Hải Trang", "gender": "female", "birth_year": 1998, "birth_province_code": "091", "carrier": "vinaphone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000016",
+ "DATE_OF_BIRTH": "1998-09-10",
+ "LOOKALIKES": {
+  "ref_id": "YC2026097623"
+ },
+ "notes": [
+  "The persona's part in this scene: user with old verdict."
+ ]
+}

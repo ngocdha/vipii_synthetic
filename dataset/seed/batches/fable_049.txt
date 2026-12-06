@@ -1,0 +1,104 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8271838801, 8301992218. TAX_CODE, company: 0486456244, 0129650519. CARD_NUMBER: 9704160372002933 (domestic), 4011850209830907 (Visa).
+
+### Item ac-seed-000018
+Card:
+{
+ "axis_card_id": "ac-seed-000018",
+ "fmt": "document",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "ref_id",
+  "provider_org",
+  "amount"
+ ],
+ "scenario": "Mẫu phiếu đổi trả hàng còn trống các ô họ tên, địa chỉ lấy hàng và số tài khoản hoàn tiền, in sẵn hướng dẫn đóng gói"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "DH2026260788", "amount": "218k"}
+
+### Item ac-seed-000026
+Card:
+{
+ "axis_card_id": "ac-seed-000026",
+ "fmt": "table_csv",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial",
+  "split"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ORGANIZATION",
+  "BANK_ACCOUNT",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "amount"
+ ],
+ "scenario": "Một nhân viên văn phòng dán số liệu thu nhập cả năm vào trợ lý AI nhờ tính thuế thu nhập cá nhân khi quyết toán, có mã số thuế, người phụ thuộc và tài khoản nhận hoàn thuế"
+}
+Persona (use it exactly):
+{"persona_id": "p-01427", "name": "Đinh Thế Nam", "gender": "male", "birth_year": 1987, "birth_province_code": "011", "carrier": "vinaphone", "bank": "HDBank", "occupation": "hướng dẫn viên du lịch", "employer": "Công ty CP Xây dựng Phú Quý Hưng"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000026",
+ "ORGANIZATION": "Công ty CP Xây dựng Phú Quý Hưng",
+ "BANK_ACCOUNT": "018536996218418",
+ "NATIONAL_ID": "011087296296",
+ "ORG": {
+  "name": "Công ty CP Xây dựng Phú Quý Hưng",
+  "TAX_CODE": "0439309595",
+  "PHONE": "+842463532836",
+  "ADDRESS": "tổ 10, 278 Trần Hưng Đạo, phường Nam Đồng, TP. Hải Phòng"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Phúc Chí Lộc",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1999-01-16",
+   "BANK_ACCOUNT": "61192616974",
+   "NATIONAL_ID": "079099396969",
+   "bank": "TPBank"
+  },
+  {
+   "relation": "other",
+   "name": "Nguyễn Tiến Nguyên",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1986-04-07",
+   "BANK_ACCOUNT": "71446029187637",
+   "NATIONAL_ID": "079086976891",
+   "bank": "BIDV"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: office employee doing tax settlement.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

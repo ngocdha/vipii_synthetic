@@ -1,0 +1,128 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8529866355, 8925592718. TAX_CODE, company: 3528993390, 0404773421. CARD_NUMBER: 9704155392389351 (domestic), 4130651006294966 (Visa).
+
+### Item ac-astra-train-000265
+Card:
+{
+ "axis_card_id": "ac-astra-train-000265",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OLD_NATIONAL_ID",
+  "NATIONAL_ID",
+  "ADDRESS",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "place_name",
+  "ref_id"
+ ],
+ "scenario": "Đợt đổi CMND 9 số sang thẻ căn cước, tổ công tác xuất danh sách đối chiếu số CMND cũ với số định danh mới của từng người trong khu phố"
+}
+Persona (use it exactly):
+{"persona_id": "p-00865", "name": "Đỗ Mỹ Châu", "gender": "female", "birth_year": 1998, "birth_province_code": "048", "carrier": "mobifone", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000265",
+ "OLD_NATIONAL_ID": "136023336",
+ "NATIONAL_ID": "048198967871",
+ "ADDRESS": "kiệt 70, 59 Phạm Văn Đồng, phường An Hải Bắc, quận Sơn Trà, TP. Đà Nẵng",
+ "DATE_OF_BIRTH": "1998-10-13",
+ "LOOKALIKES": {
+  "ref_id": "DH2026277180"
+ },
+ "notes": [
+  "The persona's part in this scene: resident on ID conversion list."
+ ]
+}
+
+### Item ac-astra-train-000267
+Card:
+{
+ "axis_card_id": "ac-astra-train-000267",
+ "fmt": "sms_zalo",
+ "domain": "banking",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "otp",
+  "hotline",
+  "provider_org"
+ ],
+ "scenario": "Cảnh báo chung của ngân hàng về các thủ đoạn lừa đảo giả mạo nhân viên và đường link giả, nhắc khách không chia sẻ mã OTP"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"otp": "152807", "hotline": "18009964", "notes": ["Keep this message very brief (10-25 words), like a real quick chat or SMS."]}
+
+### Item ac-astra-train-000269
+Card:
+{
+ "axis_card_id": "ac-astra-train-000269",
+ "fmt": "multi_turn",
+ "domain": "healthcare",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "AGE"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Điều dưỡng trưởng nhắn bàn giao ca trực đêm: số giường, họ tên bệnh nhân, dị ứng thuốc, người nhà liên hệ và một bệnh nhân theo đạo Thiên Chúa muốn gặp linh mục"
+}
+Persona (use it exactly):
+{"persona_id": "p-01380", "name": "Nguyễn Ánh Tiên", "gender": "female", "birth_year": 1998, "birth_province_code": "096", "carrier": "viettel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000269",
+ "AGE": "28",
+ "LOOKALIKES": {
+  "non_dob_date": "15/10/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "relative",
+   "name": "Nguyễn Thị Mai",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1973-05-03"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: hospital patient on night shift.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

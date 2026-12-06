@@ -1,0 +1,48 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000807",
+      "persona_id": "p-00501",
+      "tagged_text": "Chào bạn, mình đã check qua bản nháp hợp đồng mua bán ô tô (mã tham chiếu ⟦NEG:ref_id|HĐMB-2026/038⟧) bạn vừa dán. Nhìn chung khung nội dung đã khá đầy đủ cho thủ tục sang tên, nhưng vẫn còn vài điểm cần bổ sung trước khi ra công chứng:\n\n1. Thông tin Bên bán (chủ xe)\n- Họ tên: ⟦PERSON|Phan Kim Huệ⟧\n- CCCD: ⟦NATIONAL_ID|083.179.553.387⟧\n- Mã ĐDĐT: ⟦OTHER_ID|4375.211.549⟧\n- Đ/c cũ (trên đăng ký xe): ⟦ADDRESS|tổ 15, 182 Xuân Diệu, phường Thạch Trung, thành phố Hà Tĩnh, tỉnh Hà Tĩnh⟧\n- Đ/c mới (sau sáp nhập): ⟦ADDRESS|tổ 15, 182 Xuân Diệu, phường Trần Phú, tỉnh Hà Tĩnh⟧\n- STK ⟦NEG:provider_org|BIDV⟧: ⟦BANK_ACCOUNT|5786.5353.1571.25⟧\n\nNhận xét: Thông tin của chị ⟦PERSON|Huệ⟧ khá rõ ràng. Việc ghi song song cả hai địa chỉ cũ và mới rất hợp lý, giúp cơ quan đăng ký xe dễ đối chiếu khi hệ thống đã update địa giới hành chính sau mốc ⟦NEG:non_dob_date|01/07/2025⟧.\n\n2. Thông tin Bên mua\n- Họ tên: ⟦PERSON|Nguyễn Bích Như Quỳnh⟧\n- NS: ⟦DATE_OF_BIRTH|05/01/2008⟧\n- CCCD: ⟦NATIONAL_ID#a|051.308.***.129⟧\n- Đ/c: ⟦ADDRESS|số 13 đường Lê Lợi, phường Trương Quang Trọng, tỉnh Quảng Ngãi⟧\n- STK ⟦NEG:provider_org|VPBank⟧: ⟦BANK_ACCOUNT#b|4253.***.712⟧\n\nNhận xét: Bản nháp đang che giữa số CCCD và STK của bạn ⟦PERSON|Quỳnh⟧. Trước khi in file chính thức, bạn nhớ điền đủ toàn bộ chữ số cho khớp giấy tờ gốc. Ngoài ra, căn cứ NS ⟦DATE_OF_BIRTH|05/01/2008⟧, cần check kỹ ngày ký công chứng (dự kiến ⟦NEG:non_dob_date|18/04/2026⟧) để bảo đảm Bên mua đủ điều kiện tuổi theo quy định dân sự.\n\n3. Thông tin xe và thanh toán\n- BKS: ⟦LICENSE_PLATE|38G-292.14⟧\n- Mã dòng xe: ⟦NEG:product_code|CX5-2.0L-DLX⟧\n- Giá mua bán: ⟦NEG:amount|540.000.000 đồng⟧ (đặt cọc trước ⟦NEG:amount|50.000.000 đồng⟧)\n\nNhận xét: Hợp đồng đã có BKS ⟦LICENSE_PLATE|38G-292.14⟧ và mã kiểu loại ⟦NEG:product_code|CX5-2.0L-DLX⟧, nhưng còn thiếu số khung, số máy và số giấy đăng ký xe. Đây là các thông tin bắt buộc khi làm thủ tục thu hồi biển số định danh.\n\n4. Checklist cần bổ sung\n- Điền đủ thông số kỹ thuật theo giấy đăng ký xe và thêm SĐT liên hệ của hai bên.\n- Chuẩn bị bản scan giấy đăng ký xe, đăng kiểm còn hạn và giấy tờ hôn nhân (nếu có) để nộp hồ sơ công chứng, sang tên.\n- Note lại khoản lệ phí trước bạ (tạm tính ⟦NEG:amount|10.800.000 đồng⟧) và phí cấp đổi chứng nhận khoảng ⟦NEG:amount|150.000 đồng⟧ để hai bên thống nhất trách nhiệm chi trả.\n\nBạn gửi thêm số khung, số máy và thông tin đăng kiểm nếu cần mình rà lại bản thảo lần cuối nhé.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "051308324129"
+        },
+        {
+          "ref": "b",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "4253193712"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000813",
+      "persona_id": "p-00800",
+      "tagged_text": "RECURRING CREDIT CARD PREMIUM AUTO-DEBIT AUTHORIZATION FORM\nInsurer: ⟦NEG:provider_org|Manulife Vietnam⟧\nForm Reference: ⟦NEG:ref_id|AUT-2026-48192⟧\nSubmission Date: ⟦NEG:non_dob_date|20/04/2026⟧\n\nSECTION 1: POLICYHOLDER INFORMATION\nFull Name: ⟦PERSON|VO BICH PHUONG HANH⟧\nDate of Birth: ⟦DATE_OF_BIRTH|14/06/2000⟧\nGender: ⟦GENDER|Female⟧\nNationality: ⟦NATIONALITY|Vietnamese⟧\nMobile Phone: ⟦PHONE|+84 861 688 826⟧\nPersonal Tax ID: ⟦TAX_CODE|8507372874⟧\nE-invoice Email: ⟦EMAIL|hanhvo00@yahoo.com⟧\n\nSECTION 2: POLICY AND PAYMENT SCHEDULE\nPolicy Number: ⟦NEG:ref_id|PL-88241905⟧\nInsurance Plan Code: ⟦NEG:product_code|UL-PRO-2025⟧\nPayment Frequency: Quarterly\nRecurring Premium Amount: ⟦NEG:amount|4,850,000 VND⟧\nTotal Annual Premium: ⟦NEG:amount|19,400,000 VND⟧\nAuto-Debit Setup Fee: ⟦NEG:amount|0 VND⟧\nEffective Start Date: ⟦NEG:non_dob_date|01/05/2026⟧\nFirst Scheduled Debit Date: ⟦NEG:non_dob_date|15/05/2026⟧\n\nSECTION 3: CREDIT CARD DETAILS\nCardholder Name: ⟦PERSON|VO BICH PHUONG HANH⟧\nCard Type: ⟦NEG:provider_org|Mastercard⟧ (International Credit Card)\nIssuing Bank: ⟦NEG:provider_org|MSB⟧\nCard Number: ⟦CARD_NUMBER|2543 9948 7984 9853⟧\nCard Expiry Date: ⟦NEG:non_dob_date|08/2029⟧\nBilling Currency: VND\n\nSECTION 4: EMPLOYER AND CORPORATE BENEFIT REFERENCE\nNote: Completed for corporate group discount verification and employment confirmation only.\nEmployer Name: ⟦ORGANIZATION|CONG TY CO PHAN NHUA TAN TIEN PHAT⟧\nJob Title: ⟦JOB_TITLE|Export Sales Executive⟧\nCompany Tax ID: ⟦TAX_CODE#a|0319302277⟧\nOffice Phone: ⟦PHONE#b|+84 234 654 0363⟧\n\nSECTION 5: AUTHORIZATION AND DECLARATION\nBy signing this form, I, ⟦PERSON|VO BICH PHUONG HANH⟧, authorize ⟦NEG:provider_org|Manulife Vietnam⟧ to automatically charge the recurring insurance premium of ⟦NEG:amount|4,850,000 VND⟧ per quarter to my credit card listed in Section 3 on each scheduled due date. Electronic receipts and VAT invoices will be sent to ⟦EMAIL|hanhvo00@yahoo.com⟧ within three working days of each successful transaction. If a scheduled debit cannot be processed due to card expiry or temporary bank restrictions, the insurer may notify me via ⟦PHONE|+84 861 688 826⟧ and re-attempt collection once after five calendar days. I understand that I may update my card details or cancel this standing authorization by submitting a written request at least ten working days before the next billing cycle, or by contacting Customer Care at ⟦NEG:hotline|1900 1776⟧.\n\nSECTION 6: SIGNATURES AND AGENT VERIFICATION\nPolicyholder / Cardholder Name: ⟦PERSON|VO BICH PHUONG HANH⟧\nSignature Date: ⟦NEG:non_dob_date|20/04/2026⟧\nServicing Agent Name: ⟦PERSON|TRAN QUOC KHANH⟧\nAgent Mobile Phone: ⟦PHONE|+84 918 472 539⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        },
+        {
+          "ref": "b",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

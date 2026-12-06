@@ -1,0 +1,105 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8162663541, 8867978163. TAX_CODE, company: 0385912927, 3631790235. CARD_NUMBER: 9704185407103455 (domestic), 4697047959539322 (Visa).
+
+### Item ac-seed-000537
+Card:
+{
+ "axis_card_id": "ac-seed-000537",
+ "fmt": "code",
+ "domain": "insurance",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE",
+  "EMAIL",
+  "PERSON",
+  "USERNAME"
+ ],
+ "negatives_required": [
+  "product_code",
+  "amount"
+ ],
+ "scenario": "Hệ thống tự động gửi tin nhắn xác nhận đóng phí bảo hiểm, log lưu số điện thoại khách, mã OTP, số hợp đồng và trạng thái gửi"
+}
+Persona (use it exactly):
+{"persona_id": "p-00777", "name": "Nguyễn Mai Hà", "gender": "female", "birth_year": 1984, "birth_province_code": "036", "carrier": "itel", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000537",
+ "PHONE": "+84875924561",
+ "EMAIL": "nguyenmha09@gmail.com",
+ "USERNAME": "nguyenha.1984",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Thu Thúy",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2001-05-18",
+   "PHONE": "+84326819919",
+   "EMAIL": "nguyen.thuy.01@gmail.com",
+   "USERNAME": "thuyxinh397"
+  },
+  {
+   "relation": "other",
+   "name": "Lê Thành Đạt",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1993-10-13",
+   "PHONE": "+84870716637",
+   "EMAIL": "dattle1993@gmail.com",
+   "USERNAME": "dat_sg93"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: policyholder receiving payment SMS.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000553
+Card:
+{
+ "axis_card_id": "ac-seed-000553",
+ "fmt": "log",
+ "domain": "healthcare",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "USERNAME"
+ ],
+ "negatives_required": [
+  "otp",
+  "ref_id"
+ ],
+ "scenario": "Log dịch vụ telehealth báo cuộc gọi video bị ngắt, ghi tên đăng nhập, địa chỉ IP, mã thiết bị của bệnh nhân và kết quả xác thực khuôn mặt"
+}
+Persona (use it exactly):
+{"persona_id": "p-00685", "name": "Trần Văn Minh Khải", "gender": "male", "birth_year": 2008, "birth_province_code": "074", "carrier": "wintel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000553",
+ "USERNAME": "bekhai08",
+ "notes": [
+  "The persona's part in this scene: telehealth patient."
+ ]
+}

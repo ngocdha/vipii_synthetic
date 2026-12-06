@@ -1,0 +1,106 @@
+{
+ "records": [
+  {
+   "axis_card_id": "ex-A",
+   "persona_id": "p-exA",
+   "persona": null,
+   "attrs": [],
+   "tagged_text": "a ơi cho e hỏi, e là ⟦PERSON|trần minh khoa⟧, sdt ⟦PHONE|0387 204 619⟧, hôm qua nạp ⟦NEG:amount|100k⟧ mà chưa thấy cộng tiền. e dùng gói ⟦NEG:product_code|st120k⟧ ạ"
+  },
+  {
+   "axis_card_id": "ex-B",
+   "persona_id": "p-exB",
+   "persona": null,
+   "attrs": [],
+   "tagged_text": "{\"order_id\":\"⟦NEG:ref_id|SPX8821930⟧\",\"customer\":{\"name\":\"⟦PERSON|nguyen thi hong nhung⟧\",\"phone\":\"⟦PHONE|+84 93 557 0162⟧\",\"address\":\"⟦ADDRESS|45/12 hẻm 3 Nguyễn Kiệm, P. Hạnh Thông, TP.HCM⟧\"},\"cod\":⟦NEG:amount|1250000⟧}"
+  },
+  {
+   "axis_card_id": "ex-C",
+   "persona_id": "p-exC",
+   "persona": null,
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "partial",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "079202617731"
+    }
+   ],
+   "tagged_text": "ib mk nha, cccd duoi 4 so la ⟦NATIONAL_ID#a|7731⟧, sn ⟦DATE_OF_BIRTH|15/8/02⟧, ten ⟦PERSON|le hoang phuc⟧"
+  },
+  {
+   "axis_card_id": "ex-D",
+   "persona_id": null,
+   "persona": null,
+   "attrs": [],
+   "tagged_text": "Tổng đài ⟦NEG:provider_org|Viettel⟧ ⟦NEG:hotline|18008098⟧ hỗ trợ 24/7. Hóa đơn tháng 11 của quý khách là ⟦NEG:amount|1.250.000đ⟧, hạn thanh toán ⟦NEG:non_dob_date|20/12/2026⟧. Mã hóa đơn ⟦NEG:ref_id|HD2026110931⟧."
+  },
+  {
+   "axis_card_id": "ex-E",
+   "persona_id": "p-exE",
+   "persona": null,
+   "attrs": [
+    {
+     "ref": "t",
+     "form": "complete",
+     "disclosed": true,
+     "owner": "org",
+     "normalized": null
+    }
+   ],
+   "tagged_text": "HỢP ĐỒNG LAO ĐỘNG\nSố: ⟦NEG:ref_id|147/2023/HĐLĐ-NH⟧\nHôm nay, ngày ⟦NEG:non_dob_date|03/04/2023⟧, tại ⟦ORGANIZATION|Công ty Cổ phần Cơ khí Nam Hà⟧ (mã số thuế: ⟦TAX_CODE#t|0131860915⟧), chúng tôi gồm:\nBên A: Bà ⟦PERSON|LƯƠNG THỊ MINH CHÂU⟧, chức vụ: ⟦JOB_TITLE|Giám đốc nhân sự⟧.\nBên B: Ông ⟦PERSON|PHẠM VĂN ĐỨC⟧, sinh ngày ⟦DATE_OF_BIRTH|02/11/1988⟧, số căn cước công dân ⟦NATIONAL_ID|036088467651⟧, thường trú tại ⟦ADDRESS|số 18 ngách 12/5 phố Đội Cấn, phường Đội Cấn, quận Ba Đình, Hà Nội⟧.\nMã số thuế cá nhân: ⟦TAX_CODE|8837853167⟧. Số tài khoản nhận lương: ⟦BANK_ACCOUNT|7956905124327⟧ tại ⟦NEG:provider_org|Vietcombank⟧.\nBên B đảm nhận vị trí ⟦JOB_TITLE|Trưởng phòng kỹ thuật⟧ kể từ ngày ⟦NEG:non_dob_date|10/04/2023⟧.\nĐại diện Bên A: ⟦PERSON|LƯƠNG THỊ MINH CHÂU⟧          Bên B: ⟦PERSON|PHẠM VĂN ĐỨC⟧"
+  },
+  {
+   "axis_card_id": "ex-F",
+   "persona_id": "p-exF",
+   "persona": null,
+   "attrs": [],
+   "tagged_text": "Mình là ⟦PERSON|Hà⟧, đang ở ⟦NEG:place_name|Hà Nội⟧ nha. Mail mình ⟦EMAIL|ha.ngo92@gmail.com⟧, còn STK Techcombank là số điện thoại ⟦BANK_ACCOUNT+PHONE|0983 112 764⟧ luôn. Bạn chuyển vào số đó rồi nhắn ⟦PERSON|Hà⟧ một tiếng nhé."
+  },
+  {
+   "axis_card_id": "ex-G",
+   "persona_id": "p-exG",
+   "persona": null,
+   "attrs": [
+    {
+     "ref": "m",
+     "form": "masked",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "+84914620385"
+    },
+    {
+     "ref": "o",
+     "form": "obfuscated",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "+84914620385"
+    },
+    {
+     "ref": "x",
+     "form": "complete",
+     "disclosed": false,
+     "owner": "person",
+     "normalized": null
+    }
+   ],
+   "tagged_text": "Dưới đây là tin nhắn đã chỉnh lại theo yêu cầu của anh:\n\n\"Chào chị, em là ⟦PERSON|Đặng Quang Vinh⟧. Chị gọi em theo số ⟦PHONE#m|0914 620 ***⟧ (ba số cuối em gửi riêng qua Zalo), hoặc gửi hồ sơ về ⟦EMAIL|vinh.dq@thienanlogistics.vn⟧.\"\n\nLưu ý: trong bản nháp anh viết số điện thoại là ⟦PHONE#o|không chín một bốn, sáu hai không, ba tám năm⟧ để tránh bị lọc; em giữ cách che ba số cuối cho dễ đọc hơn. Về ô ⟦NEG:placeholder|[SỐ CĂN CƯỚC]⟧ trong mẫu đơn: số căn cước gồm 12 chữ số, ví dụ ⟦NATIONAL_ID#x|001099012345⟧, anh điền số của mình vào đó."
+  },
+  {
+   "axis_card_id": "ex-H",
+   "persona_id": "p-exH",
+   "persona": null,
+   "attrs": [
+    {
+     "ref": "s",
+     "form": "split",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "70424764595"
+    }
+   ],
+   "tagged_text": "⟦NEG:non_dob_date|2026-12-04 09:12:03.114⟧ INFO  [transfer-svc] txn=⟦NEG:ref_id|TXN20261204091203⟧ start customer=\"⟦PERSON|Bui Thanh Son⟧\" c=⟦IP_ADDRESS|113.161.74.208⟧\n2026-12-04 09:12:11.872 INFO  [transfer-svc] txn=TXN20261204091203 f1=⟦BANK_ACCOUNT#s|7042⟧ f2=⟦BANK_ACCOUNT#s|4764595⟧ resolved=true\n2026-12-04 09:12:12.640 INFO  [ledger] txn=TXN20261204091203 debit ⟦BANK_ACCOUNT|70424764595⟧ amt=⟦NEG:amount|1200000⟧ ccy=VND\n2026-12-04 09:12:12.655 INFO  [notify-svc] txn=TXN20261204091203 sms ⟦PHONE|0864507961⟧ queued"
+  }
+ ]
+}

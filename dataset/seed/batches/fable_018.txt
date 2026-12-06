@@ -1,0 +1,301 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8682016332, 8951923148. TAX_CODE, company: 0485879416, 0179718459. CARD_NUMBER: 9704411537358185 (domestic), 4932598375117841 (Visa).
+
+### Item ac-seed-000380
+Card:
+{
+ "axis_card_id": "ac-seed-000380",
+ "fmt": "email",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "ref_id",
+  "non_dob_date",
+  "product_code"
+ ],
+ "scenario": "Trích đoạn nghị định quy định mức lệ phí trước bạ và lệ phí đăng ký, cấp biển số xe, được người dùng dán vào để trợ lý giải thích dễ hiểu hơn"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "183.000đ", "ref_id": "YC2026593585", "non_dob_date": "13/05/2026", "product_code": "MX750N"}
+
+### Item ac-seed-000382
+Card:
+{
+ "axis_card_id": "ac-seed-000382",
+ "fmt": "support_ticket",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Phòng tài chính nhắn sinh viên nhắc nợ học phí học kỳ trước, nêu mã sinh viên, số tiền còn nợ và số tài khoản nhận"
+}
+Persona (use it exactly):
+{"persona_id": "p-00537", "name": "Bùi Minh Mai", "gender": "female", "birth_year": 2008, "birth_province_code": "001", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000382",
+ "BANK_ACCOUNT": "32446171",
+ "notes": [
+  "The persona's part in this scene: student owing tuition."
+ ]
+}
+
+### Item ac-seed-000384
+Card:
+{
+ "axis_card_id": "ac-seed-000384",
+ "fmt": "support_ticket",
+ "domain": "realestate_utilities",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "provider_org",
+  "non_dob_date"
+ ],
+ "scenario": "Ticket của ban quản lý ghi nhận thang máy tòa nhà chạy ồn và rung vào buổi tối, đã báo nhà thầu bảo trì, không nêu tên hay căn hộ nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "HD2026408975", "non_dob_date": "05/10/2026"}
+
+### Item ac-seed-000386
+Card:
+{
+ "axis_card_id": "ac-seed-000386",
+ "fmt": "sms_zalo",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "NATIONAL_ID",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "otp",
+  "hotline"
+ ],
+ "scenario": "Cháu Khánh ở Khánh Hòa nhập sai mã PUK nhiều lần nên nhờ chú nhắn tổng đài hỏi cách mở khóa SIM, chú gửi giúp họ tên, ngày sinh và số căn cước của Khánh là chủ thuê bao"
+}
+Persona (use it exactly):
+{"persona_id": "p-01457", "name": "Diệp Công Khánh", "gender": "male", "birth_year": 1999, "birth_province_code": "001", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000386",
+ "PHONE": "+84399427339",
+ "NATIONAL_ID": "001099029146",
+ "DATE_OF_BIRTH": "1999-05-19",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "relative",
+   "name": "Lê Tiến Trọng Thiện",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1991-03-04",
+   "PHONE": "+84816338443",
+   "NATIONAL_ID": "075091456018"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: young nephew Khanh owning SIM.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000388
+Card:
+{
+ "axis_card_id": "ac-seed-000388",
+ "fmt": "ocr",
+ "domain": "insurance",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "HEALTH"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Bệnh nhân nhờ trợ lý AI dịch giấy ra viện sang tiếng Anh để gửi hãng bảo hiểm quốc tế, giấy có mã bệnh nhân, chẩn đoán, mã thẻ BHYT, quốc tịch và ngày sinh"
+}
+Persona (use it exactly):
+{"persona_id": "p-00723", "name": "Trần Kiều Lài", "gender": "female", "birth_year": 1960, "birth_province_code": "091", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000388",
+ "notes": [
+  "The persona's part in this scene: patient with discharge paper.",
+  "Write these yourself, fitting the scenario: HEALTH."
+ ]
+}
+
+### Item ac-seed-000390
+Card:
+{
+ "axis_card_id": "ac-seed-000390",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "product_code",
+  "amount",
+  "non_dob_date",
+  "provider_org"
+ ],
+ "scenario": "Thông báo chương trình giảm giá ngày đôi trên sàn, nêu khung giờ săn mã, điều kiện áp dụng và cách dùng voucher"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "KM924", "amount": "239.000đ", "non_dob_date": "13/10/2026"}
+
+### Item ac-seed-000394
+Card:
+{
+ "axis_card_id": "ac-seed-000394",
+ "fmt": "code",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Chủ shop online dán bảng khách hàng vào trợ lý AI nhờ chuẩn hóa số điện thoại, địa chỉ; có khách tên Hoa và cột ghi hoa hồng cộng tác viên, nick Facebook"
+}
+Persona (use it exactly):
+{"persona_id": "p-00763", "name": "Nguyễn Thanh Hoa", "gender": "female", "birth_year": 2002, "birth_province_code": "056", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000394",
+ "PHONE": "+84988295910",
+ "ADDRESS": "165 23 Tháng 10, phường Vĩnh Hải, thành phố Nha Trang, tỉnh Khánh Hòa",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Vũ Xuân Long",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1998-06-23",
+   "PHONE": "+84793509028",
+   "ADDRESS": "số nhà 38, thôn Đoài, xã Nguyên Khê, huyện Đông Anh, Hà Nội"
+  },
+  {
+   "relation": "other",
+   "name": "Lê Văn Sang",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2005-02-01",
+   "PHONE": "+84365427970",
+   "ADDRESS": "số nhà 89, xóm Chợ, xã Cổ Loa, huyện Đông Anh, Hà Nội"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: Hoa, online shop customer.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000396
+Card:
+{
+ "axis_card_id": "ac-seed-000396",
+ "fmt": "sms_zalo",
+ "domain": "healthcare",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline",
+  "provider_org"
+ ],
+ "scenario": "Bệnh viện gửi thông báo lịch nghỉ lễ Quốc khánh, khoa cấp cứu vẫn trực 24 giờ, các phòng khám ngoại trú đóng cửa"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "27/02/2026", "hotline": "1800879330"}

@@ -1,0 +1,58 @@
+{"records": [
+  {
+    "axis_card_id": "ac-seed-000818",
+    "persona_id": "p-01909",
+    "tagged_text": "Chị ⟦PERSON|Lụa⟧ ơi e bên thu hồi nợ thẻ ⟦NEG:provider_org|Vietcombank⟧, thẻ tín dụng của chị quá hạn rồi, dư nợ ⟦FINANCIAL_INFO|8,4 triệu⟧ ạ\ndạ e ⟦PERSON|tăng thị lụa⟧ đây, thẻ e nè ⟦CARD_NUMBER|2437826938862528⟧, hôm qua e mới ck ⟦NEG:amount|500k⟧ mà, check lại giúp e\ncó gì alo e số này nha ⟦PHONE|+84837695986⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000822",
+    "persona_id": "p-01020",
+    "tagged_text": "chào chị, em muốn đổi người thụ hưởng hợp đồng nhân thọ của em sang cho vợ em ạ. hợp đồng số ⟦NEG:ref_id|80214573⟧, sản phẩm mã ⟦NEG:product_code|ul-at20⟧ em tham gia từ năm 2021. hôm qua em gọi tổng đài ⟦NEG:hotline|1900 6327⟧ thì các bạn bảo liên hệ đại lý để lấy form. cccd của em là ⟦NATIONAL_ID|092 091 073 404⟧, còn họ tên với giấy tờ của vợ thì tối nay em chụp gửi chị sau nhé vì vợ em đi làm chưa về. chị check giúp em cần bổ sung gì nữa khoong, có phải ra văn phòng ký trực tiếp không hay làm online dduowcj ạ. em cảm ơn chị.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000824",
+    "persona_id": "p-00778",
+    "tagged_text": "row,policy_no,due_date,amount_vnd,status,message_text\n1,⟦NEG:ref_id|PL-88420671⟧,⟦NEG:non_dob_date|20/12/2026⟧,⟦NEG:amount|4350000⟧,sent,\"Dear customer, the annual premium for your life policy is due soon. Please transfer the amount before the due date and write ⟦PHONE|034-078-3694⟧ ⟦NEG:ref_id|PL88420671⟧ in the transfer description so we can match your payment quickly.\"\n2,⟦NEG:ref_id|PL-88419305⟧,⟦NEG:non_dob_date|22/12/2026⟧,⟦NEG:amount|2180000⟧,queued,\"Dear customer, the semi-annual premium for your policy is due soon. Please use the policy number as the transfer description.\"\n3,⟦NEG:ref_id|PL-88397754⟧,⟦NEG:non_dob_date|05/12/2026⟧,⟦NEG:amount|6020000⟧,paid,\"No reminder needed, payment was received before the due date.\"\n4,⟦NEG:ref_id|PL-88402218⟧,⟦NEG:non_dob_date|28/12/2026⟧,⟦NEG:amount|3175000⟧,queued,\"Dear customer, your quarterly premium is due at the end of this month. Reply to this message if you need a new payment link.\"",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000828",
+    "persona_id": "p-00949",
+    "tagged_text": "# cấu hình khóa tạm tài khoản lms do đăng nhập sai nhiều lần\nkhoa_tam_thoi:\n  mã sinh viên: \"⟦OTHER_ID|18950830⟧\"\n  số lần đăng nhập sai: 5\n  thời điểm khóa: \"⟦NEG:non_dob_date|2026-11-28 21:14:07⟧\"\n  thời hạn khóa (phút): 30\n  lý do: \"nhập sai mật khẩu liên tiếp\"",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000830",
+    "persona_id": "p-00706",
+    "tagged_text": "# xuất hồ sơ thân chủ từ phần mềm quản lý vụ việc ra tệp json\nimport json\n\nhs = {\n    \"mã vụ việc\": \"⟦NEG:ref_id|vv-2026-04417⟧\",\n    \"ngày tiếp nhận\": \"⟦NEG:non_dob_date|2026-10-14⟧\",\n    \"lĩnh vực\": \"tranh chấp hợp đồng cung ứng\",\n    \"trạng thái\": \"đang thụ lý\",\n    \"thân chủ\": {\n        \"họ tên\": \"⟦PERSON|tạ thị loan⟧\",\n        \"sđt\": \"⟦PHONE|+84979198697⟧\",\n        \"email\": \"⟦EMAIL|loanta94@gmail.com⟧\",\n        \"tk cổng thân chủ\": \"⟦USERNAME|loanta_94⟧\",\n    },\n    \"công ty đối tác\": \"công ty tnhh thương mại vĩnh khang\",\n    \"tóm tắt\": \"thân chủ yêu cầu bên đối tác thanh toán theo hợp đồng số ⟦NEG:ref_id|27/2026/hđmb⟧ và bồi thường do giao hàng chậm.\",\n    \"hạn nộp đơn khởi kiện\": \"⟦NEG:non_dob_date|2026-12-20⟧\",\n    \"ghi chú\": \"đã gửi thư yêu cầu lần một, chưa có phản hồi; liên hệ thân chủ qua email trước khi gọi.\",\n}\n\nwith open(\"⟦NEG:ref_id|vv-2026-04417⟧.json\", \"w\", encoding=\"utf-8\") as f:\n    json.dump(hs, f, indent=2)",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000832",
+    "persona_id": null,
+    "tagged_text": "mã bậc,tên bậc,mức tối thiểu (đồng/tháng),mức tối đa (đồng/tháng),phụ cấp xăng xe,gói cước công vụ,ghi chú\nB1,Nhân viên tập sự,⟦NEG:amount|7500000⟧,⟦NEG:amount|9500000⟧,⟦NEG:amount|537k⟧,không áp dụng,áp dụng trong thời gian thử việc\nB2,Nhân viên,⟦NEG:amount|9500000⟧,⟦NEG:amount|14000000⟧,⟦NEG:amount|537k⟧,không áp dụng,xét nâng bậc mỗi năm một lần\nB3,Chuyên viên,⟦NEG:amount|14000000⟧,⟦NEG:amount|21000000⟧,⟦NEG:amount|537k⟧,⟦NEG:product_code|ST597N⟧,xét nâng bậc theo kết quả đánh giá cuối năm\nB4,Chuyên viên chính,⟦NEG:amount|21000000⟧,⟦NEG:amount|30000000⟧,⟦NEG:amount|537k⟧,⟦NEG:product_code|ST597N⟧,cần tối thiểu ba năm ở bậc B3\nB5,Trưởng nhóm,⟦NEG:amount|28000000⟧,⟦NEG:amount|40000000⟧,⟦NEG:amount|537k⟧,⟦NEG:product_code|ST597N⟧,gói cước theo hợp đồng khung số ⟦NEG:ref_id|HD2026537502⟧\nB6,Trưởng phòng,⟦NEG:amount|38000000⟧,⟦NEG:amount|55000000⟧,⟦NEG:amount|537k⟧,⟦NEG:product_code|ST597N⟧,mức tối đa do ban giám đốc phê duyệt\nB7,Giám đốc khối,⟦NEG:amount|52000000⟧,⟦NEG:amount|80000000⟧,⟦NEG:amount|537k⟧,⟦NEG:product_code|ST597N⟧,xét riêng từng năm theo ngân sách của khối",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000834",
+    "persona_id": null,
+    "tagged_text": "Notice: holiday schedule\n⟦NEG:provider_org|Viettel Post⟧ - ⟦NEG:place_name|Đà Nẵng⟧ post office\nFrorn ⟦NEG:non_dob_date|17/12/2026⟧ parcels are accepted until 17:30 on weekdays.\nThe office is c1osed on ⟦NEG:non_dob_date|01/01/2027⟧ for the New Year holiday.\nParcels to ⟦NEG:place_name|Hà Nội⟧ may be delayed 1-2 days.\nQuestions: call ⟦NEG:hotline|19007747⟧.\nThank you for your understanding.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000836",
+    "persona_id": "p-00968",
+    "tagged_text": "mã yêu cầu: ⟦NEG:ref_id|bt-2026-118734⟧\nchủ đề: bồi thường tnds xe máy - tai nạn ở ⟦NEG:place_name|thái bình⟧\nkênh: cổng hỗ trợ khách hàng\ntrạng thái: chờ xử lý\n\nnội dung khách gửi:\nchào bên mình ạ, tối thứ bảy vừa rồi em đi xe máy va chạm với một xe khác ở ⟦NEG:place_name|thái bình⟧. công an đã lập biên bản hiện trường rồi, em có chụp lại biên bản, ảnh biển số xe với giấy phép lái xe, đính kèm hết trong phiếu này nhé. bên kia bị xước xe với vỡ đèn, người thì khoong sao. em mua bảo hiểm tnds bắt buộc còn hạn tới tháng 3 năm sau. bên mình xem giúp em hồ sơ vậy đủ chưa, cần bổ sung gì thì gọi em theo số điện thoại ⟦PHONE|0364.406.950⟧ nha, em nghe máy dduowcj cả ngày ạ. em cảm ơn nhiều.",
+    "attrs": [],
+    "persona": null
+  }
+]}

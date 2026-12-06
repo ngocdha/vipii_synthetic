@@ -1,0 +1,105 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000109",
+      "persona_id": null,
+      "tagged_text": "mng hay inbox hỏi mk vụ mở thẻ credit nên nay gom lại kiểu hỏi đáp chung cho ai chưa bít nè\n1. đủ mấy tuổi thì đc làm thẻ tín dụng z -> thường là từ 18 tuổi trở lên nha còn tùy chính sách từng ngân hàng mà có chỗ yêu cầu 20 hoặc 22 tuổi lận\n2. hồ sơ cần chuẩn bị những giấy tờ j -> cơ bản là có cccd còn hạn thêm hợp đồng lao động hoặc sao kê lương 3 tháng gần nhất để bên đó check profile với xét limit thẻ cho chuẩn\n3. hạn mức thẻ bn với phí có cao hok -> limit phụ thuộc vào thu nhập chứng minh đc chứ ko cố định nha riêng gói ưu đãi ⟦NEG:product_code|goi159n⟧ phí dịch vụ chỉ khoảng ⟦NEG:amount|108.000đ⟧ thui á ai thắc mắc thêm hay lỗi trên app cứ gọi thẳng tổng đài ⟦NEG:hotline|1800744817⟧ để bên support giải đáp lun nha",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000113",
+      "persona_id": "p-01696",
+      "tagged_text": "shop ơi cho mình update lại chỗ ship của order ⟦NEG:ref_id|dh26058419⟧ vừa đặt với ạ, mình mới chuyển nhà. người nhận ⟦PERSON|nguyễn văn hậu⟧, sđt ⟦PHONE|0815.159.181⟧, đ/c ⟦ADDRESS|số 200 đường vườn cam, phường duyệt trung, thành phố cao bằng, tỉnh cao bằng⟧ nha shop, check giúp mình ạ",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000115",
+      "persona_id": "p-00582",
+      "tagged_text": "Ticket ⟦NEG:ref_id|SUP-2026-4918⟧\nSubject: Assistance required for rejected electronic invoice XML payload\n\nDear AI Support Assistant,\n\nWe are submitting an electronic invoice export that failed automated schema validation during transmission. Our internal connector serialized the vendor, purchasing unit, and signatory entries under generic field nodes, and the portal returned a fatal parsing error without specifying which node violates the schema. Kindly examine the payload below, identify the structural and formatting defects, and suggest the proper corrections.\n\n<doc>\n  <n1>⟦NEG:provider_org|cong ty tnhh thuong mai an phat⟧</n1>\n  <n2>⟦TAX_CODE#a|047-135-2482⟧</n2>\n  <n3>⟦ADDRESS#b|118 tran phu, phuong hai chau, tp. da nang⟧</n3>\n  <n4>⟦ORGANIZATION|Cong ty CP Van tai Phuc Khang Gia⟧</n4>\n  <n5>⟦TAX_CODE#c|034-034-2459⟧</n5>\n  <n6>⟦PERSON|doan hoai thuy⟧</n6>\n  <n7>⟦TAX_CODE|896-763-7576⟧</n7>\n  <n8>⟦ADDRESS|40 Vo Van Kiet, phuong Son Tra, TP. Da Nang⟧</n8>\n  <n9>⟦EMAIL|thuyhdoan1996@outlook.com⟧</n9>\n  <n10>⟦NEG:product_code|LOG-SVC-409⟧</n10>\n  <n11>⟦NEG:amount|24,600,000 VND⟧</n11>\n</doc>\n\nPlease provide a clear diagnostic summary so our accounting staff can re-issue the file before the filing cutoff.\n\nSincerely,\nAccounting Operations",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        },
+        {
+          "ref": "b",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        },
+        {
+          "ref": "c",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000117",
+      "persona_id": "p-01380",
+      "tagged_text": "Chị ơi cho e đặt hộp quà mã ⟦NEG:product_code|QSN208⟧ tặng bạn ở xa nha, bên mình giao đúng ngày ⟦NEG:non_dob_date|13/10/2026⟧ giúp e với\nE tên ⟦PERSON|Nguyễn Ánh Tiên⟧ nè, trước từng đặt rồi bằng số e đuôi ⟦PHONE#a|7736⟧ á, sn e là ⟦DATE_OF_BIRTH|10/06/1998⟧, chỗ e ở là ⟦ADDRESS|tổ 11, 142 Nguyễn Trãi, phường Hòa Thành, tỉnh Cà Mau⟧ nha\nNgười nhận là bạn ⟦PERSON|Trần Bảo Trang⟧, alo số này nha ⟦PHONE|+84 336 771 551⟧, nhà bạn e ở ⟦ADDRESS|298 Lê Trung Đình, phường Trương Quang Trọng, tỉnh Quảng Ngãi⟧, sn bạn e là ⟦DATE_OF_BIRTH|13/10/2006⟧ đó chị\nTrên thiệp chị ghi giúp e: Chúc mừng sinh nhật ⟦PERSON|Trang⟧ thật vui vẻ, luôn xinh tươi và gặp nhiều may mắn nha, bạn ⟦PERSON|Tiên⟧ gửi từ phương xa\nDạ bên em tìm thấy số chị ⟦PHONE#b|+84 341 *** 736⟧ trong danh sách khách quen rồi ạ, để em gói quà viết thiệp y vậy rồi gửi đúng ngày cho mình nha",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84341407736"
+        },
+        {
+          "ref": "b",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84341407736"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000119",
+      "persona_id": null,
+      "tagged_text": "BẢNG SO SÁNH GÓI TRỢ LÝ ẢO DOANH NGHIỆP\nĐơn vị cung cấp: ⟦NEG:provider_org|CÔNG TY CÔNG NGHỆ SAO VIỆT⟧\nGói cơ bản: ⟦NEG:product_code|GOI512⟧, giá ⟦NEG:amount|12.500.000 VND⟧ mỗi tháng, 50.000 lượt gọi, hạn mức 20 tài khoản.\nGói mở rộng: ⟦NEG:product_code|GOI926⟧, giá ⟦NEG:amount|35.400.000 VND⟧ mỗi tháng, 200.000 lượt gọi, hạn mức 100 tài khoản.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000121",
+      "persona_id": "p-01099",
+      "tagged_text": "Ma phieu,Noi dung doi soat,Nha mang,Ngan hang,STK,So luong SIM,Ky doi soat,Trang thai,Ghi chu\n⟦NEG:ref_id|DS2605-419⟧,Doi soat hoa hong ban SIM,⟦NEG:provider_org|Viettel⟧,⟦NEG:provider_org|OCB⟧,⟦BANK_ACCOUNT|8916 006 208 180⟧,148,⟦NEG:non_dob_date|05/2026⟧,Da phe duyet,Chuyen khoan trong ba ngay lam viec",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000123",
+      "persona_id": null,
+      "tagged_text": "Ê cho mik hỏi xíu nha dạo này thấy mng hay nhắc vụ mua đồ chọn thanh toán khi nhaanj hàng COD mà mik hok hieeur rõ lắm. Bản chất COD là j z có phải cứ đợi ngta giao tới tận cửa rùi mới trả tieenf mặt ko hay chuyển khoản cx đc. Mà chọn kiểu này thì bên mua có gặp rủi ro j ko á chứ mik sợ bị lừa lắm lun vd như đặt gói hàng kiểu ⟦NEG:product_code|GOI518N⟧ giá tầm ⟦NEG:amount|538k⟧ qua bên ⟦NEG:provider_org|Giao Hàng Nhanh⟧ mà mở ra ko giống hình hoặc hàng bị móp méo thì xử lý sao giờ. Lúc đó mik có quyền kiểm tra trc khi trả hay bắt buộc trả xong mới đc khui hộp z giải thích kĩ giùm mik vs nha",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000125",
+      "persona_id": "p-00721",
+      "tagged_text": "Ticket ⟦NEG:ref_id|BH-48291⟧\nTiêu đề: Máy lỗi sóng\nAnh ⟦PERSON|Nguyễn Văn Bảo⟧ mang máy qua trung tâm ⟦NEG:provider_org|Viettel⟧ bảo hành vì lỗi rớt sóng nha team. Số alo ảnh nè ⟦PHONE#a|o359l9877l⟧, IMEI máy ảnh là ⟦DEVICE_ID|358472094638276⟧. Nhờ kỹ thuật check sớm xem lỗi khay SIM hay sóng rồi báo lại ảnh nha.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "obfuscated",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84359198771"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Persona bank, built locally and kept out of git (dataset/GENERATION_GUIDELINE.md §15):
+#   python3 dataset/tools/assets.py personas --n=2000 --seed=1
+# Only this file: converted records and other .jsonl files are tracked.
+dataset/assets/personas.jsonl
+
+# Claude Code personal settings; .claude/agents/ is tracked
+.claude/settings.local.json

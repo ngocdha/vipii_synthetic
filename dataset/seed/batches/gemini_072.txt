@@ -1,0 +1,82 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8796016960, 8225582619. TAX_CODE, company: 3601662839, 0427590174. CARD_NUMBER: 9704413863453952 (domestic), 4184206765064988 (Visa).
+
+### Item ac-seed-000559
+Card:
+{
+ "axis_card_id": "ac-seed-000559",
+ "fmt": "llm_output",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Ứng viên gửi CV qua email ứng tuyển vị trí kế toán, trong CV có ngày sinh, địa chỉ, số điện thoại, trường đã học; nhà tuyển dụng nhờ AI tóm tắt"
+}
+Persona (use it exactly):
+{"persona_id": "p-00249", "name": "Dương Thị Hiên", "gender": "female", "birth_year": 2002, "birth_province_code": "008", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000559",
+ "DATE_OF_BIRTH": "2002-11-23",
+ "PHONE": "+84376387644",
+ "notes": [
+  "The persona's part in this scene: job applicant."
+ ]
+}
+
+### Item ac-seed-000563
+Card:
+{
+ "axis_card_id": "ac-seed-000563",
+ "fmt": "document",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "amount",
+  "ref_id"
+ ],
+ "scenario": "Hệ thống gửi email hóa đơn cước trả sau hằng tháng cho khách, nội dung có họ tên, địa chỉ nhận hóa đơn, số thuê bao và tổng tiền phải trả"
+}
+Persona (use it exactly):
+{"persona_id": "p-01816", "name": "Hoàng Thị My", "gender": "female", "birth_year": 1985, "birth_province_code": "031", "carrier": "mobifone", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000563",
+ "notes": [
+  "The persona's part in this scene: postpaid customer."
+ ]
+}

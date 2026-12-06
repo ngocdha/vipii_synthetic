@@ -1,0 +1,48 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8190166189, 8206831570. TAX_CODE, company: 3648666187, 3645981085. CARD_NUMBER: 9704075264059942 (domestic), 4119135205190006 (Visa).
+
+### Item ac-seed-000626
+Card:
+{
+ "axis_card_id": "ac-seed-000626",
+ "fmt": "document",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "xlong",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "scenario": "Anh Trung bắt đầu làm ở trung tâm đào tạo của công ty, phòng nhân sự điền hồ sơ nhận việc có họ tên, giới tính, chức danh, ngày vào làm và địa chỉ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01607", "name": "Ngô Văn Trung", "gender": "male", "birth_year": 1970, "birth_province_code": "077", "carrier": "viettel", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000626",
+ "ADDRESS": "P.1401 tòa A6, số 217 Phan Chu Trinh, phường Hoàn Kiếm, Hà Nội",
+ "ORG": {
+  "name": "Công ty Cổ phần Vận tải Bảo Tín Minh",
+  "TAX_CODE": "4075057970",
+  "PHONE": "+842477258546",
+  "ADDRESS": "số 133 phố Văn Cao, phường Gia Viên, TP. Hải Phòng"
+ },
+ "notes": [
+  "The persona's part in this scene: Anh Trung new hire.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

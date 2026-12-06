@@ -1,0 +1,41 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8701501915, 8009781948. TAX_CODE, company: 0355643339, 0586781583. CARD_NUMBER: 9704033372075367 (domestic), 4043551423262560 (Visa).
+
+### Item ac-seed-000861
+Card:
+{
+ "axis_card_id": "ac-seed-000861",
+ "fmt": "llm_output",
+ "domain": "realestate_utilities",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "single",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "place_name"
+ ],
+ "scenario": "Cư dân nhờ trợ lý AI viết lại email khiếu nại ban quản lý vì thang máy hỏng kéo dài, dán sẵn tên, mã căn hộ, số điện thoại và địa chỉ tòa nhà"
+}
+Persona (use it exactly):
+{"persona_id": "p-01049", "name": "Lê Bá Vỹ", "gender": "male", "birth_year": 2003, "birth_province_code": "030", "carrier": "mobifone", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000861",
+ "PHONE": "+84894636226",
+ "notes": [
+  "The persona's part in this scene: apartment resident complaining."
+ ]
+}

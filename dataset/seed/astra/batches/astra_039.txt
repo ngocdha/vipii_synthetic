@@ -1,0 +1,108 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8298949964, 8010203268. TAX_CODE, company: 3135475268, 0340572420. CARD_NUMBER: 9704076398014852 (domestic), 4201173864386515 (Visa).
+
+### Item ac-astra-train-000158
+Card:
+{
+ "axis_card_id": "ac-astra-train-000158",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "teencode_heavy",
+ "diacritics": "mixed",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "name_as_word"
+ ],
+ "scenario": "Chị Mai nhắn cửa hàng rằng ngày mai sẽ đến làm lại SIM bị hỏng, hỏi cần mang giấy tờ gì và đọc số cũ để giữ chỗ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00823", "name": "Nguyễn Quỳnh Mai", "gender": "female", "birth_year": 1997, "birth_province_code": "030", "carrier": "mobifone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000158",
+ "notes": [
+  "The persona's part in this scene: Ms Mai replacing SIM.",
+  "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+ ]
+}
+
+### Item ac-astra-train-000159
+Card:
+{
+ "axis_card_id": "ac-astra-train-000159",
+ "fmt": "json",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Log payroll ghi lỗi chuyển khoản lương hàng loạt, một số dòng sai số tài khoản ngân hàng, có mã nhân viên và số tiền cần chuyển"
+}
+Persona (use it exactly):
+{"persona_id": "p-00448", "name": "Phạm Tú Tâm", "gender": "female", "birth_year": 1999, "birth_province_code": "079", "carrier": "vietnamobile", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000159",
+ "BANK_ACCOUNT": "7910058898029",
+ "LOOKALIKES": {
+  "amount": "24.600.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: employee in payroll log."
+ ]
+}
+
+### Item ac-astra-train-000160
+Card:
+{
+ "axis_card_id": "ac-astra-train-000160",
+ "fmt": "email",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "provider_org",
+  "hotline",
+  "place_name"
+ ],
+ "scenario": "Thông báo thay đổi giờ giao dịch tại các phòng giao dịch dịp nghỉ lễ, đăng trên cửa chi nhánh và gửi tin nhắn thương hiệu"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "17/01/2026", "hotline": "19009743"}

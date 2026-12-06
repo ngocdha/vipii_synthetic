@@ -1,0 +1,83 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000167",
+      "persona_id": "p-01478",
+      "tagged_text": "Bản trích sao thông tin Giấy khai sinh\n(Phục vụ dịch thuật sang tiếng Anh nộp hồ sơ du học)\n\nCăn cứ bản chính Giấy khai sinh do cơ quan hộ tịch ⟦NEG:place_name|thành phố Hải Phòng⟧ cấp ngày ⟦NEG:non_dob_date|05/03/2007⟧, thông tin công dân được ghi nhận như sau:\n- Họ tên: ⟦PERSON|Viên Thị Như Diệp⟧\n- NS: ⟦DATE_OF_BIRTH|16/02/2007⟧\n- GT: ⟦GENDER|Nữ⟧\n- QT: ⟦NATIONALITY|Việt Nam⟧\n- Nơi sinh: ⟦NEG:place_name|tỉnh Bà Rịa - Vũng Tàu⟧\n- Đ/c: ⟦ADDRESS|số 296 ngách 49/31 phố Lạch Tray, phường Vạn Mỹ, quận Ngô Quyền, TP. Hải Phòng⟧\n\nPhan ghi chu trich xuat tu he thong dien tu (ban khong dau):\nHo so cua ⟦PERSON|Vien Thi Nhu Diep⟧ duoc lap ngay ⟦NEG:non_dob_date|18/04/2025⟧ de chuyen dich thuat sang tieng Anh nop ho so du hoc. De nghi giu nguyen chinh xac ngay sinh, gioi tinh, quoc tich va noi sinh theo ban goc tai ⟦NEG:place_name|Hai Phong⟧.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000169",
+      "persona_id": "p-00127",
+      "tagged_text": "chào anh ⟦PERSON|trung⟧, em bên giao hàng gọi giao kiện ⟦NEG:ref_id|vn748291065⟧ về ⟦ADDRESS|19 trần hưng đạo, phường quy nhơn nam, tỉnh gia lai⟧ mà gọi số trên phiếu ⟦PHONE#a|0707***631⟧ không thấy bắt máy ạ\nừ mình đang đi vắng ngoài phố nên không nghe được, bạn để hàng lại ở bưu cục gần trung tâm văn hóa phường giúp mình nha\nmình đang chạy xe nên đọc giọng nói luôn nè, tên nhận hàng ⟦PERSON|đinh văn trung⟧, số mình nè ⟦PHONE#b|không bảy không bảy năm một một sáu ba một⟧, tầm bốn giờ chiều ngày ⟦NEG:non_dob_date|18/09/2025⟧ mình ghé lấy nha\ndạ vâng anh, em gửi hàng về bưu cục rồi ghi chú lại số này nha ⟦PHONE|0707511631⟧, chiều ⟦NEG:non_dob_date|18/09/2025⟧ anh ghé nhớ mang theo mã đơn ⟦NEG:ref_id|vn748291065⟧ để nhân viên đối chiếu là lấy được liền ạ\ncảm ơn bạn nhiều nha, chiều ghé tới nơi mình gọi liền",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84707511631"
+        },
+        {
+          "ref": "b",
+          "form": "obfuscated",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84707511631"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000171",
+      "persona_id": "p-01389",
+      "tagged_text": "Phieu ho tro ky thuat so ⟦NEG:ref_id|YC2026041938⟧\nNgay tiep nhan: ⟦NEG:non_dob_date|19/04/2026⟧\nKy thuat vien xu ly: ⟦PERSON|Tran Quoc Bao⟧\n\nThong tin thue bao:\n- Ho va ten khach hang: ⟦PERSON|Huynh Van Duy⟧\n- Ma thue bao: ⟦OTHER_ID|CTO151184721⟧\n- Goi cuoc dang su dung: ⟦NEG:product_code|VT200M⟧\n- So dien thoai lien he: ⟦PHONE|0986415273⟧\n- Dia chi thu dien tu: ⟦EMAIL|duyvhuynh1969@gmail.com⟧\n\nNoi dung su co:\nKhach hang bao mat ket noi mang cap quang tu sang nay. Bo phan ky thuat kiem tra nhat ky phien ket noi PPPoE voi ten dang nhap ⟦USERNAME|duyhuynh_69⟧. Thiet bi co ma nhan dang thiet bi ⟦DEVICE_ID|861977642262148⟧ van nhan tin hieu quang nhung ngat phien sau khi duoc cap phat dia chi IP ⟦IP_ADDRESS|118.253.57.15⟧.\n\nHuong xu ly:\nDa lam moi phien ket noi tu xa cho tai khoan ⟦USERNAME|duyhuynh_69⟧, goi dien cho anh ⟦PERSON|Duy⟧ xac nhan mang on dinh va gui thong bao qua dia chi thu dien tu ⟦EMAIL|duyvhuynh1969@gmail.com⟧.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000173",
+      "persona_id": "p-00589",
+      "tagged_text": "Ê soi giùm mik dòng bảng lương chốt ⟦NEG:non_dob_date|31/12/2025⟧ coi tính thuế đc chưa nha, ông ⟦PERSON|Lê Văn Quý⟧ lương quý 4 là ⟦FINANCIAL_INFO|48 triệu⟧ số nhận lương nè ⟦BANK_ACCOUNT|5888 5653 1542 08⟧ bảo hiểm đuôi ⟦SOCIAL_INSURANCE#a|9005⟧ mik tính r mà hổng bít có nhầm j ko nữa",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "8021099005"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000175",
+      "persona_id": "p-01915",
+      "tagged_text": "bien ban khao sat lap dat cap quang\nkhu vuc: ⟦NEG:place_name|thanh pho hue⟧\nloai yeu cau: lap moi duong truyen cap quang nha o\ngoi cuoc: ⟦NEG:product_code|cq150k⟧\ntinh trang ha tang: du dieu kien keo day tu tu cap gan nhat\nmuc 5: ⟦PHONE|0332.626.029⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000177",
+      "persona_id": null,
+      "tagged_text": "Ê mik mới đọc kỹ lại chính sách lãi suất tiết kiệm mới áp dụng từ ⟦NEG:non_dob_date|10/05/2026⟧ nè, mấy bữa nay ai cũng hỏi gói ⟦NEG:product_code|KM009N⟧ tính lãi sao á. Cho ai chưa bít thì theo quy định chung gửi kỳ hạn sáu tháng hay mười hai tháng đều tính bằng tiền gửi nhân lãi suất năm nhân số ngày thực gửi chia ba trăm sáu mươi lăm nha, ví dụ mức ⟦NEG:amount|46.700.000 VND⟧ gửi đủ kỳ hạn là đc hưởng trọn lãi lun. Còn ai cần tiền gấp mà rút trước hạn thì phần rút ra chỉ tính theo lãi suất ko kỳ hạn thấp xíu chứ hổng đc giữ lại j của mức lãi ban đầu đâu, chắc chắn mất phần chênh lệch r nên nhớ cân nhắc kỹ kỳ hạn kẻo rút sớm thiệt nhiều lắm zậy nha",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000179",
+      "persona_id": "p-00923",
+      "tagged_text": "Chao anh a, ben bo phan CSKH bao hiem nhan tin nhac phi dinh ky cho KH ⟦PERSON|Nguyen Anh Quy⟧ theo so HD ⟦NEG:ref_id|BH2026481952⟧ nha\nSo tien phi can dong ky nay la ⟦NEG:amount|3.450.000 dong⟧, han chot thanh toan den het ngay ⟦NEG:non_dob_date|25/05/2026⟧, anh nho dong som de HD duy tri hieu luc lien tuc a\nNeu can ho tro them cu goi tong dai ⟦NEG:hotline|19006824⟧ hoac nhan truc tiep tai day nhe\nDa em vua chuyen khoan xong roi a, em gui kem anh chup bien lai giao dich o tren, chi kiem tra giup em xem he thong da ghi nhan chua nha\nBen em nhan duoc anh bien lai roi a, dang doi soat khoan ⟦NEG:amount|3.450.000 dong⟧, khi nao he thong cap nhat xong se bao lai ngay cho anh nhe",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000183",
+      "persona_id": null,
+      "tagged_text": "HỢP ĐỒNG THUÊ NHÀ | LEASE AGREEMENT\nMẫu số : ⟦NEG:ref_id|HD2026454136⟧  | Trang l/2\nBÊN THUÊ : ⟦NEG:placeholder|__________⟧\nĐịa chỉ : ⟦NEG:placeholder|..........⟧\nĐIỀU KHOẢN CHUNG : Giá thuê là ⟦NEG:placeholder|[số tiền]⟧. The Tenant shall pay rent\non time. Phí dịch vụ cố định là ⟦NEG:amount|345k⟧. Both parties agree to these general terms.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

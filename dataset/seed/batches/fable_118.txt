@@ -1,0 +1,54 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8554778014, 8088111679. TAX_CODE, company: 3698422725, 0186622589. CARD_NUMBER: 9704056164104012 (domestic), 4774918207841809 (Visa).
+
+### Item ac-seed-000710
+Card:
+{
+ "axis_card_id": "ac-seed-000710",
+ "fmt": "document",
+ "domain": "realestate_utilities",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "upper",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "MARITAL_STATUS",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "provider_org"
+ ],
+ "scenario": "Hồ sơ vay mua nhà gửi ngân hàng gồm họ tên hai vợ chồng đồng sở hữu, tình trạng hôn nhân, nơi làm việc, chức vụ, thu nhập và số căn cước của từng người"
+}
+Persona (use it exactly):
+{"persona_id": "p-01972", "name": "Nguyễn Thị Sương", "gender": "female", "birth_year": 1994, "birth_province_code": "067", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000710",
+ "MARITAL_STATUS": "Đã kết hôn",
+ "NATIONAL_ID": "067194983179",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "spouse",
+   "name": "Hoàng Tuấn Nhật",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1987-06-10",
+   "NATIONAL_ID": "031087927390"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: co-owner spouse applying for home loan.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

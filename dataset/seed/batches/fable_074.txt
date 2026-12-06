@@ -1,0 +1,92 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8819959530, 8088821703. TAX_CODE, company: 3147422912, 0456499635. CARD_NUMBER: 9704498732077538 (domestic), 4986981276030922 (Visa).
+
+### Item ac-seed-000576
+Card:
+{
+ "axis_card_id": "ac-seed-000576",
+ "fmt": "form",
+ "domain": "education",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Phiếu theo dõi sức khỏe học đường của học sinh gồm họ tên, ngày sinh, giới tính, chiều cao cân nặng, bệnh mạn tính và số thẻ BHYT"
+}
+Persona (use it exactly):
+{"persona_id": "p-00093", "name": "Trần Cẩm Quỳnh", "gender": "female", "birth_year": 2009, "birth_province_code": "079", "carrier": "viettel", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000576",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "parent",
+   "name": "Trần Văn Trí",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1974-05-20"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: pupil in school health record.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000582
+Card:
+{
+ "axis_card_id": "ac-seed-000582",
+ "fmt": "support_ticket",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "long",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "EMAIL",
+  "ADDRESS",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Anh Công đặt hàng giao về công ty nên ghi tên cơ quan và tầng, nhưng bảo vệ không nhận hộ, shipper nhắn để thống nhất lại người nhận"
+}
+Persona (use it exactly):
+{"persona_id": "p-01376", "name": "Phan Hồng Công", "gender": "male", "birth_year": 1973, "birth_province_code": "093", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000582",
+ "EMAIL": "conghphan1973@gmail.com",
+ "ADDRESS": "số 258 đường Hùng Vương, phường Bàn Thạch, TP. Đà Nẵng",
+ "PHONE": "+84967097100",
+ "notes": [
+  "The persona's part in this scene: Mr Cong ordering to office."
+ ]
+}

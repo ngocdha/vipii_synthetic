@@ -1,0 +1,71 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8118840110, 8307902179. TAX_CODE, company: 3600858035, 3168786660. CARD_NUMBER: 9704189657510153 (domestic), 4259061441285683 (Visa).
+
+### Item ac-astra-train-000259
+Card:
+{
+ "axis_card_id": "ac-astra-train-000259",
+ "fmt": "log",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "mixed",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PHONE",
+  "PERSON",
+  "LOCATION",
+  "EMAIL",
+  "USERNAME",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "amount",
+  "hotline"
+ ],
+ "scenario": "Thẻ tín dụng của khách bị tạm khóa vì giao dịch nước ngoài bất thường, ngân hàng gửi tin nhắn xác minh và ghi log địa chỉ IP thực hiện"
+}
+Persona (use it exactly):
+{"persona_id": "p-01085", "name": "Lê Hữu Quý", "gender": "male", "birth_year": 1985, "birth_province_code": "079", "carrier": "viettel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000259",
+ "CARD_NUMBER": "5445940037685202",
+ "PHONE": "+84343518865",
+ "EMAIL": "hquy.le@gmail.com",
+ "USERNAME": "quy8530",
+ "LOOKALIKES": {
+  "amount": "39.100.000 VND",
+  "hotline": "1900637659"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Phạm Lan Mai Hà",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1995-04-24",
+   "CARD_NUMBER": "4219720961916170",
+   "PHONE": "+84931991420",
+   "EMAIL": "phamlmha06@yahoo.com.vn",
+   "USERNAME": "ha.pham67",
+   "card": "visa",
+   "bank": "VIB"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: credit card holder.",
+  "CARD_NUMBER is an international Mastercard card.",
+  "Write these yourself, fitting the scenario: LOCATION, FINANCIAL_INFO.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

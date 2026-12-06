@@ -1,0 +1,66 @@
+{"records": [
+  {
+    "axis_card_id": "ac-seed-000538",
+    "persona_id": "p-01992",
+    "tagged_text": "{\n  \"mo_ta\": \"file seed cho bang benh_nhan o moi truong test, chi nap 1 dong mau de thu man hinh tiep don\",\n  \"ticket\": \"⟦NEG:ref_id|his-2417⟧\",\n  \"bang\": \"benh_nhan\",\n  \"moi_truong\": \"test\",\n  \"ghi_chu\": \"ho ten, ma bn, so the bhyt va sdt de placeholder, script tu sinh khi chay seed\",\n  \"rows\": [\n    {\n      \"stt\": 1,\n      \"ho_ten\": \"⟦NEG:placeholder|{{ho_ten}}⟧\",\n      \"ns\": \"⟦DATE_OF_BIRTH|1997-01-11⟧\",\n      \"ma_bn\": \"⟦NEG:placeholder|{{ma_bn}}⟧\",\n      \"the_bhyt\": \"⟦NEG:placeholder|{{so_the_bhyt}}⟧\",\n      \"sdt\": \"⟦NEG:placeholder|{{sdt}}⟧\",\n      \"khoa\": \"noi tong hop\",\n      \"goi_kham\": \"⟦NEG:product_code|gk-tq02⟧\",\n      \"phieu_kham\": \"⟦NEG:ref_id|pk-2603-00418⟧\",\n      \"trang_thai\": \"cho kham\",\n      \"ngay_tao\": \"⟦NEG:non_dob_date|2026-03-18 09:12:44⟧\"\n    }\n  ]\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000540",
+    "persona_id": null,
+    "tagged_text": "Ae ơi mk đang viết hàm tính phí vc theo cân nặng vs vùng giao nè. Chạy thử mã ⟦NEG:product_code|SP505-A⟧ nặng 3kg giao vùng 2 mà nó ra ⟦NEG:amount|14.200.000 VND⟧ lun, sai bét r. Chỗ sđt ng nhận mk để tạm ⟦NEG:placeholder|09xxxxxxxx⟧ thui. Ai bít lỗi j chỉ mk vs, mò hoài hok ra",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000544",
+    "persona_id": "p-00699",
+    "tagged_text": "MUC,NOI DUNG,GHI CHU\nSO HOA DON,⟦NEG:ref_id|00002187⟧,Ky hieu 2C26TTN\nNGAY LAP,⟦NEG:non_dob_date|01/12/2026⟧,Ky thanh toan thang 12/2026\nBEN CHO THUE,⟦PERSON|NGUYEN VAN THANG⟧,Chu nha\nMA SO THUE BEN CHO THUE,⟦TAX_CODE|8999.520.161⟧,\nDIA CHI BEN CHO THUE,\"⟦ADDRESS|17 Tran Phu, phuong Nam Nha Trang, tinh Khanh Hoa⟧\",\nBEN THUE,⟦PERSON|TRAN MAI THUONG⟧,Ca nhan kinh doanh\nMA SO THUE BEN THUE,⟦TAX_CODE|8885.945.040⟧,\nDIA CHI NHA THUE,\"⟦ADDRESS|168/39/17 Nguyen Thong, phuong Ban Co, TP. Ho Chi Minh⟧\",Dong thoi la dia diem kinh doanh\nDIA CHI THU DIEN TU,⟦EMAIL|mthuong.tran@outlook.com⟧,Nhan hoa don dien tu\nTIEN THUE NHA THANG 12,⟦NEG:amount|18.500.000 dong⟧,Theo hop dong so ⟦NEG:ref_id|07/2025/HDTN⟧\nTIEN DIEN NUOC THANG 11,⟦NEG:amount|1.240.000 dong⟧,\nCONG NO KY TRUOC,⟦FINANCIAL_INFO|9.250.000 dong⟧,Ben thue con no tu thang 10\nSO TAI KHOAN NHAN (7 SO DAU),⟦BANK_ACCOUNT#a|0381.184⟧,Ngan hang OCB\nSO TAI KHOAN NHAN (6 SO CUOI),⟦BANK_ACCOUNT#a|333.154⟧,Chu tai khoan ⟦PERSON|NGUYEN VAN THANG⟧\nTAI KHOAN CHUYEN TIEN,4 so cuoi ⟦BANK_ACCOUNT#b|5176⟧,Ngan hang MB cua ben thue",
+    "attrs": [
+      {"ref": "a", "form": "split", "disclosed": true, "owner": "person", "normalized": "0381184333154"},
+      {"ref": "b", "form": "partial", "disclosed": true, "owner": "person", "normalized": "279935185176"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000548",
+    "persona_id": "p-01652",
+    "tagged_text": "mã yêu cầu: #⟦NEG:ref_id|yc-2291847⟧\nchủ đề: nhờ soạn đơn khiếu nại tài khoản game bị khóa oan\nnội dung:\ntrợ lý ơi soạn giúp mình cái đơn khiếu nại gửi nhà phát hành với, tài khoản mình bị khóa oan từ tối ⟦NEG:non_dob_date|28/11⟧ mà hỏi hỗ trợ thì bạn nhân viên tên ⟦PERSON|duy⟧ chỉ trả lời chung chung là phát hiện đăng nhập bất thường thôi. mình có dùng phần mềm gian lận gì đâu, chơi 4 năm nay rồi nha. thông tin mình dán dưới đây, bạn đưa hết vào đơn giúp mình:\n- họ tên chủ tài khoản: ⟦PERSON|trần văn kỳ⟧, ⟦AGE|38⟧ tuổi\n- tên đăng nhập: ⟦USERNAME|ky_vn88⟧\n- địa chỉ email đăng ký: ⟦EMAIL|kyy88@gmail.com⟧\n- địa chỉ ip hay đăng nhập: ⟦IP_ADDRESS|118.172.34.29⟧\n- mã thiết bị (imei điện thoại): ⟦DEVICE_ID|861393791164038⟧\nlần đăng nhập cuối mình vẫn nhập đúng mã otp ⟦NEG:otp|730418⟧ gửi về email, được 10 phút là bị văng luôn. trước đó mình có nạp gói tháng, mã giao dịch ⟦NEG:ref_id|np2611884073⟧. viết giọng lịch sự mà cứng rắn chút nhé, cuối đơn ký tên ⟦PERSON|kỳ⟧ là được ạ.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000550",
+    "persona_id": "p-01931",
+    "tagged_text": "khach: e oi cho c hoi xiu, bac c xai sim ⟦NEG:provider_org|viettel⟧ dk bang cmnd 9 so tu hoi xua lac, h muon cap nhat sang cccd gan chip thi lam sao z\nnv: da e chao c, e la ⟦PERSON|my⟧ ben cskh nha. c cho e xin ho ten chu thue bao vs so cmnd cu de e doi chieu a\nkhach: bac ten ⟦PERSON|hoang thi xuan⟧, nam nay ⟦AGE|60⟧ tuoi r. cmnd: ⟦OLD_NATIONAL_ID|370.472.538⟧\nnv: da e ktra r, thong tin khop vs ho so dk cu cua bac ⟦PERSON|xuan⟧ nha c. h c chup 2 mat cccd gan chip vs 1 hinh chan dung cua bac gui qua day la e cap nhat lun, k can ra cua hang dau a\nkhach: uh de toi c qua nha bac chup r gui nha. ma bac dang xai goi ⟦NEG:product_code|sd90⟧ co bi mat k e\nnv: da k mat dau c oi, goi ⟦NEG:product_code|sd90⟧ vs tien trong tk van giu nguyen. cap nhat xong bac nhan dc tin nhan bao la xong a\nkhach: cam on e nhiu nha",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000552",
+    "persona_id": "p-00502",
+    "tagged_text": "Chào anh chị, tôi là ⟦PERSON|Trần Văn Tú⟧. Hộ chiếu của tôi sắp hết hạn vào tháng 2 năm sau, xin hỏi thủ tục làm hộ chiếu mới thế nào ạ?\nSố hộ chiếu cũ là ⟦PASSPORT|C1671145⟧, số căn cước công dân ⟦NATIONAL_ID|080 075 370 021⟧, sinh ngày ⟦DATE_OF_BIRTH|17/03/1975⟧. Số điện thoại liên hệ của tôi là ⟦PHONE|0382 619 542⟧.\nChào ông ⟦PERSON|Tú⟧. Đã kiểm tra, dữ liệu căn cước số ⟦NATIONAL_ID#a|080 075 *** 021⟧ hợp lệ nên ông nộp hồ sơ trực tuyến trên Cổng dịch vụ công được, không cần đến trực tiếp. Lệ phí cấp mới là ⟦NEG:amount|200.000 đồng⟧.\nKết quả xử lý sẽ nhắn về số điện thoại đuôi ⟦PHONE#b|542⟧ ông vừa cung cấp. Cần hỗ trợ thêm ông gọi tổng đài ⟦NEG:hotline|1900 0368⟧.",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "080075370021"},
+      {"ref": "b", "form": "partial", "disclosed": true, "owner": "person", "normalized": "+84382619542"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000554",
+    "persona_id": null,
+    "tagged_text": "Subject: Data plans this month\nFrom: ⟦NEG:provider_org|Viettel Telecom⟧\n\nDear customers,\n\nThis month's data plans:\n- ⟦NEG:product_code|KM148N⟧: 8GB per day, valid 90 days, ⟦NEG:amount|533.000 VND⟧. To register, text KM148N to 191.\n- ⟦NEG:product_code|ST90N⟧: 4GB per day, valid 30 days, ⟦NEG:amount|90.000 VND⟧. Text ST90N to 191.\n\nFor details, call ⟦NEG:hotline|18000373⟧.\n\nRegards,\n⟦NEG:provider_org|Viettel⟧ Customer Care",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000556",
+    "persona_id": "p-01081",
+    "tagged_text": "Ticket ID: ⟦NEG:ref_id|CS-7729341⟧\nChannel: Chat\nCustomer: ⟦PERSON|Pham Thi Trang⟧\nPhone: ⟦PHONE|+84 982 626 569⟧\nEmail: ⟦EMAIL|trang.pham@zoho.com⟧\nCard no.: ⟦CARD_NUMBER|4763 4501 0209 2760⟧\nSubject: Nhap sai OTP khi chuyen tien hoc phi\nMessage:\nEm ơi chị ⟦PERSON|Trang⟧ đây, sáng nay chị vào ⟦NEG:name_as_word|trang web⟧ internet banking chuyển ⟦NEG:amount|23.500.000đ⟧ học phí kỳ 2 cho con gái là ⟦PERSON|Khánh Linh⟧ ở ⟦ORGANIZATION|Đại học Thăng Long⟧, mà gõ nhầm mã OTP 3 lần nên bị báo lỗi, giao dịch ⟦NEG:ref_id|FT26339417285⟧ treo luôn. Mã cuối gửi về máy chị là ⟦NEG:otp|418276⟧ nhưng chị nhập lộn 2 số cuối. Giờ chị login lại thấy số dư vẫn còn ⟦FINANCIAL_INFO|64.300.000đ⟧, chưa bị trừ, nhưng chức năng chuyển tiền bị khóa. Em check giúp rồi hướng dẫn chị mở lại với nha, thứ 6 này hết hạn nộp rồi. Thẻ Visa đuôi ⟦CARD_NUMBER#a|2760⟧ của chị có bị ảnh hưởng gì không em?\nAgent note: KH da xac thuc dung phone va email dang ky. Da mo khoa OTP, huong dan KH thuc hien lai giao dich.",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "4763450102092760"}
+    ],
+    "persona": null
+  }
+]}

@@ -1,0 +1,41 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8582931835, 8941756258. TAX_CODE, company: 3712069078, 3743248479. CARD_NUMBER: 9704038763319704 (domestic), 4588221858856416 (Visa).
+
+### Item ac-seed-000103
+Card:
+{
+ "axis_card_id": "ac-seed-000103",
+ "fmt": "document",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "single",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "scenario": "Sinh viên tên Giang quê ở Kiên Giang nhờ trợ lý AI dịch CV tiếng Việt sang tiếng Anh, CV có ngày sinh, điện thoại, email, giới tính và trường đang học"
+}
+Persona (use it exactly):
+{"persona_id": "p-01088", "name": "Đàm Như Giang", "gender": "female", "birth_year": 2004, "birth_province_code": "004", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000103",
+ "PHONE": "+84349357090",
+ "notes": [
+  "The persona's part in this scene: Giang, university student."
+ ]
+}

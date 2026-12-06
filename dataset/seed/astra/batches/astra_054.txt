@@ -1,0 +1,124 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8597992407, 8656586696. TAX_CODE, company: 0146674799, 3661964538. CARD_NUMBER: 9704327517941164 (domestic), 4377566382478664 (Visa).
+
+### Item ac-astra-train-000218
+Card:
+{
+ "axis_card_id": "ac-astra-train-000218",
+ "fmt": "document",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "name_as_word",
+  "product_code"
+ ],
+ "scenario": "Anh Thành ở thành phố Huế yêu cầu lắp cáp quang cho nhà mới, kỹ thuật viên ghi biên bản khảo sát gồm họ tên, địa chỉ và số liên hệ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01570", "name": "Lê Văn Thành", "gender": "male", "birth_year": 1966, "birth_province_code": "022", "carrier": "viettel", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000218",
+ "LOOKALIKES": {
+  "product_code": "SP204-A"
+ },
+ "notes": [
+  "The persona's part in this scene: Mr Thanh ordering fibre."
+ ]
+}
+
+### Item ac-astra-train-000219
+Card:
+{
+ "axis_card_id": "ac-astra-train-000219",
+ "fmt": "multi_turn",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "product_code",
+  "hotline",
+  "amount"
+ ],
+ "scenario": "Bài hướng dẫn chung cách tra cứu dung lượng 4G còn lại bằng cú pháp tin nhắn hoặc ứng dụng, trả lời theo câu hỏi thường gặp"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "MX081", "hotline": "1900066220", "amount": "29.200.000 VND"}
+
+### Item ac-astra-train-000220
+Card:
+{
+ "axis_card_id": "ac-astra-train-000220",
+ "fmt": "multi_turn",
+ "domain": "realestate_utilities",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONAL_ID",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Người thuê dán toàn văn hợp đồng thuê nhà vào trợ lý AI, nhờ tóm tắt nghĩa vụ hai bên và chỉ ra điều khoản bất lợi về tiền cọc và phạt vi phạm"
+}
+Persona (use it exactly):
+{"persona_id": "p-01408", "name": "Trần Văn Triết", "gender": "male", "birth_year": 1994, "birth_province_code": "012", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000220",
+ "NATIONAL_ID": "012094989378",
+ "PHONE": "+84379183101",
+ "LOOKALIKES": {
+  "amount": "545.000đ"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Lê Phúc Thịnh",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1980-07-08",
+   "NATIONAL_ID": "001080038540",
+   "PHONE": "+84935249933"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: tenant reviewing lease.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

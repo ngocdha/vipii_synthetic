@@ -1,0 +1,119 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8322721794, 8798975641. TAX_CODE, company: 3759742813, 3708094184. CARD_NUMBER: 9704058787573482 (domestic), 4394506745885907 (Visa).
+
+### Item ac-astra-testood-000028
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000028",
+ "fmt": "sms_zalo",
+ "domain": "ecommerce",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "ADDRESS",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "name_as_word",
+  "ref_id"
+ ],
+ "scenario": "Anh Trung đi vắng nên nhờ bưu tá để hàng ở bưu cục gần trung tâm văn hóa phường, nhắn tên, số điện thoại và giờ có thể đến lấy"
+}
+Persona (use it exactly):
+{"persona_id": "p-00127", "name": "Đinh Văn Trung", "gender": "male", "birth_year": 1994, "birth_province_code": "052", "carrier": "mobifone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000028",
+ "PHONE": "+84707511631",
+ "ADDRESS": "19 Trần Hưng Đạo, phường Ghềnh Ráng, thành phố Quy Nhơn, tỉnh Bình Định",
+ "OTHER_ID": {
+  "kind": "mã khách hàng",
+  "value": "KH71751034"
+ },
+ "LOOKALIKES": {
+  "ref_id": "DH2026790251"
+ },
+ "notes": [
+  "The persona's part in this scene: Mr Trung parcel pickup."
+ ]
+}
+
+### Item ac-astra-testood-000033
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000033",
+ "fmt": "ocr",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Người dân điền tờ khai xin cấp phiếu lý lịch tư pháp số 2 để làm hồ sơ xin việc, khai họ tên, ngày sinh, căn cước, nơi thường trú và án tích"
+}
+Persona (use it exactly):
+{"persona_id": "p-00936", "name": "Phạm Văn Lợi", "gender": "male", "birth_year": 1990, "birth_province_code": "036", "carrier": "vinaphone", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000033",
+ "LOOKALIKES": {
+  "non_dob_date": "20/08/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: citizen applying for criminal record certificate."
+ ]
+}
+
+### Item ac-astra-testood-000035
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000035",
+ "fmt": "chat_turn",
+ "domain": "insurance",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "hotline",
+  "place_name",
+  "provider_org"
+ ],
+ "scenario": "Hướng dẫn các bước báo tai nạn khi xảy ra va chạm: gọi hotline, chụp ảnh hiện trường, không di chuyển xe; trợ lý trả lời chung cho người hỏi"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"hotline": "19008399"}

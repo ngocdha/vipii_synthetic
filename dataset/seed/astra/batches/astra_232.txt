@@ -1,0 +1,53 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8405651854, 8427345018. TAX_CODE, company: 3154147569, 3626168540. CARD_NUMBER: 9704156078571031 (domestic), 4720294424158475 (Visa).
+
+### Item ac-astra-train-000273
+Card:
+{
+ "axis_card_id": "ac-astra-train-000273",
+ "fmt": "multi_turn",
+ "domain": "hr",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dashed",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BANK_ACCOUNT",
+  "ORGANIZATION",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Nhân viên khiếu nại bị trừ lương sai tháng trước, gửi ticket cho phòng nhân sự kèm mã nhân viên, phiếu lương và yêu cầu hoàn trả về số tài khoản ngân hàng"
+}
+Persona (use it exactly):
+{"persona_id": "p-01059", "name": "Nguyễn Mạnh Bảo", "gender": "male", "birth_year": 2000, "birth_province_code": "001", "carrier": "vinaphone", "bank": "OCB", "occupation": "kỹ sư xây dựng", "employer": "Công ty Cổ phần Nội thất Minh Long"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000273",
+ "BANK_ACCOUNT": "7838831371261",
+ "ORGANIZATION": "Công ty Cổ phần Nội thất Minh Long",
+ "OTHER_ID": {
+  "kind": "mã nhân viên",
+  "value": "NV63097"
+ },
+ "LOOKALIKES": {
+  "ref_id": "DH2026677906",
+  "non_dob_date": "09/08/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: employee disputing salary deduction."
+ ]
+}

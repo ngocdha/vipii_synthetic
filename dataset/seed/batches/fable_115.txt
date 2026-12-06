@@ -1,0 +1,41 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8362289725, 8328712838. TAX_CODE, company: 0412344842, 3571315881. CARD_NUMBER: 9704059315435467 (domestic), 4637736205802053 (Visa).
+
+### Item ac-seed-000666
+Card:
+{
+ "axis_card_id": "ac-seed-000666",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "single",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "NATIONALITY"
+ ],
+ "negatives_required": [
+  "product_code",
+  "ref_id"
+ ],
+ "scenario": "Hướng dẫn viên du lịch dán ảnh quét danh sách đoàn khách vào trợ lý AI nhờ trích họ tên, số hộ chiếu, giới tính, ngày sinh, quốc tịch thành bảng"
+}
+Persona (use it exactly):
+{"persona_id": "p-01676", "name": "Vũ Tường Liên", "gender": "female", "birth_year": 2000, "birth_province_code": "001", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000666",
+ "NATIONALITY": "Việt Nam",
+ "notes": [
+  "The persona's part in this scene: tour group member."
+ ]
+}

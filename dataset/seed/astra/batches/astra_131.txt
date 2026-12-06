@@ -1,0 +1,52 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8886898114, 8174970441. TAX_CODE, company: 0138443149, 0590690561. CARD_NUMBER: 9704487999687436 (domestic), 4601504535154559 (Visa).
+
+### Item ac-astra-train-000045
+Card:
+{
+ "axis_card_id": "ac-astra-train-000045",
+ "fmt": "email",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "AGE",
+  "EMAIL",
+  "JOB_TITLE",
+  "SEXUAL_ORIENTATION",
+  "HEALTH"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "provider_org"
+ ],
+ "scenario": "Người dùng nhờ trợ lý AI soạn thư gửi bác sĩ tâm lý mô tả tình trạng lo âu, tự nhận là song tính, kèm tên, tuổi và nghề nghiệp"
+}
+Persona (use it exactly):
+{"persona_id": "p-01397", "name": "Nguyễn Diệu Giang", "gender": "female", "birth_year": 1992, "birth_province_code": "046", "carrier": "mobifone", "bank": "MSB", "occupation": "bác sĩ", "employer": "Phòng khám Đa khoa An Khang"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000045",
+ "AGE": "34",
+ "EMAIL": "giang.nguyen92@outlook.com",
+ "JOB_TITLE": "bác sĩ",
+ "LOOKALIKES": {
+  "non_dob_date": "07/07/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: bisexual user with anxiety.",
+  "Write these yourself, fitting the scenario: SEXUAL_ORIENTATION, HEALTH."
+ ]
+}

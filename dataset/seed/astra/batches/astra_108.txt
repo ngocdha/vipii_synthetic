@@ -1,0 +1,118 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8239884916, 8338665023. TAX_CODE, company: 0518899812, 0550983716. CARD_NUMBER: 9704233064295055 (domestic), 4173781198941427 (Visa).
+
+### Item ac-astra-test-000057
+Card:
+{
+ "axis_card_id": "ac-astra-test-000057",
+ "fmt": "sms_zalo",
+ "domain": "legal",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "place_name"
+ ],
+ "scenario": "Tòa án nhân dân gửi tin Zalo nhắc đương sự dự phiên xét xử, nêu họ tên, địa chỉ nhận giấy triệu tập, số điện thoại và tên tòa thụ lý"
+}
+Persona (use it exactly):
+{"persona_id": "p-00549", "name": "Thái Văn Minh", "gender": "male", "birth_year": 1986, "birth_province_code": "048", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000057",
+ "PHONE": "+84325876859",
+ "LOOKALIKES": {
+  "non_dob_date": "28/12/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: litigant summoned to court."
+ ]
+}
+
+### Item ac-astra-test-000058
+Card:
+{
+ "axis_card_id": "ac-astra-test-000058",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OTHER_ID",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "product_code"
+ ],
+ "scenario": "Khách nhắn shop xin đổi địa chỉ giao hàng của đơn vừa đặt vì chuyển nhà, đọc lại họ tên người nhận, số điện thoại và địa chỉ mới"
+}
+Persona (use it exactly):
+{"persona_id": "p-00557", "name": "Thái Ngọc Thi", "gender": "female", "birth_year": 1995, "birth_province_code": "079", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000058",
+ "OTHER_ID": {
+  "kind": "mã thành viên",
+  "value": "VIP5027671"
+ },
+ "PHONE": "+84961928905",
+ "LOOKALIKES": {
+  "product_code": "ST224-A"
+ },
+ "notes": [
+  "The persona's part in this scene: online shopper.",
+  "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+ ]
+}
+
+### Item ac-astra-test-000059
+Card:
+{
+ "axis_card_id": "ac-astra-test-000059",
+ "fmt": "chat_turn",
+ "domain": "healthcare",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date",
+  "placeholder"
+ ],
+ "scenario": "Log hệ thống HIS ghi lỗi timeout khi gọi dịch vụ kê đơn điện tử, chỉ có mã lỗi, tên module và thời điểm, không có dữ liệu bệnh nhân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "TK2026274496", "non_dob_date": "23/04/2026"}

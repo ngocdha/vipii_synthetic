@@ -1,0 +1,62 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8414779787, 8598996355. TAX_CODE, company: 0530114362, 4020913559. CARD_NUMBER: 9704156502319692 (domestic), 4722512807612224 (Visa).
+
+### Item ac-astra-train-000172
+Card:
+{
+ "axis_card_id": "ac-astra-train-000172",
+ "fmt": "llm_output",
+ "domain": "healthcare",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "GENDER",
+  "HEALTH",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "scenario": "Anh chồng dán kết quả siêu âm của vợ đang mang thai vào chat, hỏi trợ lý AI các chỉ số có ổn không, có kèm tuổi, tình trạng hôn nhân và mã bệnh nhân"
+}
+Persona (use it exactly):
+{"persona_id": "p-01531", "name": "Từ Thu Xuân", "gender": "female", "birth_year": 1997, "birth_province_code": "089", "carrier": "mobifone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000172",
+ "GENDER": "Nữ",
+ "OTHER_ID": {
+  "kind": "mã bệnh nhân",
+  "value": "BN58699765"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "14/09/2026",
+  "amount": "193k"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "spouse",
+   "name": "Dương Thanh Minh",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1992-12-28"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the pregnant wife whose scan is pasted.",
+  "Write these yourself, fitting the scenario: HEALTH.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

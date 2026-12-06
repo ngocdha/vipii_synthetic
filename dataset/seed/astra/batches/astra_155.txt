@@ -1,0 +1,51 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8153045877, 8322947537. TAX_CODE, company: 0264097717, 0268249914. CARD_NUMBER: 9704184660863509 (domestic), 4461265321022058 (Visa).
+
+### Item ac-astra-train-000177
+Card:
+{
+ "axis_card_id": "ac-astra-train-000177",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "ADDRESS",
+  "PHONE",
+  "GENDER"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "scenario": "Sinh viên tên Giang quê ở Kiên Giang nhờ trợ lý AI dịch CV tiếng Việt sang tiếng Anh, CV có ngày sinh, điện thoại, email, giới tính và trường đang học"
+}
+Persona (use it exactly):
+{"persona_id": "p-01388", "name": "Nguyễn Gia Giang", "gender": "female", "birth_year": 2008, "birth_province_code": "079", "carrier": "viettel", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000177",
+ "DATE_OF_BIRTH": "2008-09-11",
+ "ADDRESS": "264 đường Hoàng Hoa Thám, phường Tân Bình, TP. Hồ Chí Minh",
+ "PHONE": "+84386061886",
+ "GENDER": "Nữ",
+ "LOOKALIKES": {
+  "non_dob_date": "14/08/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: Giang, university student."
+ ]
+}

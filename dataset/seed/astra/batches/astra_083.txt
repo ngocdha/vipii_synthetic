@@ -1,0 +1,130 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8399125674, 8071185908. TAX_CODE, company: 0554971292, 3706447557. CARD_NUMBER: 9704260989001698 (domestic), 4768238692634611 (Visa).
+
+### Item ac-astra-train-000334
+Card:
+{
+ "axis_card_id": "ac-astra-train-000334",
+ "fmt": "llm_output",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date",
+  "product_code"
+ ],
+ "scenario": "Trích đoạn chính sách lãi suất tiền gửi tiết kiệm theo kỳ hạn, nêu cách tính lãi và quy định rút trước hạn"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "836.000đ", "non_dob_date": "27/07/2026", "product_code": "MX135K"}
+
+### Item ac-astra-train-000335
+Card:
+{
+ "axis_card_id": "ac-astra-train-000335",
+ "fmt": "sms_zalo",
+ "domain": "legal",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "EMAIL",
+  "PHONE",
+  "ORGANIZATION"
+ ],
+ "negatives_required": [
+  "name_as_word",
+  "provider_org"
+ ],
+ "scenario": "Khách tên Tài chat trên trang web của văn phòng luật hỏi về tranh chấp hợp đồng mua bán tài sản, để lại số điện thoại, email và tên công ty"
+}
+Persona (use it exactly):
+{"persona_id": "p-01617", "name": "Phan Thanh Bá Tài", "gender": "male", "birth_year": 1998, "birth_province_code": "038", "carrier": "viettel", "bank": "VIB", "occupation": "điều dưỡng", "employer": "Trung tâm Y tế xã Hoằng Hóa"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000335",
+ "EMAIL": "tai.phan@vnn.vn",
+ "PHONE": "+84347946179",
+ "ORGANIZATION": "Trung tâm Y tế xã Hoằng Hóa",
+ "notes": [
+  "The persona's part in this scene: Tai, law firm website visitor."
+ ]
+}
+
+### Item ac-astra-train-000336
+Card:
+{
+ "axis_card_id": "ac-astra-train-000336",
+ "fmt": "sms_zalo",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Nhân viên nhắn nhóm Zalo phòng nhân sự nhờ thêm con nhỏ vào gói bảo hiểm sức khỏe của công ty, đưa họ tên, ngày sinh của con và mã nhân viên của mình"
+}
+Persona (use it exactly):
+{"persona_id": "p-00874", "name": "Nguyễn Tường Thanh", "gender": "female", "birth_year": 1995, "birth_province_code": "079", "carrier": "itel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000336",
+ "DATE_OF_BIRTH": "1995-01-20",
+ "OTHER_ID": {
+  "kind": "mã nhân viên",
+  "value": "EMP-30045"
+ },
+ "LOOKALIKES": {
+  "ref_id": "GD2026013650",
+  "non_dob_date": "27/10/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "child",
+   "name": "Bạch Thị Mai",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2024-09-27"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the employee adding a young child to the company health plan.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

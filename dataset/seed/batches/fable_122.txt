@@ -1,0 +1,68 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8069024646, 8943387013. TAX_CODE, company: 4092827972, 0339019966. CARD_NUMBER: 9704168860863732 (domestic), 4437941786344804 (Visa).
+
+### Item ac-seed-000808
+Card:
+{
+ "axis_card_id": "ac-seed-000808",
+ "fmt": "document",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "xlong",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "LICENSE_PLATE",
+  "NATIONAL_ID",
+  "DATE_OF_BIRTH",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Văn phòng công chứng soạn giấy ủy quyền cho em ruột đứng ra bán xe, ghi họ tên, ngày sinh, căn cước, địa chỉ hai bên và biển số xe"
+}
+Persona (use it exactly):
+{"persona_id": "p-01971", "name": "Nguyễn Viết Chí Kiên", "gender": "male", "birth_year": 2003, "birth_province_code": "014", "carrier": "vinaphone", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000808",
+ "LICENSE_PLATE": "26D-480.15",
+ "NATIONAL_ID": "014203919885",
+ "DATE_OF_BIRTH": "2003-05-23",
+ "ADDRESS": "211 Điện Biên, phường Tô Hiệu, tỉnh Sơn La",
+ "ORG": {
+  "name": "Công ty Cổ phần Gỗ Trường Sơn Xanh",
+  "TAX_CODE": "3786784410",
+  "PHONE": "+842437092720",
+  "ADDRESS": "P.2102 tòa D4, số 70 Lê Trọng Tấn, phường Kiến Hưng, Hà Nội"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "sibling",
+   "name": "Hoàng Thanh Dung",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1991-04-17",
+   "LICENSE_PLATE": "26B-315.47",
+   "NATIONAL_ID": "035191832784",
+   "ADDRESS": "tổ 7, 231 3 Tháng 2, phường Chiềng Sinh, tỉnh Sơn La"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: vehicle seller granting authorization.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

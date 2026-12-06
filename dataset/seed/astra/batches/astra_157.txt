@@ -1,0 +1,61 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8142338198, 8839008685. TAX_CODE, company: 3590576448, 3620386599. CARD_NUMBER: 9704263175390677 (domestic), 4197577123926588 (Visa).
+
+### Item ac-astra-train-000188
+Card:
+{
+ "axis_card_id": "ac-astra-train-000188",
+ "fmt": "log",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "split"
+ ],
+ "labels_required": [
+  "USERNAME",
+  "PHONE",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "otp"
+ ],
+ "scenario": "Khách báo tài khoản sàn thương mại bị người lạ đăng nhập, gửi email kèm tên đăng nhập, địa chỉ IP lạ và mã thiết bị trong thông báo bảo mật"
+}
+Persona (use it exactly):
+{"persona_id": "p-01123", "name": "Mai Thị Thắm", "gender": "female", "birth_year": 1968, "birth_province_code": "079", "carrier": "viettel", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000188",
+ "USERNAME": "tham.mai69",
+ "PHONE": "+84334392294",
+ "EMAIL": "mai.tham.68@gmail.com",
+ "LOOKALIKES": {
+  "otp": "627252"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Lê Thị Giang",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1971-02-26",
+   "USERNAME": "giang7138",
+   "PHONE": "+84363898240",
+   "EMAIL": "giang.le59@gmail.com"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: marketplace account owner.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

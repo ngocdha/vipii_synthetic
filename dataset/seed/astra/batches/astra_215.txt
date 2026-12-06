@@ -1,0 +1,47 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8007285158, 8985830269. TAX_CODE, company: 0452808459, 3678147478. CARD_NUMBER: 9704435026780856 (domestic), 4750962704608483 (Visa).
+
+### Item ac-astra-train-000030
+Card:
+{
+ "axis_card_id": "ac-astra-train-000030",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "xlong",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "SEXUAL_ORIENTATION",
+  "AGE"
+ ],
+ "negatives_required": [
+  "place_name",
+  "name_as_word"
+ ],
+ "scenario": "Người dùng tâm sự với trợ lý AI rằng mình là người đồng tính, phân vân có nên nói với bố mẹ theo đạo Công giáo ở quê hay không, kể tên, tuổi và nơi ở"
+}
+Persona (use it exactly):
+{"persona_id": "p-00807", "name": "Nguyễn Xuân Huyền", "gender": "female", "birth_year": 1994, "birth_province_code": "042", "carrier": "wintel", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000030",
+ "ADDRESS": "ấp Hòa Mỹ, xã Thạnh Quới, huyện Mỹ Xuyên, tỉnh Sóc Trăng",
+ "AGE": "32",
+ "notes": [
+  "The persona's part in this scene: gay user confiding in AI.",
+  "Write these yourself, fitting the scenario: SEXUAL_ORIENTATION."
+ ]
+}

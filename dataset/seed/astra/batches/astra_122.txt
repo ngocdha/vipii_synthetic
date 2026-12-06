@@ -1,0 +1,100 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8144280673, 8144352977. TAX_CODE, company: 0329368460, 0368337201. CARD_NUMBER: 9704221399270265 (domestic), 4674491754916045 (Visa).
+
+### Item ac-astra-testood-000051
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000051",
+ "fmt": "chat_turn",
+ "domain": "insurance",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "product_code",
+  "non_dob_date"
+ ],
+ "scenario": "Ticket nội bộ báo màn hình tra cứu hợp đồng của nhân viên chạy chậm vào giờ cao điểm, kèm thời gian xảy ra và thời gian phản hồi trung bình"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "YC2026427965", "product_code": "GOI951", "non_dob_date": "27/02/2026", "notes": ["Keep this message very brief (10-25 words), like a real quick chat or SMS."]}
+
+### Item ac-astra-testood-000054
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000054",
+ "fmt": "code",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "product_code",
+  "placeholder"
+ ],
+ "scenario": "Lập trình viên nhờ trợ lý AI viết hàm tính thời hiệu khởi kiện từ ngày phát sinh tranh chấp, ví dụ chỉ dùng ngày giả định và loại vụ việc",
+ "disclosed_example": true
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "07/04/2026", "product_code": "KM551N", "notes": ["Include 1-2 format-example or sample-data PII-shaped values tagged disclosed: false (no disclosed PII)."]}
+
+### Item ac-astra-testood-000055
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000055",
+ "fmt": "log",
+ "domain": "insurance",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "LOCATION"
+ ],
+ "negatives_required": [
+  "product_code",
+  "non_dob_date"
+ ],
+ "scenario": "Thiết bị định vị GPS gắn trên xe tải đã mua bảo hiểm gửi dữ liệu vị trí liên tục; log gồm biển số, tọa độ, mã thiết bị, tên tài xế và IP kết nối"
+}
+Persona (use it exactly):
+{"persona_id": "p-00268", "name": "Trần Mai Chi", "gender": "female", "birth_year": 1982, "birth_province_code": "036", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000055",
+ "LOOKALIKES": {
+  "product_code": "GOI949-A",
+  "non_dob_date": "09/06/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: truck driver.",
+  "Write these yourself, fitting the scenario: LOCATION."
+ ]
+}

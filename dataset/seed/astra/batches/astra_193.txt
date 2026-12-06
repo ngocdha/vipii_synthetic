@@ -1,0 +1,57 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8334009824, 8511041018. TAX_CODE, company: 3106551940, 0382795443. CARD_NUMBER: 9704262594493401 (domestic), 4562452528422624 (Visa).
+
+### Item ac-astra-test-000014
+Card:
+{
+ "axis_card_id": "ac-astra-test-000014",
+ "fmt": "support_ticket",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "place_name",
+  "otp"
+ ],
+ "scenario": "Cháu Khánh ở Khánh Hòa nhập sai mã PUK nhiều lần nên nhờ chú nhắn tổng đài hỏi cách mở khóa SIM, chú gửi giúp họ tên, ngày sinh và số căn cước của Khánh là chủ thuê bao"
+}
+Persona (use it exactly):
+{"persona_id": "p-00495", "name": "Nguyễn Đình Minh Khánh", "gender": "male", "birth_year": 2000, "birth_province_code": "072", "carrier": "vinaphone", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000014",
+ "PHONE": "+84914204623",
+ "DATE_OF_BIRTH": "2000-02-14",
+ "LOOKALIKES": {
+  "otp": "975323"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "relative",
+   "name": "Nguyễn Văn Phú",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1990-09-06",
+   "PHONE": "+84340961745"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: young nephew Khanh owning SIM.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

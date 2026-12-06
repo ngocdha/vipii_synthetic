@@ -1,0 +1,49 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8440403283, 8268980205. TAX_CODE, company: 3674517230, 0506286794. CARD_NUMBER: 9704418530099203 (domestic), 4205346969782160 (Visa).
+
+### Item ac-astra-train-000328
+Card:
+{
+ "axis_card_id": "ac-astra-train-000328",
+ "fmt": "multi_turn",
+ "domain": "telecom",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "DEVICE_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline"
+ ],
+ "scenario": "Khách làm mất điện thoại trên xe buýt nên nhắn tổng đài nhờ khóa SIM và chặn IMEI, đọc số IMEI chép từ hộp máy"
+}
+Persona (use it exactly):
+{"persona_id": "p-01684", "name": "Nguyễn Anh Mạnh Đông", "gender": "male", "birth_year": 2003, "birth_province_code": "038", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000328",
+ "PHONE": "+84864706310",
+ "DEVICE_ID": "862089799026224",
+ "LOOKALIKES": {
+  "non_dob_date": "22/07/2026",
+  "hotline": "19009898"
+ },
+ "notes": [
+  "The persona's part in this scene: customer who lost phone."
+ ]
+}

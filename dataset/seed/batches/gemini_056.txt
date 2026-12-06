@@ -1,0 +1,139 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8890289919, 8092939296. TAX_CODE, company: 3617422286, 3190548118. CARD_NUMBER: 9704265412697533 (domestic), 4099189221035699 (Visa).
+
+### Item ac-seed-000219
+Card:
+{
+ "axis_card_id": "ac-seed-000219",
+ "fmt": "email",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONAL_ID",
+  "PHONE",
+  "USERNAME",
+  "BIOMETRIC"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "ref_id"
+ ],
+ "scenario": "Kiểm toán nội bộ phát hiện một nhân viên bán SIM dùng ảnh khuôn mặt và giấy tờ của người khác để kích hoạt hàng loạt, xuất danh sách nghi vấn"
+}
+Persona (use it exactly):
+{"persona_id": "p-01106", "name": "Trần Mạnh Hoàng Bảo", "gender": "male", "birth_year": 2005, "birth_province_code": "040", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000219",
+ "NATIONAL_ID": "040205794986",
+ "PHONE": "+84392199039",
+ "USERNAME": "baopro222",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Minh Thái",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1991-12-12",
+   "NATIONAL_ID": "051091931109",
+   "PHONE": "+84861148913",
+   "USERNAME": "thainguyen_91"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: person whose ID was misused.",
+  "Write these yourself, fitting the scenario: BIOMETRIC.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000223
+Card:
+{
+ "axis_card_id": "ac-seed-000223",
+ "fmt": "code",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "heavy",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial",
+  "masked"
+ ],
+ "labels_required": [
+  "PHONE",
+  "DEVICE_ID",
+  "USERNAME",
+  "EMAIL",
+  "IP_ADDRESS",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "otp",
+  "ref_id"
+ ],
+ "scenario": "Hệ thống gửi OTP xác thực đổi SIM ghi lại dòng log gồm số thuê bao, mã IMEI của máy đang dùng và địa chỉ IP của yêu cầu"
+}
+Persona (use it exactly):
+{"persona_id": "p-01508", "name": "Châu Triết", "gender": "male", "birth_year": 1969, "birth_province_code": "004", "carrier": "viettel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000223",
+ "PHONE": "+84960352987",
+ "DEVICE_ID": "865952066115425",
+ "USERNAME": "triet6925",
+ "EMAIL": "triet.chau31@gmail.com",
+ "IP_ADDRESS": "118.232.163.135",
+ "OTHER_ID": {
+  "kind": "mã thuê bao",
+  "value": "HNI989800146"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Khương Văn Long",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1970-04-05",
+   "PHONE": "+84982645261",
+   "DEVICE_ID": "359644061618551",
+   "USERNAME": "long7046",
+   "EMAIL": "longkhuong70@gmail.com",
+   "IP_ADDRESS": "118.42.49.80"
+  },
+  {
+   "relation": "other",
+   "name": "Trần Đình Bình",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1995-05-27",
+   "PHONE": "+84818033734",
+   "DEVICE_ID": "353454864785250",
+   "USERNAME": "tranbinh.1995",
+   "EMAIL": "tran.binh.95@proton.me",
+   "IP_ADDRESS": "123.238.79.98"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: SIM owner.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

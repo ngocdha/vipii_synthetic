@@ -1,0 +1,51 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8381554880, 8504163262. TAX_CODE, company: 0125100313, 3743347624. CARD_NUMBER: 9704237625847874 (domestic), 4059001993990225 (Visa).
+
+### Item ac-seed-000663
+Card:
+{
+ "axis_card_id": "ac-seed-000663",
+ "fmt": "llm_output",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "xlong",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONALITY",
+  "DATE_OF_BIRTH",
+  "NATIONAL_ID",
+  "ADDRESS",
+  "GENDER"
+ ],
+ "negatives_required": [
+  "placeholder",
+  "ref_id"
+ ],
+ "scenario": "Người dùng chụp mặt trước và mặt sau thẻ căn cước rồi dán chữ OCR vào trợ lý AI, nhờ trích các trường thành JSON để điền vào tờ khai trực tuyến"
+}
+Persona (use it exactly):
+{"persona_id": "p-00114", "name": "Quách Khắc Định", "gender": "male", "birth_year": 1946, "birth_province_code": "096", "carrier": "vinaphone", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000663",
+ "NATIONALITY": "Việt Nam",
+ "DATE_OF_BIRTH": "1946-07-13",
+ "NATIONAL_ID": "096046865625",
+ "ADDRESS": "tổ 17, 175 Nguyễn Trãi, phường 9, thành phố Cà Mau, tỉnh Cà Mau",
+ "GENDER": "Nam",
+ "notes": [
+  "The persona's part in this scene: ID card holder using OCR."
+ ]
+}

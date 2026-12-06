@@ -1,0 +1,55 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8126426048, 8547247580. TAX_CODE, company: 0175269298, 0258029966. CARD_NUMBER: 9704054344269706 (domestic), 4880002825441614 (Visa).
+
+### Item ac-astra-train-000088
+Card:
+{
+ "axis_card_id": "ac-astra-train-000088",
+ "fmt": "llm_output",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "long",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "scenario": "Chuyên viên pháp chế nhờ trợ lý AI dịch hợp đồng tín dụng sang tiếng Anh, bản gốc ghi bên vay, giấy tờ, địa chỉ và tài khoản giải ngân"
+}
+Persona (use it exactly):
+{"persona_id": "p-01456", "name": "Mạc Phương Út", "gender": "female", "birth_year": 1991, "birth_province_code": "046", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000088",
+ "ADDRESS": "77 Lê Lợi, phường Thuận Hóa, TP. Huế",
+ "NATIONAL_ID": "046191108650",
+ "ORG": {
+  "name": "Công ty TNHH MTV Bao bì Bảo Tín Minh",
+  "TAX_CODE": "0430657407",
+  "PHONE": "+842343150904",
+  "ADDRESS": "K180/13 Hoàng Văn Thái, phường Hòa Khánh, TP. Đà Nẵng"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "21/11/2026",
+  "amount": "851.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: borrower in credit contract.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

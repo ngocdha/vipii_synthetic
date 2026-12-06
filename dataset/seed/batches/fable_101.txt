@@ -1,0 +1,48 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8767990600, 8356902340. TAX_CODE, company: 0562421831, 0226161062. CARD_NUMBER: 9704492375859419 (domestic), 4309920869574946 (Visa).
+
+### Item ac-seed-000326
+Card:
+{
+ "axis_card_id": "ac-seed-000326",
+ "fmt": "document",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "dense",
+ "length": "xlong",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OLD_NATIONAL_ID",
+  "PHONE",
+  "NATIONAL_ID",
+  "ADDRESS",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "product_code",
+  "non_dob_date"
+ ],
+ "scenario": "Bác lớn tuổi vẫn dùng chứng minh nhân dân 9 số để đăng ký SIM từ lâu, nhân viên đối chiếu và cập nhật sang căn cước gắn chip"
+}
+Persona (use it exactly):
+{"persona_id": "p-01450", "name": "Hà Văn Hải", "gender": "male", "birth_year": 1958, "birth_province_code": "001", "carrier": "vinaphone", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000326",
+ "OLD_NATIONAL_ID": "262267401",
+ "PHONE": "+84918718086",
+ "NATIONAL_ID": "001058943308",
+ "ADDRESS": "P.906 tòa C6, số 227 Hoàng Văn Thái, phường Thanh Xuân, Hà Nội",
+ "notes": [
+  "The persona's part in this scene: elderly SIM owner."
+ ]
+}

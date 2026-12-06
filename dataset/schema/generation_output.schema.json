@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "vipii-generation-output-v1",
+  "title": "What a generator model returns for one request",
+  "description": "Kept inside the subset accepted by Claude structured outputs: every object closed, every property required, no length, pattern or numeric constraints. Tag syntax inside tagged_text is checked by tools/vipii.py, not by this schema.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "records"
+  ],
+  "properties": {
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "axis_card_id",
+          "persona_id",
+          "tagged_text",
+          "attrs",
+          "persona"
+        ],
+        "properties": {
+          "axis_card_id": {
+            "type": "string"
+          },
+          "persona_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "tagged_text": {
+            "type": "string"
+          },
+          "attrs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "ref",
+                "form",
+                "disclosed",
+                "owner",
+                "normalized"
+              ],
+              "properties": {
+                "ref": {
+                  "type": "string"
+                },
+                "form": {
+                  "enum": [
+                    "complete",
+                    "partial",
+                    "masked",
+                    "obfuscated",
+                    "split"
+                  ]
+                },
+                "disclosed": {
+                  "type": "boolean"
+                },
+                "owner": {
+                  "enum": [
+                    "person",
+                    "org"
+                  ]
+                },
+                "normalized": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "persona": {
+            "anyOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "gender",
+                  "birth_year",
+                  "birth_province_code",
+                  "carrier",
+                  "bank"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "gender": {
+                    "enum": [
+                      "male",
+                      "female"
+                    ]
+                  },
+                  "birth_year": {
+                    "type": "integer"
+                  },
+                  "birth_province_code": {
+                    "type": "string"
+                  },
+                  "carrier": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "bank": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

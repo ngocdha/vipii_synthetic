@@ -1,0 +1,57 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8888684943, 8871629944. TAX_CODE, company: 3587937493, 0103004623. CARD_NUMBER: 9704056677864771 (domestic), 4606389716413320 (Visa).
+
+### Item ac-astra-train-000038
+Card:
+{
+ "axis_card_id": "ac-astra-train-000038",
+ "fmt": "llm_output",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "product_code",
+  "ref_id"
+ ],
+ "scenario": "Người bán ô tô dán hợp đồng mua bán xe vào khung chat nhờ trợ lý AI kiểm tra xem đã đủ thông tin cho thủ tục sang tên hay chưa, hợp đồng có hai bên và biển số"
+}
+Persona (use it exactly):
+{"persona_id": "p-01874", "name": "Nguyễn Thơ", "gender": "female", "birth_year": 1980, "birth_province_code": "079", "carrier": "mobifone", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000038",
+ "NATIONAL_ID": "079180609245",
+ "LOOKALIKES": {
+  "product_code": "GOI254K",
+  "ref_id": "YC2026106904"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Ngô Tú Nguyệt",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2006-09-14",
+   "NATIONAL_ID": "034306654459"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: car seller.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

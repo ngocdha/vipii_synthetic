@@ -1,0 +1,63 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8086974817, 8526781368. TAX_CODE, company: 0503241139, 4035427079. CARD_NUMBER: 9704059605363825 (domestic), 4902377974229737 (Visa).
+
+### Item ac-astra-testood-000052
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000052",
+ "fmt": "document",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "upper",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "FINANCIAL_INFO",
+  "JOB_TITLE",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Giao dịch viên nhắn nội bộ cho trưởng phòng về một khách nợ quá hạn nhóm ba, ghi tên khách, số điện thoại và dư nợ để xin chỉ đạo"
+}
+Persona (use it exactly):
+{"persona_id": "p-00931", "name": "Nguyễn Gia Sơn", "gender": "male", "birth_year": 1974, "birth_province_code": "038", "carrier": "viettel", "bank": "MSB", "occupation": "trưởng phòng kinh doanh", "employer": "Công ty TNHH Bao bì Bình Minh Xanh"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000052",
+ "PHONE": "+84982013042",
+ "JOB_TITLE": "trưởng phòng kinh doanh",
+ "OTHER_ID": {
+  "kind": "số CIF",
+  "value": "460498647"
+ },
+ "ORG": {
+  "name": "Công ty TNHH Bao bì Bình Minh Xanh",
+  "TAX_CODE": "3540057888",
+  "PHONE": "+842473194549",
+  "ADDRESS": "số 99 ngách 11/29 phố Xã Đàn, phường Ô Chợ Dừa, Hà Nội"
+ },
+ "LOOKALIKES": {
+  "ref_id": "YC2026643003",
+  "non_dob_date": "02/12/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: overdue debtor.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

@@ -1,0 +1,143 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8420379875, 8759481021. TAX_CODE, company: 4029785848, 0118280270. CARD_NUMBER: 9704227944597698 (domestic), 4187325289962498 (Visa).
+
+### Item ac-astra-train-000073
+Card:
+{
+ "axis_card_id": "ac-astra-train-000073",
+ "fmt": "email",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "telex_leftover",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Phường cấp giấy xác nhận tình trạng hôn nhân cho công dân sắp kết hôn với người nước ngoài; giấy ghi họ tên, hộ chiếu của vị hôn phu, quốc tịch và nơi cư trú"
+}
+Persona (use it exactly):
+{"persona_id": "p-00624", "name": "Đinh Thị Thêu", "gender": "female", "birth_year": 1973, "birth_province_code": "074", "carrier": "viettel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000073",
+ "EMAIL": "ttheu.dinh@gmail.com",
+ "LOOKALIKES": {
+  "non_dob_date": "12/08/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "spouse",
+   "name": "Riley Fraser",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1977-12-10",
+   "nationality": "Úc",
+   "EMAIL": "riley_fraser28@gmail.com"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: woman marrying a foreigner.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-train-000074
+Card:
+{
+ "axis_card_id": "ac-astra-train-000074",
+ "fmt": "json",
+ "domain": "healthcare",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "placeholder",
+  "product_code"
+ ],
+ "scenario": "Lập trình viên viết file SQL seed cho bảng bệnh nhân ở môi trường test, mỗi dòng có họ tên, ngày sinh, mã bệnh nhân, số thẻ BHYT và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-01110", "name": "Phan Thị Huế", "gender": "female", "birth_year": 1986, "birth_province_code": "051", "carrier": "viettel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000074",
+ "PHONE": "+84335190786",
+ "LOOKALIKES": {
+  "product_code": "GOI542N"
+ },
+ "notes": [
+  "The persona's part in this scene: patient row in seed data."
+ ]
+}
+
+### Item ac-astra-train-000075
+Card:
+{
+ "axis_card_id": "ac-astra-train-000075",
+ "fmt": "chat_turn",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PHONE",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "amount",
+  "otp"
+ ],
+ "scenario": "Thẻ tín dụng của khách bị tạm khóa vì giao dịch nước ngoài bất thường, ngân hàng gửi tin nhắn xác minh và ghi log địa chỉ IP thực hiện"
+}
+Persona (use it exactly):
+{"persona_id": "p-00485", "name": "Bùi Ngọc Mạnh", "gender": "male", "birth_year": 2000, "birth_province_code": "010", "carrier": "vinaphone", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000075",
+ "CARD_NUMBER": "4056310806630768",
+ "PHONE": "+84818949643",
+ "LOOKALIKES": {
+  "amount": "385.000đ",
+  "otp": "016057"
+ },
+ "notes": [
+  "The persona's part in this scene: credit card holder.",
+  "CARD_NUMBER is an international Visa card."
+ ]
+}

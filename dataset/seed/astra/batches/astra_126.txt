@@ -1,0 +1,44 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8990716184, 8209973090. TAX_CODE, company: 3524686536, 0234574458. CARD_NUMBER: 9704163433819824 (domestic), 4638375710532050 (Visa).
+
+### Item ac-astra-train-000015
+Card:
+{
+ "axis_card_id": "ac-astra-train-000015",
+ "fmt": "log",
+ "domain": "healthcare",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "product_code"
+ ],
+ "scenario": "Hệ thống xét nghiệm trả kết quả HbA1c và mỡ máu dạng JSON về cổng bệnh nhân, kèm mã bệnh nhân, họ tên, ngày sinh và giới tính"
+}
+Persona (use it exactly):
+{"persona_id": "p-00728", "name": "Lê Bảo Nguyệt", "gender": "female", "birth_year": 1982, "birth_province_code": "038", "carrier": "mobifone", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000015",
+ "LOOKALIKES": {
+  "ref_id": "HD2026151519",
+  "product_code": "MX042"
+ },
+ "notes": [
+  "The persona's part in this scene: lab patient."
+ ]
+}

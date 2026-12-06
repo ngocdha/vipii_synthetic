@@ -1,0 +1,91 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000441",
+      "persona_id": "p-00694",
+      "tagged_text": "khách: chị ơi em đặt lịch nhổ răng khôn, giá ⟦NEG:amount|1,5 triệu⟧ đúng không ạ?\nlễ tân: dạ đúng rồi em, cho chị xin tên, sđt và sn để tạo hồ sơ nha\nkhách: dạ em là ⟦PERSON|đỗ thùy nga⟧, sđt ⟦PHONE|+84 861 304 633⟧, sn ⟦DATE_OF_BIRTH|15/03/2007⟧ ạ",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000443",
+      "persona_id": "p-00029",
+      "tagged_text": "Subject: Work permit dossier check\n\nDear ⟦NEG:provider_org|Công ty Tư vấn Thị thực Á Châu⟧,\n\nPlease review this work permit profile:\nFull name: ⟦PERSON|Julie Rousseau⟧\nNationality: ⟦NATIONALITY|French⟧\nEmail: ⟦EMAIL|rousseau.julie88@yahoo.com⟧\nSponsor: ⟦ORGANIZATION|Công ty CP Bao bì Đông Hải⟧\nTax ID: ⟦TAX_CODE#a|0243648240⟧\n\nWe will attach her passport shortly.\n\nRegards,\nHR Team",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000449",
+      "persona_id": "p-00601",
+      "tagged_text": "Ma ticket: ⟦NEG:ref_id|TK-48192⟧\nTieu de: Cap nhat STK cho thue villa\n\nKính gửi Quý công ty,\nTôi đề nghị cập nhật STK ⟦NEG:provider_org|BIDV⟧: ⟦BANK_ACCOUNT|01854171861874⟧ để nhận tiền thuê villa tại ⟦NEG:place_name|Phú Quốc⟧. Phí dịch vụ ⟦NEG:amount|3.500.000 VNĐ⟧ xin khấu trừ trực tiếp. Tôi đã đính kèm file giấy tờ chủ sở hữu. Trân trọng.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000451",
+      "persona_id": "p-00844",
+      "tagged_text": "# Cấu hình ánh xạ dữ liệu thẻ cũ tại ⟦NEG:provider_org|Vietcombank⟧\nhồ_sơ_ánh_xạ = {\n    \"mã hồ sơ\": \"⟦NEG:ref_id|HS-842190⟧\",\n    \"họ và tên\": \"⟦PERSON|Phan Chí Long⟧\",\n    \"số chứng minh nhân dân\": \"⟦OLD_NATIONAL_ID|076.792.259⟧\",\n    \"số căn cước công dân\": \"⟦NATIONAL_ID#a|001.075.***.567⟧\",\n    \"số thẻ ngân hàng (4 số cuối)\": \"⟦CARD_NUMBER#b|4724⟧\",\n}",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "001075431567"
+        },
+        {
+          "ref": "b",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "9704363020544724"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000455",
+      "persona_id": "p-01018",
+      "tagged_text": "hi support, pls help me check the ⟦NEG:provider_org|vinaphone⟧ family locator right away, i'm panicking so much rn. my daughter ⟦PERSON|nguyễn gia dương⟧ hasn't come home from her grade 10 extra class yet, she's only ⟦AGE|15⟧ and it's pouring rain all across ⟦NEG:place_name|cà mau⟧ today ⟦NEG:non_dob_date|18/05/2026⟧. the app completely froze and stopped refreshing for ⟦PHONE|+84 849 451 468⟧ about an hour ago. the last point it logged on my screen was ⟦LOCATION|9.1768, 105.1524⟧ and then nothing updated since. i already checked the box at home and the back sticker ends with ⟦DEVICE_ID#a|486336⟧. can u please refresh the signal from your end and let me know if it's still online? really appreciate any quick help!",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "358364517486336"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000457",
+      "persona_id": "p-00515",
+      "tagged_text": "From: ⟦EMAIL|chii91@gmail.com⟧\nSubject: Nho chi check giup ho so tuyen dung cong chuc\n\nChị ơi, em gửi trước thông tin trong bộ sơ yếu lý lịch và phiếu lý lịch tư pháp mã ⟦NEG:ref_id|LLTP-2026-04192⟧ để chị check giúp em trước deadline ⟦NEG:non_dob_date|25/04/2026⟧ nộp tại Sở Nội vụ nha:\n- Họ và tên: ⟦PERSON|Hoàng Chi⟧\n- Ngày sinh: ⟦DATE_OF_BIRTH|16/05/1991⟧\n- Địa chỉ email: ⟦EMAIL|chii91@gmail.com⟧\n- Địa chỉ thường trú: ⟦ADDRESS|tổ 12, 48 Võ Nguyên Giáp, phường Nam Thanh, thành phố Điện Biên Phủ, tỉnh Điện Biên⟧\n- Dân tộc: ⟦ETHNICITY|Kinh⟧\n- Tôn giáo: ⟦RELIGION|Công giáo⟧\n- Xác nhận chính trị: ⟦POLITICAL_VIEW|Đảng viên Đảng Cộng sản Việt Nam⟧\n- Quan hệ gia đình (bố đẻ): ⟦PERSON|Hoàng Nhật Kỳ⟧, ngày sinh ⟦DATE_OF_BIRTH|22/02/1967⟧, địa chỉ thường trú ⟦ADDRESS|54 Bế Văn Đàn, phường Nam Thanh, thành phố Điện Biên Phủ, tỉnh Điện Biên⟧; trước đây bố em từng ⟦CRIMINAL_RECORD|bị phạt 6 tháng án treo về tội vi phạm quy định giao thông, đã xóa án tích⟧.\n\nChi xem giup em file nay da du chua de em in ky nop a. Em cam on chi nhieu nha!\n⟦PERSON|Hoàng Chi⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000461",
+      "persona_id": "p-01343",
+      "tagged_text": "Biểu mẫu xin thị thực du học\nMã hồ sơ: ⟦NEG:ref_id|TT-2026-4189⟧\nNS: ⟦DATE_OF_BIRTH|08/08/1994⟧\nLoại hồ sơ: Du học bậc thạc sĩ\nYêu cầu: Nhờ trợ lý căn chỉnh giúp tôi biểu mẫu này cho gọn; các mục họ tên, hộ chiếu, địa chỉ và thư điện tử tôi sẽ tự điền sau.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000465",
+      "persona_id": null,
+      "tagged_text": "⟦NEG:provider_org|tổng công ty điện lực miền nam⟧ thông báo cắt điện luân phiên bảo trì lưới điện tại ⟦NEG:place_name|bình dương⟧ ngày ⟦NEG:non_dob_date|16/03/2026⟧.\nthông tin chi tiết đã dduowcj gửi qua email và app để khoong ảnh hưởng sinh hoạt, quý khách cần hỗ trợ gọi số tổng đài ⟦NEG:hotline|18009497⟧.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

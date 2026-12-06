@@ -1,0 +1,111 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8388834809, 8478941611. TAX_CODE, company: 3611742346, 0226304440. CARD_NUMBER: 9704480114563525 (domestic), 4657270125870128 (Visa).
+
+### Item ac-seed-000158
+Card:
+{
+ "axis_card_id": "ac-seed-000158",
+ "fmt": "email",
+ "domain": "insurance",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "EMAIL",
+  "OTHER_ID",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "product_code",
+  "amount"
+ ],
+ "scenario": "Anh Bảo nhắn hỏi đại lý về quyền lợi bảo hiểm nhân thọ đang tham gia, gửi số hợp đồng, họ tên, ngày sinh và số điện thoại để đại lý kiểm tra"
+}
+Persona (use it exactly):
+{"persona_id": "p-00715", "name": "Lê Văn Bảo", "gender": "male", "birth_year": 1965, "birth_province_code": "002", "carrier": "mobifone", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000158",
+ "DATE_OF_BIRTH": "1965-01-01",
+ "EMAIL": "baoo65@yahoo.com",
+ "OTHER_ID": {
+  "kind": "mã khách hàng",
+  "value": "BH498150402"
+ },
+ "PHONE": "+84783156452",
+ "notes": [
+  "The persona's part in this scene: Bao, man life insurance customer."
+ ]
+}
+
+### Item ac-seed-000170
+Card:
+{
+ "axis_card_id": "ac-seed-000170",
+ "fmt": "llm_output",
+ "domain": "healthcare",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "GENDER",
+  "MARITAL_STATUS",
+  "AGE",
+  "HEALTH",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "scenario": "Anh chồng dán kết quả siêu âm của vợ đang mang thai vào chat, hỏi trợ lý AI các chỉ số có ổn không, có kèm tuổi, tình trạng hôn nhân và mã bệnh nhân"
+}
+Persona (use it exactly):
+{"persona_id": "p-01466", "name": "Châu Thị Lan", "gender": "female", "birth_year": 2001, "birth_province_code": "012", "carrier": "mobifone", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000170",
+ "GENDER": "Nữ",
+ "MARITAL_STATUS": "Đã kết hôn",
+ "AGE": "25",
+ "OTHER_ID": {
+  "kind": "mã bệnh nhân",
+  "value": "BN21323284"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "spouse",
+   "name": "Nguyễn Thành Lực",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2001-03-02"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the pregnant wife whose scan is pasted.",
+  "Write these yourself, fitting the scenario: HEALTH.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

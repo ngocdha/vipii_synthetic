@@ -1,0 +1,72 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8993335155, 8714671992. TAX_CODE, company: 0282773291, 4084097923. CARD_NUMBER: 9704184161293214 (domestic), 4730750989397699 (Visa).
+
+### Item ac-seed-000948
+Card:
+{
+ "axis_card_id": "ac-seed-000948",
+ "fmt": "email",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "ORGANIZATION",
+  "TAX_CODE",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "product_code",
+  "amount"
+ ],
+ "scenario": "Công ty đặt mua thiết bị văn phòng và yêu cầu xuất hóa đơn VAT, kế toán gửi tên pháp nhân, mã số thuế, địa chỉ và email nhận hóa đơn"
+}
+Persona (use it exactly):
+{"persona_id": "p-01930", "name": "Võ Văn Quân", "gender": "male", "birth_year": 1966, "birth_province_code": "079", "carrier": "mobifone", "bank": "HDBank", "occupation": "viên chức", "employer": "Bảo hiểm xã hội TP. Hồ Chí Minh"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000948",
+ "ORGANIZATION": "Bảo hiểm xã hội TP. Hồ Chí Minh",
+ "TAX_CODE": "8615624913",
+ "EMAIL": "vquan.vo@gmail.com",
+ "notes": [
+  "The persona's part in this scene: company accountant ordering equipment."
+ ]
+}
+
+### Item ac-seed-000956
+Card:
+{
+ "axis_card_id": "ac-seed-000956",
+ "fmt": "json",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "provider_org"
+ ],
+ "scenario": "Bảng so sánh giá các gói dịch vụ trợ lý AI cho doanh nghiệp theo tháng, số lượt gọi và hạn mức, không nêu khách hàng nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "775.000đ", "product_code": "SP114K"}

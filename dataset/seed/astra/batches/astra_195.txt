@@ -1,0 +1,50 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8185842064, 8256325178. TAX_CODE, company: 0389096490, 4028778037. CARD_NUMBER: 9704155568541843 (domestic), 4443912320161956 (Visa).
+
+### Item ac-astra-test-000025
+Card:
+{
+ "axis_card_id": "ac-astra-test-000025",
+ "fmt": "multi_turn",
+ "domain": "hr",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "TAX_CODE",
+  "PERSON",
+  "FINANCIAL_INFO",
+  "ORGANIZATION"
+ ],
+ "negatives_required": [
+  "hotline",
+  "amount"
+ ],
+ "scenario": "Nhân viên nhắn chatbot nhân sự hỏi cách quyết toán thuế thu nhập cá nhân năm nay, đọc mã số thuế, thu nhập chịu thuế và công ty chi trả"
+}
+Persona (use it exactly):
+{"persona_id": "p-00566", "name": "Nguyễn Văn Nam", "gender": "male", "birth_year": 1995, "birth_province_code": "079", "carrier": "vinaphone", "bank": "VIB", "occupation": "lập trình viên", "employer": "Công ty TNHH Viễn thông Sông Hàn"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000025",
+ "TAX_CODE": "8329816999",
+ "ORGANIZATION": "Công ty TNHH Viễn thông Sông Hàn",
+ "LOOKALIKES": {
+  "hotline": "18008359",
+  "amount": "36.900.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: employee doing tax settlement.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO."
+ ]
+}

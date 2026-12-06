@@ -1,0 +1,127 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8457459661, 8665026605. TAX_CODE, company: 4044269622, 0346507964. CARD_NUMBER: 9704079152146902 (domestic), 4504256545532161 (Visa).
+
+### Item ac-seed-000760
+Card:
+{
+ "axis_card_id": "ac-seed-000760",
+ "fmt": "code",
+ "domain": "insurance",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "mixed",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "long",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DRIVER_LICENSE",
+  "LICENSE_PLATE",
+  "EMAIL",
+  "ADDRESS",
+  "USERNAME",
+  "HEALTH",
+  "LOCATION"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "place_name"
+ ],
+ "scenario": "Ông Hòa bị tai nạn ô tô khi đi du lịch Khánh Hòa, giám định viên lập biên bản ghi biển số, giấy phép lái xe, vị trí xe và tình trạng thương tích"
+}
+Persona (use it exactly):
+{"persona_id": "p-00795", "name": "Sơn Văn Hòa", "gender": "male", "birth_year": 1967, "birth_province_code": "079", "carrier": "mobifone", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000760",
+ "DRIVER_LICENSE": "790168746903",
+ "LICENSE_PLATE": "55-U8 394.44",
+ "EMAIL": "hoavson1967@gmail.com",
+ "ADDRESS": "22 Trần Quốc Thảo, phường 2, quận 3, TP. Hồ Chí Minh",
+ "USERNAME": "hoapro749",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Phạm Quang Thành",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2000-01-12",
+   "DRIVER_LICENSE": "012218651200",
+   "LICENSE_PLATE": "40A-732.34",
+   "EMAIL": "thanh.pham@gmail.com",
+   "USERNAME": "thanh_dn00",
+   "ADDRESS": "P.401 tòa A4, số 266 Trung Kính, phường Yên Hòa, quận Cầu Giấy, Hà Nội"
+  },
+  {
+   "relation": "other",
+   "name": "Phạm Trọng Mạnh",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1994-11-09",
+   "DRIVER_LICENSE": "890191023463",
+   "LICENSE_PLATE": "67-Y9 857.29",
+   "EMAIL": "tmanh.pham@yahoo.com",
+   "USERNAME": "bemanh94",
+   "ADDRESS": "tổ 19, 117 Nguyễn Trãi, phường Mỹ Xuyên, thành phố Long Xuyên, tỉnh An Giang"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: Hoa, man in car accident.",
+  "Write these yourself, fitting the scenario: HEALTH, LOCATION.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000774
+Card:
+{
+ "axis_card_id": "ac-seed-000774",
+ "fmt": "form",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "mixed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "long",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BIOMETRIC",
+  "ADDRESS",
+  "NATIONAL_ID",
+  "DATE_OF_BIRTH",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "provider_org"
+ ],
+ "scenario": "Biên nhận thu nhận vân tay và ảnh khuôn mặt tại công an phường cho một người dân làm thẻ căn cước, ghi họ tên, ngày sinh, nơi cư trú và mã hồ sơ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00902", "name": "Trần Bích Ngân", "gender": "female", "birth_year": 1959, "birth_province_code": "068", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000774",
+ "ADDRESS": "số 200 ngách 85/38 phố Lê Trọng Tấn, phường Phú Lương, Hà Nội",
+ "NATIONAL_ID": "068159678231",
+ "DATE_OF_BIRTH": "1959-12-07",
+ "EMAIL": "nganbtran1959@gmail.com",
+ "notes": [
+  "The persona's part in this scene: citizen giving biometrics for ID card.",
+  "Write these yourself, fitting the scenario: BIOMETRIC."
+ ]
+}

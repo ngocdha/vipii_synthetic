@@ -1,0 +1,136 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8124662522, 8936506358. TAX_CODE, company: 3573042319, 3166313330. CARD_NUMBER: 9704370095969744 (domestic), 4842348496203883 (Visa).
+
+### Item ac-astra-train-000214
+Card:
+{
+ "axis_card_id": "ac-astra-train-000214",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Ba nhân viên chăm sóc khách chat nội bộ bàn giao một đơn hàng lỗi, nêu tên khách, địa chỉ, điện thoại và ai đang xử lý phần đền bù"
+}
+Persona (use it exactly):
+{"persona_id": "p-01511", "name": "Phan Phương Trang", "gender": "female", "birth_year": 1999, "birth_province_code": "079", "carrier": "vinaphone", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000214",
+ "PHONE": "+84880649252",
+ "ADDRESS": "205 Âu Cơ, phường Tân Sơn, TP. Hồ Chí Minh",
+ "LOOKALIKES": {
+  "amount": "689k"
+ },
+ "notes": [
+  "The persona's part in this scene: customer with faulty order."
+ ]
+}
+
+### Item ac-astra-train-000215
+Card:
+{
+ "axis_card_id": "ac-astra-train-000215",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount",
+  "hotline"
+ ],
+ "scenario": "Khách nhắn tổng đài vì nạp thẻ 100k chưa được cộng tiền, đọc họ tên và số thuê bao để nhân viên tra soát giao dịch"
+}
+Persona (use it exactly):
+{"persona_id": "p-01958", "name": "Trần Thị Quỳnh", "gender": "female", "birth_year": 1970, "birth_province_code": "048", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000215",
+ "PHONE": "+84346250403",
+ "LOOKALIKES": {
+  "amount": "39.200.000 VND",
+  "hotline": "1800719256"
+ },
+ "notes": [
+  "The persona's part in this scene: customer topping up phone."
+ ]
+}
+
+### Item ac-astra-train-000217
+Card:
+{
+ "axis_card_id": "ac-astra-train-000217",
+ "fmt": "sms_zalo",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "ADDRESS",
+  "PHONE",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "place_name",
+  "hotline"
+ ],
+ "scenario": "Chị Giang chuyển từ Kiên Giang lên thành phố làm việc, nhắn cán bộ phường hỏi thủ tục đăng ký tạm trú, gửi số căn cước, số điện thoại và địa chỉ nhà trọ mới"
+}
+Persona (use it exactly):
+{"persona_id": "p-01090", "name": "Nguyễn Kim Giang", "gender": "female", "birth_year": 1993, "birth_province_code": "046", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000217",
+ "DATE_OF_BIRTH": "1993-01-17",
+ "ADDRESS": "143 Lê Lợi, phường An Cựu, thành phố Huế, tỉnh Thừa Thiên Huế",
+ "PHONE": "+84866836740",
+ "NATIONAL_ID": "046193870402",
+ "LOOKALIKES": {
+  "hotline": "1900330383"
+ },
+ "notes": [
+  "The persona's part in this scene: Chi Giang registering temporary residence."
+ ]
+}

@@ -1,0 +1,46 @@
+{"records": [
+  {
+    "axis_card_id": "ac-seed-000990",
+    "persona_id": "p-01994",
+    "tagged_text": "Mã cuộc gọi,Họ tên thuê bao,Số điện thoại,Thư điện tử,IMEI thiết bị,Địa chỉ IP,Mã trạm phát sóng,Tọa độ thiết bị,Thời điểm rớt,Gói cước,Ghi chú\n⟦NEG:ref_id|CDR-20261128-004417⟧,⟦PERSON|Nong Thi Tam⟧,⟦PHONE|0943.361.765⟧,⟦EMAIL|nongttam29@zoho.com⟧,⟦DEVICE_ID|354187442965320⟧,⟦IP_ADDRESS|171.236.179.77⟧,⟦NEG:other|NBH0427⟧,\"⟦LOCATION|20.2514, 105.9748⟧\",⟦NEG:non_dob_date|28/11/2026 08:14:52⟧,⟦NEG:product_code|VD120N⟧,Rớt sau 37 giây khi chuyển giao sang trạm lân cận\n⟦NEG:ref_id|CDR-20261128-004463⟧,⟦PERSON|Lam Ba Loi⟧,⟦PHONE|0349.447.989⟧,⟦EMAIL|lam.loi.93@gmail.com⟧,⟦DEVICE_ID|353749536209641⟧,⟦IP_ADDRESS|42.49.238.231⟧,⟦NEG:other|NBH0427⟧,\"⟦LOCATION|20.2539, 105.9721⟧\",⟦NEG:non_dob_date|28/11/2026 08:31:07⟧,⟦NEG:product_code|D60G⟧,Tín hiệu yếu trong nhà; thuê bao đã phản ánh qua tổng đài\n⟦NEG:ref_id|CDR-20261128-004518⟧,⟦PERSON|Tran Dinh Phuc Nguyen⟧,⟦PHONE|0770.966.292⟧,⟦EMAIL|trandpnguyen24@yahoo.com.vn⟧,⟦DEVICE_ID|861639824135670⟧,⟦IP_ADDRESS|118.28.154.78⟧,⟦NEG:other|NBH0431⟧,\"⟦LOCATION|20.2476, 105.9803⟧\",⟦NEG:non_dob_date|28/11/2026 09:02:40⟧,⟦NEG:product_code|VD90⟧,Rớt hai lần liên tiếp; cần đo kiểm lại\n⟦NEG:ref_id|CDR-20261128-004586⟧,⟦PERSON|Nong Thi Tam⟧,⟦PHONE|0943.361.765⟧,⟦EMAIL|nongttam29@zoho.com⟧,⟦DEVICE_ID|354187442965320⟧,⟦IP_ADDRESS|171.236.179.77⟧,⟦NEG:other|NBH0431⟧,\"⟦LOCATION|20.2498, 105.9776⟧\",⟦NEG:non_dob_date|28/11/2026 09:47:19⟧,⟦NEG:product_code|VD120N⟧,Cuộc gọi tới số điện thoại đuôi ⟦PHONE#a|7989⟧ bị rớt lần hai",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "+84349447989"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000992",
+    "persona_id": null,
+    "tagged_text": "Ban oi viet giup minh mau email xin nghi phep lich su voi, chi can khung thoi, cho ten de ⟦NEG:placeholder|[Ho ten]⟧, ⟦NEG:placeholder|[Ten quan ly]⟧ minh tu dien nha. Minh nghi tu ⟦NEG:non_dob_date|09/06/2026⟧, trong mail nhac them la hop dong ⟦NEG:amount|35.100.000 VND⟧ da ban giao xong truoc khi nghi nhe.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000994",
+    "persona_id": "p-01072",
+    "tagged_text": "Tiêu đề: Bị tính sai cước roaming\nNội dung: Em đi công tác nước ngoài về thấy bị trừ ⟦NEG:amount|1.250.000đ⟧ cước roaming dù đã đăng ký gói rồi ạ. Kiểm tra rồi hoàn giúp em nha, tk ⟦NEG:provider_org|VPBank⟧ của em nè ⟦BANK_ACCOUNT|9188 872 114⟧. Giấy tờ em gửi kèm bên dưới ạ.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000996",
+    "persona_id": null,
+    "tagged_text": "Ticket #⟦NEG:ref_id|HR-2026-1187⟧ | Ngày tạo: ⟦NEG:non_dob_date|19/11/2026⟧ | Phân loại: Thông báo hệ thống\nTiêu đề: Bảo trì cổng tự phục vụ nhân sự cuối tuần\nNội dung: Phòng Nhân sự thông báo portal tự phục vụ sẽ tạm ngừng để bảo trì từ 22:00 thứ Bảy ⟦NEG:non_dob_date|21/11/2026⟧ đến 06:00 thứ Hai ⟦NEG:non_dob_date|23/11/2026⟧. Trong thời gian này, nhân viên không thể login, tra cứu phiếu lương hay gửi đơn nghỉ phép. Các mã OTP đã gửi trước giờ bảo trì (ví dụ mã ⟦NEG:otp|137077⟧ của phiên kiểm thử) sẽ hết hiệu lực. Anh/chị cần đổi mã xác thực vui lòng thực hiện sau khi hệ thống mở lại; không cần tạo ticket mới. Trường hợp gấp, liên hệ tổng đài hỗ trợ nội bộ ⟦NEG:hotline|18009078⟧ (ĐT miễn phí) trong giờ hành chính.\nTrạng thái: Đã lên lịch",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000998",
+    "persona_id": "p-01051",
+    "tagged_text": "người dùng: soạn giúp mình thông báo tăng tiền phòng gửi chú ⟦PERSON|bình⟧ với. chú thuê ở ⟦ADDRESS|tổ 15, 294 xuân diệu, phường quy nhơn nam, tỉnh gia lai⟧, giá đang ⟦NEG:amount|2tr5⟧, từ ⟦NEG:non_dob_date|01/01/2027⟧ lên ⟦NEG:amount|2tr8⟧ vì phòng ở ⟦NEG:place_name|quy nhơn⟧ lên giá hết rồi. nếu chú đóng trước ngày 5 thì giữ mức ⟦NEG:name_as_word|bình thường⟧. chú còn nợ ⟦FINANCIAL_INFO|450k⟧ tiền điện tháng 11, nhắc khéo giúp mình. tiền vẫn chuyển vào ⟦BANK_ACCOUNT|19035827416019⟧ ⟦NEG:provider_org|techcombank⟧, xong mình nhắn qua ⟦PHONE|0786939766⟧ cho chú.\ntrợ lý: bạn tham khảo nhé: \"chào chú ⟦PERSON|bình⟧, cháu xin báo từ ⟦NEG:non_dob_date|01/01/2027⟧ tiền phòng tại ⟦ADDRESS|tổ 15, 294 xuân diệu, phường quy nhơn nam, tỉnh gia lai⟧ sẽ lên ⟦NEG:amount|2tr8⟧/tháng. nếu chú đóng trước ngày 5 hàng tháng thì cháu vẫn giữ mức ⟦NEG:name_as_word|bình thường⟧ ⟦NEG:amount|2tr5⟧. chú chuyển vào ⟦BANK_ACCOUNT|19035827416019⟧ techcombank như mọi khi, tiện chú gửi luôn ⟦FINANCIAL_INFO|450k⟧ tiền điện tháng 11 còn thiếu giúp cháu ạ.\" bạn cần mình chỉnh giọng nhẹ hơn không?\nngười dùng: ổn rồi, cảm ơn nha",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000004",
+    "persona_id": null,
+    "tagged_text": "Here is a general overview of how the 7-day return policy works on most Vietnamese e-commerce platforms. Exact terms vary by seller, so please check the policy shown on the product page before you send anything back.\n\n1. Return window\nYou can request a return or exchange within 7 days, counted from the day the carrier marks the parcel as delivered, not from the day you placed the order. Requests submitted on day 8 or later are normally rejected automatically.\n\n2. Condition of the item\n- The product must be unused, with the original seal or warranty stamp still intact and not torn, peeled or re-applied.\n- The box, accessories, manuals and any free gifts need to be returned together.\n- Items that were opened are usually accepted only when there is a manufacturing defect or the wrong item was shipped. In that case, an unboxing video is the best evidence.\n\n3. Who pays the shipping fee\n- If the fault is on the seller's side (defective, damaged in transit, wrong model or colour), the seller or the platform covers the return shipping in full.\n- If you simply changed your mind, you pay the return fee, typically around ⟦NEG:amount|30.000 VND⟧ for a standard parcel, and the original delivery fee is not refunded.\n\n4. Refund\nOnce the warehouse confirms that the seal is intact, the refund goes back to the original payment method within 3 to 7 working days. For example, for an order of the bundle ⟦NEG:product_code|GOI456-A⟧ priced at ⟦NEG:amount|6.400.000 VND⟧, you would get the full ⟦NEG:amount|6.400.000 VND⟧ back, minus return shipping if the return was a change of mind.\n\n5. Items that cannot be returned\nUnderwear, cosmetics that have been opened, digital vouchers and clearance goods are commonly excluded.\n\nIf your request is stuck or the seller does not respond within 48 hours, call the platform's customer care line at ⟦NEG:hotline|19001887⟧ and have your order details ready. Would you like me to draft a short return request message for you?",
+    "attrs": [],
+    "persona": null
+  }
+]}

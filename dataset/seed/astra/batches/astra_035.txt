@@ -1,0 +1,131 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8042873924, 8575795525. TAX_CODE, company: 0129945907, 3707873318. CARD_NUMBER: 9704268118167348 (domestic), 4433396821703114 (Visa).
+
+### Item ac-astra-train-000141
+Card:
+{
+ "axis_card_id": "ac-astra-train-000141",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Người mua hàng quốc tế nhờ trợ lý AI dịch sang tiếng Anh thông tin người nhận và khai báo hải quan, có tên, địa chỉ, điện thoại và căn cước"
+}
+Persona (use it exactly):
+{"persona_id": "p-01636", "name": "Trần Đình Phúc Nguyên", "gender": "male", "birth_year": 1996, "birth_province_code": "042", "carrier": "mobifone", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000141",
+ "PHONE": "+84770966292",
+ "NATIONAL_ID": "042096200712",
+ "LOOKALIKES": {
+  "ref_id": "TK2026043271"
+ },
+ "notes": [
+  "The persona's part in this scene: international buyer."
+ ]
+}
+
+### Item ac-astra-train-000144
+Card:
+{
+ "axis_card_id": "ac-astra-train-000144",
+ "fmt": "chat_turn",
+ "domain": "healthcare",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "name_as_word"
+ ],
+ "scenario": "Mẹ bé tên Mai nhắn phòng khám nhi hẹn khám cho con vào ngày mai vì bé sốt cao ba ngày, báo tuổi bé và số điện thoại liên hệ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01494", "name": "Lê Như Mai", "gender": "female", "birth_year": 2002, "birth_province_code": "008", "carrier": "wintel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000144",
+ "PHONE": "+84558621617",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "child",
+   "name": "Lương Văn Nhật",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2022-02-05"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: mother named Mai of a sick baby.",
+  "Keep this message very brief (10-25 words), like a real quick chat or SMS.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-train-000145
+Card:
+{
+ "axis_card_id": "ac-astra-train-000145",
+ "fmt": "multi_turn",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "scenario": "Anh Hải đặt máy lọc nước giao đến Hải Phòng nhưng nhận hàng bị móp, chụp ảnh gửi shop kèm mã vận đơn và số điện thoại để đổi máy"
+}
+Persona (use it exactly):
+{"persona_id": "p-01193", "name": "Tăng Văn Hải", "gender": "male", "birth_year": 1974, "birth_province_code": "033", "carrier": "viettel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000145",
+ "notes": [
+  "The persona's part in this scene: Mr Hai ordering water purifier."
+ ]
+}

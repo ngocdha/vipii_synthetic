@@ -1,0 +1,140 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8465603968, 8133934405. TAX_CODE, company: 0323305665, 3750074230. CARD_NUMBER: 9704482592773493 (domestic), 4024532622049852 (Visa).
+
+### Item ac-astra-testood-000044
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000044",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONAL_ID",
+  "GENDER",
+  "NATIONALITY",
+  "ADDRESS",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "placeholder",
+  "ref_id"
+ ],
+ "scenario": "Người dùng chụp mặt trước và mặt sau thẻ căn cước rồi dán chữ OCR vào trợ lý AI, nhờ trích các trường thành JSON để điền vào tờ khai trực tuyến"
+}
+Persona (use it exactly):
+{"persona_id": "p-00375", "name": "Nguyễn Gia Hường", "gender": "female", "birth_year": 2000, "birth_province_code": "079", "carrier": "viettel", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000044",
+ "NATIONAL_ID": "079300661093",
+ "GENDER": "Nữ",
+ "NATIONALITY": "Việt Nam",
+ "ADDRESS": "192/58 Huỳnh Tấn Phát, phường Tân Kiểng, quận 7, TP. Hồ Chí Minh",
+ "DATE_OF_BIRTH": "2000-02-23",
+ "LOOKALIKES": {
+  "ref_id": "GD2026433967"
+ },
+ "notes": [
+  "The persona's part in this scene: ID card holder using OCR."
+ ]
+}
+
+### Item ac-astra-testood-000046
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000046",
+ "fmt": "code",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PASSPORT"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Nhân viên đi công tác nhờ trợ lý AI viết email gửi lãnh sự quán báo mất hộ chiếu, nêu số hộ chiếu cũ, nơi bị mất, chức danh, số điện thoại và email"
+}
+Persona (use it exactly):
+{"persona_id": "p-00070", "name": "Bùi Mai Tươi", "gender": "female", "birth_year": 1989, "birth_province_code": "017", "carrier": "vinaphone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000046",
+ "PASSPORT": "E97781423",
+ "LOOKALIKES": {
+  "ref_id": "YC2026427151"
+ },
+ "notes": [
+  "The persona's part in this scene: employee who lost passport."
+ ]
+}
+
+### Item ac-astra-testood-000047
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000047",
+ "fmt": "support_ticket",
+ "domain": "insurance",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "place_name",
+  "hotline"
+ ],
+ "scenario": "Ông An ở An Giang gửi ticket cho công ty bảo hiểm hỏi về hợp đồng bảo hiểm sức khỏe của vợ, đọc số hợp đồng, mã thẻ BHYT và số điện thoại liên hệ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00703", "name": "Kiều Văn An", "gender": "male", "birth_year": 1970, "birth_province_code": "068", "carrier": "mobifone", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000047",
+ "ORG": {
+  "name": "Công ty TNHH Công nghệ Tiến Thành Công",
+  "TAX_CODE": "4000653609",
+  "PHONE": "+842347172176",
+  "ADDRESS": "kiệt 275, 6 Thái Thị Bôi, phường Thanh Khê, TP. Đà Nẵng"
+ },
+ "LOOKALIKES": {
+  "hotline": "1900917173"
+ },
+ "notes": [
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

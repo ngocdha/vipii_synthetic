@@ -1,0 +1,122 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8763674812, 8884746613. TAX_CODE, company: 0546490676, 4036366527. CARD_NUMBER: 9704363394074738 (domestic), 4626657904510453 (Visa).
+
+### Item ac-astra-test-000010
+Card:
+{
+ "axis_card_id": "ac-astra-test-000010",
+ "fmt": "log",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Hệ thống theo dõi bưu kiện ghi tọa độ GPS từ máy quét của shipper mỗi lần quét, kèm người nhận, địa chỉ và số điện thoại trên đơn"
+}
+Persona (use it exactly):
+{"persona_id": "p-00509", "name": "Nguyễn Kiều Lan", "gender": "female", "birth_year": 1998, "birth_province_code": "001", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000010",
+ "LOOKALIKES": {
+  "ref_id": "GD2026330462"
+ },
+ "notes": [
+  "The persona's part in this scene: parcel recipient."
+ ]
+}
+
+### Item ac-astra-test-000011
+Card:
+{
+ "axis_card_id": "ac-astra-test-000011",
+ "fmt": "llm_output",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "place_name"
+ ],
+ "scenario": "Một viên chức dán bản sơ yếu lý lịch tự thuật của mình vào khung chat, nhờ trợ lý AI viết lại gọn gàng; bản này có dân tộc, tôn giáo, ngày vào Đảng và nơi công tác"
+}
+Persona (use it exactly):
+{"persona_id": "p-01814", "name": "Trang Văn Trung", "gender": "male", "birth_year": 1994, "birth_province_code": "001", "carrier": "viettel", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000011",
+ "notes": [
+  "The persona's part in this scene: civil servant with self-written CV."
+ ]
+}
+
+### Item ac-astra-test-000012
+Card:
+{
+ "axis_card_id": "ac-astra-test-000012",
+ "fmt": "chat_turn",
+ "domain": "banking",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "otp"
+ ],
+ "scenario": "Khách mất SIM nên đến đổi số điện thoại nhận mã xác thực ngân hàng, đồng thời đăng ký thiết bị mới và nhập lại số thẻ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00537", "name": "Bùi Minh Mai", "gender": "female", "birth_year": 2008, "birth_province_code": "001", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000012",
+ "PHONE": "+84341632205",
+ "LOOKALIKES": {
+  "ref_id": "TK2026814237",
+  "otp": "740803"
+ },
+ "notes": [
+  "The persona's part in this scene: customer who lost SIM."
+ ]
+}

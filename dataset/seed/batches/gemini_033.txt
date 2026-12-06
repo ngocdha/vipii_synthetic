@@ -1,0 +1,383 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8183697333, 8882971204. TAX_CODE, company: 0567211059, 4061396116. CARD_NUMBER: 9704262363210044 (domestic), 4400424037210721 (Visa).
+
+### Item ac-seed-000651
+Card:
+{
+ "axis_card_id": "ac-seed-000651",
+ "fmt": "chat_turn",
+ "domain": "healthcare",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "HEALTH_INSURANCE",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "scenario": "Anh Long quê Long An đặt lịch nội soi dạ dày qua ứng dụng của bệnh viện, điền họ tên, ngày sinh, số điện thoại, mã thẻ BHYT và tiền sử dị ứng thuốc"
+}
+Persona (use it exactly):
+{"persona_id": "p-00835", "name": "Nguyễn Thế Long", "gender": "male", "birth_year": 2001, "birth_province_code": "008", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000651",
+ "HEALTH_INSURANCE": "HC4080882312527",
+ "PHONE": "+84321156334",
+ "notes": [
+  "The persona's part in this scene: the man booking an endoscopy."
+ ]
+}
+
+### Item ac-seed-000683
+Card:
+{
+ "axis_card_id": "ac-seed-000683",
+ "fmt": "document",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ETHNICITY",
+  "RELIGION",
+  "POLITICAL_VIEW"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "scenario": "Sinh viên nhờ trợ lý AI dịch sơ yếu lý lịch xin học bổng sang tiếng Anh, bản quét ghi dân tộc, tôn giáo, đoàn viên, Đảng viên dự bị và quê quán"
+}
+Persona (use it exactly):
+{"persona_id": "p-01648", "name": "Ngô Minh Dung", "gender": "female", "birth_year": 2003, "birth_province_code": "091", "carrier": "gmobile", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000683",
+ "ETHNICITY": "Kinh",
+ "RELIGION": "Tin Lành",
+ "notes": [
+  "The persona's part in this scene: scholarship applicant student.",
+  "Write these yourself, fitting the scenario: POLITICAL_VIEW."
+ ]
+}
+
+### Item ac-seed-000687
+Card:
+{
+ "axis_card_id": "ac-seed-000687",
+ "fmt": "table_csv",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "ETHNICITY"
+ ],
+ "negatives_required": [
+  "place_name",
+  "ref_id"
+ ],
+ "scenario": "Ban chỉ huy quân sự phường lập phiếu khám nghĩa vụ quân sự cho thanh niên, ghi họ tên, dân tộc, tôn giáo, đoàn viên, trình độ học vấn và kết quả khám sức khỏe"
+}
+Persona (use it exactly):
+{"persona_id": "p-00828", "name": "Trang Gia Hữu Kiên", "gender": "male", "birth_year": 2003, "birth_province_code": "074", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000687",
+ "ETHNICITY": "Kinh",
+ "notes": [
+  "The persona's part in this scene: young man in military service exam."
+ ]
+}
+
+### Item ac-seed-000689
+Card:
+{
+ "axis_card_id": "ac-seed-000689",
+ "fmt": "email",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PASSPORT",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "product_code"
+ ],
+ "scenario": "Khách nước ngoài nhờ trợ lý AI dịch sang tiếng Anh thư xác nhận gói roaming của nhà mạng, bản gốc có họ tên, hộ chiếu và quốc tịch"
+}
+Persona (use it exactly):
+{"persona_id": "p-00038", "name": "Li Yutong", "gender": "female", "nationality": "Trung Quốc", "birth_year": 1981, "carrier": "vietnamobile", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000689",
+ "PASSPORT": "E93922695",
+ "PHONE": "+84581972967",
+ "notes": [
+  "The persona's part in this scene: foreign roaming customer."
+ ]
+}
+
+### Item ac-seed-000695
+Card:
+{
+ "axis_card_id": "ac-seed-000695",
+ "fmt": "support_ticket",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "RELIGION",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "scenario": "Thầy Thành là tu sĩ đăng ký thường trú tại ngôi chùa trong thành phố, tờ khai ghi pháp danh, tôn giáo, dân tộc, số căn cước và người đại diện cơ sở"
+}
+Persona (use it exactly):
+{"persona_id": "p-01261", "name": "Vũ Viết Thành", "gender": "male", "birth_year": 1982, "birth_province_code": "062", "carrier": "mobifone", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000695",
+ "RELIGION": "Phật giáo",
+ "NATIONAL_ID": "062082590648",
+ "notes": [
+  "The persona's part in this scene: Thay Thanh monk."
+ ]
+}
+
+### Item ac-seed-000699
+Card:
+{
+ "axis_card_id": "ac-seed-000699",
+ "fmt": "json",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "RELIGION",
+  "EMAIL",
+  "SEXUAL_ORIENTATION"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "scenario": "Người dùng tâm sự với trợ lý AI rằng mình là người đồng tính, phân vân có nên nói với bố mẹ theo đạo Công giáo ở quê hay không, kể tên, tuổi và nơi ở"
+}
+Persona (use it exactly):
+{"persona_id": "p-00997", "name": "Nguyễn Hậu", "gender": "male", "birth_year": 1994, "birth_province_code": "019", "carrier": "mobifone", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000699",
+ "RELIGION": "Phật giáo",
+ "EMAIL": "hau.nguyen@vnn.vn",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trương Văn Mạnh Bách",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1991-02-08",
+   "EMAIL": "bachtruong91@gmail.com"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: gay user confiding in AI.",
+  "Write these yourself, fitting the scenario: SEXUAL_ORIENTATION.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000703
+Card:
+{
+ "axis_card_id": "ac-seed-000703",
+ "fmt": "log",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "RELIGION",
+  "USERNAME",
+  "MARITAL_STATUS",
+  "POLITICAL_VIEW"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Sơ yếu lý lịch scan OCR của cán bộ có ghi dân tộc, tôn giáo, tình trạng hôn nhân, ngày vào Đảng, ngày sinh và quá trình công tác"
+}
+Persona (use it exactly):
+{"persona_id": "p-01540", "name": "Huỳnh Tuấn Hiếu", "gender": "male", "birth_year": 1986, "birth_province_code": "011", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000703",
+ "RELIGION": "Công giáo",
+ "USERNAME": "hieupro797",
+ "MARITAL_STATUS": "Góa",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Như Quyên",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1988-04-12",
+   "USERNAME": "quyen8810"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: civil servant in CV.",
+  "Write these yourself, fitting the scenario: POLITICAL_VIEW.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000705
+Card:
+{
+ "axis_card_id": "ac-seed-000705",
+ "fmt": "table_csv",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete",
+  "partial",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "RELIGION",
+  "NATIONAL_ID",
+  "ADDRESS",
+  "DATE_OF_BIRTH",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Cán bộ khu phố nhập tờ khai thu thập thông tin dân cư của cả hộ vào hệ thống, gồm dân tộc, tôn giáo, nhóm máu, trình độ và quan hệ với chủ hộ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01498", "name": "Ngô Quang Sang", "gender": "male", "birth_year": 1989, "birth_province_code": "001", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000705",
+ "RELIGION": "Tin Lành",
+ "NATIONAL_ID": "001089519411",
+ "ADDRESS": "số 308 phố Tố Hữu, phường Yên Nghĩa, quận Hà Đông, Hà Nội",
+ "DATE_OF_BIRTH": "1989-08-20",
+ "EMAIL": "sangngo89@gmail.com",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Vũ Trọng Hiển",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2001-12-09",
+   "NATIONAL_ID": "001201109214",
+   "EMAIL": "vu.hien.01@gmail.com",
+   "ADDRESS": "số 76 ngõ 20 Nguyễn Khuyến, phường La Khê, quận Hà Đông, Hà Nội"
+  },
+  {
+   "relation": "other",
+   "name": "Trần Thắng",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1995-04-01",
+   "NATIONAL_ID": "092095231158",
+   "EMAIL": "tran.thang.95@icloud.com",
+   "ADDRESS": "53 hẻm 241 Mậu Thân, phường An Bình, quận Ninh Kiều, TP. Cần Thơ"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: household member in census form.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

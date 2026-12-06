@@ -1,0 +1,104 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8336943194, 8110173793. TAX_CODE, company: 0415905729, 4079885767. CARD_NUMBER: 9704413984608153 (domestic), 4872873047314510 (Visa).
+
+### Item ac-seed-000294
+Card:
+{
+ "axis_card_id": "ac-seed-000294",
+ "fmt": "email",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "provider_org"
+ ],
+ "scenario": "Nhân viên đi công tác nhờ trợ lý AI viết email gửi lãnh sự quán báo mất hộ chiếu, nêu số hộ chiếu cũ, nơi bị mất, chức danh, số điện thoại và email"
+}
+Persona (use it exactly):
+{"persona_id": "p-01609", "name": "Hà Thị Hiền", "gender": "female", "birth_year": 1985, "birth_province_code": "036", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000294",
+ "PHONE": "+84339518351",
+ "notes": [
+  "The persona's part in this scene: employee who lost passport."
+ ]
+}
+
+### Item ac-seed-000296
+Card:
+{
+ "axis_card_id": "ac-seed-000296",
+ "fmt": "json",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BANK_ACCOUNT",
+  "NATIONAL_ID",
+  "FINANCIAL_INFO",
+  "DATE_OF_BIRTH",
+  "OLD_NATIONAL_ID",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "non_dob_date"
+ ],
+ "scenario": "Khách xin xác nhận lịch sử tín dụng và nợ xấu từ trung tâm thông tin tín dụng để làm hồ sơ vay, gửi kèm giấy tờ cá nhân"
+}
+Persona (use it exactly):
+{"persona_id": "p-00488", "name": "Kim Anh Hải", "gender": "male", "birth_year": 1980, "birth_province_code": "051", "carrier": "viettel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000296",
+ "BANK_ACCOUNT": "360690414",
+ "NATIONAL_ID": "051080225191",
+ "DATE_OF_BIRTH": "1980-06-28",
+ "OLD_NATIONAL_ID": "183975101",
+ "EMAIL": "ahai.kim@gmail.com",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Lê Thanh Tùng",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1966-11-04",
+   "BANK_ACCOUNT": "5889555199331",
+   "NATIONAL_ID": "079066540482",
+   "OLD_NATIONAL_ID": "164315620",
+   "EMAIL": "tung.le44@gmail.com",
+   "bank": "Vietcombank"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: borrower requesting credit history.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

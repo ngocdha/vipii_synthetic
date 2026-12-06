@@ -1,0 +1,41 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8390684685, 8554110770. TAX_CODE, company: 0468320427, 3767688454. CARD_NUMBER: 9704484058403599 (domestic), 4286585566007008 (Visa).
+
+### Item ac-astra-train-000201
+Card:
+{
+ "axis_card_id": "ac-astra-train-000201",
+ "fmt": "multi_turn",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "single",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "ORGANIZATION"
+ ],
+ "negatives_required": [
+  "place_name",
+  "name_as_word"
+ ],
+ "scenario": "Học sinh lớp 11 kể với trợ lý AI mình là người đồng tính nữ và hay bị bạn trêu, nhờ cách nói với thầy cô, có tên trường, lớp, nick mạng xã hội"
+}
+Persona (use it exactly):
+{"persona_id": "p-01265", "name": "Trần Mỹ Giang", "gender": "female", "birth_year": 2010, "birth_province_code": "012", "carrier": "viettel", "bank": "VIB", "occupation": "học sinh", "employer": "Trường THPT Lê Quý Đôn"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000201",
+ "ORGANIZATION": "Trường THPT Lê Quý Đôn",
+ "notes": [
+  "The persona's part in this scene: lesbian grade 11 student."
+ ]
+}

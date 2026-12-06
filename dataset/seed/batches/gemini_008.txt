@@ -1,0 +1,291 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8908192773, 8147840242. TAX_CODE, company: 3586466435, 3604937506. CARD_NUMBER: 9704368936887034 (domestic), 4986685920381918 (Visa).
+
+### Item ac-seed-000147
+Card:
+{
+ "axis_card_id": "ac-seed-000147",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "mixed",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline"
+ ],
+ "scenario": "Người dùng dán tin nhắn báo khóa SIM một chiều vào trợ lý AI và nhờ viết thành email khiếu nại lịch sự gửi nhà mạng"
+}
+Persona (use it exactly):
+{"persona_id": "p-01250", "name": "Phạm Văn Trí", "gender": "male", "birth_year": 1964, "birth_province_code": "079", "carrier": "vietnamobile", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000147",
+ "PHONE": "+84529407858",
+ "notes": [
+  "The persona's part in this scene: customer with locked SIM."
+ ]
+}
+
+### Item ac-seed-000149
+Card:
+{
+ "axis_card_id": "ac-seed-000149",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "teencode_heavy",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Anh Trung đi vắng nên nhờ bưu tá để hàng ở bưu cục gần trung tâm văn hóa phường, nhắn tên, số điện thoại và giờ có thể đến lấy"
+}
+Persona (use it exactly):
+{"persona_id": "p-01297", "name": "Nguyễn Văn Thành Trung", "gender": "male", "birth_year": 1998, "birth_province_code": "074", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000149",
+ "OTHER_ID": {
+  "kind": "mã thành viên",
+  "value": "VIP2751804"
+ },
+ "notes": [
+  "The persona's part in this scene: Mr Trung parcel pickup."
+ ]
+}
+
+### Item ac-seed-000153
+Card:
+{
+ "axis_card_id": "ac-seed-000153",
+ "fmt": "llm_output",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "placeholder",
+  "product_code"
+ ],
+ "scenario": "Đoạn code mẫu tính cước cuộc gọi theo block sáu giây, có hằng số đơn giá và vài ca kiểm thử dùng số giả định"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "10.500.000 VND", "product_code": "KM912"}
+
+### Item ac-seed-000155
+Card:
+{
+ "axis_card_id": "ac-seed-000155",
+ "fmt": "support_ticket",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "EMAIL",
+  "LICENSE_PLATE",
+  "HEALTH_INSURANCE",
+  "HEALTH",
+  "DRIVER_LICENSE"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Biên bản vụ tai nạn giao thông ở phường Thái Bình, tỉnh Hưng Yên ghi nạn nhân tên Thái bị thương, biển số xe, giấy phép lái xe, thẻ BHYT và số tiền bồi thường"
+}
+Persona (use it exactly):
+{"persona_id": "p-01277", "name": "Huỳnh Văn Thái", "gender": "male", "birth_year": 1980, "birth_province_code": "079", "carrier": "mobifone", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000155",
+ "EMAIL": "thai.hv@maymacthanhdattin.vn",
+ "LICENSE_PLATE": "57-G4 400.72",
+ "HEALTH_INSURANCE": "DN4797937499195",
+ "DRIVER_LICENSE": "790234136758",
+ "notes": [
+  "The persona's part in this scene: Thai, accident victim.",
+  "Write these yourself, fitting the scenario: HEALTH."
+ ]
+}
+
+### Item ac-seed-000157
+Card:
+{
+ "axis_card_id": "ac-seed-000157",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Chị Giang chuyển từ Kiên Giang lên thành phố làm việc, nhắn cán bộ phường hỏi thủ tục đăng ký tạm trú, gửi số căn cước, số điện thoại và địa chỉ nhà trọ mới"
+}
+Persona (use it exactly):
+{"persona_id": "p-01393", "name": "Lê Minh Tú Giang", "gender": "female", "birth_year": 2000, "birth_province_code": "025", "carrier": "vinaphone", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000157",
+ "PHONE": "+84813291489",
+ "notes": [
+  "The persona's part in this scene: Chi Giang registering temporary residence."
+ ]
+}
+
+### Item ac-seed-000159
+Card:
+{
+ "axis_card_id": "ac-seed-000159",
+ "fmt": "json",
+ "domain": "healthcare",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date",
+  "placeholder"
+ ],
+ "scenario": "Log hệ thống HIS ghi lỗi timeout khi gọi dịch vụ kê đơn điện tử, chỉ có mã lỗi, tên module và thời điểm, không có dữ liệu bệnh nhân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "TK2026721319", "non_dob_date": "07/06/2026"}
+
+### Item ac-seed-000161
+Card:
+{
+ "axis_card_id": "ac-seed-000161",
+ "fmt": "form",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "split"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "hotline"
+ ],
+ "scenario": "Chị Mai nhắn cửa hàng rằng ngày mai sẽ đến làm lại SIM bị hỏng, hỏi cần mang giấy tờ gì và đọc số cũ để giữ chỗ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00917", "name": "Hồ Thu Mai", "gender": "female", "birth_year": 1969, "birth_province_code": "086", "carrier": "viettel", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000161",
+ "PHONE": "+84389224788",
+ "NATIONAL_ID": "086169766333",
+ "notes": [
+  "The persona's part in this scene: Ms Mai replacing SIM."
+ ]
+}
+
+### Item ac-seed-000165
+Card:
+{
+ "axis_card_id": "ac-seed-000165",
+ "fmt": "email",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "place_name",
+  "hotline",
+  "provider_org"
+ ],
+ "scenario": "Thông báo dán ở bưu cục về lịch nghỉ lễ và thời gian nhận kiện hàng, được quét thành văn bản"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "17/05/2026", "hotline": "1900973677"}

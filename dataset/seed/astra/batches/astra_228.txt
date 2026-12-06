@@ -1,0 +1,52 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8616308639, 8763213071. TAX_CODE, company: 0327190655, 3764949940. CARD_NUMBER: 9704158292366131 (domestic), 4590949838404321 (Visa).
+
+### Item ac-astra-train-000211
+Card:
+{
+ "axis_card_id": "ac-astra-train-000211",
+ "fmt": "document",
+ "domain": "education",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "mixed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE",
+  "BANK_ACCOUNT",
+  "JOB_TITLE",
+  "ORGANIZATION"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Hợp đồng giảng viên thỉnh giảng ghi họ tên, mã số thuế cá nhân, số tài khoản nhận thù lao và chức danh học thuật"
+}
+Persona (use it exactly):
+{"persona_id": "p-01167", "name": "Nguyễn Thị Diệp", "gender": "female", "birth_year": 1971, "birth_province_code": "010", "carrier": "mobifone", "bank": "VietinBank", "occupation": "giáo viên", "employer": "Trường THCS Chu Văn An"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000211",
+ "TAX_CODE": "8973560434",
+ "BANK_ACCOUNT": "734901794273",
+ "JOB_TITLE": "giáo viên",
+ "ORGANIZATION": "Trường THCS Chu Văn An",
+ "LOOKALIKES": {
+  "ref_id": "DH2026855553",
+  "amount": "586.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: visiting lecturer."
+ ]
+}

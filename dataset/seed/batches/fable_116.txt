@@ -1,0 +1,44 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8090118576, 8073718887. TAX_CODE, company: 0266030122, 3513275566. CARD_NUMBER: 9704153774128406 (domestic), 4035826121555337 (Visa).
+
+### Item ac-seed-000680
+Card:
+{
+ "axis_card_id": "ac-seed-000680",
+ "fmt": "multi_turn",
+ "domain": "legal",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "xlong",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ETHNICITY",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "hotline",
+  "amount"
+ ],
+ "scenario": "Người dân tộc thiểu số nhắn chatbot trợ giúp pháp lý về khoản nợ ngân hàng, trợ lý AI nhắc lại tuổi, nơi ở, thu nhập để hướng dẫn thủ tục"
+}
+Persona (use it exactly):
+{"persona_id": "p-00514", "name": "Hoàng Tường Mỹ", "gender": "female", "birth_year": 2001, "birth_province_code": "011", "carrier": "mobifone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000680",
+ "ETHNICITY": "Kinh",
+ "ADDRESS": "tổ 2, 84 Võ Nguyên Giáp, phường Thanh Trường, thành phố Điện Biên Phủ, tỉnh Điện Biên",
+ "notes": [
+  "The persona's part in this scene: ethnic minority person with bank debt."
+ ]
+}

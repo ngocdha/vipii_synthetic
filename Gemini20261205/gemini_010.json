@@ -1,0 +1,98 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000185",
+      "persona_id": "p-01075",
+      "tagged_text": "Phiếu hỗ trợ: ⟦NEG:ref_id|HS-2026-419⟧\nMục 1: ⟦PERSON|Vũ Văn Công⟧\nMục 2: ⟦PHONE|0591 563 448⟧\nMục 3: ⟦NATIONAL_ID#a|6318⟧\nNội dung: ⟦NEG:provider_org|Công ty Luật Minh Tâm⟧ thông báo khoản vay quá hạn gốc lãi là ⟦FINANCIAL_INFO|84.500.000 đồng⟧, chưa tính phí nhắc nợ ⟦NEG:amount|350.000 đồng⟧. Đề nghị Ông hoàn trả trước ⟦NEG:non_dob_date|25/05/2026⟧ vào ⟦BANK_ACCOUNT#b|1504 2051 7384 9⟧.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "001088616318"
+        },
+        {
+          "ref": "b",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000187",
+      "persona_id": "p-00389",
+      "tagged_text": "Phiếu đề nghị trả hàng và hoàn tiền\n\nKính gửi: Bộ phận Chăm sóc khách hàng ⟦NEG:provider_org|Cửa hàng Thời trang Nam Việt⟧\n\nTôi làm phiếu này đề nghị trả lại sản phẩm đã mua trực tuyến theo mã đơn hàng ⟦NEG:ref_id|DH2026041893⟧ ngày ⟦NEG:non_dob_date|18/04/2026⟧. Sản phẩm cần hoàn trả là áo khoác gió mã ⟦NEG:product_code|AKG-042-XANH⟧ trị giá ⟦NEG:amount|420.000 đồng⟧.\n\nLý do trả hàng là kích cỡ áo nhỏ hơn bảng hướng dẫn nên mặc không vừa. Hàng vẫn còn nguyên nhãn mác, chưa sử dụng, đầy đủ hộp và hóa đơn đi kèm.\n\nTôi mong cửa hàng hỗ trợ hoàn lại tiền mua hàng qua chuyển khoản ngân hàng sau khi nhận lại kiện hàng. Nhờ bộ phận xử lý liên hệ qua số điện thoại ⟦PHONE|+84 911 218 884⟧ trong giờ hành chính để hẹn lấy hàng và nhận thông tin chuyển khoản.\n\nXin cảm ơn.\nNgày lập phiếu: ⟦NEG:non_dob_date|20/04/2026⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000189",
+      "persona_id": "p-01406",
+      "tagged_text": "NHÀ MẠNG,F1,F2,F3,F4,TRẠNG THÁI ĐỐI SOÁT\n⟦NEG:provider_org|VinaPhone⟧,⟦PERSON|TRAN MAI HOA⟧,⟦BANK_ACCOUNT#a|915.284⟧,⟦BANK_ACCOUNT#a|262.17⟧,⟦EMAIL|hoa.tran@fpt.vn⟧,Đã duyệt commission kỳ ⟦NEG:non_dob_date|04/2026⟧ theo file report bán SIM\n⟦NEG:provider_org|VinaPhone⟧,⟦PERSON|NONG VAN QUOC⟧,⟦BANK_ACCOUNT#b|034.061.642⟧,⟦BANK_ACCOUNT#b|945.572⟧,,Chua duyet commission ky ⟦NEG:non_dob_date|04/2026⟧ do cho xac nhan partner",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "91528426217"
+        },
+        {
+          "ref": "b",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "034061642945572"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000191",
+      "persona_id": "p-00032",
+      "tagged_text": "Bạn ơi dịch hộ mình sang tiếng Anh tin nhắn xác nhận gói chuyển vùng quốc tế ⟦NEG:product_code|DR15⟧ của ⟦NEG:provider_org|Viettel⟧ nha: họ và tên ⟦PERSON|Ankit Saxena⟧, quốc tịch ⟦NATIONALITY|Ấn Độ⟧, số hộ chiếu/ngày sinh ⟦PASSPORT|N0023876⟧/⟦DATE_OF_BIRTH|11/08/1997⟧, số điện thoại ⟦PHONE|0982 616 832⟧ đã kích hoạt thành công ạ",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000193",
+      "persona_id": "p-01227",
+      "tagged_text": "Bác sĩ ơi e là ⟦PERSON|Thân Thị Hoa⟧ nè đợt trc e có khám hôm ⟦NEG:non_dob_date|12/03/2026⟧ theo gói tư vấn từ xa mã ⟦NEG:product_code|TVT-204⟧ á Mấy nay trời chuyển mùa nhìu ⟦NEG:name_as_word|hoa⟧ nở nên e bị ⟦HEALTH|hắt hơi liên tục, nghẹt mũi với nổi mẩn đỏ ngứa rát do dị ứng phấn hoa⟧ chịu hok nổi lun á bsĩ Tối qua e ngủ ko đc lun ko bít sao nặng z nữa mà nhà xa qá hok chạy qua phòng khám lấy thuốc đc, bsĩ xem kê giúp e đơn thuốc uống cho đỡ r e mua nha Bsĩ cần lên hồ sơ thì cc e nè ⟦NATIONAL_ID|0463 0241 8952⟧, có j bsĩ nhắn hoặc alo Zalo e số này nha ⟦PHONE|0772.263.179⟧ E ⟦PERSON|Hoa⟧ cảm ơn bsĩ nhìu lắm lun ạ",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000195",
+      "persona_id": "p-01083",
+      "tagged_text": "Anh ơi cho e hỏi thủ tục làm tạm trú xíu đc ko ạ\nE là ⟦PERSON|Nguyễn Hoài Giang⟧ mới từ ⟦NEG:place_name|Kiên Giang⟧ lên đây làm ⟦JOB_TITLE|nhân viên bán hàng⟧ mà chưa bít nộp hồ sơ sao lun á\nHôm trc e gọi tổng đài ⟦NEG:hotline|19000368⟧ hỏi r mà nghe hok rõ lắm nên nhắn anh hỏi cho chắc nè\nE gửi trc thông tin của e nha e sinh hôm ⟦DATE_OF_BIRTH|17/09/2008⟧ cc e là ⟦NATIONAL_ID|001308938216⟧ có j anh alo số e nè ⟦PHONE|0919422804⟧\nChỗ e thuê trọ là ⟦ADDRESS|số 257 phố Tân Mai, phường Vĩnh Hưng, Hà Nội⟧ nhà chú ⟦PERSON|Đỗ Minh Tuấn⟧ á số chú ấy nè ⟦PHONE|0984715329⟧ nếu cần xác nhận hợp đồng thì anh báo e bít zới nha cảm ơn anh nhìu ạ",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000197",
+      "persona_id": null,
+      "tagged_text": "[⟦NEG:non_dob_date|23/01/2026 14:32:09⟧] ERROR service=ai-gateway-proxy request_id=⟦NEG:ref_id|YC2026101848⟧ plan=⟦NEG:product_code|GOI613N⟧ err_code=UPSTREAM_TIMEOUT latency_ms=30042 retry=1 msg=\"model inference endpoint timed out\"\n[⟦NEG:non_dob_date|23/01/2026 14:32:39⟧] WARN service=ai-gateway-proxy request_id=⟦NEG:ref_id|YC2026101848⟧ plan=⟦NEG:product_code|GOI613N⟧ err_code=GATEWAY_504 latency_ms=30018 retry=2 msg=\"fallback pool exhausted, aborting request\"",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000201",
+      "persona_id": "p-01511",
+      "tagged_text": "Tờ khai yêu cầu cấp Phiếu lý lịch tư pháp số 2\nCơ quan tiếp nhận: ⟦NEG:provider_org|Sở Tư pháp TP. Hồ Chí Minh⟧\nMã hồ sơ: ⟦NEG:ref_id|HS-LLTP2-2024-0847⟧\nFull name: ⟦PERSON|Phan Phương Trang⟧\nGender: ⟦GENDER|Nữ⟧\nDOB: ⟦DATE_OF_BIRTH|12/08/1999⟧\nID no. (part 1): ⟦NATIONAL_ID#a|079 199⟧\nID no. (part 2): ⟦NATIONAL_ID#a|194 835⟧\nAddress: ⟦ADDRESS|205 Âu Cơ, phường 2, quận Tân Bình, TP. Hồ Chí Minh⟧\nPhone: ⟦PHONE|0914 628 537⟧\nEmail: ⟦EMAIL|trang.phan35@gmail.com⟧\nMục đích sử dụng: Bổ sung hồ sơ xin việc làm\nKhai báo án tích: Trước đây tôi ⟦CRIMINAL_RECORD|bị tuyên phạt 06 tháng cải tạo không giam giữ về tội tiêu thụ tài sản do người khác phạm tội mà có, đã chấp hành xong án phạt và được xóa án tích⟧ theo bản án số ⟦NEG:ref_id|142/2021/HS-ST⟧ ngày ⟦NEG:non_dob_date|18/05/2021⟧.\nCam đoan: Tôi xin cam đoan những lời khai trên là đúng sự thật và chịu hoàn toàn trách nhiệm trước pháp luật.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "079199194835"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

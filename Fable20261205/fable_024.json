@@ -1,0 +1,67 @@
+{"records": [
+  {
+    "axis_card_id": "ac-seed-000498",
+    "persona_id": "p-01750",
+    "tagged_text": "Mã ticket: ⟦NEG:ref_id|INC-20261114-0387⟧\nTiêu đề: API tra cứu thông tin cư trú trả lỗi 500\nNgười tạo: ⟦PERSON|Đỗ Quang Hưng⟧ - ⟦JOB_TITLE|kỹ sư vận hành⟧\nNgày tạo: ⟦NEG:non_dob_date|14/11/2026⟧\n\nMô tả: Sáng nay em check log thấy endpoint tra cứu cư trú trả 500 liên tục cho một request. Công dân được tra là anh ⟦PERSON|Phạm Nhật Xuân Thịnh⟧, số định danh cá nhân ⟦NATIONAL_ID|080203520682⟧, địa chỉ thư điện tử đăng ký ⟦EMAIL|phamnxthinh55@fpt.vn⟧. Trich log (he thong bo dau):\n\n09:41:07 ERROR residence-api status=500 can bo tra cuu: tai khoan ⟦USERNAME|lananh.truong_cb⟧, dia chi IP noi bo ⟦IP_ADDRESS|10.24.136.57⟧; cong dan ⟦PERSON|Pham Nhat Xuan Thinh⟧, tai khoan cong dich vu ⟦USERNAME|thinh_sg03⟧, dia chi IP gui yeu cau ⟦IP_ADDRESS|123.208.177.50⟧\n\nCán bộ thao tác là chị ⟦PERSON|Trương Lan Anh⟧ báo tra lại 3 lần vẫn lỗi, chỉ riêng hồ sơ có số định danh đuôi ⟦NATIONAL_ID#a|0682⟧ bị, các hồ sơ khác vẫn chạy. Nhờ team backend xem giúp timeout ở tầng database.",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "080203520682"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000500",
+    "persona_id": "p-01572",
+    "tagged_text": "Phieu yc ⟦NEG:ref_id|LD-2611-07493⟧ - lap cap quang nha moi\nKH: a ⟦PERSON|Le Dinh Thanh⟧, nha o ⟦NEG:name_as_word|thanh pho⟧ ⟦NEG:place_name|Hue⟧\nKTV ghi: khao sat xong, keo day dc nha. A ⟦PERSON|Thanh⟧ dan alo so nay truoc khi qua lap: ⟦PHONE|0343 727 212⟧, hop dong gui ve hom thu a ay ⟦EMAIL|thanhle00@gmail.com⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000502",
+    "persona_id": "p-01870",
+    "tagged_text": "[09:12:04] nv1: bàn giao đơn lỗi của khách ⟦PERSON|lê đình thịnh⟧, số điện thoại ⟦PHONE#a|0343.689⟧\n[09:12:11] nv1: ⟦PHONE#a|595⟧, gõ thiếu\n[09:13:40] nv2: địa chỉ nhận hàng ⟦ADDRESS|số 282 ngõ 260 nguyễn trãi, phường thanh xuân, hà nội⟧, địa chỉ ip đặt đơn ⟦IP_ADDRESS|113.120.115.115⟧\n[09:15:02] nv3: mình nhận đền bù ⟦NEG:amount|150.000đ⟧, gọi lại số ⟦PHONE|+84343689595⟧",
+    "attrs": [
+      {"ref": "a", "form": "split", "disclosed": true, "owner": "person", "normalized": "+84343689595"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000504",
+    "persona_id": null,
+    "tagged_text": "{\n  \"timestamp\": \"⟦NEG:non_dob_date|2026-11-28T02:14:37+07:00⟧\",\n  \"level\": \"ERROR\",\n  \"service\": \"bandwidth-provisioner\",\n  \"node\": \"bwp-hn-03\",\n  \"event\": \"billing_call_timeout\",\n  \"message\": \"Hết thời gian chờ khi gọi hệ thống tính cước, yêu cầu cấp phát băng thông chưa được xác nhận\",\n  \"detail\": \"Goi API charging qua han 8000 ms, da retry 3 lan khong thanh cong, chuyen yeu cau vao hang doi xu ly lai\",\n  \"ma_hd\": \"⟦NEG:ref_id|HD2026256752⟧\",\n  \"goi_cuoc\": \"⟦NEG:product_code|ST187⟧\",\n  \"sdt_thue_bao\": \"⟦NEG:placeholder|09xxxxxxxx⟧\",\n  \"upstream\": \"billing-gateway\",\n  \"timeout_ms\": 8000,\n  \"retry_count\": 3,\n  \"next_action\": \"Hệ thống tự động thử lại sau 60 giây, nếu tiếp tục lỗi sẽ tạo cảnh báo cho bộ phận vận hành\"\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000506",
+    "persona_id": "p-01434",
+    "tagged_text": "Cô ⟦PERSON|Hà⟧: Cô là ⟦PERSON|Phan Thị Hà⟧ ở ⟦NEG:place_name|Hà Nội⟧, đi công tác gấp, xin cấp hộ chiếu sớm dduowcj không?\nCán bộ: Cô gửi HC cũ, CCCD, đ/c để em check ạ.\nCô ⟦PERSON|Hà⟧: ⟦PASSPORT|C0930162⟧/⟦NATIONAL_ID|001 178 505 780⟧, đ/c ⟦ADDRESS|số 153 ngách 11/27 phố Hai Bà Trưng, phường Cửa Đông, quận Hoàn Kiếm, Hà Nội⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000508",
+    "persona_id": "p-01112",
+    "tagged_text": "từ: ⟦EMAIL|trang.ho94@gmail.com⟧\nđến: bộ phận chăm sóc khách hàng\ntiêu đề: báo cáo cuộc gọi giả danh cơ quan chức năng\n\nkính gửi nhà mạng,\n\ntôi là ⟦PERSON|hồ tuyết trang⟧, thuê bao trả sau của quý công ty. khoảng 9 giờ sáng ngày ⟦NEG:non_dob_date|02/12/2026⟧ tôi nhận cuộc gọi từ sđt ⟦PHONE|0586.203.947⟧, người gọi xưng là cán bộ công an, nói tôi liên quan một vụ án rửa tiền và yêu cầu chuyển ⟦NEG:amount|45 triệu đồng⟧ vào stk ⟦BANK_ACCOUNT|6820.4195.7308⟧ để \"xác minh\". họ còn đọc đúng stk ⟦NEG:provider_org|techcombank⟧ của tôi là ⟦BANK_ACCOUNT|9311.1777.6886.57⟧ nên tôi rất lo thông tin đã bị lộ. tôi chưa chuyển tiền và đã cúp máy.\n\nđề nghị nhà mạng kiểm tra, chặn số gọi trên và phản hồi cho tôi qua thư này.\n\ntrân trọng,\n⟦PERSON|hồ tuyết trang⟧\n⟦EMAIL|trang.ho94@gmail.com⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000510",
+    "persona_id": "p-00980",
+    "tagged_text": "hi, can you check my pit finalization numbers before i submit? pasting the form as exported, the field names got lost.\n\nf1: ⟦PERSON|nguyễn thị trang⟧\nf2: ⟦TAX_CODE|8976.224.575⟧\nf3: ⟦JOB_TITLE|accountant⟧ (day job), ⟦JOB_TITLE|freelance web designer⟧ on the side\nf4: income source - thiết kế ⟦NEG:name_as_word|trang web⟧ for 3 clients\nf5: ⟦FINANCIAL_INFO|412.500.000 vnd⟧ gross for the year\nf6: ⟦FINANCIAL_INFO|41.250.000 vnd⟧ withheld at 10%\nf7: ⟦NEG:ref_id|ct-0048213⟧ (withholding certificate)\nf8: ⟦NEG:non_dob_date|31/12/2025⟧ (period end)\nf9: ⟦BANK_ACCOUNT#a|5188.7910⟧\nf10: ⟦BANK_ACCOUNT#a|6518.59⟧ (continues f9, the box was too short)\nf11: ⟦EMAIL#b|trang.nguyen at yahoo dot com dot vn⟧\n\ndoes 10% of f5 match f6, and do i still owe anything? thanks, ⟦PERSON|trang⟧",
+    "attrs": [
+      {"ref": "a", "form": "split", "disclosed": true, "owner": "person", "normalized": "51887910651859"},
+      {"ref": "b", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "trang.nguyen@yahoo.com.vn"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000512",
+    "persona_id": "p-00342",
+    "tagged_text": "Phieu doi tra ⟦NEG:ref_id|DT-58203914⟧ - don hang ⟦NEG:ref_id|SP2611047725⟧\nLy do: sai co (dat 42, giao 40)\nHo ten: ⟦PERSON|Nguyen Van Minh⟧\nD/c lay hang: ⟦ADDRESS|24 Phan Boi Chau, phuong Lao Cai, thanh pho Lao Cai, tinh Lao Cai⟧\nSTK hoan tien: ⟦BANK_ACCOUNT|0925 5378 6676 492⟧ (⟦NEG:provider_org|HDBank⟧)\nEmail: ⟦EMAIL|nguyenvminh78@gmail.com⟧\n\nKhách nhắn: cửa hàng ơi chú đặt đôi giày cỡ 42 mà giao 40, đi chật lắm không vừa nhé. Chú không đổi nữa đâu, cho chú trả hàng rồi hoàn ⟦NEG:amount|489k⟧ vào tài khoản ở trên giúp chú nha. Bên giao hàng qua lấy thì gọi trước, buổi sáng chú có nhà.\n\nCSKH: dạ bên em nhận phiếu rồi ạ, chú ⟦PERSON|Minh⟧ đợi 3-5 ngày tiền sẽ về STK đuôi ⟦BANK_ACCOUNT#a|6492⟧ nha chú.",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "092553786676492"}
+    ],
+    "persona": null
+  }
+]}

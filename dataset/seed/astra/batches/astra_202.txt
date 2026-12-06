@@ -1,0 +1,75 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8571151985, 8136142775. TAX_CODE, company: 3741820605, 3686811727. CARD_NUMBER: 9704151226755677 (domestic), 4483083936756596 (Visa).
+
+### Item ac-astra-testood-000002
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000002",
+ "fmt": "code",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "USERNAME",
+  "EMAIL",
+  "CRIMINAL_RECORD",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "provider_org"
+ ],
+ "scenario": "Người dân điền tờ khai xin cấp phiếu lý lịch tư pháp số 2 để làm hồ sơ xin việc, khai họ tên, ngày sinh, căn cước, nơi thường trú và án tích"
+}
+Persona (use it exactly):
+{"persona_id": "p-00773", "name": "Phạm Như Hà", "gender": "female", "birth_year": 2008, "birth_province_code": "001", "carrier": "vinaphone", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000002",
+ "DATE_OF_BIRTH": "2008-06-17",
+ "USERNAME": "haxinh196",
+ "EMAIL": "nha.pham@gmail.com",
+ "NATIONAL_ID": "001308297445",
+ "LOOKALIKES": {
+  "ref_id": "HD2026859340"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Mai Lợi",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2006-11-23",
+   "USERNAME": "beloi06",
+   "EMAIL": "loi.mai@gmail.com",
+   "NATIONAL_ID": "001206255723"
+  },
+  {
+   "relation": "other",
+   "name": "Phạm Ánh Diệp",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2008-03-06",
+   "USERNAME": "phamdiep.2008",
+   "EMAIL": "dieppham08@gmail.com",
+   "NATIONAL_ID": "006308186138"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: citizen applying for criminal record certificate.",
+  "Write these yourself, fitting the scenario: CRIMINAL_RECORD.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

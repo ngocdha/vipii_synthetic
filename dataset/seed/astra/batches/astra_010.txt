@@ -1,0 +1,113 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8329678185, 8535349468. TAX_CODE, company: 3107828017, 0326256952. CARD_NUMBER: 9704039053388300 (domestic), 4479335613384902 (Visa).
+
+### Item ac-astra-train-000042
+Card:
+{
+ "axis_card_id": "ac-astra-train-000042",
+ "fmt": "multi_turn",
+ "domain": "ecommerce",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "teencode",
+ "code_switch": "heavy",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Shipper không gọi được cho người nhận nên nhắn tin hỏi lại số nhà, hệ thống ghi vị trí GPS lúc giao và số điện thoại liên hệ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01612", "name": "Trần Diệu Đào", "gender": "female", "birth_year": 1999, "birth_province_code": "082", "carrier": "viettel", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000042",
+ "PHONE": "+84348875050",
+ "LOOKALIKES": {
+  "ref_id": "YC2026570933"
+ },
+ "notes": [
+  "The persona's part in this scene: parcel recipient."
+ ]
+}
+
+### Item ac-astra-train-000043
+Card:
+{
+ "axis_card_id": "ac-astra-train-000043",
+ "fmt": "form",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline",
+  "place_name",
+  "provider_org"
+ ],
+ "scenario": "Thông báo giấy dán tại cửa hàng về giờ làm việc dịp nghỉ lễ và danh sách dịch vụ chỉ làm trực tuyến, được quét thành văn bản"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "21/05/2026", "hotline": "1900236483"}
+
+### Item ac-astra-train-000044
+Card:
+{
+ "axis_card_id": "ac-astra-train-000044",
+ "fmt": "chat_turn",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "name_as_word",
+  "otp"
+ ],
+ "scenario": "Anh Tài báo tài khoản bị khóa sau khi nhập sai mật khẩu nhiều lần, nhân viên hỏi họ tên và số điện thoại đăng ký để xác minh trước khi mở"
+}
+Persona (use it exactly):
+{"persona_id": "p-01267", "name": "Phạm Văn Tài", "gender": "male", "birth_year": 1993, "birth_province_code": "079", "carrier": "viettel", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000044",
+ "DATE_OF_BIRTH": "1993-09-13",
+ "LOOKALIKES": {
+  "otp": "570901"
+ },
+ "notes": [
+  "The persona's part in this scene: Mr Tai locked out."
+ ]
+}

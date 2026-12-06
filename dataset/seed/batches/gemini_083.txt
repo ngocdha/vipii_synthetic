@@ -1,0 +1,100 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8757693510, 8956613090. TAX_CODE, company: 3559971277, 0127925581. CARD_NUMBER: 9704368868117434 (domestic), 4713550386622058 (Visa).
+
+### Item ac-seed-000795
+Card:
+{
+ "axis_card_id": "ac-seed-000795",
+ "fmt": "email",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "SOCIAL_INSURANCE",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Quyết định thôi việc của nhân viên kèm biên bản bàn giao, nhắc trả lại sổ BHXH, chuyển sinh hoạt Đảng và chốt lương tháng cuối"
+}
+Persona (use it exactly):
+{"persona_id": "p-01825", "name": "Lưu Văn Luân", "gender": "male", "birth_year": 1993, "birth_province_code": "089", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000795",
+ "SOCIAL_INSURANCE": "1276662644",
+ "DATE_OF_BIRTH": "1993-11-06",
+ "ORG": {
+  "name": "Công ty Cổ phần Nội thất Hưng Thịnh Phú",
+  "TAX_CODE": "0325183645",
+  "PHONE": "+842470397725",
+  "ADDRESS": "P.1610 tòa B5, số 264 Hàng Bông, phường Cửa Nam, Hà Nội"
+ },
+ "notes": [
+  "The persona's part in this scene: resigning employee.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-seed-000803
+Card:
+{
+ "axis_card_id": "ac-seed-000803",
+ "fmt": "json",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "SOCIAL_INSURANCE"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Thực tập sinh luật dán nội dung hợp đồng lao động đã quét vào trợ lý AI, nhờ trích họ tên, chức danh, lương, mã số thuế và mã BHXH ra JSON"
+}
+Persona (use it exactly):
+{"persona_id": "p-00560", "name": "Trần Xuyến", "gender": "female", "birth_year": 1973, "birth_province_code": "092", "carrier": "vinaphone", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000803",
+ "SOCIAL_INSURANCE": "9213936141",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trương Trọng Khải",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1983-03-02",
+   "SOCIAL_INSURANCE": "7992127797"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: employee in labour contract.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

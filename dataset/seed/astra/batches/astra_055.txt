@@ -1,0 +1,122 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8632722318, 8955137459. TAX_CODE, company: 0354453198, 0338132020. CARD_NUMBER: 9704323079739153 (domestic), 4099375390890788 (Visa).
+
+### Item ac-astra-train-000221
+Card:
+{
+ "axis_card_id": "ac-astra-train-000221",
+ "fmt": "json",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "placeholder",
+  "product_code"
+ ],
+ "scenario": "Đoạn code mẫu tính cước cuộc gọi theo block sáu giây, có hằng số đơn giá và vài ca kiểm thử dùng số giả định"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "15.200.000 VND", "product_code": "SP282K"}
+
+### Item ac-astra-train-000222
+Card:
+{
+ "axis_card_id": "ac-astra-train-000222",
+ "fmt": "email",
+ "domain": "hr",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Quyết định thôi việc của nhân viên kèm biên bản bàn giao, nhắc trả lại sổ BHXH, chuyển sinh hoạt Đảng và chốt lương tháng cuối"
+}
+Persona (use it exactly):
+{"persona_id": "p-01899", "name": "Mai Khắc Giáp", "gender": "male", "birth_year": 1998, "birth_province_code": "001", "carrier": "vinaphone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000222",
+ "EMAIL": "giapmai98@gmail.com",
+ "ORG": {
+  "name": "Công ty TNHH Gỗ Trường Sơn Xanh",
+  "TAX_CODE": "0397097071",
+  "PHONE": "+842435158943",
+  "ADDRESS": "số 223 ngõ 95 Trung Kính, phường Yên Hòa, Hà Nội"
+ },
+ "LOOKALIKES": {
+  "ref_id": "HD2026014578"
+ },
+ "notes": [
+  "The persona's part in this scene: resigning employee.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-astra-train-000223
+Card:
+{
+ "axis_card_id": "ac-astra-train-000223",
+ "fmt": "chat_turn",
+ "domain": "healthcare",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "HEALTH",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "name_as_word",
+  "product_code"
+ ],
+ "scenario": "Bệnh nhân tên Hoa nhắn bác sĩ rằng mình hay hắt hơi, nổi mẩn mỗi lần dị ứng phấn hoa, xin đơn thuốc và để lại số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-00544", "name": "Trần Tuyết Hoa", "gender": "female", "birth_year": 1995, "birth_province_code": "082", "carrier": "viettel", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000223",
+ "PHONE": "+84978683786",
+ "LOOKALIKES": {
+  "product_code": "ST733"
+ },
+ "notes": [
+  "The persona's part in this scene: patient named Hoa with pollen allergy.",
+  "Write these yourself, fitting the scenario: HEALTH."
+ ]
+}

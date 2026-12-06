@@ -1,0 +1,115 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8940698973, 8666318569. TAX_CODE, company: 0394966132, 0556005953. CARD_NUMBER: 9704437519043685 (domestic), 4452637048442606 (Visa).
+
+### Item ac-astra-train-000125
+Card:
+{
+ "axis_card_id": "ac-astra-train-000125",
+ "fmt": "chat_turn",
+ "domain": "banking",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "name_as_word"
+ ],
+ "scenario": "Chị Ngân đến ngân hàng nhờ giao dịch viên cập nhật số điện thoại nhận tin nhắn biến động số dư, phải đọc số tài khoản và giấy tờ tùy thân"
+}
+Persona (use it exactly):
+{"persona_id": "p-01412", "name": "Nguyễn Thúy Ngân", "gender": "female", "birth_year": 2001, "birth_province_code": "031", "carrier": "mobifone", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000125",
+ "notes": [
+  "The persona's part in this scene: Ms Ngan."
+ ]
+}
+
+### Item ac-astra-train-000126
+Card:
+{
+ "axis_card_id": "ac-astra-train-000126",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Lập trình viên của nhà mạng dán vài dòng dữ liệu khách chưa che vào trợ lý AI và nhờ viết script SQL chèn dữ liệu thử nghiệm"
+}
+Persona (use it exactly):
+{"persona_id": "p-01880", "name": "Hồ Bảo Thanh Lệ", "gender": "female", "birth_year": 2007, "birth_province_code": "027", "carrier": "viettel", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000126",
+ "PHONE": "+84324600762",
+ "OTHER_ID": {
+  "kind": "mã khách hàng",
+  "value": "KH789017988"
+ },
+ "LOOKALIKES": {
+  "ref_id": "GD2026364022"
+ },
+ "notes": [
+  "The persona's part in this scene: customer row in test data.",
+  "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+ ]
+}
+
+### Item ac-astra-train-000127
+Card:
+{
+ "axis_card_id": "ac-astra-train-000127",
+ "fmt": "form",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "ref_id",
+  "provider_org",
+  "amount"
+ ],
+ "scenario": "Mẫu phiếu đổi trả hàng còn trống các ô họ tên, địa chỉ lấy hàng và số tài khoản hoàn tiền, in sẵn hướng dẫn đóng gói"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "GD2026618095", "amount": "10.700.000 VND"}

@@ -1,0 +1,127 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8413717812, 8972216319. TAX_CODE, company: 0232321860, 3667904292. CARD_NUMBER: 9704033576570023 (domestic), 4146269853446548 (Visa).
+
+### Item ac-astra-test-000037
+Card:
+{
+ "axis_card_id": "ac-astra-test-000037",
+ "fmt": "support_ticket",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "scenario": "Cháu Khánh ở Khánh Hòa nhập sai mã PUK nhiều lần nên nhờ chú nhắn tổng đài hỏi cách mở khóa SIM, chú gửi giúp họ tên, ngày sinh và số căn cước của Khánh là chủ thuê bao"
+}
+Persona (use it exactly):
+{"persona_id": "p-00495", "name": "Nguyễn Đình Minh Khánh", "gender": "male", "birth_year": 2000, "birth_province_code": "072", "carrier": "vinaphone", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000037",
+ "notes": [
+  "The persona's part in this scene: young nephew Khanh owning SIM."
+ ]
+}
+
+### Item ac-astra-test-000038
+Card:
+{
+ "axis_card_id": "ac-astra-test-000038",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "name_as_word"
+ ],
+ "scenario": "Kế toán dán bảng lương xuất từ Excel vào trợ lý AI nhờ kiểm tra sai sót thuế, có nhân viên tên Quý, mã số thuế, mã BHXH, số tài khoản và lương quý IV"
+}
+Persona (use it exactly):
+{"persona_id": "p-00589", "name": "Lê Văn Quý", "gender": "male", "birth_year": 1994, "birth_province_code": "080", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000038",
+ "TAX_CODE": "8782726632",
+ "notes": [
+  "The persona's part in this scene: Quy, employee on payroll."
+ ]
+}
+
+### Item ac-astra-test-000039
+Card:
+{
+ "axis_card_id": "ac-astra-test-000039",
+ "fmt": "email",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "NATIONAL_ID",
+  "EMAIL",
+  "PHONE",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "place_name",
+  "amount"
+ ],
+ "scenario": "Người dân nhắn Zalo cho công an phường nhờ hướng dẫn làm thẻ căn cước gắn chip lần đầu, gửi kèm họ tên, ngày sinh, số điện thoại và địa chỉ thường trú"
+}
+Persona (use it exactly):
+{"persona_id": "p-00455", "name": "Trương Lan Huế", "gender": "female", "birth_year": 1966, "birth_province_code": "052", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000039",
+ "ADDRESS": "237 Lê Lợi, phường An Cựu, thành phố Huế, tỉnh Thừa Thiên Huế",
+ "NATIONAL_ID": "052166007786",
+ "EMAIL": "hue.truong75@gmail.com",
+ "PHONE": "+84981653528",
+ "DATE_OF_BIRTH": "1966-08-13",
+ "LOOKALIKES": {
+  "amount": "661.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: resident applying for chip ID card."
+ ]
+}

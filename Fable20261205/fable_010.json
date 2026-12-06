@@ -1,0 +1,66 @@
+{"records": [
+  {
+    "axis_card_id": "ac-seed-000204",
+    "persona_id": "p-01797",
+    "tagged_text": "Hi, help me summarize ket qua background check nay cho giam doc nhe. UV: ⟦PERSON|Tran Thi Uyen⟧, phieu LLTP so ⟦NEG:ref_id|4821/STP-LLTP⟧ da nhan ban goc, reference check voi cong ty cu is done, HR ben do confirmed thoi gian lam viec. Please keep it short, khoang 3 gach dau dong, tone formal.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000208",
+    "persona_id": "p-00549",
+    "tagged_text": "⟦NEG:non_dob_date|2026-12-03 21:14:07⟧ info [thanh toán] khách hàng ⟦PERSON|thái văn minh⟧, số điện thoại ⟦PHONE|0325876859⟧, mã đơn ⟦NEG:ref_id|dh88204175⟧\n2026-12-03 21:14:09 info [thanh toán] số thẻ đầu=⟦CARD_NUMBER#a|25273912⟧ cuối=⟦CARD_NUMBER#a|43539189⟧\n2026-12-03 21:14:31 warn [xác thực] mã otp ⟦NEG:otp|604817⟧ sai lần 2\n2026-12-03 21:14:52 error [thanh toán] từ chối giao dịch, thẻ đuôi ⟦CARD_NUMBER#b|9189⟧, mã lỗi 51",
+    "attrs": [
+      {"ref": "a", "form": "split", "disclosed": true, "owner": "person", "normalized": "2527391243539189"},
+      {"ref": "b", "form": "partial", "disclosed": true, "owner": "person", "normalized": "2527391243539189"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000214",
+    "persona_id": null,
+    "tagged_text": "Ticket ⟦NEG:ref_id|#HT-58214⟧\nStatus: Open\nRequester: ⟦NEG:placeholder|{{user_name}}⟧\nDue date: ⟦NEG:non_dob_date|19/12/2026⟧\nSubject: Step-by-step explanation for a conditional probability exercise\n\nDescription:\nHi, I am stuck on one homework problem and would like the assistant to walk me through it step by step, not just give the final number. The original statement is in Vietnamese, typed without accents:\n\n\"Hop 1 co 3 bong do va 2 bong xanh, hop 2 co 1 bong do va 4 bong xanh. Chon ngau nhien mot hop roi rut mot bong. Biet bong rut ra mau do, tinh xac suat bong do den tu hop 1. Neu rut ⟦NEG:name_as_word|lan thu hai⟧ khong hoan lai thi ket qua thay doi the nao?\"\n\nI got 3/5 for the first part but the answer key says 3/4. Please show where P(red) comes from, and explain when to use Bayes' rule instead of the multiplication rule. There are only balls and boxes in the problem, no other data.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000216",
+    "persona_id": "p-00807",
+    "tagged_text": "Ad ơi e bị mất sim r, h e mún đổi sđt nhận mã otp sang số mới đc ko ạ. E tên ⟦PERSON|Nguyễn Xuân Huyền⟧, sn ⟦DATE_OF_BIRTH|23/09/1994⟧, cccd ⟦NATIONAL_ID|042.194.395.094⟧. Trên app đang hiện sđt cũ là ⟦PHONE#a|0558.***.382⟧, sđt mới của e ⟦PHONE|0550.487.106⟧ nha. E cũng mới đổi đt lun, imei máy mới ⟦DEVICE_ID|351084046751961⟧, ad đky thiết bị giúp e vs. App bắt nhập lại số thẻ nè: ⟦CARD_NUMBER|9704.2372.1489.2620⟧. Hồi nãy e bấm thử thì nó gửi mã ⟦NEG:otp|618204⟧ về số cũ nên e ko xài đc j hết á. Mã yêu cầu bên quầy đưa e là ⟦NEG:ref_id|YC2612-07734⟧, ad xem giùm thẻ đuôi ⟦CARD_NUMBER#b|2620⟧ có bị khóa hok nha, e cảm ơn nhìu",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "+84558614382"},
+      {"ref": "b", "form": "partial", "disclosed": true, "owner": "person", "normalized": "9704237214892620"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000218",
+    "persona_id": "p-01397",
+    "tagged_text": "Shop ơi, mình vừa đặt bộ chăn ga cotton 1m8 giá ⟦NEG:amount|650.000đ⟧, cho mình hỏi phí ship ra đặc khu ⟦NEG:place_name|Phú Quốc⟧ là bao nhiêu ạ? Địa chỉ mình gửi sau nhé. Số điện thoại nhận hàng của mình là ⟦PHONE|+84 774 187 613⟧, shipper gọi trước khi giao giúp mình nhé.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000220",
+    "persona_id": null,
+    "tagged_text": "PHIẾU CAM KẾT ĐỒNG Ý PHẪU THUẬT\nMã phiếu: ⟦NEG:ref_id|TK2026156595⟧\nmã gói dịch vụ: ⟦NEG:product_code|KM987K⟧\n\nHọ và tên người bệnh: ⟦NEG:placeholder|........................⟧\nngày, tháng, năm sinh: ⟦NEG:placeholder|..../..../........⟧\nSố căn cước công dân: ⟦NEG:placeholder|[chưa điền]⟧\nsố điện thoại liên hệ: ⟦NEG:placeholder|........................⟧\nPhương pháp phẫu thuật dự kiến: ⟦NEG:placeholder|........................⟧\n\nGIẢI THÍCH RỦI RO CHUNG\nMọi ca phẫu thuật đều có thể gặp tai biến như chảy máu, nhiễm trùng vết mổ, phản ứng với thuốc gây mê, hình thành cục máu đông hoặc phải mổ lại. Bác sĩ đã giải thích các nguy cơ nêu trên và những phương án điều trị thay thế cho người bệnh hoặc người đại diện hợp pháp.\n\ncam kết\nTôi đã đọc, hiểu rõ nội dung phiếu này và tự nguyện đồng ý thực hiện phẫu thuật.\n\nNgười bệnh hoặc người đại diện (ký, ghi rõ họ tên): ⟦NEG:placeholder|........................⟧\nbác sĩ giải thích (ký, ghi rõ họ tên): ⟦NEG:placeholder|........................⟧\nNgày ký: ⟦NEG:placeholder|..../..../20....⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000222",
+    "persona_id": "p-00729",
+    "tagged_text": "Ticket ⟦NEG:ref_id|#GH-470218⟧ - giao không ⟦NEG:name_as_word|thành công⟧ (kho ⟦NEG:place_name|Hải Phòng⟧)\nShipper: bảo vệ ⟦NEG:name_as_word|công ty⟧ ko nhận hộ, a ⟦PERSON|Công⟧ ơi alo số e ⟦PHONE|0397.415.286⟧ chốt lại người nhận nha.\nKhách: mình ⟦PERSON|Hoàng Thành Công⟧ nè, đang họp, gọi số mình ⟦PHONE|0811 707 183⟧ nhé, hoặc mail ⟦EMAIL#a|tcong chấm hoang a còng gmail chấm com⟧.",
+    "attrs": [
+      {"ref": "a", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "tcong.hoang@gmail.com"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000224",
+    "persona_id": "p-01857",
+    "tagged_text": "Bản nháp của bạn đã đủ ý, nhưng câu \"yêu cầu thanh toán ngay\" nghe hơi gắt với khách. Mình gợi ý chỉnh lại như sau:\n\n\"Kính gửi anh ⟦PERSON|Mai Trọng Sang⟧, mã khách hàng/số điện thoại thuê bao: ⟦OTHER_ID|KH506286616⟧/⟦PHONE|0328 588 283⟧. ⟦NEG:provider_org|Viettel⟧ xin thông báo cước tháng 11 của anh hiện còn nợ ⟦FINANCIAL_INFO|486.000đ⟧. Anh vui lòng thanh toán trước ngày ⟦NEG:non_dob_date|15/12/2026⟧ để dịch vụ không bị gián đoạn ⟦NEG:name_as_word|sang tháng sau⟧. Nếu anh đã thanh toán, xin bỏ qua tin nhắn này. Cần hỗ trợ, anh gọi tổng đài ⟦NEG:hotline|1800 8098⟧ (miễn phí). Trân trọng cảm ơn anh.\"\n\nMột vài lưu ý:\n- Giữ cách xưng hô \"anh ⟦PERSON|Sang⟧\" thống nhất từ đầu đến cuối, tránh gọi trống tên.\n- Nêu rõ số tiền và hạn thanh toán, không dùng các từ như \"nợ xấu\" hay \"cắt dịch vụ\".\n- Số tổng đài nên đặt ở cuối tin để khách dễ liên hệ khi cần.",
+    "attrs": [],
+    "persona": null
+  }
+]}

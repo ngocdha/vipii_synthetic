@@ -1,0 +1,74 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8444636433, 8857400905. TAX_CODE, company: 0466204986, 3632381066. CARD_NUMBER: 9704166183873156 (domestic), 4940931649099562 (Visa).
+
+### Item ac-seed-000176
+Card:
+{
+ "axis_card_id": "ac-seed-000176",
+ "fmt": "llm_output",
+ "domain": "healthcare",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "EMAIL",
+  "SEXUAL_ORIENTATION",
+  "HEALTH",
+  "AGE"
+ ],
+ "negatives_required": [
+  "hotline",
+  "ref_id"
+ ],
+ "scenario": "Bác sĩ telehealth ghi chú sau buổi tư vấn video với một bệnh nhân nam hỏi về dự phòng PrEP, nhờ trợ lý AI soạn lại thành bản tóm tắt gửi email"
+}
+Persona (use it exactly):
+{"persona_id": "p-01152", "name": "Trần Hoàng Lâm", "gender": "male", "birth_year": 1991, "birth_province_code": "001", "carrier": "mobifone", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000176",
+ "EMAIL": "lamm91@gmail.com",
+ "AGE": "35",
+ "notes": [
+  "The persona's part in this scene: male telehealth patient.",
+  "Write these yourself, fitting the scenario: SEXUAL_ORIENTATION, HEALTH."
+ ]
+}
+
+### Item ac-seed-000188
+Card:
+{
+ "axis_card_id": "ac-seed-000188",
+ "fmt": "llm_output",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "product_code",
+  "amount",
+  "provider_org"
+ ],
+ "scenario": "Mô tả sản phẩm nồi chiên không dầu gồm dung tích, công suất, chất liệu và chế độ bảo hành, đăng trên trang gian hàng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "GOI548-A", "amount": "25.900.000 VND"}

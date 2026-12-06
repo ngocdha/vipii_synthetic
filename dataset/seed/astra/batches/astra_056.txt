@@ -1,0 +1,121 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8289924064, 8977530991. TAX_CODE, company: 0242672642, 4092627980. CARD_NUMBER: 9704431759501213 (domestic), 4650817159682295 (Visa).
+
+### Item ac-astra-train-000225
+Card:
+{
+ "axis_card_id": "ac-astra-train-000225",
+ "fmt": "form",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "upper",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "provider_org",
+  "amount",
+  "ref_id"
+ ],
+ "scenario": "Mẫu giấy đề nghị vay vốn để trống các ô họ tên, số giấy tờ, thu nhập và mục đích vay, chỉ in sẵn hướng dẫn điền"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "17.800.000 VND", "ref_id": "TK2026662585"}
+
+### Item ac-astra-train-000226
+Card:
+{
+ "axis_card_id": "ac-astra-train-000226",
+ "fmt": "table_csv",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Khách mua điện thoại trả góp qua công ty tài chính, nộp hồ sơ gồm căn cước, nơi làm việc, thu nhập và số điện thoại người thân tham chiếu"
+}
+Persona (use it exactly):
+{"persona_id": "p-01363", "name": "Lê Như Uyên", "gender": "female", "birth_year": 1991, "birth_province_code": "091", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000226",
+ "NATIONAL_ID": "091191613273",
+ "ORG": {
+  "name": "Công ty Cổ phần May mặc Hưng Thịnh Phú",
+  "TAX_CODE": "4063534964",
+  "PHONE": "+842838346635",
+  "ADDRESS": "tổ 29, 271 Phan Ngọc Hiển, phường Hòa Thành, tỉnh Cà Mau"
+ },
+ "LOOKALIKES": {
+  "amount": "551.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: installment phone buyer.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-astra-train-000228
+Card:
+{
+ "axis_card_id": "ac-astra-train-000228",
+ "fmt": "sms_zalo",
+ "domain": "banking",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "otp"
+ ],
+ "scenario": "Người dùng ví điện tử nâng hạn mức bằng cách xác minh danh tính, tải ảnh giấy tờ, quay video khuôn mặt và liên kết số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-00955", "name": "Nguyễn Hồng Diệu", "gender": "female", "birth_year": 1997, "birth_province_code": "093", "carrier": "vinaphone", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000228",
+ "PHONE": "+84832448847",
+ "LOOKALIKES": {
+  "ref_id": "YC2026976522",
+  "otp": "052661"
+ },
+ "notes": [
+  "The persona's part in this scene: e-wallet user verifying identity."
+ ]
+}

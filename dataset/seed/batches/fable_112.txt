@@ -1,0 +1,56 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8506341760, 8280835074. TAX_CODE, company: 3721334082, 0154573096. CARD_NUMBER: 9704419315549453 (domestic), 4938484130785293 (Visa).
+
+### Item ac-seed-000580
+Card:
+{
+ "axis_card_id": "ac-seed-000580",
+ "fmt": "llm_output",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BANK_ACCOUNT",
+  "OTHER_ID",
+  "ORGANIZATION"
+ ],
+ "negatives_required": [
+  "amount",
+  "placeholder"
+ ],
+ "scenario": "Kế toán dán danh sách chuyển lương hàng loạt cho nhân viên vào trợ lý AI và nhờ kiểm tra dòng nào thiếu hoặc trùng số tài khoản"
+}
+Persona (use it exactly):
+{"persona_id": "p-01311", "name": "Nguyễn Nhật Hùng", "gender": "male", "birth_year": 2000, "birth_province_code": "045", "carrier": "vinaphone", "bank": "VIB", "occupation": "nhân viên chăm sóc khách hàng", "employer": "Công ty TNHH Cơ khí Sông Hàn"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000580",
+ "BANK_ACCOUNT": "393879058",
+ "OTHER_ID": {
+  "kind": "mã khách hàng",
+  "value": "CIF21867747"
+ },
+ "ORGANIZATION": "Công ty TNHH Cơ khí Sông Hàn",
+ "ORG": {
+  "name": "Công ty TNHH Cơ khí Sông Hàn",
+  "TAX_CODE": "4089553168",
+  "PHONE": "+842465838724",
+  "ADDRESS": "P.1710 tòa B4, số 123 Nguyễn Trãi, phường Phương Liệt, Hà Nội"
+ },
+ "notes": [
+  "The persona's part in this scene: employee in payroll list.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

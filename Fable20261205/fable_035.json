@@ -1,0 +1,66 @@
+{"records": [
+  {
+    "axis_card_id": "ac-seed-000730",
+    "persona_id": "p-01886",
+    "tagged_text": "Kính nhờ trợ lý tóm tắt nhật ký trò chuyện nhóm dưới đây. Tên và nick Zalo của thành viên đã được tôi thay bằng ký hiệu.\n\n[⟦NEG:non_dob_date|2026-11-28 20:02:11⟧] INFO room=nhom-ho-tro msg=4417 from=⟦NEG:placeholder|[THÀNH_VIÊN_1]⟧ \"Xin chào cả nhóm, tôi mới tham gia tuần này và mong được lắng nghe kinh nghiệm của mọi người.\"\n[⟦NEG:non_dob_date|2026-11-28 20:03:40⟧] INFO room=nhom-ho-tro msg=4418 from=⟦NEG:placeholder|[ĐIỀU_PHỐI_VIÊN]⟧ \"Chào mừng chị. Buổi meeting online tháng này dự kiến diễn ra ngày ⟦NEG:non_dob_date|12/12/2026⟧, chị vui lòng đăng ký qua form của nhóm.\"\n[⟦NEG:non_dob_date|2026-11-28 20:05:27⟧] INFO room=nhom-ho-tro msg=4419 from=⟦NEG:placeholder|[THÀNH_VIÊN_1]⟧ \"Tôi là người ⟦SEXUAL_ORIENTATION|song tính⟧, hiện chưa công khai với gia đình nên kính mong nhóm giữ kín thông tin này.\"\n[⟦NEG:non_dob_date|2026-11-28 20:06:02⟧] INFO room=nhom-ho-tro msg=4420 from=⟦NEG:placeholder|[THÀNH_VIÊN_2]⟧ \"Nhóm có quy định bảo mật, chị yên tâm. Tôi sẽ gửi tài liệu tư vấn tâm lý trong tuần.\"\n[⟦NEG:non_dob_date|2026-11-28 20:09:55⟧] WARN room=nhom-ho-tro msg=4421 from=⟦NEG:placeholder|[ĐIỀU_PHỐI_VIÊN]⟧ \"Đề nghị các thành viên không chụp màn hình và không chuyển tiếp nội dung trao đổi ra ngoài nhóm.\"",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000738",
+    "persona_id": "p-01829",
+    "tagged_text": "Số phiếu,Họ và tên,Ngày sinh,Số chứng minh nhân dân,Nơi thường trú cũ,Nơi thường trú hiện nay,Thư điện tử,Tình trạng án tích,Ghi chú,Ngày cấp\n⟦NEG:ref_id|2917/STP-LLTP⟧,⟦PERSON|Nguyen Thi Huong⟧,⟦DATE_OF_BIRTH|04/05/1989⟧,⟦OLD_NATIONAL_ID|199.059.247⟧,\"⟦ADDRESS|số 26 đường Bế Văn Đàn, phường Thanh Bình, thành phố Điện Biên Phủ, tỉnh Điện Biên⟧\",\"⟦ADDRESS|số 26 đường Bế Văn Đàn, phường Điện Biên Phủ, tỉnh Điện Biên⟧\",⟦EMAIL|nguyenthuong36@icloud.com⟧,⟦CRIMINAL_RECORD|Đã được xóa án tích⟧,\"Bản án số ⟦NEG:ref_id|47/2014/HS-ST⟧ ngày ⟦NEG:non_dob_date|18/06/2014⟧: ⟦CRIMINAL_RECORD|09 tháng tù cho hưởng án treo về tội đánh bạc⟧\",⟦NEG:non_dob_date|02/12/2026⟧\n⟦NEG:ref_id|2918/STP-LLTP⟧,⟦PERSON|Nguyen Thi Xuan⟧,⟦DATE_OF_BIRTH|28/09/1970⟧,⟦OLD_NATIONAL_ID#b|056.***.588⟧,,\"⟦ADDRESS|281/3/14 Dương Quảng Hàm, phường Thông Tây Hội, TP. Hồ Chí Minh⟧\",⟦EMAIL|xuannguyen70@gmail.com⟧,Không có án tích,,⟦NEG:non_dob_date|02/12/2026⟧\n⟦NEG:ref_id|2924/STP-LLTP⟧,⟦PERSON|Phan Thinh⟧,⟦DATE_OF_BIRTH|25/10/1984⟧,⟦OLD_NATIONAL_ID#c|157.***.426⟧,,\"⟦ADDRESS|168/39/17 Nguyễn Thông, phường Bàn Cờ, TP. Hồ Chí Minh⟧\",⟦EMAIL|thinhphan84@gmail.com⟧,Không có án tích,,⟦NEG:non_dob_date|03/12/2026⟧",
+    "attrs": [
+      {"ref": "b", "form": "masked", "disclosed": true, "owner": "person", "normalized": "056327588"},
+      {"ref": "c", "form": "masked", "disclosed": true, "owner": "person", "normalized": "157647426"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000742",
+    "persona_id": "p-02000",
+    "tagged_text": "Ticket #⟦NEG:ref_id|DF-2291⟧ - internal note\nQuick note on the client before the hearing in ⟦NEG:place_name|Ha Noi⟧ next week: he has a ⟦CRIMINAL_RECORD|prior conviction for theft, 18 months suspended⟧. Pls pull the old judgment from the court archive asap, dont mention it to the family yet. Will update after I see him.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000746",
+    "persona_id": "p-00308",
+    "tagged_text": "Soạn giúp mình đoạn giải trình trung thực trong thư xin việc nhé. Mình tên ⟦PERSON|Diệp Gia Lam⟧, ứng tuyển kế toán kho. Nam 2012 minh bi phat ⟦CRIMINAL_RECORD|2 nam tu treo toi danh bac⟧. Thu gui chi ⟦PERSON|Hanh⟧, dia chi thu dien tu ⟦EMAIL#a|lehanh.hr a cong kimphatfood cham vn⟧, so dien thoai de ⟦NEG:placeholder|[...]⟧ nha.",
+    "attrs": [
+      {"ref": "a", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "lehanh.hr@kimphatfood.vn"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000750",
+    "persona_id": "p-01520",
+    "tagged_text": "e ơi phòng ns nè, trc khi ký hđ e nộp phiếu lltp nha, ghi đúng cccd, ngày sinh vs nơi cư trú, gửi qua ⟦NEG:provider_org|viettel post⟧ cx đc\ndạ c, mà hồi 2021 e bị ⟦CRIMINAL_RECORD|án treo 9 tháng tội gây rối trật tự công cộng⟧ r, z có bị loại hok ạ",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000752",
+    "persona_id": "p-00091",
+    "tagged_text": "{\n  \"candidate\": \"⟦PERSON|trần văn trí⟧\",\n  \"số căn cước công dân\": \"⟦NATIONAL_ID|079-074-613-832⟧\",\n  \"tên đăng nhập\": \"⟦USERNAME|tritran_74⟧\",\n  \"verified_by\": \"⟦PERSON|Trần Mai Thương⟧\",\n  \"ngày kết nạp Đảng\": \"⟦NEG:non_dob_date|03/02/2001⟧\",\n  \"note\": \"LLTP checked with ⟦NEG:provider_org|Sở Tư pháp TP.HCM⟧, record shows ⟦CRIMINAL_RECORD|6 tháng cải tạo không giam giữ tội đánh bạc năm 1998, đã xóa án tích⟧; cần flag for review.\"\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000754",
+    "persona_id": "p-01438",
+    "tagged_text": "Tiêu đề: Vụ tai nạn phường ⟦NEG:place_name|Thái Bình⟧ - xe đuôi ⟦LICENSE_PLATE#a|865.10⟧\n\nAnh ơi,\n\nEm gửi anh bản scan biên bản vụ tai nạn hôm ⟦NEG:non_dob_date|14/11⟧ ở phường ⟦NEG:place_name|Thái Bình⟧, Hưng Yên nha. Nạn nhân là chú ⟦PERSON|Trần Văn Thái⟧, đi xe máy BKS ⟦LICENSE_PLATE|49-P2 865.10⟧, bị xe tải tạt đầu, ⟦HEALTH|gãy xương đòn trái⟧, đang nằm viện. Biên bản công an chỉ ghi GPLX của chú dạng che bớt ⟦DRIVER_LICENSE#b|6801.****.6585⟧, em check lại với bản gốc rồi, khớp ạ. Thẻ BHYT thì người nhà chú ⟦PERSON|Thái⟧ chưa gửi, em sẽ bổ sung sau.\n\nBên tài xế xe tải đề nghị bồi thường ⟦NEG:amount|85 triệu⟧, chuyển một lần, nhưng em thấy hơi thấp so với chi phí mổ. Deadline phản hồi là thứ Sáu ⟦NEG:non_dob_date|11/12⟧, anh xem file rồi cho em ý kiến sớm nhé.\n\nCảm ơn anh,\n⟦PERSON|Quyên⟧",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "49-P2 865.10"},
+      {"ref": "b", "form": "masked", "disclosed": true, "owner": "person", "normalized": "680179646585"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000758",
+    "persona_id": "p-01177",
+    "tagged_text": "chị ơi e bị báo phạt nguội trên vneid, xe e biển ⟦LICENSE_PLATE|61-p4 360.30⟧ bị camera ghi vượt đèn đỏ ⟦NEG:non_dob_date|7h42 ngày 18/11⟧\nbằng lái e số ⟦DRIVER_LICENSE|7432-0564-6967⟧ chị đối chiếu giúp, giấy gửi bưu điện về ⟦ADDRESS|313 huỳnh văn lũy, phường hiệp thành, thành phố thủ dầu một, tỉnh bình dương⟧ nha",
+    "attrs": [],
+    "persona": null
+  }
+]}

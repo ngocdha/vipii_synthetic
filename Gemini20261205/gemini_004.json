@@ -1,0 +1,68 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000061",
+      "persona_id": "p-00945",
+      "tagged_text": "TO KHAI YEU CAU CAP PHIEU LY LICH TU PHAP SO 2\nCo quan tiep nhan: ⟦NEG:provider_org|So Tu phap TP. Ho Chi Minh⟧\nMa ho so online: ⟦NEG:ref_id|LLTP-249183⟧\n\nI. THONG TIN CA NHAN\nHo va ten: ⟦PERSON|VU DUC NGOC⟧\nGioi tinh: ⟦GENDER|Nam⟧\nNgay thang nam sinh: ⟦DATE_OF_BIRTH|06/02/1982⟧\nSố căn cước công dân (6 chữ số đầu): ⟦NATIONAL_ID#a|079082⟧\nSố căn cước công dân (6 chữ số cuối): ⟦NATIONAL_ID#a|672966⟧\nSố điện thoại liên hệ: ⟦PHONE|0904827163⟧\nĐịa chỉ email nhận bản scan: ⟦EMAIL|ngoc.vu@icloud.com⟧\nNơi thường trú: ⟦ADDRESS|155 Thành Thái, phường 12, quận 10, TP. Hồ Chí Minh⟧\n\nII. PHẦN KÊ KHAI ÁN TÍCH VÀ GHI CHÚ\nTình trạng án tích: ⟦CRIMINAL_RECORD|Đã chấp hành xong án phạt cải tạo không giam giữ về tội vi phạm quy định về tham gia giao thông đường bộ và đã được xóa án tích⟧\nMục đích yêu cầu: Làm hồ sơ xin việc, đề nghị cấp bản giấy kèm file PDF để kịp deadline nộp cho nhà tuyển dụng.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "079082672966"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000063",
+      "persona_id": "p-00639",
+      "tagged_text": "chủ đề: lỗi đăng nhập trang đăng ký môn học\nnội dung: em chào phòng đào tạo ạ, từ sáng ⟦NEG:non_dob_date|18/08/2026⟧ em đăng nhập mãi không vào được dù thử nhiều lần rồi. ⟦USERNAME|trangxinh729⟧ ạ, em có đính kèm ảnh chụp lỗi, nhờ thầy cô kiểm tra giúp em với ạ.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000065",
+      "persona_id": "p-00036",
+      "tagged_text": "ê AI ơi dịch hộ mk cái thư xác nhận gói roaming của ⟦NEG:provider_org|Viettel⟧ này sang tiếng Anh zới nha, actually I need to send it to my company tonight mà đọc mấy chữ hành chính tiếng Việt mk ko hiểu hết đc lun á, mk là ⟦PERSON|suzuki aoi⟧ nè, pls keep all the details accurate giúp mik nha, especially the package fee and passport info cuz they will check kỹ lắm á:\n\n\"Thông báo xác nhận đăng ký dịch vụ chuyển vùng quốc tế - KH: ⟦PERSON|Suzuki Aoi⟧, NS: ⟦DATE_OF_BIRTH|14/04/1995⟧, QT: ⟦NATIONALITY|Nhật Bản⟧, HC/SĐT: ⟦PASSPORT|MY7130638⟧/⟦PHONE|0349 031 042⟧. Quý khách đã kích hoạt thành công gói cước ⟦NEG:product_code|DR15⟧ với cước phí ⟦NEG:amount|500.000đ⟧, áp dụng lưu lượng tại khu vực Đông Á.\"\n\nthank u so much lun nha, translate it into natural formal English giùm mk rùi format gọn lại để mk copy paste cho nhanh nha!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000069",
+      "persona_id": "p-00356",
+      "tagged_text": "Chị ơi đơn ⟦NEG:ref_id|VN84920315⟧ của ⟦PERSON|Phạm Khánh Sen⟧ máy quét báo chỗ này nè ⟦LOCATION|20.8524, 106.6789⟧, e tìm khoong thấy ngõ.\nNhà e ở ⟦ADDRESS|số 32 ngõ 37 Tô Hiệu, phường An Dương, quận Lê Chân, TP. Hải Phòng⟧ nha, tới ngõ alo số này ⟦PHONE|0774619283⟧ e ra dduowcj liền ạ.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000071",
+      "persona_id": null,
+      "tagged_text": "ai oi giai thich gium minh tung buoc doan code tinh lai tien gui theo ngay nay voi nha: lai = ⟦NEG:placeholder|{{so_du}}⟧ * 0.055 / 365 * ngay. mình đang chạy thử test case cho gói tiết kiệm ⟦NEG:product_code|sp217-a⟧ với mức giả định ⟦NEG:amount|892k⟧ mà chưa hiểu logic làm tròn á.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000073",
+      "persona_id": "p-01620",
+      "tagged_text": "Bieu mau cung cap thong tin de tro ly AI dien don xin thi thuc du hoc\n\nMuc dich yeu cau: Please use the verified personal details below to auto-fill my student visa application form. Xin vui long giu nguyen chinh ta theo ho chieu va khong tu y thay doi bat ky thong tin nao.\nHo va ten duong don: ⟦PERSON|Nguyen Gia Tran⟧\nQuoc tich: ⟦NATIONALITY|Viet Nam⟧\nSo ho chieu / Ma ho so dang ky: ⟦PASSPORT|B0956420⟧/⟦NEG:ref_id|V9048215⟧\nDia chi email lien he: ⟦EMAIL|tran.ng@baobinamha.vn⟧\nDia chi thuong tru: ⟦ADDRESS|so 168 duong Le Loi, phuong Doan Ket, tinh Lai Chau⟧\nNgay du kien nop ho so: ⟦NEG:non_dob_date|15/09/2026⟧\nGhi chu bo sung: After completing the draft, please review all mandatory sections carefully to ensure full consistency with the embassy guidelines. Sau khi hoan tat ban nhap, de nghi liet ke cac muc con thieu de toi bo sung truoc ngay phong van.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000077",
+      "persona_id": "p-00430",
+      "tagged_text": "{\n  \"submitted_date\": \"⟦NEG:non_dob_date|2026-10-14⟧\",\n  \"sexual_orientation\": \"⟦SEXUAL_ORIENTATION|nguoi dong tinh nu⟧\",\n  \"user_prompt\": \"kinh chao tro ly, toi dang hoc lop 11 va thuong bi ban be trong lop treu choc. xin huong dan cach trao doi lich su voi thay co de duoc ho tro.\"\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000079",
+      "persona_id": "p-00834",
+      "tagged_text": "PHIẾU HỖ TRỢ QUYẾT TOÁN THUẾ TNCN\nNNT: ⟦PERSON|LÂM CẨM TUYẾT LỤA⟧\nHạn QT: ⟦NEG:non_dob_date|30/04/2026⟧\nGhi chú: Nhờ bạn hướng dẫn cách tự tính thuế và lập tờ khai hoàn thuế. Please explain the standard deduction steps clearly so I can prepare all required documents before the deadline.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

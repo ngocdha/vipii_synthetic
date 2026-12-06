@@ -1,0 +1,145 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8434437340, 8399131678. TAX_CODE, company: 0114773532, 0328330390. CARD_NUMBER: 9704430697712064 (domestic), 4727819988699499 (Visa).
+
+### Item ac-astra-train-000050
+Card:
+{
+ "axis_card_id": "ac-astra-train-000050",
+ "fmt": "support_ticket",
+ "domain": "healthcare",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BANK_ACCOUNT",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount",
+  "provider_org"
+ ],
+ "scenario": "Bệnh nhân gửi email khiếu nại hóa đơn viện phí không khớp với phiếu thu, yêu cầu hoàn lại phần chênh lệch về tài khoản ngân hàng cá nhân"
+}
+Persona (use it exactly):
+{"persona_id": "p-00416", "name": "Lê Thị Thoa", "gender": "female", "birth_year": 2001, "birth_province_code": "048", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000050",
+ "BANK_ACCOUNT": "43594029",
+ "PHONE": "+84973698951",
+ "ORG": {
+  "name": "Công ty CP Dược phẩm Nhật Tân Phong",
+  "TAX_CODE": "0382249927",
+  "PHONE": "+842363975137",
+  "ADDRESS": "kiệt 104, 230 Nguyễn Tất Thành, phường Thanh Khê, TP. Đà Nẵng"
+ },
+ "LOOKALIKES": {
+  "amount": "30.100.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: patient disputing hospital bill.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-astra-train-000051
+Card:
+{
+ "axis_card_id": "ac-astra-train-000051",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "teencode_heavy",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "OTHER_ID",
+  "EMAIL",
+  "IP_ADDRESS"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "placeholder"
+ ],
+ "scenario": "Lập trình viên của nhà mạng dán vài dòng dữ liệu khách chưa che vào trợ lý AI và nhờ viết script SQL chèn dữ liệu thử nghiệm"
+}
+Persona (use it exactly):
+{"persona_id": "p-00289", "name": "Trần Thị Tâm", "gender": "female", "birth_year": 1996, "birth_province_code": "080", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000051",
+ "PHONE": "+84392674588",
+ "OTHER_ID": {
+  "kind": "mã khách hàng",
+  "value": "KH752050855"
+ },
+ "EMAIL": "tran.tam.96@icloud.com",
+ "IP_ADDRESS": "116.106.26.185",
+ "LOOKALIKES": {
+  "ref_id": "GD2026856350"
+ },
+ "notes": [
+  "The persona's part in this scene: customer row in test data."
+ ]
+}
+
+### Item ac-astra-train-000052
+Card:
+{
+ "axis_card_id": "ac-astra-train-000052",
+ "fmt": "multi_turn",
+ "domain": "ecommerce",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Chủ shop dán tin nhắn khách phàn nàn giao chậm vào trợ lý AI và nhờ soạn câu trả lời lịch sự, tin nhắn có tên và địa chỉ khách"
+}
+Persona (use it exactly):
+{"persona_id": "p-01485", "name": "Trương Nhật Tuấn", "gender": "male", "birth_year": 1997, "birth_province_code": "001", "carrier": "vietnamobile", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000052",
+ "ADDRESS": "số 3 phố Đội Cấn, phường Phúc Xá, quận Ba Đình, Hà Nội",
+ "LOOKALIKES": {
+  "non_dob_date": "22/06/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: complaining customer."
+ ]
+}

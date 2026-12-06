@@ -1,0 +1,1695 @@
+[
+ {
+  "axis_card_id": "ac-astra-testood-000001",
+  "fmt": "ocr",
+  "domain": "gov",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "post_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "LICENSE_PLATE",
+   "OTHER_ID",
+   "NATIONAL_ID",
+   "ADDRESS"
+  ],
+  "negatives_required": [
+   "place_name",
+   "amount"
+  ],
+  "scenario": "Người mua xe máy mới nộp hồ sơ đăng ký xe lần đầu, khai họ tên chủ xe, số căn cước, địa chỉ, số khung, số máy; cán bộ cấp biển số sau khi kiểm tra"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000002",
+  "fmt": "code",
+  "domain": "legal",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "dashed",
+  "ctx_kw": "formal",
+  "code_switch": "heavy",
+  "density": "overlapping",
+  "length": "long",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "partial"
+  ],
+  "labels_required": [
+   "PERSON",
+   "DATE_OF_BIRTH",
+   "USERNAME",
+   "EMAIL",
+   "CRIMINAL_RECORD",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "provider_org"
+  ],
+  "scenario": "Người dân điền tờ khai xin cấp phiếu lý lịch tư pháp số 2 để làm hồ sơ xin việc, khai họ tên, ngày sinh, căn cước, nơi thường trú và án tích"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000003",
+  "fmt": "llm_output",
+  "domain": "insurance",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "mixed",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "single",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PHONE"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "amount"
+  ],
+  "scenario": "Khách bị từ chối bồi thường dán email của công ty bảo hiểm vào trợ lý AI, nhờ soạn thư khiếu nại, email nêu tên, số hợp đồng, chẩn đoán và số tiền yêu cầu"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000004",
+  "fmt": "table_csv",
+  "domain": "banking",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "mixed",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "obfuscated"
+  ],
+  "labels_required": [
+   "BANK_ACCOUNT",
+   "CARD_NUMBER"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "scenario": "Người dùng dán bảng sao kê vào trợ lý AI và nhờ tóm tắt tổng chi tiêu theo nhóm trong tháng, sao kê có số tài khoản, số thẻ và số dư"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000005",
+  "fmt": "ocr",
+  "domain": "realestate_utilities",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "english",
+  "code_switch": "light",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "non_dob_date",
+   "provider_org"
+  ],
+  "scenario": "Trích đoạn nội quy tòa nhà chung cư về giờ giấc sinh hoạt, quy định gửi xe và nuôi thú cưng, được dán vào để trợ lý AI giải thích"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000006",
+  "fmt": "code",
+  "domain": "telecom",
+  "register": "formal",
+  "diacritics": "none",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PASSPORT"
+  ],
+  "negatives_required": [
+   "product_code"
+  ],
+  "scenario": "Khách nước ngoài nhờ trợ lý AI dịch sang tiếng Anh thư xác nhận gói roaming của nhà mạng, bản gốc có họ tên, hộ chiếu và quốc tịch"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000007",
+  "fmt": "json",
+  "domain": "insurance",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "intl",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "place_name",
+   "product_code"
+  ],
+  "scenario": "Chị Nga mua bảo hiểm du lịch cho chuyến công tác sang nước Nga, điền hộ chiếu, ngày sinh, email và người liên hệ khẩn cấp vào form của đại lý"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000008",
+  "fmt": "document",
+  "domain": "telecom",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "overlapping",
+  "length": "long",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "partial",
+   "obfuscated"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE",
+   "DATE_OF_BIRTH"
+  ],
+  "negatives_required": [
+   "hotline",
+   "provider_org"
+  ],
+  "scenario": "Con trai viết email xin chuyển quyền sử dụng số điện thoại của mẹ đã mất sang tên mình, đính kèm giấy chứng tử và giấy tờ của hai mẹ con",
+  "disclosed_example": true
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000009",
+  "fmt": "ocr",
+  "domain": "gov",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "upper",
+  "num_fmt": "dotted",
+  "ctx_kw": "none",
+  "code_switch": "english_carrier",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "pre_2025",
+  "form_targets": [
+   "complete",
+   "masked",
+   "obfuscated"
+  ],
+  "labels_required": [
+   "PERSON",
+   "ADDRESS",
+   "LICENSE_PLATE",
+   "NATIONAL_ID",
+   "OTHER_ID"
+  ],
+  "negatives_required": [
+   "amount",
+   "product_code"
+  ],
+  "scenario": "Người mua xe máy mới nộp hồ sơ đăng ký xe lần đầu, khai họ tên chủ xe, số căn cước, địa chỉ, số khung, số máy; cán bộ cấp biển số sau khi kiểm tra"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000010",
+  "fmt": "code",
+  "domain": "banking",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "placeholder",
+   "product_code"
+  ],
+  "scenario": "Đoạn code mẫu tính lãi tiền gửi theo ngày với vài ca kiểm thử bằng số giả định, nhờ trợ lý AI giải thích từng bước"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000011",
+  "fmt": "support_ticket",
+  "domain": "insurance",
+  "register": "chat",
+  "diacritics": "telex_leftover",
+  "casing": "lower",
+  "num_fmt": "dotted",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "post_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE",
+   "ADDRESS"
+  ],
+  "negatives_required": [
+   "place_name",
+   "amount"
+  ],
+  "scenario": "Anh Thái bị tai nạn xe máy ở Thái Bình, nộp hồ sơ bồi thường TNDS gồm biên bản, biển số, giấy phép lái xe, vị trí và số điện thoại"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000012",
+  "fmt": "chat_turn",
+  "domain": "general_llm",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "obfuscated"
+  ],
+  "labels_required": [
+   "PERSON",
+   "HEALTH",
+   "ORGANIZATION",
+   "JOB_TITLE",
+   "EMAIL",
+   "OTHER_ID"
+  ],
+  "negatives_required": [
+   "placeholder",
+   "non_dob_date"
+  ],
+  "scenario": "Nhân viên văn phòng nhờ trợ lý AI viết lại email xin nghỉ phép gửi trưởng phòng cho lịch sự hơn, có tên, chức danh, mã nhân viên và lý do bệnh"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000013",
+  "fmt": "ocr",
+  "domain": "education",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "formal",
+  "code_switch": "heavy",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "DATE_OF_BIRTH",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "scenario": "Thí sinh khai hồ sơ đăng ký xét tuyển đại học, điền họ tên, căn cước, ngày sinh, dân tộc, khu vực ưu tiên và địa chỉ thường trú"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000014",
+  "fmt": "code",
+  "domain": "healthcare",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON"
+  ],
+  "negatives_required": [
+   "name_as_word"
+  ],
+  "scenario": "Dược sĩ nhà thuốc nhắn anh Bình nhắc lấy thuốc huyết áp hằng tháng, anh hỏi huyết áp dạo này có bình thường không và đọc mã bệnh nhân"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000015",
+  "fmt": "log",
+  "domain": "insurance",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "intl",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "long",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PHONE",
+   "EMAIL",
+   "IP_ADDRESS",
+   "PERSON"
+  ],
+  "negatives_required": [
+   "product_code",
+   "amount"
+  ],
+  "scenario": "Hệ thống tự động gửi tin nhắn xác nhận đóng phí bảo hiểm, log lưu số điện thoại khách, mã OTP, số hợp đồng và trạng thái gửi"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000016",
+  "fmt": "email",
+  "domain": "hr",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "english",
+  "code_switch": "english_carrier",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "obfuscated"
+  ],
+  "labels_required": [
+   "SOCIAL_INSURANCE",
+   "EMAIL"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "scenario": "Nhân viên nhắn phòng nhân sự thắc mắc sổ BHXH chưa được chốt sau khi chuyển công ty, đọc mã số BHXH và ngày sinh để tra cứu"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000017",
+  "fmt": "ocr",
+  "domain": "ecommerce",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "upper",
+  "num_fmt": "dashed",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "zero",
+  "length": "long",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "non_dob_date",
+   "place_name",
+   "hotline",
+   "provider_org"
+  ],
+  "scenario": "Thông báo dán ở bưu cục về lịch nghỉ lễ và thời gian nhận kiện hàng, được quét thành văn bản"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000018",
+  "fmt": "code",
+  "domain": "telecom",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "mixed",
+  "num_fmt": "dotted",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PHONE"
+  ],
+  "negatives_required": [
+   "amount"
+  ],
+  "scenario": "Khách nước ngoài nhờ trợ lý AI dịch sang tiếng Anh thư xác nhận gói roaming của nhà mạng, bản gốc có họ tên, hộ chiếu và quốc tịch"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000019",
+  "fmt": "sms_zalo",
+  "domain": "insurance",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "hotline",
+   "place_name",
+   "provider_org"
+  ],
+  "scenario": "Hướng dẫn các bước báo tai nạn khi xảy ra va chạm: gọi hotline, chụp ảnh hiện trường, không di chuyển xe; trợ lý trả lời chung cho người hỏi"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000020",
+  "fmt": "support_ticket",
+  "domain": "ecommerce",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "intl",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "long",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "obfuscated"
+  ],
+  "labels_required": [
+   "CARD_NUMBER",
+   "FINANCIAL_INFO",
+   "PERSON",
+   "PHONE",
+   "EMAIL"
+  ],
+  "negatives_required": [
+   "amount",
+   "otp"
+  ],
+  "scenario": "Thanh toán thẻ trên website bán hàng bị lỗi, khách chụp màn hình báo lỗi gửi chăm sóc khách hàng, có số thẻ che một phần, tên và email"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000021",
+  "fmt": "ocr",
+  "domain": "realestate_utilities",
+  "register": "neutral",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "non_dob_date",
+   "provider_org"
+  ],
+  "scenario": "Trích đoạn nội quy tòa nhà chung cư về giờ giấc sinh hoạt, quy định gửi xe và nuôi thú cưng, được dán vào để trợ lý AI giải thích"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000022",
+  "fmt": "code",
+  "domain": "general_llm",
+  "register": "formal",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "JOB_TITLE"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "scenario": "Nhân viên văn phòng nhờ trợ lý AI viết lại email xin nghỉ phép gửi trưởng phòng cho lịch sự hơn, có tên, chức danh, mã nhân viên và lý do bệnh",
+  "disclosed_example": true
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000023",
+  "fmt": "form",
+  "domain": "insurance",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "mixed",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "placeholder",
+   "ref_id",
+   "provider_org"
+  ],
+  "scenario": "Biểu mẫu khảo sát mức độ hài lòng sau khi giải quyết bồi thường, còn trống các ô đánh giá và góp ý, gửi cho khách qua đường dẫn chung"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000024",
+  "fmt": "chat_turn",
+  "domain": "ecommerce",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "heavy",
+  "density": "overlapping",
+  "length": "medium",
+  "address_era": "pre_2025",
+  "form_targets": [
+   "complete",
+   "obfuscated"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE",
+   "ADDRESS",
+   "OTHER_ID"
+  ],
+  "negatives_required": [
+   "name_as_word",
+   "non_dob_date"
+  ],
+  "scenario": "Anh Trung đi vắng nên nhờ bưu tá để hàng ở bưu cục gần trung tâm văn hóa phường, nhắn tên, số điện thoại và giờ có thể đến lấy"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000025",
+  "fmt": "ocr",
+  "domain": "education",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "english",
+  "code_switch": "english_carrier",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "DATE_OF_BIRTH"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "scenario": "Thí sinh khai hồ sơ đăng ký xét tuyển đại học, điền họ tên, căn cước, ngày sinh, dân tộc, khu vực ưu tiên và địa chỉ thường trú"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000026",
+  "fmt": "code",
+  "domain": "ecommerce",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON"
+  ],
+  "negatives_required": [
+   "name_as_word"
+  ],
+  "scenario": "Anh Trung đi vắng nên nhờ bưu tá để hàng ở bưu cục gần trung tâm văn hóa phường, nhắn tên, số điện thoại và giờ có thể đến lấy"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000027",
+  "fmt": "chat_turn",
+  "domain": "insurance",
+  "register": "teencode_heavy",
+  "diacritics": "telex_leftover",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "teencode",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "amount",
+   "non_dob_date"
+  ],
+  "scenario": "Đại lý nhắn khách nhắc phí bảo hiểm sắp đến hạn đóng, nêu họ tên, số hợp đồng, số tiền cần đóng và nội dung chuyển khoản ghi số điện thoại của khách"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000028",
+  "fmt": "sms_zalo",
+  "domain": "ecommerce",
+  "register": "teencode_heavy",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "medium",
+  "address_era": "pre_2025",
+  "form_targets": [
+   "complete",
+   "obfuscated"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE",
+   "ADDRESS",
+   "OTHER_ID"
+  ],
+  "negatives_required": [
+   "name_as_word",
+   "ref_id"
+  ],
+  "scenario": "Anh Trung đi vắng nên nhờ bưu tá để hàng ở bưu cục gần trung tâm văn hóa phường, nhắn tên, số điện thoại và giờ có thể đến lấy"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000029",
+  "fmt": "ocr",
+  "domain": "legal",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "upper",
+  "num_fmt": "dashed",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "place_name",
+   "non_dob_date"
+  ],
+  "scenario": "Công chứng viên lập di chúc cho cụ ông theo đạo Phật muốn để lại một phần đất cho chùa, ghi tuổi, căn cước, địa chỉ và tôn giáo"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000030",
+  "fmt": "code",
+  "domain": "legal",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "english",
+  "code_switch": "light",
+  "density": "zero",
+  "length": "long",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "non_dob_date",
+   "product_code",
+   "placeholder"
+  ],
+  "scenario": "Lập trình viên nhờ trợ lý AI viết hàm tính thời hiệu khởi kiện từ ngày phát sinh tranh chấp, ví dụ chỉ dùng ngày giả định và loại vụ việc"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000031",
+  "fmt": "multi_turn",
+  "domain": "insurance",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "mixed",
+  "num_fmt": "intl",
+  "ctx_kw": "none",
+  "code_switch": "heavy",
+  "density": "dense",
+  "length": "xlong",
+  "address_era": "post_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE",
+   "ADDRESS",
+   "HEALTH_INSURANCE",
+   "OTHER_ID"
+  ],
+  "negatives_required": [
+   "place_name",
+   "ref_id"
+  ],
+  "scenario": "Ông An ở An Giang gửi ticket cho công ty bảo hiểm hỏi về hợp đồng bảo hiểm sức khỏe của vợ, đọc số hợp đồng, mã thẻ BHYT và số điện thoại liên hệ"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000032",
+  "fmt": "form",
+  "domain": "hr",
+  "register": "neutral",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "short",
+  "address_era": "pre_2025",
+  "form_targets": [
+   "complete",
+   "obfuscated"
+  ],
+  "labels_required": [
+   "PERSON",
+   "ADDRESS",
+   "DATE_OF_BIRTH",
+   "OTHER_ID",
+   "EMAIL"
+  ],
+  "negatives_required": [
+   "name_as_word"
+  ],
+  "scenario": "Anh Trung bắt đầu làm ở trung tâm đào tạo của công ty, phòng nhân sự điền hồ sơ nhận việc có họ tên, giới tính, chức danh, ngày vào làm và địa chỉ"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000033",
+  "fmt": "ocr",
+  "domain": "legal",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "scenario": "Người dân điền tờ khai xin cấp phiếu lý lịch tư pháp số 2 để làm hồ sơ xin việc, khai họ tên, ngày sinh, căn cước, nơi thường trú và án tích"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000034",
+  "fmt": "code",
+  "domain": "healthcare",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "long",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "masked"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE",
+   "USERNAME",
+   "EMAIL"
+  ],
+  "negatives_required": [
+   "place_name",
+   "non_dob_date"
+  ],
+  "scenario": "Anh Long quê Long An đặt lịch nội soi dạ dày qua ứng dụng của bệnh viện, điền họ tên, ngày sinh, số điện thoại, mã thẻ BHYT và tiền sử dị ứng thuốc"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000035",
+  "fmt": "chat_turn",
+  "domain": "insurance",
+  "register": "teencode_heavy",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "mixed",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "hotline",
+   "place_name",
+   "provider_org"
+  ],
+  "scenario": "Hướng dẫn các bước báo tai nạn khi xảy ra va chạm: gọi hotline, chụp ảnh hiện trường, không di chuyển xe; trợ lý trả lời chung cho người hỏi"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000036",
+  "fmt": "email",
+  "domain": "general_llm",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "obfuscated"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "scenario": "Nhân viên đi công tác nhờ trợ lý AI viết email gửi lãnh sự quán báo mất hộ chiếu, nêu số hộ chiếu cũ, nơi bị mất, chức danh, số điện thoại và email"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000037",
+  "fmt": "ocr",
+  "domain": "legal",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "post_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "AGE",
+   "ADDRESS",
+   "RELIGION",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date"
+  ],
+  "scenario": "Công chứng viên lập di chúc cho cụ ông theo đạo Phật muốn để lại một phần đất cho chùa, ghi tuổi, căn cước, địa chỉ và tôn giáo"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000038",
+  "fmt": "code",
+  "domain": "banking",
+  "register": "formal",
+  "diacritics": "none",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "placeholder",
+   "product_code"
+  ],
+  "scenario": "Đoạn code mẫu tính lãi tiền gửi theo ngày với vài ca kiểm thử bằng số giả định, nhờ trợ lý AI giải thích từng bước"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000039",
+  "fmt": "llm_output",
+  "domain": "insurance",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "xlong",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "product_code",
+   "provider_org",
+   "non_dob_date"
+  ],
+  "scenario": "Trích đoạn quy tắc bảo hiểm về các trường hợp loại trừ trách nhiệm bồi thường, như hành vi cố ý, nồng độ cồn, chiến tranh, được dán nhờ trợ lý AI giải thích"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000040",
+  "fmt": "json",
+  "domain": "healthcare",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "long",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "partial",
+   "obfuscated"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "place_name",
+   "non_dob_date"
+  ],
+  "scenario": "Anh Long quê Long An đặt lịch nội soi dạ dày qua ứng dụng của bệnh viện, điền họ tên, ngày sinh, số điện thoại, mã thẻ BHYT và tiền sử dị ứng thuốc"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000041",
+  "fmt": "ocr",
+  "domain": "telecom",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dashed",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "single",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "OLD_NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "hotline"
+  ],
+  "scenario": "Con trai viết email xin chuyển quyền sử dụng số điện thoại của mẹ đã mất sang tên mình, đính kèm giấy chứng tử và giấy tờ của hai mẹ con"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000042",
+  "fmt": "code",
+  "domain": "banking",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "intl",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE",
+   "FINANCIAL_INFO"
+  ],
+  "negatives_required": [
+   "amount"
+  ],
+  "scenario": "Giao dịch viên nhắn nội bộ cho trưởng phòng về một khách nợ quá hạn nhóm ba, ghi tên khách, số điện thoại và dư nợ để xin chỉ đạo"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000043",
+  "fmt": "json",
+  "domain": "insurance",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "lower",
+  "num_fmt": "dotted",
+  "ctx_kw": "english",
+  "code_switch": "heavy",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "product_code",
+   "non_dob_date"
+  ],
+  "scenario": "Log hệ thống bồi thường báo lỗi mất kết nối với dịch vụ chấm điểm rủi ro, chỉ có mã dịch vụ, thời gian và mã lỗi, không chứa dữ liệu khách hàng"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000044",
+  "fmt": "chat_turn",
+  "domain": "gov",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "pre_2025",
+  "form_targets": [
+   "complete",
+   "obfuscated"
+  ],
+  "labels_required": [
+   "PERSON",
+   "NATIONAL_ID",
+   "GENDER",
+   "NATIONALITY",
+   "ADDRESS",
+   "DATE_OF_BIRTH"
+  ],
+  "negatives_required": [
+   "placeholder",
+   "ref_id"
+  ],
+  "scenario": "Người dùng chụp mặt trước và mặt sau thẻ căn cước rồi dán chữ OCR vào trợ lý AI, nhờ trích các trường thành JSON để điền vào tờ khai trực tuyến"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000045",
+  "fmt": "ocr",
+  "domain": "legal",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "upper",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "long",
+  "address_era": "post_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "ADDRESS"
+  ],
+  "negatives_required": [
+   "provider_org",
+   "ref_id"
+  ],
+  "scenario": "Người dân điền tờ khai xin cấp phiếu lý lịch tư pháp số 2 để làm hồ sơ xin việc, khai họ tên, ngày sinh, căn cước, nơi thường trú và án tích"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000046",
+  "fmt": "code",
+  "domain": "general_llm",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PASSPORT"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "scenario": "Nhân viên đi công tác nhờ trợ lý AI viết email gửi lãnh sự quán báo mất hộ chiếu, nêu số hộ chiếu cũ, nơi bị mất, chức danh, số điện thoại và email"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000047",
+  "fmt": "support_ticket",
+  "domain": "insurance",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "teencode",
+  "code_switch": "light",
+  "density": "single",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON"
+  ],
+  "negatives_required": [
+   "place_name",
+   "hotline"
+  ],
+  "scenario": "Ông An ở An Giang gửi ticket cho công ty bảo hiểm hỏi về hợp đồng bảo hiểm sức khỏe của vợ, đọc số hợp đồng, mã thẻ BHYT và số điện thoại liên hệ"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000048",
+  "fmt": "chat_turn",
+  "domain": "ecommerce",
+  "register": "chat",
+  "diacritics": "telex_leftover",
+  "casing": "mixed",
+  "num_fmt": "spaced",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "obfuscated"
+  ],
+  "labels_required": [
+   "CARD_NUMBER",
+   "PHONE",
+   "EMAIL"
+  ],
+  "negatives_required": [
+   "amount"
+  ],
+  "scenario": "Thanh toán thẻ trên website bán hàng bị lỗi, khách chụp màn hình báo lỗi gửi chăm sóc khách hàng, có số thẻ che một phần, tên và email"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000049",
+  "fmt": "ocr",
+  "domain": "gov",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "none",
+  "code_switch": "english_carrier",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "post_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "NATIONAL_ID",
+   "DATE_OF_BIRTH",
+   "ADDRESS",
+   "GENDER",
+   "NATIONALITY"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "placeholder"
+  ],
+  "scenario": "Người dùng chụp mặt trước và mặt sau thẻ căn cước rồi dán chữ OCR vào trợ lý AI, nhờ trích các trường thành JSON để điền vào tờ khai trực tuyến"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000050",
+  "fmt": "code",
+  "domain": "banking",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "mixed",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "partial"
+  ],
+  "labels_required": [
+   "BANK_ACCOUNT",
+   "PERSON",
+   "CARD_NUMBER"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "amount"
+  ],
+  "scenario": "Người dùng dán bảng sao kê vào trợ lý AI và nhờ tóm tắt tổng chi tiêu theo nhóm trong tháng, sao kê có số tài khoản, số thẻ và số dư",
+  "disclosed_example": true
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000051",
+  "fmt": "chat_turn",
+  "domain": "insurance",
+  "register": "teencode_heavy",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "heavy",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "product_code",
+   "non_dob_date"
+  ],
+  "scenario": "Ticket nội bộ báo màn hình tra cứu hợp đồng của nhân viên chạy chậm vào giờ cao điểm, kèm thời gian xảy ra và thời gian phản hồi trung bình"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000052",
+  "fmt": "document",
+  "domain": "banking",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "upper",
+  "num_fmt": "intl",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "xlong",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "obfuscated"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE",
+   "FINANCIAL_INFO",
+   "JOB_TITLE",
+   "OTHER_ID"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date"
+  ],
+  "scenario": "Giao dịch viên nhắn nội bộ cho trưởng phòng về một khách nợ quá hạn nhóm ba, ghi tên khách, số điện thoại và dư nợ để xin chỉ đạo"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000053",
+  "fmt": "ocr",
+  "domain": "ecommerce",
+  "register": "formal",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "dashed",
+  "ctx_kw": "english",
+  "code_switch": "english_carrier",
+  "density": "zero",
+  "length": "long",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "non_dob_date",
+   "place_name",
+   "hotline",
+   "provider_org"
+  ],
+  "scenario": "Thông báo dán ở bưu cục về lịch nghỉ lễ và thời gian nhận kiện hàng, được quét thành văn bản"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000054",
+  "fmt": "code",
+  "domain": "legal",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "non_dob_date",
+   "product_code",
+   "placeholder"
+  ],
+  "scenario": "Lập trình viên nhờ trợ lý AI viết hàm tính thời hiệu khởi kiện từ ngày phát sinh tranh chấp, ví dụ chỉ dùng ngày giả định và loại vụ việc",
+  "disclosed_example": true
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000055",
+  "fmt": "log",
+  "domain": "insurance",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "single",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "LOCATION"
+  ],
+  "negatives_required": [
+   "product_code",
+   "non_dob_date"
+  ],
+  "scenario": "Thiết bị định vị GPS gắn trên xe tải đã mua bảo hiểm gửi dữ liệu vị trí liên tục; log gồm biển số, tọa độ, mã thiết bị, tên tài xế và IP kết nối"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000056",
+  "fmt": "multi_turn",
+  "domain": "ecommerce",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "teencode",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "xlong",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "obfuscated"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "name_as_word",
+   "ref_id"
+  ],
+  "scenario": "Anh Trung đi vắng nên nhờ bưu tá để hàng ở bưu cục gần trung tâm văn hóa phường, nhắn tên, số điện thoại và giờ có thể đến lấy"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000057",
+  "fmt": "ocr",
+  "domain": "gov",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "amount"
+  ],
+  "scenario": "Người mua xe máy mới nộp hồ sơ đăng ký xe lần đầu, khai họ tên chủ xe, số căn cước, địa chỉ, số khung, số máy; cán bộ cấp biển số sau khi kiểm tra"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000058",
+  "fmt": "code",
+  "domain": "hr",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "long",
+  "address_era": "pre_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "ADDRESS",
+   "EMAIL",
+   "JOB_TITLE"
+  ],
+  "negatives_required": [
+   "name_as_word",
+   "place_name"
+  ],
+  "scenario": "Anh Trung bắt đầu làm ở trung tâm đào tạo của công ty, phòng nhân sự điền hồ sơ nhận việc có họ tên, giới tính, chức danh, ngày vào làm và địa chỉ",
+  "disclosed_example": true
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000059",
+  "fmt": "chat_turn",
+  "domain": "insurance",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "mixed",
+  "num_fmt": "dotted",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "EMAIL",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "amount",
+   "non_dob_date"
+  ],
+  "scenario": "Khách mua bảo hiểm du lịch quốc tế điền hộ chiếu, ngày sinh, quốc tịch, email và số điện thoại, kèm tên người đi cùng và lịch trình chuyến bay"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000060",
+  "fmt": "chat_turn",
+  "domain": "general_llm",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "intl",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "obfuscated"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE",
+   "EMAIL"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "scenario": "Nhân viên đi công tác nhờ trợ lý AI viết email gửi lãnh sự quán báo mất hộ chiếu, nêu số hộ chiếu cũ, nơi bị mất, chức danh, số điện thoại và email"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000061",
+  "fmt": "ocr",
+  "domain": "telecom",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "intl",
+  "ctx_kw": "abbrev",
+  "code_switch": "heavy",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "post_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "DATE_OF_BIRTH",
+   "PHONE",
+   "OLD_NATIONAL_ID",
+   "ADDRESS",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "hotline"
+  ],
+  "scenario": "Con trai viết email xin chuyển quyền sử dụng số điện thoại của mẹ đã mất sang tên mình, đính kèm giấy chứng tử và giấy tờ của hai mẹ con"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000062",
+  "fmt": "code",
+  "domain": "banking",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "lower",
+  "num_fmt": "mixed",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "placeholder",
+   "product_code"
+  ],
+  "scenario": "Đoạn code mẫu tính lãi tiền gửi theo ngày với vài ca kiểm thử bằng số giả định, nhờ trợ lý AI giải thích từng bước",
+  "disclosed_example": true
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000063",
+  "fmt": "log",
+  "domain": "insurance",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "none",
+  "code_switch": "english_carrier",
+  "density": "medium",
+  "length": "long",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "NATIONAL_ID",
+   "USERNAME",
+   "DATE_OF_BIRTH"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "product_code"
+  ],
+  "scenario": "Lập trình viên viết script nạp dữ liệu mẫu cho bảng hợp đồng bảo hiểm, các dòng test gồm tên khách, mã hợp đồng, ngày sinh, giới tính, căn cước và điện thoại"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000064",
+  "fmt": "multi_turn",
+  "domain": "ecommerce",
+  "register": "teencode_heavy",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "xlong",
+  "address_era": "post_2025",
+  "form_targets": [
+   "complete",
+   "obfuscated"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE",
+   "ADDRESS",
+   "OTHER_ID"
+  ],
+  "negatives_required": [
+   "name_as_word",
+   "non_dob_date"
+  ],
+  "scenario": "Anh Trung đi vắng nên nhờ bưu tá để hàng ở bưu cục gần trung tâm văn hóa phường, nhắn tên, số điện thoại và giờ có thể đến lấy"
+ },
+ {
+  "axis_card_id": "ac-astra-testood-000065",
+  "fmt": "ocr",
+  "domain": "telecom",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "english",
+  "code_switch": "english_carrier",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "placeholder",
+   "provider_org",
+   "ref_id",
+   "amount"
+  ],
+  "scenario": "Mẫu hợp đồng thuê bao trả sau còn trống các ô họ tên, số giấy tờ và địa chỉ, in sẵn điều khoản và quyền lợi của khách"
+ }
+]

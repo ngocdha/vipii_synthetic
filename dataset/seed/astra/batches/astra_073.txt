@@ -1,0 +1,94 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8192592432, 8780845176. TAX_CODE, company: 3775316869, 3529605869. CARD_NUMBER: 9704229474328676 (domestic), 4577761670701178 (Visa).
+
+### Item ac-astra-train-000294
+Card:
+{
+ "axis_card_id": "ac-astra-train-000294",
+ "fmt": "sms_zalo",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "scenario": "Anh Thái quê Thái Bình nhờ người thân nhận hộ kiều hối từ nước ngoài, nhắn cho nhân viên ngân hàng tên người nhận và số tài khoản"
+}
+Persona (use it exactly):
+{"persona_id": "p-01438", "name": "Trần Văn Thái", "gender": "male", "birth_year": 1971, "birth_province_code": "068", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000294",
+ "notes": [
+  "The persona's part in this scene: Mr Thai receiving remittance."
+ ]
+}
+
+### Item ac-astra-train-000295
+Card:
+{
+ "axis_card_id": "ac-astra-train-000295",
+ "fmt": "multi_turn",
+ "domain": "general_llm",
+ "register": "teencode_heavy",
+ "diacritics": "telex_leftover",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "product_code",
+  "placeholder",
+  "ref_id"
+ ],
+ "scenario": "Lập trình viên nhờ trợ lý AI giải thích khác biệt giữa LEFT JOIN và INNER JOIN, ví dụ chỉ có tên bảng và tên cột"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "KM679-A", "ref_id": "GD2026024821"}
+
+### Item ac-astra-train-000296
+Card:
+{
+ "axis_card_id": "ac-astra-train-000296",
+ "fmt": "table_csv",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "provider_org",
+  "place_name"
+ ],
+ "scenario": "Sàn thương mại công bố bảng phí vận chuyển theo khu vực và trọng lượng kiện hàng, không kèm thông tin khách nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "545k", "product_code": "KM663K"}

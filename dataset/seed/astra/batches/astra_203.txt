@@ -1,0 +1,61 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8497818490, 8362976559. TAX_CODE, company: 3554399828, 0219707311. CARD_NUMBER: 9704366303685858 (domestic), 4305469533449154 (Visa).
+
+### Item ac-astra-testood-000008
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000008",
+ "fmt": "document",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "hotline",
+  "provider_org"
+ ],
+ "scenario": "Con trai viết email xin chuyển quyền sử dụng số điện thoại của mẹ đã mất sang tên mình, đính kèm giấy chứng tử và giấy tờ của hai mẹ con",
+ "disclosed_example": true
+}
+Persona (use it exactly):
+{"persona_id": "p-01840", "name": "Mai Nhân", "gender": "male", "birth_year": 2002, "birth_province_code": "075", "carrier": "vinaphone", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000008",
+ "PHONE": "+84851872918",
+ "DATE_OF_BIRTH": "2002-01-11",
+ "LOOKALIKES": {
+  "hotline": "1800774340"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "parent",
+   "name": "Phạm Hồng Hiên",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1980-10-03",
+   "PHONE": "+84391813896"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: son taking over mother's number.",
+  "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

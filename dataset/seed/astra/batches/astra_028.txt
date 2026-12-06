@@ -1,0 +1,120 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8369496431, 8039295430. TAX_CODE, company: 0394625301, 0348597297. CARD_NUMBER: 9704415742450505 (domestic), 4815844748598008 (Visa).
+
+### Item ac-astra-train-000114
+Card:
+{
+ "axis_card_id": "ac-astra-train-000114",
+ "fmt": "sms_zalo",
+ "domain": "healthcare",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "HEALTH",
+  "AGE",
+  "SEXUAL_ORIENTATION"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline"
+ ],
+ "scenario": "Một bạn trẻ nhắn cho chuyên viên tư vấn tâm lý trực tuyến, tự giới thiệu là người đồng tính đang lo âu vì áp lực gia đình; chuyên viên nhờ trợ lý AI ghi lại tóm tắt buổi tư vấn"
+}
+Persona (use it exactly):
+{"persona_id": "p-01391", "name": "Huỳnh Ngọc Phú", "gender": "male", "birth_year": 2008, "birth_province_code": "079", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000114",
+ "PHONE": "+84333170142",
+ "AGE": "18",
+ "LOOKALIKES": {
+  "non_dob_date": "04/04/2026",
+  "hotline": "19004144"
+ },
+ "notes": [
+  "The persona's part in this scene: young gay person seeking counseling.",
+  "Write these yourself, fitting the scenario: HEALTH, SEXUAL_ORIENTATION."
+ ]
+}
+
+### Item ac-astra-train-000115
+Card:
+{
+ "axis_card_id": "ac-astra-train-000115",
+ "fmt": "chat_turn",
+ "domain": "banking",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "hotline"
+ ],
+ "scenario": "Khách nhắn hotline ngân hàng vì chuyển nhầm tiền sang sai số tài khoản, đọc tên người nhận, số tài khoản và số tiền để nhờ thu hồi"
+}
+Persona (use it exactly):
+{"persona_id": "p-01256", "name": "Tăng Thành Phong", "gender": "male", "birth_year": 2006, "birth_province_code": "054", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000115",
+ "PHONE": "+84339393243",
+ "LOOKALIKES": {
+  "hotline": "1900409144"
+ },
+ "notes": [
+  "The persona's part in this scene: customer who mis-transferred money.",
+  "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+ ]
+}
+
+### Item ac-astra-train-000116
+Card:
+{
+ "axis_card_id": "ac-astra-train-000116",
+ "fmt": "document",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "upper",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline",
+  "place_name",
+  "provider_org"
+ ],
+ "scenario": "Thông báo giấy dán tại cửa hàng về giờ làm việc dịp nghỉ lễ và danh sách dịch vụ chỉ làm trực tuyến, được quét thành văn bản"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "11/05/2026", "hotline": "1900187300"}

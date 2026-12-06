@@ -1,0 +1,41 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8276593721, 8497322159. TAX_CODE, company: 0105446793, 3139142005. CARD_NUMBER: 9704238244114977 (domestic), 4588660093962846 (Visa).
+
+### Item ac-seed-000920
+Card:
+{
+ "axis_card_id": "ac-seed-000920",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "product_code",
+  "placeholder"
+ ],
+ "scenario": "Lập trình viên dán đoạn SQL lỗi kèm vài dòng khách hàng mẫu vào trợ lý AI nhờ gỡ lỗi, các cột có họ tên, email, căn cước, ngày sinh và IP đăng ký"
+}
+Persona (use it exactly):
+{"persona_id": "p-00242", "name": "Nguyễn Văn Sang", "gender": "male", "birth_year": 2000, "birth_province_code": "079", "carrier": "mobifone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000920",
+ "NATIONAL_ID": "079200016825",
+ "notes": [
+  "The persona's part in this scene: sample customer in SQL table."
+ ]
+}

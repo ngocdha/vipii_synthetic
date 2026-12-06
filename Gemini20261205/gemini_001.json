@@ -1,0 +1,105 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000001",
+      "persona_id": "p-00666",
+      "tagged_text": "Chào bộ phận hỗ trợ ạ, em bị quên mật khẩu TK cổng học tập trực tuyến nên không vào nộp bài được. Em đã nhập mã OTP ⟦NEG:otp|648291⟧ nhưng hệ thống vẫn báo lỗi. Nhờ anh chị kiểm tra giúp em qua đ/c email ⟦EMAIL|mtai.pham@gmail.com⟧ với ạ.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000003",
+      "persona_id": "p-00186",
+      "tagged_text": "Subject: Yêu cầu khóa SIM khẩn cấp\nCustomer: ⟦PERSON|Huỳnh Tuấn Nhân⟧\nPhone: ⟦PHONE|0965 178 093⟧\nIMEI: ⟦DEVICE_ID|358 863 059 319 227⟧\n\nKính gửi tổng đài, I lost my phone on the bus on ⟦NEG:non_dob_date|18/04/2026⟧. Đề nghị khóa SIM ngay, and please block the IMEI from the box. Trân trọng cảm ơn.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000005",
+      "persona_id": "p-01259",
+      "tagged_text": "MÃ HỒ SƠ,NGÀY GỌI,HỌ VÀ TÊN,ĐƠN VỊ CÔNG TÁC,ĐẦU SỐ ĐIỆN THOẠI,SỐ ĐIỆN THOẠI CÒN LẠI,ĐỊA BÀN,HỌ VÀ TÊN NGƯỜI THAM CHIẾU,SỐ ĐIỆN THOẠI NGƯỜI THAM CHIẾU,KHOẢN CHUYỂN ĐỢT NÀY,GHI CHÚ CUỘC GỌI\n⟦NEG:ref_id|HS-2026-0418⟧,⟦NEG:non_dob_date|10/05/2026⟧,⟦PERSON|PHẠM VĂN THÀNH⟧,⟦ORGANIZATION|CÔNG TY TNHH MTV MAY MẶC TRÍ VIỆT PHÁT⟧,⟦PHONE#a|0826⟧,⟦PHONE#a|984.120⟧,⟦NEG:place_name|Thành phố Huế⟧,⟦PERSON|PHẠM THỊ NHÀN⟧,⟦PHONE|0980.437.251⟧,⟦NEG:amount|3.500.000 đồng⟧,Ông ⟦PERSON|THÀNH⟧ xác nhận đang làm việc tại công ty và cam kết ký biên bản thỏa thuận thanh toán góp đợt đầu vào tuần sau kèm phí trễ hạn ⟦NEG:amount|150.000 đồng⟧.\n⟦NEG:ref_id|HS-2026-0418⟧,⟦NEG:non_dob_date|18/05/2026⟧,⟦PERSON|PHẠM VĂN THÀNH⟧,⟦ORGANIZATION|CÔNG TY TNHH MTV MAY MẶC TRÍ VIỆT PHÁT⟧,⟦PHONE#b|0826⟧,⟦PHONE#b|984.120⟧,⟦NEG:place_name|Thành phố Huế⟧,⟦PERSON|PHẠM THỊ NHÀN⟧,Đã xác minh ở lần một,⟦NEG:amount|2.000.000 đồng⟧,Gọi lại không nghe máy nên bộ phận xử lý liên hệ qua số điện thoại có bốn số cuối ⟦PHONE#c|7251⟧ của bà ⟦PERSON|NHÀN⟧ để chuyển lời nhắc thực hiện nghĩa vụ thanh toán đợt hai theo thông báo pháp lý.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84826984120"
+        },
+        {
+          "ref": "b",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84826984120"
+        },
+        {
+          "ref": "c",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84980437251"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000007",
+      "persona_id": "p-00393",
+      "tagged_text": "sep oi check gap case khach ⟦PERSON|le tuyet⟧ nha du no qua han nhom 3 con ⟦FINANCIAL_INFO|145tr⟧ ma thang nay moi ck ⟦NEG:amount|5tr⟧ thoi ak so alo/duoi ma khach ne ⟦PHONE#a|0383 *** 122⟧/⟦OTHER_ID#b|9297⟧ mk goi hok dc luon sep note chi dao e xu ly ntn nha",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84383713122"
+        },
+        {
+          "ref": "b",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "199879297"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000009",
+      "persona_id": "p-01340",
+      "tagged_text": "Tiêu đề: Check file hồ sơ ⟦NEG:ref_id|HSBN-2026-114⟧\n\nChị ơi, em gửi file hồ sơ bổ nhiệm cán bộ anh ⟦PERSON|Bùi Văn Bình⟧ nhé. Đã có đủ lý lịch, giấy sức khỏe và xác nhận ⟦POLITICAL_VIEW|Đảng viên⟧ rồi ạ. Cần update gì chị báo qua đ/c email ⟦EMAIL|binhvbui1966@gmail.com⟧ cho anh ⟦PERSON|Bình⟧ nha.\n\nCảm ơn chị ạ.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000011",
+      "persona_id": "p-00737",
+      "tagged_text": "bạn ơi check giúp hợp đồng thuê nhà mã ⟦NEG:ref_id|hdtn-2026-089⟧ với nhé, bên thuê ⟦PERSON|phạm thị thảo⟧ số căn cước công dân ⟦NATIONAL_ID|079.159.675.159⟧ còn chủ nhà ⟦PERSON|trần thị quỳnh⟧ số căn cước công dân đuôi ⟦NATIONAL_ID#a|1696⟧. lương hưu có ⟦FINANCIAL_INFO|8 triệu đồng⟧ nên note giúp điều khoản cọc và phạt vi phạm nha.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "048170511696"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000013",
+      "persona_id": "p-00139",
+      "tagged_text": "tiêu đề: yêu cầu khóa khẩn cấp tài khoản bị truy cập trái phép\nmã yêu cầu: ⟦NEG:ref_id|yc-2026-84721⟧\nsàn giao dịch: ⟦NEG:provider_org|tiki⟧\nsđt đăng ký: ⟦PHONE|0889 634 268⟧\n\nkính gửi bộ phận hỗ trợ khách hàng ⟦NEG:provider_org|tiki⟧,\n\nvào ngày ⟦NEG:non_dob_date|12/05/2026⟧, tôi nhận được thông báo bảo mật cảnh báo có thiết bị lạ đăng nhập trái phép vào tài khoản mua sắm của tôi từ một địa chỉ mạng bất thường. hiện tại tôi không thực hiện bất kỳ giao dịch nào liên quan đến đơn hàng ⟦NEG:ref_id|dh-91836452⟧ vừa phát sinh trong giỏ hàng.\n\nđể tránh phát sinh thiệt hại, tôi kính đề nghị quý bộ phận khẩn trương tạm khóa tài khoản gắn với số đăng ký nêu trên, đăng xuất toàn bộ phiên truy cập hiện hành và hướng dẫn quy trình xác minh cấp lại quyền kiểm soát tài khoản. tôi sẵn sàng cung cấp ảnh chụp màn hình thông báo bảo mật khi được yêu cầu.\n\ntrân trọng cảm ơn.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000017",
+      "persona_id": "p-00735",
+      "tagged_text": "{\n  \"mã_báo_cáo\": \"⟦NEG:ref_id|KTNB-2026-0519⟧\",\n  \"Ngày_rà_soát\": \"⟦NEG:non_dob_date|19/05/2026⟧\",\n  \"ngân_hàng\": \"⟦NEG:provider_org|MSB⟧\",\n  \"bản_ghi_vi_phạm\": {\n    \"mã_phiên\": \"⟦NEG:ref_id|TC-88412⟧\",\n    \"STK_khách_hàng\": \"⟦BANK_ACCOUNT|4905 1926 6233 36⟧\",\n    \"Hành_động\": \"tra cứu số dư Trái thẩm quyền\",\n    \"nhận_xét\": \"Phát hiện lượt tra cứu ngoài phạm vi phân công, Đề nghị kiểm tra và giải trình.\"\n  }\n}",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

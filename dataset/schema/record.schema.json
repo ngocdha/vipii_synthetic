@@ -1,0 +1,462 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "vipii-record-v1",
+  "title": "Stored record of the synthetic Vietnamese PII dataset",
+  "description": "Offsets are Unicode code points (Python str indexes) into the NFC-normalized text; end is exclusive. Spans and negatives never overlap.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "text",
+    "lang",
+    "axes",
+    "spans",
+    "negatives",
+    "has_pii",
+    "provenance"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^vipii-(seed|bulk|gold)-[a-z0-9.-]+-[0-9]{6}$"
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lang": {
+      "enum": [
+        "vi",
+        "vi-en"
+      ]
+    },
+    "axes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fmt",
+        "domain",
+        "register",
+        "diacritics",
+        "casing",
+        "num_fmt",
+        "ctx_kw",
+        "code_switch",
+        "density",
+        "length",
+        "address_era"
+      ],
+      "properties": {
+        "fmt": {
+          "enum": [
+            "chat_turn",
+            "multi_turn",
+            "support_ticket",
+            "email",
+            "sms_zalo",
+            "json",
+            "table_csv",
+            "log",
+            "form",
+            "code",
+            "ocr",
+            "llm_output",
+            "document"
+          ]
+        },
+        "domain": {
+          "enum": [
+            "telecom",
+            "banking",
+            "ecommerce",
+            "healthcare",
+            "hr",
+            "education",
+            "gov",
+            "realestate_utilities",
+            "insurance",
+            "legal",
+            "general_llm"
+          ]
+        },
+        "register": {
+          "enum": [
+            "formal",
+            "neutral",
+            "chat",
+            "teencode_heavy"
+          ]
+        },
+        "diacritics": {
+          "enum": [
+            "full",
+            "none",
+            "mixed",
+            "telex_leftover"
+          ]
+        },
+        "casing": {
+          "enum": [
+            "normal",
+            "lower",
+            "upper",
+            "mixed"
+          ]
+        },
+        "num_fmt": {
+          "enum": [
+            "plain",
+            "dotted",
+            "spaced",
+            "dashed",
+            "intl",
+            "mixed"
+          ]
+        },
+        "ctx_kw": {
+          "enum": [
+            "formal",
+            "abbrev",
+            "teencode",
+            "english",
+            "none"
+          ]
+        },
+        "code_switch": {
+          "enum": [
+            "none",
+            "light",
+            "heavy",
+            "english_carrier"
+          ]
+        },
+        "density": {
+          "enum": [
+            "zero",
+            "single",
+            "medium",
+            "dense",
+            "overlapping"
+          ]
+        },
+        "length": {
+          "enum": [
+            "short",
+            "medium",
+            "long",
+            "xlong"
+          ]
+        },
+        "address_era": {
+          "enum": [
+            "pre_2025",
+            "post_2025",
+            "both",
+            "na"
+          ]
+        }
+      }
+    },
+    "spans": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "start",
+          "end",
+          "text",
+          "label",
+          "form",
+          "disclosed",
+          "tier"
+        ],
+        "properties": {
+          "start": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "label": {
+            "enum": [
+              "NATIONAL_ID",
+              "OLD_NATIONAL_ID",
+              "PASSPORT",
+              "TAX_CODE",
+              "PHONE",
+              "EMAIL",
+              "BANK_ACCOUNT",
+              "CARD_NUMBER",
+              "LICENSE_PLATE",
+              "SOCIAL_INSURANCE",
+              "HEALTH_INSURANCE",
+              "DRIVER_LICENSE",
+              "IP_ADDRESS",
+              "DEVICE_ID",
+              "DATE_OF_BIRTH",
+              "OTHER_ID",
+              "PERSON",
+              "ADDRESS",
+              "USERNAME",
+              "AGE",
+              "GENDER",
+              "NATIONALITY",
+              "MARITAL_STATUS",
+              "ORGANIZATION",
+              "JOB_TITLE",
+              "ETHNICITY",
+              "RELIGION",
+              "POLITICAL_VIEW",
+              "HEALTH",
+              "SEXUAL_ORIENTATION",
+              "CRIMINAL_RECORD",
+              "FINANCIAL_INFO",
+              "LOCATION",
+              "BIOMETRIC"
+            ]
+          },
+          "alt_labels": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "NATIONAL_ID",
+                "OLD_NATIONAL_ID",
+                "PASSPORT",
+                "TAX_CODE",
+                "PHONE",
+                "EMAIL",
+                "BANK_ACCOUNT",
+                "CARD_NUMBER",
+                "LICENSE_PLATE",
+                "SOCIAL_INSURANCE",
+                "HEALTH_INSURANCE",
+                "DRIVER_LICENSE",
+                "IP_ADDRESS",
+                "DEVICE_ID",
+                "DATE_OF_BIRTH",
+                "OTHER_ID",
+                "PERSON",
+                "ADDRESS",
+                "USERNAME",
+                "AGE",
+                "GENDER",
+                "NATIONALITY",
+                "MARITAL_STATUS",
+                "ORGANIZATION",
+                "JOB_TITLE",
+                "ETHNICITY",
+                "RELIGION",
+                "POLITICAL_VIEW",
+                "HEALTH",
+                "SEXUAL_ORIENTATION",
+                "CRIMINAL_RECORD",
+                "FINANCIAL_INFO",
+                "LOCATION",
+                "BIOMETRIC"
+              ]
+            },
+            "description": "Other labels that are equally correct for this value (dual-role values)."
+          },
+          "form": {
+            "enum": [
+              "complete",
+              "partial",
+              "masked",
+              "obfuscated",
+              "split"
+            ]
+          },
+          "disclosed": {
+            "type": "boolean",
+            "description": "false for value-shaped strings that belong to nobody: documentation examples, sample data."
+          },
+          "owner": {
+            "enum": [
+              "person",
+              "org"
+            ],
+            "description": "Present only when the value belongs to an organization."
+          },
+          "normalized": {
+            "type": "string",
+            "description": "Canonical full value: E.164 phone, digits-only identifier, ISO date."
+          },
+          "group": {
+            "type": "string",
+            "description": "Shared by the fragments of one split value, and by spans that came from the same #ref."
+          },
+          "tier": {
+            "enum": [
+              "basic",
+              "sensitive",
+              "quasi",
+              "org"
+            ]
+          }
+        }
+      }
+    },
+    "negatives": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "start",
+          "end",
+          "text",
+          "kind"
+        ],
+        "properties": {
+          "start": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "hotline",
+              "amount",
+              "ref_id",
+              "non_dob_date",
+              "product_code",
+              "provider_org",
+              "place_name",
+              "name_as_word",
+              "otp",
+              "placeholder",
+              "other"
+            ]
+          }
+        }
+      }
+    },
+    "has_pii": {
+      "type": "boolean"
+    },
+    "persona_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "stage",
+        "model",
+        "prompt_version",
+        "axis_card_id"
+      ],
+      "properties": {
+        "stage": {
+          "enum": [
+            "seed",
+            "bulk",
+            "gold"
+          ]
+        },
+        "model": {
+          "type": "string"
+        },
+        "prompt_version": {
+          "type": "string"
+        },
+        "axis_card_id": {
+          "type": "string"
+        },
+        "value_pack_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "batch_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "effort": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "pending",
+            "accepted",
+            "fixed",
+            "rejected"
+          ]
+        },
+        "reviewer_model": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "human": {
+          "type": "boolean"
+        },
+        "naturalness": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "card_compliance": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "split": {
+      "enum": [
+        "train",
+        "dev",
+        "test",
+        "test_ood",
+        "gold",
+        null
+      ]
+    },
+    "hashes": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "text_sha256": {
+          "type": "string"
+        },
+        "norm_text_sha256": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

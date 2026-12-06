@@ -1,0 +1,306 @@
+{
+  "_comment": "Machine-readable format tables for validators and value generators. Sources and verification status are in taxonomy.md.",
+  "cccd_province_codes": {
+    "001": "Hà Nội",
+    "002": "Hà Giang",
+    "004": "Cao Bằng",
+    "006": "Bắc Kạn",
+    "008": "Tuyên Quang",
+    "010": "Lào Cai",
+    "011": "Điện Biên",
+    "012": "Lai Châu",
+    "014": "Sơn La",
+    "015": "Yên Bái",
+    "017": "Hòa Bình",
+    "019": "Thái Nguyên",
+    "020": "Lạng Sơn",
+    "022": "Quảng Ninh",
+    "024": "Bắc Giang",
+    "025": "Phú Thọ",
+    "026": "Vĩnh Phúc",
+    "027": "Bắc Ninh",
+    "030": "Hải Dương",
+    "031": "Hải Phòng",
+    "033": "Hưng Yên",
+    "034": "Thái Bình",
+    "035": "Hà Nam",
+    "036": "Nam Định",
+    "037": "Ninh Bình",
+    "038": "Thanh Hóa",
+    "040": "Nghệ An",
+    "042": "Hà Tĩnh",
+    "044": "Quảng Bình",
+    "045": "Quảng Trị",
+    "046": "Thừa Thiên Huế",
+    "048": "Đà Nẵng",
+    "049": "Quảng Nam",
+    "051": "Quảng Ngãi",
+    "052": "Bình Định",
+    "054": "Phú Yên",
+    "056": "Khánh Hòa",
+    "058": "Ninh Thuận",
+    "060": "Bình Thuận",
+    "062": "Kon Tum",
+    "064": "Gia Lai",
+    "066": "Đắk Lắk",
+    "067": "Đắk Nông",
+    "068": "Lâm Đồng",
+    "070": "Bình Phước",
+    "072": "Tây Ninh",
+    "074": "Bình Dương",
+    "075": "Đồng Nai",
+    "077": "Bà Rịa - Vũng Tàu",
+    "079": "TP. Hồ Chí Minh",
+    "080": "Long An",
+    "082": "Tiền Giang",
+    "083": "Bến Tre",
+    "084": "Trà Vinh",
+    "086": "Vĩnh Long",
+    "087": "Đồng Tháp",
+    "089": "An Giang",
+    "091": "Kiên Giang",
+    "092": "Cần Thơ",
+    "093": "Hậu Giang",
+    "094": "Sóc Trăng",
+    "095": "Bạc Liêu",
+    "096": "Cà Mau"
+  },
+  "mobile_prefixes": {
+    "viettel": [
+      "032",
+      "033",
+      "034",
+      "035",
+      "036",
+      "037",
+      "038",
+      "039",
+      "086",
+      "096",
+      "097",
+      "098"
+    ],
+    "vinaphone": [
+      "081",
+      "082",
+      "083",
+      "084",
+      "085",
+      "088",
+      "091",
+      "094"
+    ],
+    "mobifone": [
+      "070",
+      "076",
+      "077",
+      "078",
+      "079",
+      "089",
+      "090",
+      "093"
+    ],
+    "vietnamobile": [
+      "052",
+      "056",
+      "058",
+      "092"
+    ],
+    "gmobile": [
+      "059",
+      "099"
+    ],
+    "itel": [
+      "087"
+    ],
+    "wintel": [
+      "055"
+    ]
+  },
+  "landline": {
+    "national_regex": "^02\\d{9}$",
+    "note": "0 + area code (024, 028, or 02xx) + subscriber number, 11 digits in total"
+  },
+  "not_personal_phone": {
+    "regex": "^(1800|1900)\\d{4,6}$",
+    "short_codes": [
+      "111",
+      "112",
+      "113",
+      "114",
+      "115",
+      "117",
+      "156",
+      "191",
+      "198"
+    ]
+  },
+  "mst_weights": [
+    31,
+    29,
+    23,
+    19,
+    17,
+    13,
+    7,
+    5,
+    3
+  ],
+  "bank_account_lengths": {
+    "_note": "Community-reported common lengths, not official. Vanity accounts (a phone number, a chosen short number) are common at most banks.",
+    "Vietcombank": [
+      13
+    ],
+    "BIDV": [
+      14
+    ],
+    "Techcombank": [
+      14
+    ],
+    "VietinBank": [
+      12
+    ],
+    "Agribank": [
+      13
+    ],
+    "MB": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "ACB": [
+      8,
+      9
+    ],
+    "TPBank": [
+      11
+    ],
+    "Sacombank": [
+      12
+    ],
+    "VPBank": [
+      9,
+      10
+    ],
+    "VIB": [
+      9
+    ],
+    "SHB": [
+      10,
+      11
+    ],
+    "HDBank": [
+      15
+    ],
+    "OCB": [
+      13
+    ],
+    "MSB": [
+      14
+    ],
+    "LPBank": [
+      12
+    ]
+  },
+  "label_regex": {
+    "OLD_NATIONAL_ID": "^\\d{9}$",
+    "PASSPORT": "^[A-Z]{1,2}\\d{7,8}$|^\\d{2}[A-Z]{2}\\d{5}$",
+    "SOCIAL_INSURANCE": "^\\d{10}$",
+    "HEALTH_INSURANCE": "^([A-Z]{2}[1-5]\\d{12}|\\d{10})$",
+    "DRIVER_LICENSE": "^\\d{12}$",
+    "BANK_ACCOUNT": "^\\d{6,19}$",
+    "CARD_NUMBER": "^\\d{13,19}$",
+    "EMAIL": "^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$",
+    "LICENSE_PLATE": "^(1[1-9]|[2-9]\\d)(-?[A-Z]{1,2}\\d?|[A-Z]{2})[- ]?(\\d{3}\\.?\\d{2}|\\d{4})$"
+  },
+  "sample_values": [
+    "0123456789",
+    "0912345678",
+    "0987654321",
+    "0909090909",
+    "0909123456",
+    "123456789",
+    "123456789012",
+    "001099012345",
+    "0100233488",
+    "4111111111111111"
+  ],
+  "sample_names": [
+    "nguyen van a",
+    "nguyen thi b",
+    "tran van b",
+    "le thi c",
+    "john doe",
+    "jane doe"
+  ],
+  "sample_domains": [
+    "example.com",
+    "example.org",
+    "test.com",
+    "email.com",
+    "domain.com"
+  ],
+  "tax_code_prefixes": {
+    "_note": "First digits used when generating. Personal codes issued before July 2025 commonly start with 8 (from 1 July 2025 under Circular 86/2024/TT-BTC, personal tax codes use the 12-digit CCCD). Company leading pairs follow Circular 105/2020/TT-BTC province ranges (e.g. 01 Hà Nội, 02 Hải Phòng, 03 TP.HCM, 04 Đà Nẵng, 36 Đồng Nai, 37 Bình Dương).",
+    "personal": [
+      "8"
+    ],
+    "company": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "31",
+      "35",
+      "36",
+      "37",
+      "40"
+    ]
+  },
+  "napas_bins": {
+    "_note": "Official NAPAS domestic card BINs verified against published NAPAS/SBV tables.",
+    "Vietcombank": "970436",
+    "BIDV": "970418",
+    "VietinBank": "970415",
+    "Techcombank": "970407",
+    "MB": "970422",
+    "Agribank": "970405",
+    "ACB": "970416",
+    "TPBank": "970423",
+    "Sacombank": "970403",
+    "VPBank": "970432",
+    "VIB": "970441",
+    "SHB": "970443",
+    "HDBank": "970437",
+    "OCB": "970448",
+    "MSB": "970426",
+    "LPBank": "970449"
+  },
+  "intl_card_prefixes": {
+    "_note": "Scheme-level issuer ranges (ISO/IEC 7812), not bank-specific BINs: Visa 4, Mastercard 51-55 and 23-26 (within 2221-2720), JCB 353-358 (within 3528-3589). 16 digits.",
+    "visa": [
+      "4"
+    ],
+    "mastercard": [
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "23",
+      "24",
+      "25",
+      "26"
+    ],
+    "jcb": [
+      "353",
+      "354",
+      "355",
+      "356",
+      "357",
+      "358"
+    ]
+  }
+}

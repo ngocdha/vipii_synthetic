@@ -1,0 +1,60 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000907",
+      "persona_id": null,
+      "tagged_text": "Chào bạn nha cho mk hỏi xíu chuyện SIM trả trước với trả sau nó khác nhau thế nào z. Binh thuong mk toan xai tra truoc het tien la nap the thoi chu hok de y may vu hop dong hay cuoc thang j het. Hôm qua thấy bên ⟦NEG:provider_org|Viettel⟧ giới thiệu gói ⟦NEG:product_code|KM151K⟧ giá ⟦NEG:amount|144k⟧ mỗi tháng mà ko bít loại nào xài ổn hơn nè. Ngta noi tra sau thi phai ky hop dong r cuoi thang moi dong tien nhung lo quen dong thi co bi khoa may luon ko ban. Còn về giá cước gọi với nhắn tin thì hai bên có chênh nhiều hok cách thanh toán có rắc rối j ko. Bạn giải thích dễ hiểu giúp mk nha cảm ơn nhiều nè.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000915",
+      "persona_id": null,
+      "tagged_text": "hey can you check how to optimize my tiered electricity billing function for our app? right now i pass ⟦NEG:placeholder|{{usage_kwh}}⟧ with plan ⟦NEG:product_code|goi805⟧ and my dummy test case outputs ⟦NEG:amount|578.000d⟧, just wondering if a lookup table is cleaner than nested ifs",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000917",
+      "persona_id": null,
+      "tagged_text": "Cho mình hỏi hình thức thanh toán khi nhận hàng COD nghĩa là gì và có rủi ro nào cho người mua không ạ? Ví dụ khi mua món hàng giá ⟦NEG:amount|147k⟧ trên ⟦NEG:provider_org|Tiki⟧ có áp mã ⟦NEG:product_code|KM997N⟧ thì chọn trả tiền mặt lúc nhận liệu có an toàn hơn không?",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000919",
+      "persona_id": "p-01942",
+      "tagged_text": "Khách: Chị ơi giúp e gấp với, nãy e đi xe buýt bị rơi mất điện thoại rồi, giờ e muốn khóa SIM gấp với hỏi vụ chặn IMEI luôn ạ.\nTổng đài: Chào bạn, bên ⟦NEG:provider_org|VinaPhone⟧ hỗ trợ khóa SIM khẩn cấp ngay được nhé. Bạn gửi giúp mình số thuê bao cần khóa trước nha.\nKhách: Dạ số e nè ⟦PHONE|+84 948 771 690⟧. E có chép sẵn số IMEI từ hộp máy ở nhà nhưng nãy hoảng quá để quên tờ giấy trong ba lô rồi, lát về phòng e chụp gửi sau có chặn máy được không chị?\nTổng đài: Mình đã ghi nhận yêu cầu tạm khóa hai chiều cho thuê bao của bạn rồi nhé. Về IMEI thì nhà mạng chỉ khóa SIM chứ không chặn mã máy được, bạn nhớ báo thêm công an nhé. Bạn ghé cửa hàng trước ngày ⟦NEG:non_dob_date|20/05/2026⟧ để cấp lại SIM, cần gấp cứ gọi ⟦NEG:hotline|18001091⟧ nha.\nKhách: Dạ vâng e cảm ơn chị nhiều ạ.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000921",
+      "persona_id": "p-00732",
+      "tagged_text": "{\n  \"request_type\": \"xuất hóa đơn vat\",\n  \"ref\": \"⟦NEG:ref_id|dh-849203⟧\",\n  \"f3\": \"⟦TAX_CODE|805-658-3492⟧\",\n  \"items\": [\n    {\n      \"code\": \"⟦NEG:product_code|in-l3210⟧\",\n      \"name\": \"máy in laser đơn sắc khổ a4\",\n      \"quantity\": 2\n    },\n    {\n      \"code\": \"⟦NEG:product_code|gh-vp09⟧\",\n      \"name\": \"ghế xoay văn phòng lưng lưới\",\n      \"quantity\": 5\n    }\n  ],\n  \"notes\": \"kính gửi bộ phận kinh doanh, chúng tôi đề nghị quý đơn vị check lại order thiết bị văn phòng nêu trên và sắp xếp lịch ship trong tuần này. về thủ tục xuất hóa đơn giá trị gia tăng, thông tin tên pháp nhân, địa chỉ và email nhận hóa đơn điện tử sẽ được gửi bổ sung ngay sau khi quý đơn vị xác nhận báo giá cuối cùng trước deadline thanh toán.\"\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000923",
+      "persona_id": null,
+      "tagged_text": "Bạn: Ê chỉ mk đọc hóa đơn điện bậc thang ⟦NEG:provider_org|EVN⟧ nha kỳ ⟦NEG:non_dob_date|19/11/2026⟧ hết ⟦NEG:amount|588.000đ⟧ mà ko bít sao cùng số điện lại chênh tiền z\nTrợ lý: Do số ngày mỗi kỳ khác nhau nên định mức từng bậc đổi theo đó bạn.\nBạn: À hỉu r nè cảm ơn nha",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000927",
+      "persona_id": null,
+      "tagged_text": "MẪU HỢP ĐỒNG LAO ĐỘNG\nMÃ BIỂU MẪU: ⟦NEG:ref_id|YC2026722917⟧\n\nTHÔNG TIN NGƯỜI LAO ĐỘNG\nHỌ VÀ TÊN: ⟦NEG:placeholder|[HỌ VÀ TÊN]⟧\nSỐ CCCD: ⟦NEG:placeholder|[SỐ CCCD]⟧\nSĐT: ⟦NEG:placeholder|09xxxxxxxx⟧\nĐ/C THƯỜNG TRÚ: ⟦NEG:placeholder|[ĐỊA CHỈ]⟧\nMỨC LƯƠNG CHÍNH THỨC: ⟦NEG:placeholder|[MỨC LƯƠNG]⟧\n\nĐIỀU KHOẢN CHUNG\nPHỤ CẤP ĂN TRƯA: ⟦NEG:amount|523.000 đồng⟧ mỗi tháng theo quy định chung của đơn vị.\nTHỬ VIỆC: Thời gian thử việc áp dụng theo vị trí công việc, tối đa không quá sáu mươi ngày kể từ ngày nhận việc; mức hưởng trong thời gian thử việc bằng tám mươi lăm phần trăm mức lương chính thức.\nNGHỈ PHÉP: Người lao động làm việc đủ mười hai tháng được hưởng mười hai ngày nghỉ hằng năm có hưởng nguyên lương theo quy định pháp luật hiện hành.\nCAM KẾT: Hai bên thực hiện đầy đủ quyền và nghĩa vụ theo nội quy lao động đã ban hành.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000931",
+      "persona_id": null,
+      "tagged_text": "Anh ơi xem giúp e hàm mẫu tính cước gọi theo khối 6 giây cho gói ⟦NEG:product_code|MX628N⟧ nhé: cước = làm_tròn_lên(⟦NEG:placeholder|<số_giây>⟧ / 6) * hằng_đơn_giá. E thử mấy ca giả định với ngưỡng ⟦NEG:amount|294k⟧ và số ⟦NEG:placeholder|09xxxxxxxx⟧ chạy ổn rồi, không rõ công thức này chuẩn chưa ạ?",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

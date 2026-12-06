@@ -1,0 +1,68 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000083",
+      "persona_id": "p-01858",
+      "tagged_text": "Khach: Shop oi, don mua mau ⟦NEG:product_code|AK-408L⟧ cho em doi dia chi ship vi moi chuyen nha nhe.\nShop: Chi gui thong tin nha.\nKhach: Ho va ten ⟦PERSON|Ngo Thi Huyen⟧, so dien thoai ⟦PHONE|0790 649 763⟧, dia chi ⟦ADDRESS|134 Nguyen Van Cu, phuong Vu Ninh, tinh Bac Ninh⟧ a.\nShop: Da em update ngay a.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000087",
+      "persona_id": "p-01345",
+      "tagged_text": "Tom tat gium mik thong bao hoc phi nay zoi doc rui ma hok bit dong nhiu nua ne: HS ⟦PERSON|Bui The Quan⟧ MHS ⟦OTHER_ID|HS50246553⟧ PH ⟦PERSON|Dinh Thi Truc⟧ SDT ⟦PHONE|0898020666⟧ hoc phi ⟦NEG:amount|1.850.000d⟧ ban tru ⟦NEG:amount|950.000d⟧ tong ⟦NEG:amount|2.800.000d⟧. Tinh z dung ko b oi",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000091",
+      "persona_id": "p-00874",
+      "tagged_text": "Mã yêu cầu: ⟦NEG:ref_id|TK-20260418-5814⟧\nNgày tạo: ⟦NEG:non_dob_date|18/04/2026 17:45⟧\nChủ đề: Khóa SIM khẩn cấp và chặn IMEI do mất máy\nHọ và tên khách hàng: ⟦PERSON|Nguyễn Tường Thanh⟧\nSố điện thoại cần hỗ trợ: ⟦PHONE|0871.315.425⟧\nGói cước: ⟦NEG:product_code|MAY77⟧\n\nNội dung:\nChào bên support ⟦NEG:provider_org|iTel⟧ ạ, chiều nay đi xe buýt về thì em bị rơi mất điện thoại, giờ gọi vào số điện thoại ⟦PHONE|0871 315 425⟧ đã thấy tắt máy rồi ạ. Em sợ kẻ gian lấy SIM vào app ngân hàng nên nhờ bên mình check và khóa SIM gấp giúp em nha, em đang mượn máy người nhà gửi yêu cầu qua web đó ạ. Em còn giữ hộp máy nên chép lại số IMEI ⟦DEVICE_ID|353920338889795⟧ để tổng đài chặn máy giúp em luôn với. Em là ⟦PERSON|Nguyễn Tường Thanh⟧, gói ⟦NEG:product_code|MAY77⟧ mới gia hạn hôm ⟦NEG:non_dob_date|12/04/2026⟧ nên nhờ anh chị giữ lại data để mai em ra cửa hàng cấp lại SIM ạ. Cảm ơn team nhé!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000093",
+      "persona_id": "p-01470",
+      "tagged_text": "chào tổng đài ⟦NEG:provider_org|itel⟧, mình là ⟦PERSON|long⟧, có thắc mắc về bill data tháng này nhờ bạn check giúp. bình thường mình đăng ký gói ⟦NEG:product_code|may77⟧ giá ⟦NEG:amount|77.000đ⟧ một tháng dùng rất ổn định, nhưng tuần vừa rồi mình có chuyến đi về ⟦NEG:place_name|long an⟧ vài hôm, lúc quay về mở app xem thì thấy dư nợ cước tháng này báo vọt lên tới ⟦FINANCIAL_INFO|1.280.000đ⟧. mình không bật roaming hay tải file dung lượng lớn nên thấy khá bất thường, không rõ hệ thống tính cước phát sinh như thế nào. nhờ bạn tra chi tiết cước theo thông tin đăng ký của ⟦PERSON|bùi đình long⟧, sđt/mã tb ⟦PHONE|+84 870 932 657⟧/⟦OTHER_ID|hcm816647845⟧, 4 số cuối cccd xác minh là ⟦NATIONAL_ID#a|8294⟧. cảm ơn bạn nhiều.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "038200518294"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000099",
+      "persona_id": null,
+      "tagged_text": "Tieu de: Bang gia goi mang toc do cao thang nay tu ⟦NEG:provider_org|Viettel⟧ ne ca nha oi\nNguoi gui: Cham soc khach hang ⟦NEG:provider_org|Viettel⟧\n\nChao ban nha,\nThang nay nha mang ⟦NEG:provider_org|Viettel⟧ moi cap nhat bang gia may goi cuoc mang 4G sieu tiet kiem cho ban tha ho luot mang ne:\n\n- Goi ⟦NEG:product_code|SD90⟧: gia ⟦NEG:amount|90.000d⟧, dung luong 1,5GB moi ngay trong 30 ngay, cu phap soan DK SD90 gui ⟦NEG:hotline|191⟧.\n- Goi ⟦NEG:product_code|V150B⟧: gia ⟦NEG:amount|150.000d⟧, dung luong 2GB moi ngay trong 30 ngay kem phut goi noi mang, soan DK V150B gui 191.\n- Goi ⟦NEG:product_code|MX172N⟧: gia ⟦NEG:amount|565.000d⟧, tron goi 6 thang voi 3GB moi ngay va mien phi luot mang xa hoi, soan DK MX172N gui 191 nha.\n\nBan thay goi nao hop tui tien thi dang ky luon cho tien nhe. Can hoi them thong tin gi thi cu goi tong dai ⟦NEG:hotline|1900 146 861⟧ de duoc tu van mien phi a.\n\nThan men,\nDoi ngu ho tro ⟦NEG:provider_org|Viettel⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000101",
+      "persona_id": "p-00522",
+      "tagged_text": "User: Check dum mik hd thue: ben A ⟦PERSON|Nguyen Thi Le⟧, ben B ⟦PERSON|Hoang Thi Dan⟧ CCCD ⟦NATIONAL_ID|001199777268⟧ DC ⟦ADDRESS|so 271 pho Doi Can, phuong Truc Bach, quan Ba Dinh, Ha Noi⟧ coc ⟦NEG:amount|15tr⟧ phat huy som mat het co bat loi j ko z\nAI: Phat mat ⟦NEG:amount|15tr⟧ coc hoi nang, deal lai nha.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000105",
+      "persona_id": null,
+      "tagged_text": "mọi ng ơi thông báo hôm ⟦NEG:non_dob_date|06/10/2026⟧ nói tối thứ bảy bảo trì server lms nha nên hok login đc đâu\nnãy thấy mã otp ⟦NEG:otp|450197⟧ báo lỗi á ai chưa nhận đc mã thì đợi mở lại r thử nha\ncó j thắc mắc cứ alo tổng đài ⟦NEG:hotline|1900.6529⟧ nè",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000107",
+      "persona_id": "p-01060",
+      "tagged_text": "phieu nhap giay chung sinh\nma ho so: ⟦NEG:ref_id|gcs2504189⟧\nbo phan: ho sinh\nmuc 1: ⟦PERSON|phan thi thuy thu⟧\nmuc 2: chua dien\nmuc 3: chua dien\nmuc 4: chua dien\nmuc 5: chua dien\nmuc 6: chua dien\nghi chu: dang cho gia dinh cung cap giay to de hoan tat phieu",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

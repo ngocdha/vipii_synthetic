@@ -1,0 +1,63 @@
+{"records": [
+  {
+    "axis_card_id": "ac-seed-000476",
+    "persona_id": "p-01027",
+    "tagged_text": "Từ: ⟦EMAIL|quyen.lt@viettel.com.vn⟧\nĐến: ⟦EMAIL|hanh.dtm@viettel.com.vn⟧\nTiêu đề: Công văn công an đề nghị cung cấp thông tin thuê bao\n\nChị ⟦PERSON|Hạnh⟧ ơi,\n\nSáng nay bên em nhận được công văn số ⟦NEG:ref_id|1487/CV-CSĐT⟧ ngày ⟦NEG:non_dob_date|02/12/2026⟧ của cơ quan công an, đề nghị ⟦NEG:provider_org|Viettel⟧ cung cấp thông tin đăng ký của một thuê bao liên quan vụ việc họ đang xác minh ạ. Em chép lại mấy thông tin trong công văn để chị tra cho nhanh nhé:\n\n- Số điện thoại: ⟦PHONE|0374282316⟧\n- Chủ thuê bao: ⟦PERSON|Trần Văn Vũ⟧, số căn cước công dân ⟦NATIONAL_ID|052064484679⟧\n- Địa chỉ: ⟦ADDRESS|255 Trần Hưng Đạo, phường Quy Nhơn, tỉnh Gia Lai⟧\n- Nghề nghiệp: ⟦JOB_TITLE|giám đốc⟧ ⟦ORGANIZATION|Công ty TNHH Thực phẩm Bảo Tín Minh⟧\n- Thư điện tử: ⟦EMAIL|vvu.tran@gmail.com⟧\n\nBên công an cần ngày đăng ký, giấy tờ dùng lúc đăng ký với lịch sử đổi SIM của số này chị ạ. Hạn trả lời là ⟦NEG:non_dob_date|09/12/2026⟧, chị xem giúp em rồi em soạn văn bản phúc đáp nha.\n\nEm cảm ơn chị,\n⟦PERSON|Quyên⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000478",
+    "persona_id": null,
+    "tagged_text": "Can you explain this part in plain words? I scanned it from the policy booklet so some letters came out wrong.\n\n⟦NEG:provider_org|Bảo Minh Insurance⟧ - MOTOR VEHICLE lNSURANCE RULES\nProduct code: ⟦NEG:product_code|ST567K⟧   Effective from ⟦NEG:non_dob_date|17/09/2026⟧\n\nSECTI0N 7. EXCLUSIONS\nThe Insurer shall not be liab1e to pay any compensation in the following cases:\n7.1 Loss or damage caused by an intentional act of the Policyholder, the driver or any person having an insurable interest in the vehic|e.\n7.2 The driver has a blood or breath alcohol concentration exceeding the leve1 permitted by law at the time of the accident.\n7.3 War, civil war, strikes, riots or acts of terr0rism.\n7.4 Any loss be|ow the deductible of ⟦NEG:amount|25.100.000 VND⟧ per c1aim, un1ess otherwise agreed in the Schedu|e.\n\nDoes 7.2 mean they pay nothing at all, even when the other side caused the accident?",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000482",
+    "persona_id": "p-01378",
+    "tagged_text": "user: hi, minh paste sao ke t11 o duoi, can you summarize tong chi theo nhom giup minh? i need it for my budget file.\nchu tk: ⟦PERSON|nguyen thi tho⟧ | stk ⟦BANK_ACCOUNT|41161319296276⟧ ⟦NEG:provider_org|techcombank⟧ | the atm ⟦CARD_NUMBER#a|97o4o79887829657⟧ (pdf scan nen so 0 thanh chu o, sorry)\n⟦NEG:non_dob_date|01/11⟧ so du dau ky ⟦FINANCIAL_INFO|18.420.000⟧\n⟦NEG:non_dob_date|03/11⟧ pos coopmart -⟦NEG:amount|1.250.000⟧ ref ⟦NEG:ref_id|ft26307481920⟧\n⟦NEG:non_dob_date|05/11⟧ luong t10 +⟦FINANCIAL_INFO|21.500.000⟧\n⟦NEG:non_dob_date|09/11⟧ shopee -⟦NEG:amount|860.000⟧\n⟦NEG:non_dob_date|14/11⟧ ck tien nha cho ⟦PERSON|le quoc dat⟧ stk ⟦BANK_ACCOUNT|680427719356⟧ -⟦NEG:amount|6.000.000⟧\n⟦NEG:non_dob_date|20/11⟧ grab -⟦NEG:amount|312.000⟧\n⟦NEG:non_dob_date|30/11⟧ so du cuoi ky ⟦FINANCIAL_INFO|31.498.000⟧\nassistant: sure chi ⟦PERSON|tho⟧, here is the breakdown for t11: sieu thi ⟦NEG:amount|1.250.000⟧, online shopping ⟦NEG:amount|860.000⟧, tien nha ⟦NEG:amount|6.000.000⟧ (ck cho ⟦PERSON|le quoc dat⟧), di lai ⟦NEG:amount|312.000⟧. tong chi la ⟦NEG:amount|8.422.000⟧, and so du cuoi ky con ⟦FINANCIAL_INFO|31.498.000⟧ on stk ⟦BANK_ACCOUNT|41161319296276⟧. luong vao ⟦FINANCIAL_INFO|21.500.000⟧ nen thang nay chi van duong. one note: the atm ⟦CARD_NUMBER#a|97o4o79887829657⟧ bi loi scan, next time chi nen che so the truoc khi paste nhe.\nuser: thanks, vay tien nha chiem bao nhieu percent of tong chi?\nassistant: khoang 71 percent, it is by far the biggest group.",
+    "attrs": [
+      {"ref": "a", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "9704079887829657"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000484",
+    "persona_id": "p-01630",
+    "tagged_text": "Phiếu BH #⟦NEG:ref_id|BH-58214⟧\nKH: ⟦PERSON|Ngô Tường Bích⟧ - SĐT: ⟦PHONE|0977.579.954⟧\nSP: tivi 55 inch mua online, đơn ⟦NEG:ref_id|DH260911873⟧\nS/N: ⟦DEVICE_ID|350775853015926⟧\nNgày nhận: ⟦NEG:non_dob_date|28/11/2026⟧\nGhi chú: chị ⟦PERSON|Bích⟧ báo tivi bị sọc màn hình sau 2 tháng nha, kỹ thuật check giúp rồi gọi lại khách ạ.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000486",
+    "persona_id": "p-01859",
+    "tagged_text": "Em chào cô, em là ⟦PERSON|Huyền⟧, mẹ bé ⟦PERSON|Mai Văn Thái⟧ lớp 1A ạ.\nCuối tháng này gia đình em chuyển công tác nên bé ⟦PERSON|Thái⟧ sẽ nghỉ học ở ⟦NEG:place_name|Thái Bình⟧, sang thành phố bên ⟦NEG:place_name|Bắc Ninh⟧ học tiếp. Em xin phép cô cho em làm thủ tục chuyển học bạ cho con.\nThông tin của con: ⟦PERSON|Mai Văn Thái⟧, mã HS ⟦OTHER_ID|3401926457⟧. Đ/c mới: ⟦ADDRESS|134 Nguyễn Văn Cừ, phường Vũ Ninh, tỉnh Bắc Ninh⟧.\nTrường mới hẹn nộp hồ sơ trước ⟦NEG:non_dob_date|15/12/2026⟧, cô xem giúp em khi nào em qua lấy học bạ được ạ. Nếu tiện cô gửi em bản scan trước qua Zalo, SĐT em ⟦PHONE|0790649763⟧. Em cảm ơn cô.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000488",
+    "persona_id": "p-00180",
+    "tagged_text": "Hi HR team, quick question about my social insurance book. I left my previous company on ⟦NEG:non_dob_date|31/08/2026⟧ and joined here in October, but when I check the VssID app the book still shows as not closed by the old employer, so my contributions here are not showing up. i called the social insurance hotline ⟦NEG:hotline|19009068⟧ last week and they said the old company has to finalize the closing first, then the new employer can continue on the same number. Could you look it up on your side? for the lookup you will need ⟦DATE_OF_BIRTH|28/10/1988⟧ and my insurance number, which I will send in a separate message since i don't have the book with me right now. thanks a lot, and let me know if you need anything else from me.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000492",
+    "persona_id": null,
+    "tagged_text": "{\"timestamp\": \"⟦NEG:non_dob_date|2026-12-04T22:41:07+07:00⟧\", \"level\": \"ERROR\", \"service\": \"bandwidth-provisioner\", \"upstream\": \"billing-core\", \"transaction_id\": \"⟦NEG:ref_id|GD2026153238⟧\", \"plan_code\": \"⟦NEG:product_code|MX785K⟧\", \"subscriber\": \"⟦NEG:placeholder|[ĐÃ ẨN]⟧\", \"message\": \"Hết thời gian chờ khi gọi hệ thống tính cước sau 30000 ms, sẽ thử lại lần 2\"}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000496",
+    "persona_id": "p-01839",
+    "tagged_text": "Hello, my credit card was locked this morning after a charge of ⟦NEG:amount|USD 412.90⟧ at an online store in Singapore that I never made. Your SMS said \"card ending ⟦CARD_NUMBER#a|2428⟧ temporarily blocked, call ⟦NEG:hotline|1800 577 758⟧ to verify\". The chat rejects the full number when I type it normally, so here it is another way: ⟦CARD_NUMBER#b|5578.l346.Ol35.2428⟧ (small L is one, capital O is zero). This is ⟦PERSON|Mai Lợi⟧, ⟦PHONE|0875.487.481⟧/⟦IP_ADDRESS|27.232.19.201⟧, the part after the slash is what your security alert listed for the login right before the charge, and it is not my home network. At that moment my phone was at ⟦LOCATION|21.0278, 105.8342⟧ in ⟦NEG:place_name|Hanoi⟧ according to the location history in your own app, so the foreign transaction cannot be mine. Please mark it as disputed and tell me when the card will be unlocked or whether I need a replacement. Thank you.",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "5578134601352428"},
+      {"ref": "b", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "5578134601352428"}
+    ],
+    "persona": null
+  }
+]}

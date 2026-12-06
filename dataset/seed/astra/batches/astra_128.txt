@@ -1,0 +1,53 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8123509779, 8767654976. TAX_CODE, company: 3533076128, 0277740491. CARD_NUMBER: 9704493326293922 (domestic), 4114339709102005 (Visa).
+
+### Item ac-astra-train-000025
+Card:
+{
+ "axis_card_id": "ac-astra-train-000025",
+ "fmt": "support_ticket",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "mixed",
+ "num_fmt": "spaced",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "NATIONAL_ID",
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "EMAIL",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Khách mua hàng nhập khẩu bị hải quan yêu cầu bổ sung giấy tờ nhân thân, nhân viên sàn nhắn xin họ tên, ngày sinh, căn cước và địa chỉ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01677", "name": "Vũ Trọng Hiển", "gender": "male", "birth_year": 2001, "birth_province_code": "001", "carrier": "mobifone", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000025",
+ "NATIONAL_ID": "001201109214",
+ "DATE_OF_BIRTH": "2001-12-09",
+ "EMAIL": "vu.hien.01@gmail.com",
+ "ADDRESS": "số 76 ngõ 20 Nguyễn Khuyến, phường La Khê, quận Hà Đông, Hà Nội",
+ "LOOKALIKES": {
+  "ref_id": "DH2026449240",
+  "non_dob_date": "01/05/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: importing customer."
+ ]
+}

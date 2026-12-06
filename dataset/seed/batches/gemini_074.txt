@@ -1,0 +1,89 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8093478087, 8134178568. TAX_CODE, company: 3567194514, 3648297934. CARD_NUMBER: 9704369375289849 (domestic), 4468105030817336 (Visa).
+
+### Item ac-seed-000603
+Card:
+{
+ "axis_card_id": "ac-seed-000603",
+ "fmt": "ocr",
+ "domain": "insurance",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "long",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "LICENSE_PLATE",
+  "ADDRESS",
+  "DRIVER_LICENSE",
+  "LOCATION"
+ ],
+ "negatives_required": [
+  "amount",
+  "place_name"
+ ],
+ "scenario": "Anh Thái bị tai nạn xe máy ở Thái Bình, nộp hồ sơ bồi thường TNDS gồm biên bản, biển số, giấy phép lái xe, vị trí và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-00972", "name": "Huỳnh Quốc Thái", "gender": "male", "birth_year": 1990, "birth_province_code": "089", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000603",
+ "PHONE": "+84968934497",
+ "LICENSE_PLATE": "67L-605.18",
+ "ADDRESS": "tổ 25, 234 Tôn Đức Thắng, phường Mỹ Long, thành phố Long Xuyên, tỉnh An Giang",
+ "DRIVER_LICENSE": "890147089986",
+ "notes": [
+  "The persona's part in this scene: Thai, man in motorbike accident.",
+  "Write these yourself, fitting the scenario: LOCATION."
+ ]
+}
+
+### Item ac-seed-000609
+Card:
+{
+ "axis_card_id": "ac-seed-000609",
+ "fmt": "form",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "product_code",
+  "ref_id"
+ ],
+ "scenario": "Anh Bảo mang điện thoại đến trung tâm bảo hành của nhà mạng vì lỗi sóng, nhân viên lập phiếu ghi họ tên, số IMEI và số liên lạc"
+}
+Persona (use it exactly):
+{"persona_id": "p-00622", "name": "Nguyễn Sỹ Bảo", "gender": "male", "birth_year": 1990, "birth_province_code": "012", "carrier": "itel", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000609",
+ "PHONE": "+84872601539",
+ "notes": [
+  "The persona's part in this scene: Mr Bao with phone warranty."
+ ]
+}

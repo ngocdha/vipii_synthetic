@@ -1,0 +1,121 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8784814820, 8487106014. TAX_CODE, company: 0479146805, 0332508333. CARD_NUMBER: 9704496643877863 (domestic), 4894862084496060 (Visa).
+
+### Item ac-astra-train-000138
+Card:
+{
+ "axis_card_id": "ac-astra-train-000138",
+ "fmt": "sms_zalo",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "otp",
+  "hotline",
+  "provider_org"
+ ],
+ "scenario": "Cảnh báo chung của ngân hàng về các thủ đoạn lừa đảo giả mạo nhân viên và đường link giả, nhắc khách không chia sẻ mã OTP"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"otp": "083541", "hotline": "18002727"}
+
+### Item ac-astra-train-000139
+Card:
+{
+ "axis_card_id": "ac-astra-train-000139",
+ "fmt": "multi_turn",
+ "domain": "legal",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "name_as_word"
+ ],
+ "scenario": "Luật sư nhắn Zalo hẹn thân chủ tên Mai ngày mai mang căn cước, giấy xác nhận cư trú và số điện thoại liên hệ để ký hồ sơ khởi kiện"
+}
+Persona (use it exactly):
+{"persona_id": "p-01108", "name": "Hồ Khánh Mai", "gender": "female", "birth_year": 2005, "birth_province_code": "004", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000139",
+ "ADDRESS": "số 72 đường Vườn Cam, phường Ngọc Xuân, thành phố Cao Bằng, tỉnh Cao Bằng",
+ "NATIONAL_ID": "004305991693",
+ "notes": [
+  "The persona's part in this scene: Mai, lawsuit client."
+ ]
+}
+
+### Item ac-astra-train-000140
+Card:
+{
+ "axis_card_id": "ac-astra-train-000140",
+ "fmt": "support_ticket",
+ "domain": "healthcare",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "EMAIL",
+  "OTHER_ID",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "amount"
+ ],
+ "scenario": "Bệnh nhân gửi email khiếu nại hóa đơn viện phí không khớp với phiếu thu, yêu cầu hoàn lại phần chênh lệch về tài khoản ngân hàng cá nhân"
+}
+Persona (use it exactly):
+{"persona_id": "p-01445", "name": "Nguyễn Thị Hạnh", "gender": "female", "birth_year": 1967, "birth_province_code": "079", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000140",
+ "PHONE": "+84342957186",
+ "EMAIL": "nguyenthanh87@gmail.com",
+ "OTHER_ID": {
+  "kind": "mã bệnh nhân",
+  "value": "BN21957274"
+ },
+ "LOOKALIKES": {
+  "amount": "23.300.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: patient disputing hospital bill.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO."
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "_comment": "Seed prompt version per batch, read by `vipii.py convert --prompt_versions=` and `wave_check.py`. A batch not listed under `earlier` was generated with `current`. When the prompt changes: add the batches already generated to `earlier` under the old version, then raise `current`. WAVE_PLAN.md §8 says what to check when reviewing the v1 records.",
+ "current": "v2",
+ "earlier": {
+  "v1": ["fable_001-fable_022", "gemini_001-gemini_022"]
+ }
+}

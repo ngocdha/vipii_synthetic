@@ -1,0 +1,45 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8869010586, 8238487105. TAX_CODE, company: 4082437282, 0426523986. CARD_NUMBER: 9704488360548587 (domestic), 4552845525356863 (Visa).
+
+### Item ac-seed-000753
+Card:
+{
+ "axis_card_id": "ac-seed-000753",
+ "fmt": "multi_turn",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "CRIMINAL_RECORD",
+  "HEALTH",
+  "AGE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "place_name"
+ ],
+ "scenario": "Ghi chú nội bộ của luật sư bào chữa về bị can: tiền án, tình trạng sức khỏe, hoàn cảnh gia đình, tuổi và việc đã có vợ hay chưa"
+}
+Persona (use it exactly):
+{"persona_id": "p-01580", "name": "Nguyễn Văn Luân", "gender": "male", "birth_year": 1993, "birth_province_code": "040", "carrier": "vinaphone", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000753",
+ "AGE": "33",
+ "notes": [
+  "The persona's part in this scene: criminal suspect.",
+  "Write these yourself, fitting the scenario: CRIMINAL_RECORD, HEALTH."
+ ]
+}

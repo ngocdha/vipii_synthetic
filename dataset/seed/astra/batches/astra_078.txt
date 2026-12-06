@@ -1,0 +1,131 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8419430238, 8214771727. TAX_CODE, company: 3554367008, 0277492520. CARD_NUMBER: 9704229999078673 (domestic), 4739112040657697 (Visa).
+
+### Item ac-astra-train-000313
+Card:
+{
+ "axis_card_id": "ac-astra-train-000313",
+ "fmt": "document",
+ "domain": "education",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "mixed",
+ "num_fmt": "dashed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "scenario": "Em Giang quê ở Kiên Giang nộp hồ sơ nhập học, nhà trường ghi họ tên, ngày sinh, quê quán và số điện thoại phụ huynh"
+}
+Persona (use it exactly):
+{"persona_id": "p-01382", "name": "Trần Quỳnh Giang", "gender": "female", "birth_year": 2018, "birth_province_code": "060"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000313",
+ "DATE_OF_BIRTH": "2018-03-28",
+ "LOOKALIKES": {
+  "non_dob_date": "24/08/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "parent",
+   "name": "Trần Văn Phúc Hưng",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1993-12-01",
+   "PHONE": "+84376444240"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: Em Giang new pupil.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+  "The persona is 8 years old and has no PHONE of their own: use the parent's."
+ ]
+}
+
+### Item ac-astra-train-000314
+Card:
+{
+ "axis_card_id": "ac-astra-train-000314",
+ "fmt": "log",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "product_code",
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Log cảm biến của hệ thống bơm nước tầng hầm báo áp suất thấp và lỗi thang máy số hai, chỉ có mã thiết bị kỹ thuật và thời gian, không có thông tin cư dân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "SP956K", "ref_id": "HD2026670224", "non_dob_date": "18/08/2026"}
+
+### Item ac-astra-train-000315
+Card:
+{
+ "axis_card_id": "ac-astra-train-000315",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BANK_ACCOUNT",
+  "PHONE",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "scenario": "Nạn nhân cuộc gọi giả danh cơ quan chức năng gửi báo cáo cho nhà mạng, kể lại số gọi đến và số tài khoản đã bị yêu cầu chuyển tiền"
+}
+Persona (use it exactly):
+{"persona_id": "p-01206", "name": "Nguyễn Phương Diệu Sen", "gender": "female", "birth_year": 2000, "birth_province_code": "084", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000315",
+ "BANK_ACCOUNT": "5636557857176",
+ "PHONE": "+84971978263",
+ "LOOKALIKES": {
+  "amount": "719.000đ",
+  "non_dob_date": "03/09/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: scam victim.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO."
+ ]
+}

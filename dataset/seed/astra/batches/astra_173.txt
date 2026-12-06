@@ -1,0 +1,53 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8416147293, 8287661821. TAX_CODE, company: 3742806579, 3746472542. CARD_NUMBER: 9704229665990920 (domestic), 4928059413489714 (Visa).
+
+### Item ac-astra-train-000277
+Card:
+{
+ "axis_card_id": "ac-astra-train-000277",
+ "fmt": "multi_turn",
+ "domain": "telecom",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "OTHER_ID",
+  "JOB_TITLE"
+ ],
+ "negatives_required": [
+  "hotline",
+  "ref_id"
+ ],
+ "scenario": "Nhân viên ca sáng nhắn bàn giao cho ca chiều về ba khách đang chờ xử lý, ghi tên khách, số điện thoại liên hệ và việc cần làm"
+}
+Persona (use it exactly):
+{"persona_id": "p-01478", "name": "Viên Thị Như Diệp", "gender": "female", "birth_year": 2007, "birth_province_code": "077", "carrier": "mobifone", "bank": "VIB", "occupation": "công nhân", "employer": "Công ty CP Giày Thuận Phát"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000277",
+ "PHONE": "+84708004838",
+ "OTHER_ID": {
+  "kind": "mã khách hàng",
+  "value": "KH613657254"
+ },
+ "JOB_TITLE": "công nhân",
+ "LOOKALIKES": {
+  "hotline": "18000828",
+  "ref_id": "TK2026618722"
+ },
+ "notes": [
+  "The persona's part in this scene: waiting customer in handover."
+ ]
+}

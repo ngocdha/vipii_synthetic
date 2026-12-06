@@ -1,0 +1,43 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8261646378, 8642700391. TAX_CODE, company: 0498401497, 3536988387. CARD_NUMBER: 9704434078777837 (domestic), 4994940295956285 (Visa).
+
+### Item ac-astra-train-000142
+Card:
+{
+ "axis_card_id": "ac-astra-train-000142",
+ "fmt": "form",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "ref_id"
+ ],
+ "scenario": "Công ty mới thành lập làm thủ tục mở tài khoản thanh toán, nộp giấy đăng ký doanh nghiệp, mã số thuế và thông tin người đại diện pháp luật"
+}
+Persona (use it exactly):
+{"persona_id": "p-00625", "name": "Nguyễn Thị Giang", "gender": "female", "birth_year": 1977, "birth_province_code": "074", "carrier": "mobifone", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000142",
+ "LOOKALIKES": {
+  "ref_id": "GD2026020782"
+ },
+ "notes": [
+  "The persona's part in this scene: company legal representative."
+ ]
+}

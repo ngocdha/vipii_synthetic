@@ -1,0 +1,98 @@
+{
+ "records": [
+  {
+   "axis_card_id": "ac-seed-000226",
+   "persona_id": "p-00479",
+   "tagged_text": "User: Hey, planning a weekend in ⟦NEG:place_name|Hải Phòng⟧, whole family's out of the house till Sunday. Just checked in at ⟦LOCATION|khách sạn Bến Bính⟧, what's good to eat nearby?\nAssistant: Nice! Try bánh đa cua for breakfast, then walk over to the Opera House. Want a 2-day plan?\nUser: Yes pls, keep it chill",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000228",
+   "persona_id": "p-01312",
+   "tagged_text": "Số lệnh,Ngày giao,Họ và tên đệm khách hàng,Tên khách hàng,Số điện thoại,Thư điện tử,Mã danh bạ,Tọa độ định vị nhà,Loại đồng hồ thay,Nội dung công việc,Ghi chú cho thợ\n⟦NEG:ref_id|LCT-2026-004817⟧,⟦NEG:non_dob_date|03/12/2026⟧,⟦PERSON#a|Nguyen Thi⟧,⟦PERSON#a|Lam⟧,⟦PHONE|0840 225 863⟧,⟦EMAIL|nguyentlam88@gmail.com⟧,⟦OTHER_ID|SL0274816⟧,\"⟦LOCATION|21.328614, 103.910277⟧\",⟦NEG:product_code|DN15-KV2⟧,Thay đồng hồ nước cũ bị kẹt số và kẹp chì niêm phong mới,\"Nhà trong hẻm nhỏ, cổng sắt màu xanh, thợ mở định vị theo tọa độ cho nhanh. Gọi số điện thoại của khách trước 15 phút, khách hẹn sau 14h. Nếu không liên lạc được thì gửi thư điện tử báo dời lịch và ghi lại vào lệnh. Chụp ảnh chỉ số cũ trước khi tháo.\"",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "split",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": null
+    }
+   ],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000232",
+   "persona_id": "p-01228",
+   "tagged_text": "Ticket #⟦NEG:ref_id|EK-482917⟧ - eKYC bị stuck\nE mở tài khoản online trên app ⟦NEG:provider_org|VIB⟧, scan NFC chip căn cước xong hết rồi but the app keeps saying info mismatch. Sn e nè: ⟦DATE_OF_BIRTH|08/12/2007⟧, đúng y trên thẻ luôn. I already retried twice, vẫn fail ở step cuối. Please check giúp e, thanks ạ!",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000234",
+   "persona_id": null,
+   "tagged_text": "{\n  \"ma_chien_dich\": \"⟦NEG:ref_id|CD-2026-0419⟧\",\n  \"kenh_gui\": \"SMS Brandname\",\n  \"ten_chuong_trinh\": \"Tặng thêm dung lượng data dịp đại lễ\",\n  \"noi_dung_tin_nhan\": \"[QC] MUNG DAI LE, tang ngay 20GB data toc do cao khi Quy khach dang ky goi ⟦NEG:product_code|KM284N⟧ (⟦NEG:amount|451.000d⟧/90 ngay) truoc ngay ⟦NEG:non_dob_date|07/05/2026⟧. Soan ⟦NEG:product_code|KM284N⟧ gui 9123. Chi tiet lien he ⟦NEG:hotline|1900797657⟧. Tu choi QC soan TC gui 9123.\",\n  \"dieu_kien_ap_dung\": [\n    \"Áp dụng cho thuê bao di động trả trước và trả sau đang hoạt động hai chiều.\",\n    \"Mỗi thuê bao được nhận ưu đãi một lần trong thời gian diễn ra chương trình.\",\n    \"Dung lượng data tặng thêm có hạn sử dụng 30 ngày kể từ khi đăng ký thành công, không bảo lưu sang chu kỳ sau.\"\n  ],\n  \"cu_phap_dang_ky\": \"⟦NEG:product_code|KM284N⟧ gửi 9123\",\n  \"gia_goi\": \"⟦NEG:amount|451.000đ⟧\",\n  \"han_dang_ky\": \"⟦NEG:non_dob_date|07/05/2026⟧\",\n  \"tong_dai_ho_tro\": \"⟦NEG:hotline|1900797657⟧\",\n  \"ghi_chu\": \"Bộ phận marketing rà soát nội dung và tập thuê bao target trước khi gửi.\",\n  \"trang_thai\": \"cho duyet\"\n}",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000240",
+   "persona_id": "p-01288",
+   "tagged_text": "TỜ KHAI QUYẾT TOÁN THUẾ TNCN - BẢN NHÁP\n[01]: 2025\n[04a]: ⟦PERSON#a|TRẦN THỊ⟧\n[04b]: ⟦PERSON#a|TRANG⟧\n[05]: ⟦TAX_CODE|8469664859⟧\n[08]: ⟦JOB_TITLE|Freelancer thiết kế website⟧\n[22]: ⟦FINANCIAL_INFO|386.400.000 đ⟧ (tổng thu nhập chịu thuế trong năm)\n[23]: ⟦NEG:amount|132.000.000 đ⟧ (giảm trừ bản thân)\n[41]: ⟦BANK_ACCOUNT|2151 000 738 6152⟧\n[45]: ⟦NEG:non_dob_date|28/03/2026⟧\nGHI CHÚ: Kính nhờ trợ lý check giúp ô [22] đã khớp tổng các invoice trong năm chưa. Đợt cuối khách hàng chuyển ⟦NEG:amount|45.000.000 đ⟧ ngày ⟦NEG:non_dob_date|18/12/2025⟧ về ⟦NEG:provider_org|BIDV⟧, đuôi ⟦BANK_ACCOUNT#b|6152⟧, tôi chưa rõ khoản này tính vào năm 2025 hay 2026. Deadline nộp là cuối tháng 3, xin chỉ giúp mục nào cần sửa.",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "split",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": null
+    },
+    {
+     "ref": "b",
+     "form": "partial",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "21510007386152"
+    }
+   ],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000242",
+   "persona_id": null,
+   "tagged_text": "Ticket #⟦NEG:ref_id|LMS-30517⟧ (⟦NEG:non_dob_date|14/04/2026⟧)\nChủ đề: Chưa nhận mã xác thực đăng nhập LMS\nDạ hệ thống LMS bảo trì tối thứ bảy tuần này nên mã xác thực ⟦NEG:otp|898238⟧ không dùng được nữa ạ. Bạn chờ hệ thống mở lại rồi login thử lại nha, vẫn chưa nhận mã thì gọi tổng đài ⟦NEG:hotline|1800936390⟧ nhé.",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000244",
+   "persona_id": "p-01215",
+   "tagged_text": "{\n  \"invoice_no\": \"⟦NEG:ref_id|RENT-2026-001183⟧\",\n  \"issued_on\": \"⟦NEG:non_dob_date|2026-11-30⟧\",\n  \"description\": \"Monthly rent for shop unit in ⟦NEG:place_name|Đà Lạt⟧ (tiền thuê mặt bằng tháng 11)\",\n  \"buyer_type\": \"individual business (hộ kinh doanh cá thể)\",\n  \"buyer_tax_code\": \"⟦TAX_CODE|8356 848 943⟧\",\n  \"amount\": \"⟦NEG:amount|14,500,000 VND⟧\",\n  \"payment_method\": \"bank transfer (chuyển khoản)\",\n  \"status\": \"issued\",\n  \"note\": \"Đã thanh toán đủ\"\n}",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000246",
+   "persona_id": "p-01459",
+   "tagged_text": "Ngân hàng ⟦NEG:provider_org|HDBank⟧ – Chi nhánh ⟦NEG:place_name|Kiên Giang⟧\nBiên bản tiếp nhận hồ sơ vay vốn\nSố: ⟦NEG:ref_id|147/2024/BBTN-KG⟧\n\nHôm nay, ngày ⟦NEG:non_dob_date|14/10/2024⟧, cán bộ tín dụng tiếp nhận hồ sơ vay vốn nuôi tôm của Ông ⟦PERSON|Trương Minh Kiên⟧, số căn cước công dân ⟦NATIONAL_ID|010084875878⟧, thường trú tại ⟦ADDRESS|số 318 ngách 42/20 phố Nguyễn Khuyến, phường Văn Quán, quận Hà Đông, Hà Nội⟧, hiện có vùng nuôi tại tỉnh ⟦NEG:place_name|Kiên Giang⟧.\n\n1. Sản phẩm đề nghị: vay sản xuất nông nghiệp, mã ⟦NEG:product_code|NNTS-36T⟧; mức vay theo Giấy đề nghị vay vốn kèm hồ sơ.\n2. Tài sản thế chấp: quyền sử dụng đất ao nuôi đứng tên Ông ⟦PERSON|Kiên⟧, bản chính giấy chứng nhận đã nộp. Phí thẩm định tài sản ⟦NEG:amount|1.200.000 đồng⟧ do khách hàng nộp tại quầy.\n3. Người bảo lãnh: Ông ⟦PERSON|Trần Văn Tài⟧, đã ký cam kết bảo lãnh trước mặt cán bộ tín dụng.\n4. Số tài khoản nhận giải ngân: ⟦BANK_ACCOUNT#a|1945 1929 **** 894⟧. Khách hàng xác nhận bốn số cuối của tài khoản là ⟦BANK_ACCOUNT#b|8894⟧.\n\nHồ sơ được chuyển thẩm định trong 05 ngày làm việc.",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "masked",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "194519290898894"
+    },
+    {
+     "ref": "b",
+     "form": "partial",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "194519290898894"
+    }
+   ],
+   "persona": null
+  }
+ ]
+}

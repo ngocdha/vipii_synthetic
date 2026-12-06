@@ -1,0 +1,148 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8679256750, 8776822440. TAX_CODE, company: 0398720034, 3728382141. CARD_NUMBER: 9704079463464176 (domestic), 4162563031596193 (Visa).
+
+### Item ac-astra-train-000169
+Card:
+{
+ "axis_card_id": "ac-astra-train-000169",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "NATIONAL_ID",
+  "DATE_OF_BIRTH",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "scenario": "Chị Giang chuyển từ Kiên Giang lên thành phố làm việc, nhắn cán bộ phường hỏi thủ tục đăng ký tạm trú, gửi số căn cước, số điện thoại và địa chỉ nhà trọ mới"
+}
+Persona (use it exactly):
+{"persona_id": "p-00656", "name": "Nguyễn Thị Giang", "gender": "female", "birth_year": 1985, "birth_province_code": "079", "carrier": "vietnamobile", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000169",
+ "ADDRESS": "301 đường Nguyễn Hữu Thọ, phường Phú Thuận, TP. Hồ Chí Minh",
+ "NATIONAL_ID": "079185684608",
+ "DATE_OF_BIRTH": "1985-06-09",
+ "PHONE": "+84560896037",
+ "LOOKALIKES": {
+  "non_dob_date": "24/01/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: Chi Giang registering temporary residence."
+ ]
+}
+
+### Item ac-astra-train-000170
+Card:
+{
+ "axis_card_id": "ac-astra-train-000170",
+ "fmt": "email",
+ "domain": "education",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "english",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "EMAIL",
+  "TAX_CODE",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Hợp đồng giảng viên thỉnh giảng ghi họ tên, mã số thuế cá nhân, số tài khoản nhận thù lao và chức danh học thuật"
+}
+Persona (use it exactly):
+{"persona_id": "p-01598", "name": "Đào Phương Minh", "gender": "female", "birth_year": 1980, "birth_province_code": "011", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000170",
+ "EMAIL": "daopminh35@gmail.com",
+ "TAX_CODE": "8863207191",
+ "BANK_ACCOUNT": "57656811302283",
+ "LOOKALIKES": {
+  "ref_id": "HD2026849464"
+ },
+ "notes": [
+  "The persona's part in this scene: visiting lecturer."
+ ]
+}
+
+### Item ac-astra-train-000173
+Card:
+{
+ "axis_card_id": "ac-astra-train-000173",
+ "fmt": "form",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "CRIMINAL_RECORD",
+  "NATIONAL_ID",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Phòng nhân sự yêu cầu ứng viên nộp phiếu lý lịch tư pháp để kiểm tra án tích trước khi ký hợp đồng, ghi căn cước, ngày sinh và nơi cư trú"
+}
+Persona (use it exactly):
+{"persona_id": "p-01452", "name": "Hoàng Văn Thắng", "gender": "male", "birth_year": 1983, "birth_province_code": "049", "carrier": "vinaphone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000173",
+ "NATIONAL_ID": "049083734409",
+ "EMAIL": "thang.hv@nhuatantienphat.com.vn",
+ "ORG": {
+  "name": "Công ty CP Nhựa Tân Tiến Phát",
+  "TAX_CODE": "0571345739",
+  "PHONE": "+842436706669",
+  "ADDRESS": "số 139 đường Trần Đăng Ninh, phường Kỳ Lừa, tỉnh Lạng Sơn"
+ },
+ "LOOKALIKES": {
+  "ref_id": "TK2026726012"
+ },
+ "notes": [
+  "The persona's part in this scene: job candidate with criminal record check.",
+  "Write these yourself, fitting the scenario: CRIMINAL_RECORD.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

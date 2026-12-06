@@ -1,0 +1,94 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8381836476, 8563289468. TAX_CODE, company: 0464026583, 3707643339. CARD_NUMBER: 9704161536433154 (domestic), 4266522129223966 (Visa).
+
+### Item ac-astra-train-000165
+Card:
+{
+ "axis_card_id": "ac-astra-train-000165",
+ "fmt": "chat_turn",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "provider_org",
+  "non_dob_date"
+ ],
+ "scenario": "Ticket của ban quản lý ghi nhận thang máy tòa nhà chạy ồn và rung vào buổi tối, đã báo nhà thầu bảo trì, không nêu tên hay căn hộ nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "TK2026137461", "non_dob_date": "10/03/2026", "notes": ["Keep this message very brief (10-25 words), like a real quick chat or SMS."]}
+
+### Item ac-astra-train-000166
+Card:
+{
+ "axis_card_id": "ac-astra-train-000166",
+ "fmt": "multi_turn",
+ "domain": "ecommerce",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "name_as_word"
+ ],
+ "scenario": "Chị Thu đặt áo khoác cho mùa thu nhưng nhận sai màu, nhắn chat cho gian hàng xin đổi và gửi lại thông tin người nhận"
+}
+Persona (use it exactly):
+{"persona_id": "p-01060", "name": "Phan Thị Thùy Thu", "gender": "female", "birth_year": 2002, "birth_province_code": "001", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000166",
+ "notes": [
+  "The persona's part in this scene: Ms Thu exchanging jacket."
+ ]
+}
+
+### Item ac-astra-train-000168
+Card:
+{
+ "axis_card_id": "ac-astra-train-000168",
+ "fmt": "json",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "mixed",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "hotline",
+  "provider_org"
+ ],
+ "scenario": "Nhà mạng đăng bảng giá các gói data tháng này với dung lượng, thời hạn và cú pháp đăng ký, không kèm thông tin khách nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "561k", "product_code": "KM803", "hotline": "1800726447"}

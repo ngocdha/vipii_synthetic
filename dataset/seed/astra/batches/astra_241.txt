@@ -1,0 +1,57 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8565713523, 8450443775. TAX_CODE, company: 0391839922, 0207441138. CARD_NUMBER: 9704416664847579 (domestic), 4643282023555716 (Visa).
+
+### Item ac-astra-test-000028
+Card:
+{
+ "axis_card_id": "ac-astra-test-000028",
+ "fmt": "document",
+ "domain": "healthcare",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BANK_ACCOUNT",
+  "HEALTH"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Sản phụ nghỉ việc trước khi sinh nộp hồ sơ hưởng chế độ thai sản cho cơ quan BHXH kèm giấy chứng sinh, ghi mã số BHXH, số tài khoản nhận tiền và ngày sinh con"
+}
+Persona (use it exactly):
+{"persona_id": "p-00653", "name": "Trần Xuân Trang", "gender": "female", "birth_year": 2002, "birth_province_code": "079", "carrier": "mobifone", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000028",
+ "BANK_ACCOUNT": "0221520465519",
+ "LOOKALIKES": {
+  "non_dob_date": "12/12/2026",
+  "ref_id": "GD2026163472"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "child",
+   "name": "Hồ Thanh Thành Hải",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2025-03-13"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: woman claiming maternity benefit.",
+  "Write these yourself, fitting the scenario: HEALTH.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

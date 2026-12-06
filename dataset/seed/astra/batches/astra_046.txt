@@ -1,0 +1,125 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8475670882, 8424230474. TAX_CODE, company: 4060749626, 0434876569. CARD_NUMBER: 9704365103096209 (domestic), 4658199281295805 (Visa).
+
+### Item ac-astra-train-000185
+Card:
+{
+ "axis_card_id": "ac-astra-train-000185",
+ "fmt": "sms_zalo",
+ "domain": "gov",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "LICENSE_PLATE",
+  "PHONE",
+  "PERSON",
+  "ADDRESS",
+  "DRIVER_LICENSE",
+  "LOCATION"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Cảnh sát giao thông gửi thông báo phạt nguội cho chủ xe qua VNeID và đường bưu điện, nêu biển số, thời gian, vị trí camera ghi nhận và số giấy phép lái xe cần đối chiếu"
+}
+Persona (use it exactly):
+{"persona_id": "p-01571", "name": "Nguyễn Uyên", "gender": "female", "birth_year": 2002, "birth_province_code": "031", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000185",
+ "LICENSE_PLATE": "16F-073.13",
+ "PHONE": "+84341834620",
+ "ADDRESS": "số 164 ngách 18/29 phố Lê Lai, phường Cầu Đất, quận Ngô Quyền, TP. Hải Phòng",
+ "DRIVER_LICENSE": "313241730527",
+ "LOOKALIKES": {
+  "ref_id": "YC2026813509",
+  "non_dob_date": "13/10/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: vehicle owner fined by camera.",
+  "Write these yourself, fitting the scenario: LOCATION."
+ ]
+}
+
+### Item ac-astra-train-000186
+Card:
+{
+ "axis_card_id": "ac-astra-train-000186",
+ "fmt": "chat_turn",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Nhân viên nhắn nhóm Zalo phòng nhân sự nhờ thêm con nhỏ vào gói bảo hiểm sức khỏe của công ty, đưa họ tên, ngày sinh của con và mã nhân viên của mình"
+}
+Persona (use it exactly):
+{"persona_id": "p-01499", "name": "Nguyễn Hồng Vân", "gender": "female", "birth_year": 1995, "birth_province_code": "001", "carrier": "vietnamobile", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000186",
+ "OTHER_ID": {
+  "kind": "mã nhân viên",
+  "value": "HR-80865"
+ },
+ "LOOKALIKES": {
+  "ref_id": "HD2026062480"
+ },
+ "notes": [
+  "The persona's part in this scene: the employee adding a young child to the company health plan.",
+  "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+ ]
+}
+
+### Item ac-astra-train-000187
+Card:
+{
+ "axis_card_id": "ac-astra-train-000187",
+ "fmt": "log",
+ "domain": "healthcare",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "english",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "otp",
+  "hotline",
+  "non_dob_date"
+ ],
+ "scenario": "Thông báo bảo trì ứng dụng đặt lịch khám cuối tuần, khách chưa nhận được mã xác thực sẽ chờ hệ thống mở lại"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"otp": "985978", "hotline": "1800200623", "non_dob_date": "02/08/2026"}

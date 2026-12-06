@@ -1,0 +1,49 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8338345288, 8791590466. TAX_CODE, company: 0195894155, 0194865306. CARD_NUMBER: 9704418581824194 (domestic), 4771002526377655 (Visa).
+
+### Item ac-astra-train-000351
+Card:
+{
+ "axis_card_id": "ac-astra-train-000351",
+ "fmt": "multi_turn",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "overlapping",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "CARD_NUMBER",
+  "EMAIL",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "name_as_word",
+  "amount"
+ ],
+ "scenario": "Chị Trang nhập sai mã OTP trên trang web internet banking khi chuyển tiền học phí, nhắn nhân viên để được hướng dẫn kèm số thẻ và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-01594", "name": "Hoàng Thị Trang", "gender": "female", "birth_year": 1962, "birth_province_code": "031", "carrier": "mobifone", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000351",
+ "CARD_NUMBER": "9704232741129133",
+ "EMAIL": "hoangttrang29@gmail.com",
+ "PHONE": "+84704449210",
+ "LOOKALIKES": {
+  "amount": "157k"
+ },
+ "notes": [
+  "The persona's part in this scene: Ms Trang paying tuition."
+ ]
+}

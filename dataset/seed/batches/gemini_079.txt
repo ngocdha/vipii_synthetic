@@ -1,0 +1,106 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8903326342, 8278494388. TAX_CODE, company: 0315790665, 4009946663. CARD_NUMBER: 9704188748161455 (domestic), 4314355725206081 (Visa).
+
+### Item ac-seed-000701
+Card:
+{
+ "axis_card_id": "ac-seed-000701",
+ "fmt": "json",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "RELIGION",
+  "SEXUAL_ORIENTATION"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "place_name"
+ ],
+ "scenario": "Người dùng tâm sự với trợ lý AI rằng mình là người đồng tính, phân vân có nên nói với bố mẹ theo đạo Công giáo ở quê hay không, kể tên, tuổi và nơi ở"
+}
+Persona (use it exactly):
+{"persona_id": "p-01183", "name": "Trần Phúc Minh", "gender": "male", "birth_year": 2001, "birth_province_code": "091", "carrier": "viettel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000701",
+ "RELIGION": "Phật giáo",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Tú Lụa",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1979-01-21"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: gay user confiding in AI.",
+  "Write these yourself, fitting the scenario: SEXUAL_ORIENTATION.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000713
+Card:
+{
+ "axis_card_id": "ac-seed-000713",
+ "fmt": "support_ticket",
+ "domain": "legal",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "MARITAL_STATUS",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "place_name",
+  "ref_id"
+ ],
+ "scenario": "Luật sư gửi email cho thân chủ cập nhật vụ ly hôn thuận tình, kèm bản nháp đơn có họ tên hai vợ chồng, địa chỉ, căn cước và ngày sinh để ký"
+}
+Persona (use it exactly):
+{"persona_id": "p-00669", "name": "Nguyễn Thế Tài", "gender": "male", "birth_year": 1995, "birth_province_code": "001", "carrier": "mobifone", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000713",
+ "MARITAL_STATUS": "Đã kết hôn",
+ "NATIONAL_ID": "001095134756",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "spouse",
+   "name": "Bùi Gia Hoài Dung",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1995-08-04",
+   "NATIONAL_ID": "001195597611"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: client in uncontested divorce.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

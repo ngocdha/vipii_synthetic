@@ -1,0 +1,42 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8895490963, 8600299749. TAX_CODE, company: 0429243585, 0378519546. CARD_NUMBER: 9704168826205226 (domestic), 4772966777888868 (Visa).
+
+### Item ac-seed-000798
+Card:
+{
+ "axis_card_id": "ac-seed-000798",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "SOCIAL_INSURANCE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Kế toán dán bảng lương xuất từ Excel vào trợ lý AI nhờ kiểm tra sai sót thuế, có nhân viên tên Quý, mã số thuế, mã BHXH, số tài khoản và lương quý IV"
+}
+Persona (use it exactly):
+{"persona_id": "p-01573", "name": "Nguyễn Văn Quý", "gender": "male", "birth_year": 1972, "birth_province_code": "064", "carrier": "mobifone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000798",
+ "SOCIAL_INSURANCE": "4889781179",
+ "notes": [
+  "The persona's part in this scene: Quy, employee on payroll."
+ ]
+}

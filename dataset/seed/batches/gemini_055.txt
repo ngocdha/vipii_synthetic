@@ -1,0 +1,122 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8575774412, 8978504761. TAX_CODE, company: 0275068757, 3782538492. CARD_NUMBER: 9704375926562824 (domestic), 4841027505707651 (Visa).
+
+### Item ac-seed-000181
+Card:
+{
+ "axis_card_id": "ac-seed-000181",
+ "fmt": "json",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "split"
+ ],
+ "labels_required": [
+  "PERSON",
+  "USERNAME",
+  "PHONE",
+  "BIOMETRIC"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "provider_org"
+ ],
+ "scenario": "Người dùng ví điện tử nâng hạn mức bằng cách xác minh danh tính, tải ảnh giấy tờ, quay video khuôn mặt và liên kết số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-01664", "name": "Nguyễn Ngọc Dung", "gender": "female", "birth_year": 1983, "birth_province_code": "045", "carrier": "mobifone", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000181",
+ "USERNAME": "dung8361",
+ "PHONE": "+84934495412",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Ngọc Hậu",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2002-07-18",
+   "USERNAME": "hau0281",
+   "PHONE": "+84373797994"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: e-wallet user verifying identity.",
+  "Write these yourself, fitting the scenario: BIOMETRIC.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000205
+Card:
+{
+ "axis_card_id": "ac-seed-000205",
+ "fmt": "code",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "BANK_ACCOUNT",
+  "USERNAME",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Log payroll ghi lỗi chuyển khoản lương hàng loạt, một số dòng sai số tài khoản ngân hàng, có mã nhân viên và số tiền cần chuyển"
+}
+Persona (use it exactly):
+{"persona_id": "p-00913", "name": "Nguyễn Văn Phú", "gender": "male", "birth_year": 1987, "birth_province_code": "026", "carrier": "vinaphone", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000205",
+ "BANK_ACCOUNT": "1821684230997",
+ "USERNAME": "phu.nguyen46",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Bùi Thị Sen",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1970-08-15",
+   "BANK_ACCOUNT": "19673051525883",
+   "USERNAME": "senbui_70",
+   "bank": "MSB"
+  },
+  {
+   "relation": "other",
+   "name": "Nguyễn Khánh Cẩm Thương",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2001-02-17",
+   "BANK_ACCOUNT": "911441964",
+   "USERNAME": "nguyenthuong.2001",
+   "bank": "VPBank"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: employee in payroll log.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

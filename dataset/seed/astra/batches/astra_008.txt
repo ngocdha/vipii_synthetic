@@ -1,0 +1,131 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8737814132, 8132121527. TAX_CODE, company: 0384474847, 0234418258. CARD_NUMBER: 9704238868041001 (domestic), 4613643710606045 (Visa).
+
+### Item ac-astra-train-000034
+Card:
+{
+ "axis_card_id": "ac-astra-train-000034",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "product_code"
+ ],
+ "scenario": "Quản trị viên kiểm duyệt đánh giá phát hiện người mua để lộ số điện thoại và địa chỉ nhà trong bình luận, ẩn bài và báo người dùng"
+}
+Persona (use it exactly):
+{"persona_id": "p-01449", "name": "Trần Thị Thủy", "gender": "female", "birth_year": 1982, "birth_province_code": "048", "carrier": "vinaphone", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000034",
+ "PHONE": "+84859136291",
+ "LOOKALIKES": {
+  "non_dob_date": "19/01/2026",
+  "product_code": "MX065N"
+ },
+ "notes": [
+  "The persona's part in this scene: reviewer leaking contact info."
+ ]
+}
+
+### Item ac-astra-train-000035
+Card:
+{
+ "axis_card_id": "ac-astra-train-000035",
+ "fmt": "sms_zalo",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date",
+  "hotline",
+  "provider_org"
+ ],
+ "scenario": "Nhà trường đăng thông báo mức học phí và hạn nộp năm học mới, trợ lý AI trả lời các câu hỏi chung của phụ huynh trong chat"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "261.000đ", "non_dob_date": "27/06/2026", "hotline": "1900916038", "notes": ["Keep this message very brief (10-25 words), like a real quick chat or SMS."]}
+
+### Item ac-astra-train-000036
+Card:
+{
+ "axis_card_id": "ac-astra-train-000036",
+ "fmt": "log",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "EMAIL",
+  "USERNAME"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "name_as_word"
+ ],
+ "scenario": "Điều phối viên nhóm hỗ trợ cộng đồng LGBT dán nhật ký trò chuyện nhóm vào trợ lý AI nhờ tóm tắt, nhật ký có tên thật, nick Zalo và xu hướng tình dục thành viên"
+}
+Persona (use it exactly):
+{"persona_id": "p-01987", "name": "Hoàng Thị Liên", "gender": "female", "birth_year": 1982, "birth_province_code": "008", "carrier": "mobifone", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000036",
+ "PHONE": "+84762616328",
+ "EMAIL": "lienn82@gmail.com",
+ "USERNAME": "lien_vn82",
+ "LOOKALIKES": {
+  "non_dob_date": "07/03/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Đinh Ánh Trân",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1987-08-24",
+   "PHONE": "+84794317629",
+   "EMAIL": "atran.dinh@gmail.com",
+   "USERNAME": "dinhtran.1987"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: LGBT support group member.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

@@ -1,0 +1,80 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8879472702, 8996439579. TAX_CODE, company: 0295894945, 0158146144. CARD_NUMBER: 9704437880048974 (domestic), 4069609976652071 (Visa).
+
+### Item ac-seed-000943
+Card:
+{
+ "axis_card_id": "ac-seed-000943",
+ "fmt": "log",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "place_name",
+  "provider_org",
+  "hotline"
+ ],
+ "scenario": "Thông báo bảo trì hệ thống mạng vào đêm cuối tuần tại một số tỉnh, dịch vụ có thể gián đoạn khoảng hai tiếng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "08/07/2026", "hotline": "1800207727"}
+
+### Item ac-seed-000957
+Card:
+{
+ "axis_card_id": "ac-seed-000957",
+ "fmt": "email",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "dense",
+ "length": "long",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "ADDRESS",
+  "OTHER_ID",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "product_code",
+  "amount"
+ ],
+ "scenario": "Chị Thu đặt áo khoác cho mùa thu nhưng nhận sai màu, nhắn chat cho gian hàng xin đổi và gửi lại thông tin người nhận"
+}
+Persona (use it exactly):
+{"persona_id": "p-00868", "name": "Đỗ Thị Thu", "gender": "female", "birth_year": 1968, "birth_province_code": "040", "carrier": "vinaphone", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000957",
+ "PHONE": "+84948824193",
+ "ADDRESS": "tổ 8, 310 Trần Phú, phường Lê Lợi, thành phố Vinh, tỉnh Nghệ An",
+ "OTHER_ID": {
+  "kind": "mã thành viên",
+  "value": "VIP9545845"
+ },
+ "EMAIL": "do.thu.68@gmail.com",
+ "notes": [
+  "The persona's part in this scene: Ms Thu exchanging jacket."
+ ]
+}

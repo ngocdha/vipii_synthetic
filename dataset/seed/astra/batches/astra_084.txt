@@ -1,0 +1,140 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8709877123, 8559475831. TAX_CODE, company: 4003101807, 3617878079. CARD_NUMBER: 9704493004513633 (domestic), 4694227204777421 (Visa).
+
+### Item ac-astra-train-000337
+Card:
+{
+ "axis_card_id": "ac-astra-train-000337",
+ "fmt": "chat_turn",
+ "domain": "healthcare",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Bệnh nhân nhắn Zalo cho phòng khám nha khoa để đặt lịch nhổ răng khôn, được lễ tân hỏi họ tên, số điện thoại và ngày sinh để tạo hồ sơ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00406", "name": "Trần Thị Nguyệt", "gender": "female", "birth_year": 1976, "birth_province_code": "001", "carrier": "viettel", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000337",
+ "PHONE": "+84344572791",
+ "DATE_OF_BIRTH": "1976-05-28",
+ "LOOKALIKES": {
+  "amount": "102.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: dental patient."
+ ]
+}
+
+### Item ac-astra-train-000338
+Card:
+{
+ "axis_card_id": "ac-astra-train-000338",
+ "fmt": "sms_zalo",
+ "domain": "ecommerce",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "product_code"
+ ],
+ "scenario": "Đơn thu hộ COD bị từ chối nhận, người nhà nhận hộ lại nói không đặt hàng, shop nhắn khách để xác minh người đặt và nơi giao"
+}
+Persona (use it exactly):
+{"persona_id": "p-01595", "name": "Trần Khánh Hồng Khuê", "gender": "female", "birth_year": 1996, "birth_province_code": "079", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000338",
+ "PHONE": "+84860059438",
+ "LOOKALIKES": {
+  "product_code": "ST476N"
+ },
+ "notes": [
+  "The persona's part in this scene: person named as COD orderer."
+ ]
+}
+
+### Item ac-astra-train-000339
+Card:
+{
+ "axis_card_id": "ac-astra-train-000339",
+ "fmt": "form",
+ "domain": "education",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "dashed",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "EMAIL",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Sinh viên đăng ký phòng ký túc xá qua form, điền họ tên, mã sinh viên, Đoàn viên hay không, tôn giáo, người thân báo tin khẩn cấp và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-00685", "name": "Trần Văn Minh Khải", "gender": "male", "birth_year": 2008, "birth_province_code": "074", "carrier": "wintel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000339",
+ "EMAIL": "tran.khai.08@gmail.com",
+ "PHONE": "+84557049342",
+ "LOOKALIKES": {
+  "ref_id": "GD2026421422"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "relative",
+   "name": "Trần Diệu Đào",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1999-01-20",
+   "EMAIL": "tranddao09@proton.me",
+   "PHONE": "+84348875050"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: student registering dormitory room.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

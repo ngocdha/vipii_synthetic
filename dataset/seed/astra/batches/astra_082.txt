@@ -1,0 +1,139 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8262668568, 8697480258. TAX_CODE, company: 0512456620, 3729449222. CARD_NUMBER: 9704365041022945 (domestic), 4904415972394653 (Visa).
+
+### Item ac-astra-train-000330
+Card:
+{
+ "axis_card_id": "ac-astra-train-000330",
+ "fmt": "chat_turn",
+ "domain": "banking",
+ "register": "teencode_heavy",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "otp",
+  "amount"
+ ],
+ "scenario": "Thẻ tín dụng của khách bị tạm khóa vì giao dịch nước ngoài bất thường, ngân hàng gửi tin nhắn xác minh và ghi log địa chỉ IP thực hiện"
+}
+Persona (use it exactly):
+{"persona_id": "p-01907", "name": "Trương Bảo Nhi", "gender": "female", "birth_year": 1994, "birth_province_code": "026", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000330",
+ "PHONE": "+84344630590",
+ "LOOKALIKES": {
+  "otp": "378515",
+  "amount": "272.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: credit card holder."
+ ]
+}
+
+### Item ac-astra-train-000331
+Card:
+{
+ "axis_card_id": "ac-astra-train-000331",
+ "fmt": "json",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "USERNAME",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "placeholder",
+  "amount"
+ ],
+ "scenario": "Hệ thống chống gian lận chặn một lệnh chuyển tiền, dòng log ghi tên đăng nhập, IP, mã thiết bị, vị trí đăng nhập và tài khoản nhận"
+}
+Persona (use it exactly):
+{"persona_id": "p-01764", "name": "Nguyễn Trọng Tiến", "gender": "male", "birth_year": 1972, "birth_province_code": "045", "carrier": "mobifone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000331",
+ "USERNAME": "nguyentien.1972",
+ "BANK_ACCOUNT": "509045197",
+ "LOOKALIKES": {
+  "amount": "499.000đ"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Văn Vinh",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1975-08-16",
+   "USERNAME": "vinh_vn75",
+   "BANK_ACCOUNT": "3267352726376",
+   "bank": "OCB"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: online banking user.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-train-000333
+Card:
+{
+ "axis_card_id": "ac-astra-train-000333",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "name_as_word"
+ ],
+ "scenario": "Chị Thu đặt áo khoác cho mùa thu nhưng nhận sai màu, nhắn chat cho gian hàng xin đổi và gửi lại thông tin người nhận"
+}
+Persona (use it exactly):
+{"persona_id": "p-01875", "name": "Nguyễn Hoài Thu", "gender": "female", "birth_year": 2005, "birth_province_code": "079", "carrier": "mobifone", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000333",
+ "PHONE": "+84902189255",
+ "notes": [
+  "The persona's part in this scene: Ms Thu exchanging jacket."
+ ]
+}

@@ -1,0 +1,47 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8035677742, 8530390039. TAX_CODE, company: 3168342584, 3633863714. CARD_NUMBER: 9704418645273537 (domestic), 4052563011377203 (Visa).
+
+### Item ac-seed-000399
+Card:
+{
+ "axis_card_id": "ac-seed-000399",
+ "fmt": "multi_turn",
+ "domain": "telecom",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONAL_ID",
+  "PHONE",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "hotline",
+  "provider_org"
+ ],
+ "scenario": "Người dùng dán tin nhắn báo khóa SIM một chiều vào trợ lý AI và nhờ viết thành email khiếu nại lịch sự gửi nhà mạng"
+}
+Persona (use it exactly):
+{"persona_id": "p-00135", "name": "Ngô Tú Nguyệt", "gender": "female", "birth_year": 2006, "birth_province_code": "034", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000399",
+ "NATIONAL_ID": "034306654459",
+ "PHONE": "+84394828249",
+ "EMAIL": "tnguyet.ngo@gmail.com",
+ "notes": [
+  "The persona's part in this scene: customer with locked SIM."
+ ]
+}

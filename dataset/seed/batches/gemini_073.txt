@@ -1,0 +1,85 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8747367451, 8270965691. TAX_CODE, company: 3635905127, 0412032628. CARD_NUMBER: 9704157539736742 (domestic), 4271518963666206 (Visa).
+
+### Item ac-seed-000591
+Card:
+{
+ "axis_card_id": "ac-seed-000591",
+ "fmt": "llm_output",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "hotline",
+  "place_name"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI quy trình đổi giấy phép lái xe khi hết hạn thì cần chuẩn bị những bước nào, trợ lý trả lời tổng quát không cần thông tin cá nhân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "486k", "hotline": "18002506"}
+
+### Item ac-seed-000599
+Card:
+{
+ "axis_card_id": "ac-seed-000599",
+ "fmt": "json",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "BIOMETRIC",
+  "OTHER_ID",
+  "USERNAME"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "product_code"
+ ],
+ "scenario": "Máy chấm công vân tay ở nhà máy báo lỗi không nhận vân tay của nhân viên mới, kỹ thuật viên mở ticket ghi mã nhân viên và họ tên"
+}
+Persona (use it exactly):
+{"persona_id": "p-01477", "name": "Phạm Quỳnh Minh", "gender": "female", "birth_year": 1983, "birth_province_code": "077", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000599",
+ "OTHER_ID": {
+  "kind": "mã nhân viên",
+  "value": "NV51758"
+ },
+ "USERNAME": "beminh83",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trần Thu Hường",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1977-09-01",
+   "USERNAME": "huong.tran56"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: new factory employee.",
+  "Write these yourself, fitting the scenario: BIOMETRIC.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

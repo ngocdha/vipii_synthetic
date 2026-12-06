@@ -1,0 +1,67 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8689980320, 8280698501. TAX_CODE, company: 4022889710, 0238519722. CARD_NUMBER: 9704432293302001 (domestic), 4849194546327345 (Visa).
+
+### Item ac-astra-train-000346
+Card:
+{
+ "axis_card_id": "ac-astra-train-000346",
+ "fmt": "json",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "ORGANIZATION",
+  "TAX_CODE",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "amount",
+  "product_code"
+ ],
+ "scenario": "Kế toán công ty xin xuất hóa đơn VAT cho gói cước doanh nghiệp, gửi thông tin pháp nhân, mã số thuế và người nhận hóa đơn"
+}
+Persona (use it exactly):
+{"persona_id": "p-01905", "name": "Nguyễn Văn Tân", "gender": "male", "birth_year": 1972, "birth_province_code": "040", "carrier": "viettel", "bank": "VietinBank", "occupation": "giám đốc", "employer": "Công ty TNHH MTV Nội thất Tân Việt"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000346",
+ "ORGANIZATION": "Công ty TNHH MTV Nội thất Tân Việt",
+ "TAX_CODE": "8093510781",
+ "EMAIL": "tan.nguyen37@yahoo.com",
+ "ORG": {
+  "name": "Công ty TNHH MTV Nội thất Tân Việt",
+  "TAX_CODE": "0483198073",
+  "PHONE": "+842386858431",
+  "ADDRESS": "232 Võ Văn Kiệt, phường An Hải, TP. Đà Nẵng"
+ },
+ "LOOKALIKES": {
+  "amount": "575.000đ",
+  "product_code": "ST524K"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Quách Thị Thương",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2005-06-12",
+   "TAX_CODE": "8300764265",
+   "EMAIL": "thuong.quach@gmail.com"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: company invoice recipient.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

@@ -1,0 +1,164 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8040853513, 8602808021. TAX_CODE, company: 3523525286, 0138126044. CARD_NUMBER: 9704263792633921 (domestic), 4198766792258352 (Visa).
+
+### Item ac-astra-train-000189
+Card:
+{
+ "axis_card_id": "ac-astra-train-000189",
+ "fmt": "support_ticket",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "scenario": "Con gái nhắn Zalo cho phòng giao dịch nhờ hướng dẫn rút sổ tiết kiệm của bố vừa mất, gửi kèm thông tin của bố và của mình"
+}
+Persona (use it exactly):
+{"persona_id": "p-00514", "name": "Hoàng Tường Mỹ", "gender": "female", "birth_year": 2001, "birth_province_code": "011", "carrier": "mobifone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000189",
+ "BANK_ACCOUNT": "361368630",
+ "LOOKALIKES": {
+  "non_dob_date": "14/08/2026",
+  "amount": "384.000đ"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "parent",
+   "name": "Hoàng Nhật Kỳ",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1967-02-22",
+   "BANK_ACCOUNT": "782335287929",
+   "bank": "LPBank"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: daughter of deceased father.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-train-000190
+Card:
+{
+ "axis_card_id": "ac-astra-train-000190",
+ "fmt": "table_csv",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "EMAIL",
+  "ORGANIZATION",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "product_code"
+ ],
+ "scenario": "Phần mềm quản lý vụ việc của văn phòng luật xuất hồ sơ thân chủ ra JSON gồm mã vụ việc, họ tên, điện thoại, email và công ty đối tác"
+}
+Persona (use it exactly):
+{"persona_id": "p-01916", "name": "Lê Văn Đông", "gender": "male", "birth_year": 1973, "birth_province_code": "025", "carrier": "vinaphone", "bank": "Sacombank", "occupation": "kế toán trưởng", "employer": "Công ty Cổ phần Giải pháp Số Nhật Tân Phong"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000190",
+ "PHONE": "+84855860641",
+ "EMAIL": "dong.lv@giaiphapsonhattanp.com.vn",
+ "ORGANIZATION": "Công ty Cổ phần Giải pháp Số Nhật Tân Phong",
+ "OTHER_ID": {
+  "kind": "số thẻ luật sư",
+  "value": "54138/LS"
+ },
+ "ORG": {
+  "name": "Công ty Cổ phần Giải pháp Số Nhật Tân Phong",
+  "TAX_CODE": "3697951250",
+  "PHONE": "+842434437604",
+  "ADDRESS": "tổ 3, 314 Phan Thiết, phường Bình Thuận, tỉnh Tuyên Quang"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "01/10/2026",
+  "product_code": "SP710-A"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Vũ Lan Dương",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1990-12-13",
+   "PHONE": "+84778740680",
+   "EMAIL": "vu.duong.90@gmail.com"
+  },
+  {
+   "relation": "other",
+   "name": "Trần Bảo Hải",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2004-04-27",
+   "PHONE": "+84390416100",
+   "EMAIL": "tran.hai.04@outlook.com"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: law firm client.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-train-000191
+Card:
+{
+ "axis_card_id": "ac-astra-train-000191",
+ "fmt": "form",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Mẫu tờ khai thay đổi thông tin cư trú còn để trống các ô, chỉ in sẵn tên các mục cần điền và hướng dẫn ghi, dùng để phát cho người dân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "DH2026560885", "non_dob_date": "24/02/2026"}

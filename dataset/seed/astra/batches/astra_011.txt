@@ -1,0 +1,114 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8488615335, 8584852339. TAX_CODE, company: 3734112400, 0182449855. CARD_NUMBER: 9704481953756857 (domestic), 4324581511391591 (Visa).
+
+### Item ac-astra-train-000046
+Card:
+{
+ "axis_card_id": "ac-astra-train-000046",
+ "fmt": "chat_turn",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "otp",
+  "hotline",
+  "provider_org"
+ ],
+ "scenario": "Cảnh báo chung của ngân hàng về các thủ đoạn lừa đảo giả mạo nhân viên và đường link giả, nhắc khách không chia sẻ mã OTP"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"otp": "358843", "hotline": "1800782649", "notes": ["Keep this message very brief (10-25 words), like a real quick chat or SMS."]}
+
+### Item ac-astra-train-000047
+Card:
+{
+ "axis_card_id": "ac-astra-train-000047",
+ "fmt": "email",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "ORGANIZATION",
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "non_dob_date"
+ ],
+ "scenario": "Công ty mới thành lập làm thủ tục mở tài khoản thanh toán, nộp giấy đăng ký doanh nghiệp, mã số thuế và thông tin người đại diện pháp luật"
+}
+Persona (use it exactly):
+{"persona_id": "p-00637", "name": "Trần Văn Lộc", "gender": "male", "birth_year": 1966, "birth_province_code": "001", "carrier": "vinaphone", "bank": "Techcombank", "occupation": "dược sĩ", "employer": "Nhà thuốc Minh Châu"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000047",
+ "ORGANIZATION": "Nhà thuốc Minh Châu",
+ "TAX_CODE": "8088317729",
+ "LOOKALIKES": {
+  "non_dob_date": "11/02/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: company legal representative."
+ ]
+}
+
+### Item ac-astra-train-000048
+Card:
+{
+ "axis_card_id": "ac-astra-train-000048",
+ "fmt": "sms_zalo",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Shipper không gọi được cho người nhận nên nhắn tin hỏi lại số nhà, hệ thống ghi vị trí GPS lúc giao và số điện thoại liên hệ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01099", "name": "Hồ Thị Hoa", "gender": "female", "birth_year": 2002, "birth_province_code": "079", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000048",
+ "PHONE": "+84367984890",
+ "LOOKALIKES": {
+  "non_dob_date": "07/09/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: parcel recipient.",
+  "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+ ]
+}

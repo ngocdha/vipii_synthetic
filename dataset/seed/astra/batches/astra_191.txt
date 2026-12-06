@@ -1,0 +1,30 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8570053512, 8835722842. TAX_CODE, company: 0349929259, 4035160971. CARD_NUMBER: 9704371839050742 (domestic), 4987134488668886 (Visa).
+
+### Item ac-astra-test-000002
+Card:
+{
+ "axis_card_id": "ac-astra-test-000002",
+ "fmt": "json",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "placeholder",
+  "product_code"
+ ],
+ "scenario": "Đoạn code mẫu tính phí vận chuyển theo cân nặng và vùng giao, kèm vài ca kiểm thử bằng giá trị giả định"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "18.400.000 VND", "product_code": "ST170"}

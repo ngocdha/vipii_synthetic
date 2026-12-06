@@ -1,0 +1,55 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8949485835, 8309303646. TAX_CODE, company: 3703942377, 0369679053. CARD_NUMBER: 9704229264643920 (domestic), 4803282786392550 (Visa).
+
+### Item ac-astra-train-000162
+Card:
+{
+ "axis_card_id": "ac-astra-train-000162",
+ "fmt": "support_ticket",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "long",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ETHNICITY",
+  "NATIONAL_ID",
+  "DATE_OF_BIRTH",
+  "ADDRESS",
+  "EMAIL",
+  "RELIGION"
+ ],
+ "negatives_required": [
+  "name_as_word",
+  "non_dob_date"
+ ],
+ "scenario": "Thầy Thành là tu sĩ đăng ký thường trú tại ngôi chùa trong thành phố, tờ khai ghi pháp danh, tôn giáo, dân tộc, số căn cước và người đại diện cơ sở"
+}
+Persona (use it exactly):
+{"persona_id": "p-01253", "name": "Tăng Văn Thành", "gender": "male", "birth_year": 1973, "birth_province_code": "077", "carrier": "vinaphone", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000162",
+ "ETHNICITY": "Kinh",
+ "NATIONAL_ID": "077073886199",
+ "DATE_OF_BIRTH": "1973-01-27",
+ "ADDRESS": "số 11 đường Võ Thị Sáu, phường Biên Hòa, tỉnh Đồng Nai",
+ "EMAIL": "vthanh.tang@gmail.com",
+ "RELIGION": "Phật giáo",
+ "LOOKALIKES": {
+  "non_dob_date": "05/03/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: Thay Thanh monk."
+ ]
+}

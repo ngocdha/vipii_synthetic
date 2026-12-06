@@ -1,0 +1,117 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8518809027, 8965476411. TAX_CODE, company: 3159482546, 3536270613. CARD_NUMBER: 9704329709446655 (domestic), 4721491482146785 (Visa).
+
+### Item ac-seed-000765
+Card:
+{
+ "axis_card_id": "ac-seed-000765",
+ "fmt": "json",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "long",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "LICENSE_PLATE",
+  "DRIVER_LICENSE",
+  "ADDRESS",
+  "EMAIL",
+  "USERNAME",
+  "PHONE",
+  "LOCATION",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "amount",
+  "ref_id"
+ ],
+ "scenario": "Cảnh sát giao thông gửi thông báo phạt nguội cho chủ xe qua VNeID và đường bưu điện, nêu biển số, thời gian, vị trí camera ghi nhận và số giấy phép lái xe cần đối chiếu"
+}
+Persona (use it exactly):
+{"persona_id": "p-00390", "name": "Phan Thị Hiên", "gender": "female", "birth_year": 1979, "birth_province_code": "074", "carrier": "wintel", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000765",
+ "LICENSE_PLATE": "61H-481.18",
+ "DRIVER_LICENSE": "741262136759",
+ "ADDRESS": "số 265 đường Cách Mạng Tháng Tám, phường Hòa Phú, thành phố Thủ Dầu Một, tỉnh Bình Dương",
+ "EMAIL": "hienphan79@gmail.com",
+ "USERNAME": "behien79",
+ "PHONE": "+84559604762",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trần Minh Tùng",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1995-07-11",
+   "LICENSE_PLATE": "47C-920.50",
+   "DRIVER_LICENSE": "660174467114",
+   "EMAIL": "tungmtran1995@icloud.com",
+   "USERNAME": "trantung.1995",
+   "PHONE": "+84965008078",
+   "ADDRESS": "75 Y Jút, phường Ea Tam, thành phố Buôn Ma Thuột, tỉnh Đắk Lắk"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: vehicle owner fined by camera.",
+  "Write these yourself, fitting the scenario: LOCATION.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000771
+Card:
+{
+ "axis_card_id": "ac-seed-000771",
+ "fmt": "ocr",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "dense",
+ "length": "long",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BIOMETRIC",
+  "BANK_ACCOUNT",
+  "ADDRESS",
+  "NATIONAL_ID",
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "otp",
+  "ref_id"
+ ],
+ "scenario": "Người bán mới xác minh danh tính trên sàn bằng căn cước và video khuôn mặt, đồng thời khai tài khoản ngân hàng nhận tiền và mã số thuế"
+}
+Persona (use it exactly):
+{"persona_id": "p-00738", "name": "Bùi Đình Công", "gender": "male", "birth_year": 1975, "birth_province_code": "001", "carrier": "viettel", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000771",
+ "BANK_ACCOUNT": "4515170347710",
+ "ADDRESS": "số 206 phố Duy Tân, phường Dịch Vọng Hậu, quận Cầu Giấy, Hà Nội",
+ "NATIONAL_ID": "001075858719",
+ "TAX_CODE": "8898454875",
+ "notes": [
+  "The persona's part in this scene: new marketplace seller.",
+  "Write these yourself, fitting the scenario: BIOMETRIC."
+ ]
+}

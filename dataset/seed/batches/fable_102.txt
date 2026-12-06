@@ -1,0 +1,50 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8478766504, 8971919196. TAX_CODE, company: 0147749976, 3726097808. CARD_NUMBER: 9704495316029836 (domestic), 4488144744453233 (Visa).
+
+### Item ac-seed-000354
+Card:
+{
+ "axis_card_id": "ac-seed-000354",
+ "fmt": "multi_turn",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dashed",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "OTHER_ID",
+  "LOCATION"
+ ],
+ "negatives_required": [
+  "hotline",
+  "product_code"
+ ],
+ "scenario": "Chị Hà đi công tác Hà Nội nhắn Zalo cho tổng đài vì sóng 4G chập chờn ở khách sạn, cung cấp số thuê bao và vị trí đang ở"
+}
+Persona (use it exactly):
+{"persona_id": "p-00782", "name": "Phan Ánh Hà", "gender": "female", "birth_year": 2001, "birth_province_code": "031", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000354",
+ "PHONE": "+84377057800",
+ "OTHER_ID": {
+  "kind": "mã thuê bao",
+  "value": "HPG094274248"
+ },
+ "notes": [
+  "The persona's part in this scene: Ms Ha on business trip.",
+  "Write these yourself, fitting the scenario: LOCATION."
+ ]
+}

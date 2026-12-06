@@ -1,0 +1,48 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8776513202, 8367893916. TAX_CODE, company: 3638842845, 0268990618. CARD_NUMBER: 9704076085396760 (domestic), 4680281228930686 (Visa).
+
+### Item ac-seed-000406
+Card:
+{
+ "axis_card_id": "ac-seed-000406",
+ "fmt": "llm_output",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "JOB_TITLE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "scenario": "Trưởng phòng ghi nhận xét thử việc của nhân viên, đề xuất mức lương chính thức rồi nhờ trợ lý AI viết lại cho lịch sự trước khi gửi HR"
+}
+Persona (use it exactly):
+{"persona_id": "p-00547", "name": "Lê Xuân Bách", "gender": "male", "birth_year": 1975, "birth_province_code": "079", "carrier": "vinaphone", "bank": "OCB", "occupation": "giám đốc", "employer": "Công ty CP Dược phẩm Tiến Thành Công"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000406",
+ "JOB_TITLE": "giám đốc",
+ "ORG": {
+  "name": "Công ty CP Dược phẩm Tiến Thành Công",
+  "TAX_CODE": "0378114317",
+  "PHONE": "+842870111085",
+  "ADDRESS": "tổ 2, 168 Nguyễn Trãi, phường Long Xuyên, tỉnh An Giang"
+ },
+ "notes": [
+  "The persona's part in this scene: probation employee being evaluated.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

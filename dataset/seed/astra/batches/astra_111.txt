@@ -1,0 +1,125 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8539427396, 8703334434. TAX_CODE, company: 0379442279, 4052629639. CARD_NUMBER: 9704497766891830 (domestic), 4575066910579653 (Visa).
+
+### Item ac-astra-testood-000009
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000009",
+ "fmt": "ocr",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete",
+  "masked",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "LICENSE_PLATE",
+  "NATIONAL_ID",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "amount",
+  "product_code"
+ ],
+ "scenario": "Người mua xe máy mới nộp hồ sơ đăng ký xe lần đầu, khai họ tên chủ xe, số căn cước, địa chỉ, số khung, số máy; cán bộ cấp biển số sau khi kiểm tra"
+}
+Persona (use it exactly):
+{"persona_id": "p-00770", "name": "Nguyễn Thu Huế", "gender": "female", "birth_year": 2001, "birth_province_code": "006", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000009",
+ "ADDRESS": "số 137 ngõ 144 Văn Cao, phường Đông Khê, quận Ngô Quyền, TP. Hải Phòng",
+ "LICENSE_PLATE": "16-C3 842.76",
+ "NATIONAL_ID": "006301509246",
+ "OTHER_ID": {
+  "kind": "mã định danh điện tử",
+  "value": "5399896730"
+ },
+ "LOOKALIKES": {
+  "amount": "48.800.000 VND",
+  "product_code": "GOI919K"
+ },
+ "notes": [
+  "The persona's part in this scene: new motorbike owner."
+ ]
+}
+
+### Item ac-astra-testood-000010
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000010",
+ "fmt": "code",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "placeholder",
+  "product_code"
+ ],
+ "scenario": "Đoạn code mẫu tính lãi tiền gửi theo ngày với vài ca kiểm thử bằng số giả định, nhờ trợ lý AI giải thích từng bước"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "17.000đ", "product_code": "ST632"}
+
+### Item ac-astra-testood-000011
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000011",
+ "fmt": "support_ticket",
+ "domain": "insurance",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "place_name",
+  "amount"
+ ],
+ "scenario": "Anh Thái bị tai nạn xe máy ở Thái Bình, nộp hồ sơ bồi thường TNDS gồm biên bản, biển số, giấy phép lái xe, vị trí và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-00972", "name": "Huỳnh Quốc Thái", "gender": "male", "birth_year": 1990, "birth_province_code": "089", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000011",
+ "PHONE": "+84968934497",
+ "ADDRESS": "tổ 25, 234 Tôn Đức Thắng, phường Long Xuyên, tỉnh An Giang",
+ "LOOKALIKES": {
+  "amount": "99.000đ"
+ }
+}

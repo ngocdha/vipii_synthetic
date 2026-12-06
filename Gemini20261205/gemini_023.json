@@ -1,0 +1,75 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000467",
+      "persona_id": "p-01156",
+      "tagged_text": "Hey, can you turn this corp SIM contract into a table of user & title? Client: ⟦ORGANIZATION|Ngân hàng LPBank, chi nhánh Sơn Trà⟧, company tax ID ⟦TAX_CODE#a|313-421-0406⟧, plan ⟦NEG:product_code|V120N⟧. User: ⟦PERSON|Triệu Bảo Đào⟧ (⟦JOB_TITLE|credit specialist⟧), personal tax ID ending ⟦TAX_CODE#b|2633⟧. SIM list coming later btw.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        },
+        {
+          "ref": "b",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "8473762633"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000469",
+      "persona_id": "p-01596",
+      "tagged_text": "Em ⟦PERSON|Linh⟧ ơi, chị ⟦PERSON|Trang⟧ đây, nãy chuyển học phí trên ⟦NEG:name_as_word|trang web⟧ internet banking của ⟦NEG:provider_org|OCB⟧ mà nhập sai mã OTP ⟦NEG:otp|482915⟧ bị khóa rồi. The c ne ⟦CARD_NUMBER|9704.4858.5476.4613⟧, ten tren the la ⟦PERSON|Tran Tuyet Trang⟧ nha, e check huong dan giup c voi, so alo lat c nhan sau.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000471",
+      "persona_id": "p-01083",
+      "tagged_text": "Nhờ trợ lý dịch giúp bản hồ sơ cá nhân dưới đây từ tiếng Việt sang tiếng Anh với văn phong trang trọng để tôi kịp nộp trước ngày ⟦NEG:non_dob_date|25/10/2026⟧. Tôi là ⟦PERSON|Giang⟧, quê ở ⟦NEG:place_name|Kiên Giang⟧, vừa lên ⟦NEG:place_name|Hà Nội⟧ học đại học.\n\nHồ sơ cá nhân\nHọ và tên: ⟦PERSON|Nguyễn Hoài Giang⟧\nNS: ⟦DATE_OF_BIRTH|17/09/2008⟧\nGT: ⟦GENDER|Nữ⟧\nĐ/c: ⟦ADDRESS|số 257 phố Tân Mai, phường Giáp Bát, quận Hoàng Mai, Hà Nội⟧\nSĐT: ⟦PHONE|+84 919 422 804⟧\nThư ĐT: ⟦EMAIL|gianghnguyen2008@outlook.com⟧\n\nHọc vấn và hoạt động\nĐơn vị đào tạo: Tốt nghiệp ⟦ORGANIZATION|Trường THPT Trần Phú⟧ ngày ⟦NEG:non_dob_date|29/05/2026⟧.\nTừng tham gia đội tuyển học sinh giỏi ngữ văn cấp thành phố và câu lạc bộ thiện nguyện tại địa phương, có khả năng thuyết trình, làm việc nhóm và biên soạn tài liệu tốt. Mong muốn tìm cơ hội thực tập bán thời gian trong lĩnh vực truyền thông giáo dục.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000473",
+      "persona_id": "p-01449",
+      "tagged_text": "phieu tiep nhan yeu cau ho tro\nma phieu: ⟦NEG:ref_id|yc2026104829⟧\nngay lap: ⟦NEG:non_dob_date|14/10/2026⟧\nkenh tiep nhan: tong dai cham soc khach hang ⟦NEG:provider_org|lpbank⟧\nmuc do uu tien: cao\nphan loai: tra soat chuyen khoan nham\n\nnoi dung yeu cau:\nkhach hang ba ⟦PERSON|tran thi thuy⟧, chu stk ⟦BANK_ACCOUNT|3595 6270 6225⟧ tai ⟦NEG:provider_org|lpbank⟧, lien he tong dai de nghi ho tro thu hoi khoan tien chuyen nham. vao luc 09 gio 15 phut ngay ⟦NEG:non_dob_date|14/10/2026⟧, khach hang thuc hien giao dich ma ⟦NEG:ref_id|gd2628190437⟧ voi so tien ⟦NEG:amount|18.500.000 dong⟧ nhung nhap nham thong tin nguoi thu huong. khoan tien da duoc ghi co vao stk ⟦BANK_ACCOUNT|4908 4197 0469⟧ mang ten ba ⟦PERSON|nguyen nhu quyen⟧ mo tai cung he thong ⟦NEG:provider_org|lpbank⟧.\n\nde nghi bo phan tra soat tiep nhan ho so, lien he chu tai khoan thu huong de xac minh va ho tro hoan tra so tien ⟦NEG:amount|18.500.000 dong⟧ cho ba ⟦PERSON|tran thi thuy⟧ theo quy dinh.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000477",
+      "persona_id": "p-01408",
+      "tagged_text": "Nhờ trợ lý tóm tắt giùm điều khoản phạt cọc hợp đồng này với nha, bên thuê là ⟦PERSON|Đỗ Thị Thu⟧. Chu nha la ⟦PERSON|Tran Van Triet⟧, cc voi so nhan tien cua ben ay ne ⟦NATIONAL_ID|012.094.989.378⟧/⟦BANK_ACCOUNT|6817.271.340.003⟧ ben ⟦NEG:provider_org|Vietcombank⟧, nghi som co mat coc ⟦NEG:amount|12 trieu⟧ khong nhi?",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000479",
+      "persona_id": "p-00302",
+      "tagged_text": "kinh nho tro ly tim nguyen nhan loi dang nhap tu nhat ky sau:\n[⟦NEG:non_dob_date|2026-10-14 08:42:19⟧] [loi] ma san pham: ⟦NEG:product_code|ud-402b⟧ | dia chi ip: ⟦IP_ADDRESS|123.254.0.2⟧ | su co: xac thuc that bai\n[⟦NEG:non_dob_date|2026-10-14 08:42:21⟧] [canh bao] ma phien: ⟦NEG:ref_id|ph-783910⟧ | qua han ket noi may chu",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000483",
+      "persona_id": null,
+      "tagged_text": "{\n  \"ma_cau_hinh\": \"⟦NEG:ref_id|TK2026260984⟧\",\n  \"don_vi\": \"⟦NEG:provider_org|Phòng khám Đa khoa Trung Tâm⟧\",\n  \"mo_ta\": \"Cấu hình thông báo lịch hẹn khám bệnh định kỳ\",\n  \"so_dien_thoai\": \"⟦NEG:placeholder|09xxxxxxxx⟧\",\n  \"hop_thu\": \"⟦NEG:placeholder|<hop_thu_thong_bao>⟧\",\n  \"ma_xac_thuc\": \"⟦NEG:otp|362770⟧\",\n  \"ghi_chu\": \"Mau tham so dung cho he thong dat lich, vui long giu nguyen dinh dang.\"\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000485",
+      "persona_id": "p-00285",
+      "tagged_text": "tro ly oi giup mk cai nay vs nha dang lam ben nha mang ma gap wa nen mk dan may dong du lieu khach chua che het len day ne bn viet ho mk doan lenh chen du lieu thu nghiem vao bang khach hang dc ko nha tai mk luoi go tay tung dong lam lun ay ma hok bit viet sao cho nhanh nua\ndong 1: cot1=⟦NEG:placeholder|<ten_khach_1>⟧ | cot2=⟦PHONE|+84 337 343 626⟧ | cot3=⟦NEG:product_code|st120k⟧ | cot4=⟦NEG:placeholder|***⟧\ndong 2: cot1=⟦NEG:placeholder|<ten_khach_2>⟧ | cot2=⟦NEG:placeholder|09xxxxxxxx⟧ | cot3=⟦NEG:product_code|v90b⟧ | cot4=⟦NEG:placeholder|***⟧\nbn cu tao san cau lenh chen 2 dong kia cho mk nha neu thieu truong j thi cu de trong cx dc hen cam on bn nhiu lam lun ne",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

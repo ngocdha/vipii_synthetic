@@ -1,0 +1,62 @@
+{"records": [
+{
+"axis_card_id": "ac-seed-000156",
+"persona_id": "p-01219",
+"tagged_text": "Chuan hoa giup mk ds nv moi thanh bang dc hok, 3 cot ho ten, ns, chuc danh nha\n⟦PERSON|Duong Nhu Thuong⟧ sn ⟦DATE_OF_BIRTH|19/5/96⟧ lam ⟦JOB_TITLE|tu van bao hiem⟧\n⟦PERSON|Dinh Quoc Khai⟧ ns chua bit, ⟦JOB_TITLE|ke toan tong hop⟧\n2 ban nay nhan viec tu ⟦NEG:non_dob_date|14/12⟧, lam xog gui mk trc 5h chiu nha",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-seed-000160",
+"persona_id": "p-01324",
+"tagged_text": "PERIOD,EMP ID,FULL NAME,BANK ACCT NO,SI NO,NET PAY (VND),TRANSFER FEE (VND),PAYMENT REF,REMARKS\n⟦NEG:non_dob_date|JUL 2026⟧,⟦OTHER_ID|NV75671⟧,⟦PERSON|HUYNH THI YEN⟧,⟦BANK_ACCOUNT|1817313081481⟧,⟦SOCIAL_INSURANCE|8005271141⟧,⟦FINANCIAL_INFO|13707500⟧,⟦NEG:amount|3300⟧,⟦NEG:ref_id|PR2607-00418⟧,PAID IN FULL VIA ⟦NEG:provider_org|AGRIBANK⟧ ON ⟦NEG:non_dob_date|05 AUG⟧\n⟦NEG:non_dob_date|AUG 2026⟧,⟦OTHER_ID|NV75671⟧,⟦PERSON|HUYNH THI YEN⟧,⟦BANK_ACCOUNT|1817313081481⟧,⟦SOCIAL_INSURANCE|8005271141⟧,⟦FINANCIAL_INFO|13707500⟧,⟦NEG:amount|3300⟧,⟦NEG:ref_id|PR2608-00397⟧,PAID TO ACCT ENDING ⟦BANK_ACCOUNT#a|1481⟧ AFTER SI RATE ADJUSTMENT\n⟦NEG:non_dob_date|SEP 2026⟧,⟦OTHER_ID|NV75671⟧,⟦PERSON|HUYNH THI YEN⟧,⟦BANK_ACCOUNT|1817313081481⟧,⟦SOCIAL_INSURANCE|8005271141⟧,⟦FINANCIAL_INFO|13707500⟧,⟦NEG:amount|3300⟧,⟦NEG:ref_id|PR2609-00452⟧,TRANSFER RETURNED ONCE THEN RESENT TO ACCT ⟦BANK_ACCOUNT|1817 3130 81481⟧ PER EMPLOYEE REQUEST\n⟦NEG:non_dob_date|OCT 2026⟧,⟦OTHER_ID|NV75671⟧,⟦PERSON|HUYNH THI YEN⟧,⟦BANK_ACCOUNT|1817313081481⟧,⟦SOCIAL_INSURANCE|8005271141⟧,⟦FINANCIAL_INFO|13707500⟧,⟦NEG:amount|3300⟧,⟦NEG:ref_id|PR2610-00431⟧,SI NO ⟦SOCIAL_INSURANCE|80 0527 1141⟧ RECONFIRMED WITH SI AGENCY BEFORE PAYMENT\n⟦NEG:non_dob_date|NOV 2026⟧,⟦OTHER_ID|NV75671⟧,⟦PERSON|HUYNH THI YEN⟧,⟦BANK_ACCOUNT|1817313081481⟧,⟦SOCIAL_INSURANCE|8005271141⟧,⟦FINANCIAL_INFO|13707500⟧,⟦NEG:amount|3300⟧,⟦NEG:ref_id|PR2611-00466⟧,PENDING APPROVAL BY HR MANAGER BEFORE RELEASE ON ⟦NEG:non_dob_date|05 DEC⟧",
+"attrs": [
+{"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "1817313081481"}
+],
+"persona": null
+},
+{
+"axis_card_id": "ac-seed-000162",
+"persona_id": "p-01581",
+"tagged_text": "chị ơi e là ⟦PERSON|huỳnh viết thái⟧, quê ⟦NEG:place_name|thái bình⟧ mà giờ ở sg nè. a e bên mỹ gửi kiều hối về ⟦NEG:amount|2000 đô⟧ mà tk ⟦NEG:provider_org|bidv⟧ của e ⟦BANK_ACCOUNT#a|7627******9014⟧ đang bị khoá do e còn nợ quá hạn ⟦FINANCIAL_INFO|42tr⟧ nên hok nhận đc. e nhờ cô e nhận hộ nha: tên ⟦PERSON|huỳnh thị khuê⟧, stk ⟦BANK_ACCOUNT|558908589601⟧ ⟦NEG:provider_org|vietinbank⟧, sđt cô ⟦PHONE|+84 370 998 511⟧, đ/c ⟦ADDRESS|194/6/11 nam kỳ khởi nghĩa, phường nhiêu lộc, tp. hồ chí minh⟧. còn đ/c e trong hồ sơ cũ là ⟦ADDRESS|109 nguyễn oanh, phường 10, quận gò vấp, tp. hồ chí minh⟧, giờ đổi thành ⟦ADDRESS|109 nguyễn oanh, phường gò vấp, tp. hồ chí minh⟧ r, chị sửa giúp e lun nha. cần j chị alo e sđt ⟦PHONE|+84 702 044 970⟧ ạ, e cảm ơn chị nhìu",
+"attrs": [
+{"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "76274709819014"}
+],
+"persona": null
+},
+{
+"axis_card_id": "ac-seed-000166",
+"persona_id": "p-00626",
+"tagged_text": "{\n  \"event\": \"enrollment_confirmed\",\n  \"center\": \"⟦NEG:provider_org|Trung tâm Ngoại ngữ Bình Minh⟧\",\n  \"course\": \"IELTS Evening Intensive\",\n  \"class_code\": \"⟦NEG:product_code|IE65-EV07⟧\",\n  \"start_date\": \"⟦NEG:non_dob_date|2026-12-14⟧\",\n  \"schedule\": \"Mon/Wed/Fri 18:30-20:30\",\n  \"contact_phone\": \"⟦PHONE|0781 777 482⟧\",\n  \"invoice_requested\": true,\n  \"note\": \"Registration confirmed. Please reply to this email to update invoice details.\"\n}",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-seed-000168",
+"persona_id": "p-00749",
+"tagged_text": "Mình vừa nhận email ⟦NEG:provider_org|HDBank⟧ báo từ chối khoản vay tiêu dùng. Bạn soạn giúp mình thư reply nhẹ nhàng, đề nghị ngân hàng xem xét lại hồ sơ dduowcj khoong? Trong thư ghi giúp số căn cước công dân ⟦NATIONAL_ID|075.091.456.018⟧ để bên đó check lại nhé.",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-seed-000172",
+"persona_id": null,
+"tagged_text": "-- Ticket ⟦NEG:ref_id|YC2026064074⟧: Giai thich giup minh LEFT JOIN khac INNER JOIN the nao\n-- sp ⟦NEG:product_code|MX721N⟧ chua co don, query nay co mat dong do khong?\nSELECT sp.ma_sp, dh.ma_don\nFROM san_pham sp\nLEFT JOIN don_hang dh ON dh.ma_sp = sp.ma_sp\nWHERE sp.ma_sp = '⟦NEG:placeholder|{{ma_sp}}⟧';",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-seed-000178",
+"persona_id": "p-01057",
+"tagged_text": "subject: soạn thông báo tăng giá phòng\n\nsoạn giúp mình thông báo tăng giá thuê gửi bạn ⟦PERSON|bình⟧ (sđt ⟦PHONE|0386 852 648⟧), phòng ở ⟦ADDRESS|số 287 đường trần phú, phường tân phong, tỉnh lai châu⟧. dong truoc deadline mung 5 thi van giu muc ⟦NEG:name_as_word|binh thuong⟧ nha. mình đang ở ⟦NEG:place_name|hải phòng⟧ nên gửi mail.\n\n⟦PERSON|lâm⟧",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-seed-000180",
+"persona_id": "p-00299",
+"tagged_text": "chị ơi em là ⟦PERSON|lê công bá phúc⟧, ⟦JOB_TITLE|giao dịch viên ngân hàng⟧, đang phụ trách ⟦NEG:name_as_word|phúc lợi⟧ chi nhánh ạ. em gửi chị người nhận quà tết đợt này: chị ⟦PERSON|đặng thị mỹ duyên⟧, mã nhân viên ⟦OTHER_ID|nv04718⟧, ⟦JOB_TITLE|kiểm soát viên⟧, mức quà ⟦NEG:amount|1.500.000 đồng⟧. chị kiểm tra rồi chi giúp em nhé.",
+"attrs": [],
+"persona": null
+}
+]}

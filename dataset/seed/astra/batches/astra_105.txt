@@ -1,0 +1,131 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8566943569, 8430589582. TAX_CODE, company: 0429290507, 0429901587. CARD_NUMBER: 9704266801630556 (domestic), 4004584573079119 (Visa).
+
+### Item ac-astra-test-000045
+Card:
+{
+ "axis_card_id": "ac-astra-test-000045",
+ "fmt": "chat_turn",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OTHER_ID",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Khách gọi tổng đài điện lực báo hóa đơn tiền điện tháng này tăng đột biến, đọc tên chủ hộ, mã khách hàng và địa chỉ dùng điện để nhân viên tra cứu"
+}
+Persona (use it exactly):
+{"persona_id": "p-00583", "name": "Dương Văn Phúc", "gender": "male", "birth_year": 1983, "birth_province_code": "001", "carrier": "mobifone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000045",
+ "OTHER_ID": {
+  "kind": "mã khách hàng",
+  "value": "KH17641877"
+ },
+ "PHONE": "+84896665215",
+ "LOOKALIKES": {
+  "amount": "11.200.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: household head disputing electricity bill.",
+  "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+ ]
+}
+
+### Item ac-astra-test-000046
+Card:
+{
+ "axis_card_id": "ac-astra-test-000046",
+ "fmt": "support_ticket",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "NATIONAL_ID",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Người bán lớn tuổi đăng ký gian hàng bằng chứng minh nhân dân 9 số đã hết hiệu lực, nhân viên sàn yêu cầu chụp thẻ căn cước mới và xác nhận địa chỉ kinh doanh"
+}
+Persona (use it exactly):
+{"persona_id": "p-00730", "name": "Nguyễn Xuân Ngọc", "gender": "female", "birth_year": 1970, "birth_province_code": "001", "carrier": "viettel", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000046",
+ "NATIONAL_ID": "001170099470",
+ "LOOKALIKES": {
+  "non_dob_date": "20/08/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: elderly seller."
+ ]
+}
+
+### Item ac-astra-test-000047
+Card:
+{
+ "axis_card_id": "ac-astra-test-000047",
+ "fmt": "chat_turn",
+ "domain": "education",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "scenario": "Thí sinh Hà thi vào trường đại học tại Hà Nội, điền phiếu đăng ký dự thi gồm họ tên, số căn cước, ngày sinh và ảnh thẻ scan"
+}
+Persona (use it exactly):
+{"persona_id": "p-00404", "name": "Trần Quỳnh Hà", "gender": "female", "birth_year": 2006, "birth_province_code": "080", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000047",
+ "LOOKALIKES": {
+  "non_dob_date": "10/12/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: exam candidate Ha."
+ ]
+}

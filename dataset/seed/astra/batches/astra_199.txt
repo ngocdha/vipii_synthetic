@@ -1,0 +1,53 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8061873856, 8076430550. TAX_CODE, company: 0184066819, 0363560492. CARD_NUMBER: 9704482268254570 (domestic), 4260727444030550 (Visa).
+
+### Item ac-astra-test-000048
+Card:
+{
+ "axis_card_id": "ac-astra-test-000048",
+ "fmt": "document",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "ADDRESS",
+  "RELIGION"
+ ],
+ "negatives_required": [
+  "place_name",
+  "provider_org"
+ ],
+ "scenario": "Một viên chức dán bản sơ yếu lý lịch tự thuật của mình vào khung chat, nhờ trợ lý AI viết lại gọn gàng; bản này có dân tộc, tôn giáo, ngày vào Đảng và nơi công tác"
+}
+Persona (use it exactly):
+{"persona_id": "p-00682", "name": "Bùi Văn Vinh", "gender": "male", "birth_year": 1974, "birth_province_code": "030", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000048",
+ "DATE_OF_BIRTH": "1974-04-01",
+ "ADDRESS": "261 Thanh Niên, phường Tân Bình, thành phố Hải Dương, tỉnh Hải Dương",
+ "RELIGION": "Phật giáo Hòa Hảo",
+ "ORG": {
+  "name": "Công ty TNHH Cơ khí Minh Long",
+  "TAX_CODE": "0281503140",
+  "PHONE": "+842465022706",
+  "ADDRESS": "số 206 ngách 92/31 phố Giảng Võ, phường Trúc Bạch, quận Ba Đình, Hà Nội"
+ },
+ "notes": [
+  "The persona's part in this scene: civil servant with self-written CV.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

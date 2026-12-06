@@ -1,0 +1,61 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000423",
+      "persona_id": null,
+      "tagged_text": "user: bot oi giai thich chill chill cho mk hiu voi dc ko, seriously i dont get how this tiered electricity billing works luôn á. hôm qua ngay ⟦NEG:non_dob_date|24/01/2026⟧ moi coi lai cai bill dien tong cua day tro ma shock ngang, total amount jumped to ⟦NEG:amount|35.200.000 VND⟧ even though tong so kWh dung gần như y chang thang truoc á troi. sao cung luong dien ma tien thang nay cao hon nhiu z, doc bang bac thang cua ⟦NEG:provider_org|EVN⟧ ma nhuc dau wa k bit tinh sao luon\n\nAI: Okie nè, take a deep breath nha, để mik break down cách đọc hóa đơn điện bậc thang cho bạn dễ hỉu nhứt. Basically, residential power tariffs from ⟦NEG:provider_org|Tập đoàn Điện lực Việt Nam⟧ are split into 6 progressive tiers, càng xài nhiều thì đơn giá mỗi kWh càng tăng vọt á:\n- Tier 1 (0–50 kWh) & Tier 2 (51–100 kWh): giá mềm nhất, tầm ⟦NEG:amount|1.893 đồng⟧ tới ⟦NEG:amount|1.956 đồng⟧ mỗi số thui.\n- tier 3 (101–200 kWh) tới tier 4 (201–300 kWh): starts getting pricey r nha, nhảy lên khoảng ⟦NEG:amount|2.271 đồng⟧ đến ⟦NEG:amount|2.860 đồng⟧.\n- Tier 5 (301–400 kWh) & Tier 6 (từ 401 kWh trở lên): this is where your bill explodes luôn, chạm mốc ⟦NEG:amount|3.197 đồng⟧ trở lên mỗi kWh chưa tính VAT 8%.\nNếu xài chung 1 công tơ nhiều hộ, định mức từng bậc đc nhân theo số hộ, fill đầy bậc dưới r mới đẩy dư lên bậc trên á.\n\nuser: ủa z là sao ta, mk vẫn hok hỉu why same kWh usage gives totally different bills between two months á?? like ky ⟦NEG:non_dob_date|24/12/2025⟧ cung xai chung do dien ma chi tam ⟦NEG:amount|31.850.000 VND⟧ thoi, qua dot ⟦NEG:non_dob_date|24/01/2026⟧ nhay len ⟦NEG:amount|35.200.000 VND⟧ la do ⟦NEG:provider_org|EVN⟧ tinh nham hay bi ro dien hok bot??\n\nAI: hok hẳn tính nhầm đâu nha, there are three main reasons why identical kWh totals give different bills across months á:\n1. Billing cycle length changes: số ngày 1 kỳ chốt chỉ số ko phải lúc nào cũng là 30 ngày. If a cycle only has 28 days instead of 31 days, ⟦NEG:provider_org|EVN⟧ scales down each lower-tier quota proportionally, tức là ngưỡng bậc 1 tới bậc 5 bị thu hẹp, pushing more kWh into tier 6 nên tiền đội lên dù số điện như nhau á.\n2. Mid-cycle tariff adjustment: khi điều chỉnh giá bán lẻ điện giữa kỳ, hệ thống sẽ split bill thành 2 dòng giá cũ với giá mới, looking super confusing luôn.\n3. Shared-household quota expiry: voi khu tro ghep dinh muc, if the multi-household registration expires or drops units, quota moi bac giam manh la phan du bi day thang len bac 6 lien a.\n\nUser: àaaa ra z, nghe hợp lý gê lun á! thank u bot nhìu nha, lát mk check lại trên app coi kỳ ghi chỉ số lần này mấy ngày với định mức hộ có bị tụt ko, đỡ phải đoán mò r kkk",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000431",
+      "persona_id": "p-01970",
+      "tagged_text": "{\n  \"request_id\": \"⟦NEG:ref_id|REQ-VAT-20260418-0942⟧\",\n  \"ticket_id\": \"⟦NEG:ref_id|TKT-B2B-55391⟧\",\n  \"telecom_provider\": \"⟦NEG:provider_org|Viettel Telecom⟧\",\n  \"request_type\": \"Enterprise VAT Invoice Issuance\",\n  \"submitted_at\": \"⟦NEG:non_dob_date|2026-04-18T09:42:15+07:00⟧\",\n  \"billing_period\": {\n    \"start_date\": \"⟦NEG:non_dob_date|2026-03-01⟧\",\n    \"end_date\": \"⟦NEG:non_dob_date|2026-03-31⟧\",\n    \"invoice_due_date\": \"⟦NEG:non_dob_date|2026-04-25⟧\"\n  },\n  \"corporate_entity\": {\n    \"legal_name\": \"⟦ORGANIZATION|Cong ty CP Dich vu An Phat⟧\",\n    \"corporate_tax_id\": \"⟦TAX_CODE#a|4049 100 997⟧\",\n    \"registered_office_address\": \"⟦ADDRESS#b|68 Hai Ba Trung, phuong Sai Gon, TP. Ho Chi Minh⟧\",\n    \"office_phone\": \"⟦PHONE#c|028 3829 4715⟧\",\n    \"service_contract_number\": \"⟦NEG:ref_id|CTR-VT-2025-88412⟧\"\n  },\n  \"enterprise_packages\": [\n    {\n      \"product_code\": \"⟦NEG:product_code|BIZ-FIBER-300M⟧\",\n      \"plan_name\": \"Enterprise Dedicated Fiber 300Mbps\",\n      \"quantity\": 2,\n      \"subtotal\": \"⟦NEG:amount|6,400,000 VND⟧\"\n    },\n    {\n      \"product_code\": \"⟦NEG:product_code|V-CORP-5G-PRO⟧\",\n      \"plan_name\": \"Corporate Postpaid Mobile Pool 5G\",\n      \"quantity\": 15,\n      \"subtotal\": \"⟦NEG:amount|5,250,000 VND⟧\"\n    },\n    {\n      \"product_code\": \"⟦NEG:product_code|SIP-TRUNK-50⟧\",\n      \"plan_name\": \"Business Voice SIP Trunking 50 Channels\",\n      \"quantity\": 1,\n      \"subtotal\": \"⟦NEG:amount|3,200,000 VND⟧\"\n    }\n  ],\n  \"invoice_totals\": {\n    \"reference_invoice_number\": \"⟦NEG:ref_id|INV-2026-03-74192⟧\",\n    \"payment_transaction_ref\": \"⟦NEG:ref_id|TXN-20260415-619384⟧\",\n    \"net_amount\": \"⟦NEG:amount|14,850,000 VND⟧\",\n    \"vat_rate\": \"10%\",\n    \"vat_amount\": \"⟦NEG:amount|1,485,000 VND⟧\",\n    \"gross_total\": \"⟦NEG:amount|16,335,000 VND⟧\"\n  },\n  \"e_invoice_preferences\": {\n    \"format\": \"XML and Digitally Signed PDF\",\n    \"tax_authority_sync\": \"National E-Invoice Portal\",\n    \"currency\": \"VND\",\n    \"billing_cycle_note\": \"Monthly consolidated corporate billing statement covering fixed broadband, enterprise mobile pools, and business voice trunking under the active master telecom agreement.\"\n  },\n  \"invoice_recipient\": {\n    \"full_name\": \"⟦PERSON|Hoang Thanh Dung⟧\",\n    \"gender\": \"⟦GENDER|Female⟧\",\n    \"job_title\": \"⟦JOB_TITLE|Warehouse Staff⟧\",\n    \"organization\": \"⟦ORGANIZATION|Cong ty CP Dich vu An Phat⟧\",\n    \"portal_username\": \"⟦USERNAME|dung_dn91⟧\",\n    \"email\": \"⟦EMAIL|hoangtdung68@gmail.com⟧\",\n    \"personal_tax_code\": \"⟦TAX_CODE|8954 686 833⟧\",\n    \"delivery_address\": \"⟦ADDRESS|To 7, 231 3 Thang 2, phuong Chieng Sinh, tinh Son La⟧\",\n    \"delivery_notes\": \"Send electronic XML and PDF VAT invoice copies directly to ⟦PERSON|Hoang Thanh Dung⟧ for regional warehouse reconciliation and archive verification.\"\n  },\n  \"submitted_by_accountant\": {\n    \"full_name\": \"⟦PERSON|Mai Ha Nuong⟧\",\n    \"gender\": \"⟦GENDER|Female⟧\",\n    \"date_of_birth\": \"⟦DATE_OF_BIRTH|2003-03-20⟧\",\n    \"job_title\": \"⟦JOB_TITLE|Accountant⟧\",\n    \"organization\": \"⟦ORGANIZATION|Cong ty CP Dich vu An Phat⟧\",\n    \"portal_username\": \"⟦USERNAME|nuongmai_03⟧\",\n    \"email\": \"⟦EMAIL|maihnuong66@outlook.com⟧\",\n    \"tax_id_prefix\": \"⟦TAX_CODE#d|8200⟧\",\n    \"tax_id_suffix\": \"⟦TAX_CODE#d|190 088⟧\",\n    \"residential_address\": \"⟦ADDRESS|110 hem 52 To Hien Thanh, phuong Hoa Hung, TP. Ho Chi Minh⟧\"\n  },\n  \"verification_checklist\": {\n    \"legal_name_verified\": true,\n    \"tax_code_checksum_passed\": true,\n    \"recipient_mailbox_active\": true,\n    \"compliance_summary\": \"All legal entity fields, corporate tax registration codes, and authorized invoice recipient contact details have been cross-checked against current enterprise billing records prior to e-invoice release.\"\n  },\n  \"notification_audit\": {\n    \"masked_recipient_email\": \"⟦EMAIL#e|hoa***68@gmail.com⟧\",\n    \"masked_recipient_tax_code\": \"⟦TAX_CODE#f|8954 *** 833⟧\",\n    \"dispatch_status\": \"Pending Accounting Verification\",\n    \"remarks\": \"Corporate legal entity details, tax registration records, and enterprise package billing lines were submitted by ⟦PERSON|Mai Ha Nuong⟧ on behalf of ⟦ORGANIZATION|Cong ty CP Dich vu An Phat⟧ to issue the official ⟦NEG:non_dob_date|March 2026⟧ VAT invoice to recipient ⟦PERSON|Hoang Thanh Dung⟧.\"\n  }\n}",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        },
+        {
+          "ref": "b",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        },
+        {
+          "ref": "c",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        },
+        {
+          "ref": "d",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "8200190088"
+        },
+        {
+          "ref": "e",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "hoangtdung68@gmail.com"
+        },
+        {
+          "ref": "f",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "8954686833"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

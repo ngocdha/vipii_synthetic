@@ -1,0 +1,151 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8193404836, 8803748301. TAX_CODE, company: 0140871871, 0491577406. CARD_NUMBER: 9704237727392613 (domestic), 4286613145170624 (Visa).
+
+### Item ac-astra-train-000349
+Card:
+{
+ "axis_card_id": "ac-astra-train-000349",
+ "fmt": "log",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OTHER_ID",
+  "EMAIL",
+  "PERSON",
+  "BANK_ACCOUNT",
+  "PHONE",
+  "USERNAME",
+  "IP_ADDRESS"
+ ],
+ "negatives_required": [
+  "product_code",
+  "provider_org"
+ ],
+ "scenario": "Thu ngân công ty điện nước xuất file đối soát thanh toán qua ví điện tử, mỗi dòng có mã khách hàng, tên người trả, số tiền, số điện thoại và tài khoản ngân hàng liên kết"
+}
+Persona (use it exactly):
+{"persona_id": "p-01627", "name": "Phạm Văn Vinh", "gender": "male", "birth_year": 1958, "birth_province_code": "025", "carrier": "vinaphone", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000349",
+ "OTHER_ID": {
+  "kind": "mã khách hàng",
+  "value": "KH91021236"
+ },
+ "EMAIL": "vinh.pham@yahoo.com",
+ "BANK_ACCOUNT": "33320568018",
+ "PHONE": "+84916192319",
+ "USERNAME": "bevinh58",
+ "IP_ADDRESS": "115.249.130.241",
+ "LOOKALIKES": {
+  "product_code": "MX631K"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trần Xuân Viết Duy",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1995-02-07",
+   "EMAIL": "duy.tran52@yahoo.com.vn",
+   "BANK_ACCOUNT": "673649408350575",
+   "PHONE": "+84933158832",
+   "USERNAME": "beduy95",
+   "IP_ADDRESS": "116.159.216.28",
+   "bank": "HDBank"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: utility bill payer.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-train-000350
+Card:
+{
+ "axis_card_id": "ac-astra-train-000350",
+ "fmt": "chat_turn",
+ "domain": "legal",
+ "register": "teencode_heavy",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "name_as_word"
+ ],
+ "scenario": "Khách tên Tài chat trên trang web của văn phòng luật hỏi về tranh chấp hợp đồng mua bán tài sản, để lại số điện thoại, email và tên công ty"
+}
+Persona (use it exactly):
+{"persona_id": "p-01727", "name": "Phí Khắc Tài", "gender": "male", "birth_year": 1997, "birth_province_code": "091", "carrier": "vietnamobile", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000350",
+ "notes": [
+  "The persona's part in this scene: Tai, law firm website visitor.",
+  "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+ ]
+}
+
+### Item ac-astra-train-000352
+Card:
+{
+ "axis_card_id": "ac-astra-train-000352",
+ "fmt": "email",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "product_code"
+ ],
+ "scenario": "Khách hàng làm hồ sơ vay tiêu dùng, điền đơn gồm nơi làm việc, chức danh, thu nhập hằng tháng, tình trạng hôn nhân và địa chỉ thường trú"
+}
+Persona (use it exactly):
+{"persona_id": "p-01040", "name": "Nguyễn Thị Hoài Liên", "gender": "female", "birth_year": 1991, "birth_province_code": "087", "carrier": "gmobile", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000352",
+ "NATIONAL_ID": "087191077111",
+ "LOOKALIKES": {
+  "product_code": "ST263K"
+ },
+ "notes": [
+  "The persona's part in this scene: consumer loan applicant."
+ ]
+}

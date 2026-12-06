@@ -1,0 +1,66 @@
+{"records": [
+  {
+    "axis_card_id": "ac-seed-000182",
+    "persona_id": "p-00774",
+    "tagged_text": "⟦PERSON|Hằng⟧: Anh ⟦PERSON|Tú⟧ ơi, danh sách đối chiếu khu phố 4 em xuất rồi nha, còn kẹt mỗi dòng chú ⟦PERSON|Trần Văn Nhân⟧. CMND cũ ⟦OLD_NATIONAL_ID|202.505.648⟧ mà cột số định danh mới đang trống ạ.\n⟦PERSON|Tú⟧: de a coi lai. chu ⟦PERSON|Nhan⟧ lam the dot nao vay e, hay chu ve que ⟦NEG:place_name|Long An⟧ lam roi?\n⟦PERSON|Hằng⟧: Dạ không, chú làm ở đây luôn, đợt ⟦NEG:non_dob_date|18/11⟧ á anh. Em mới dò ra rồi, CCCD của chú là ⟦NATIONAL_ID|079.071.318.462⟧, hôm đó nhập sót thôi.\n⟦PERSON|Tú⟧: ok e dien vo di. nho ghi ro CMND ⟦OLD_NATIONAL_ID|202.505.648⟧ da thu hoi, cat goc chua? sang ⟦NEG:non_dob_date|7/12⟧ a nop danh sach len phuong roi do\n⟦PERSON|Hằng⟧: Dạ cắt góc rồi anh, em có đưa giấy xác nhận số CMND cho chú ⟦PERSON|Nhân⟧ giữ luôn. Tối nay em gửi file anh ký nha.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000184",
+    "persona_id": "p-01082",
+    "tagged_text": "Tổng đài ơi giúp e vs, e gọi ⟦NEG:hotline|18008098⟧ mãi ko đc. E là ⟦PERSON|Phạm Thị Trang⟧, SĐT chủ nhóm ⟦PHONE|098-262-6569⟧, đang dùng dv định vị gia đình. Con gái e là ⟦PERSON|Nguyễn Mỹ Thêu⟧, ⟦AGE|17⟧ tuổi, đi học thêm từ chiều h vẫn chưa về mà app ko thấy vị trí máy bé đâu nữa, chỉ hiện TB ⟦PHONE#a|098-9**-**10⟧ offline. SĐT bé ⟦PHONE|098-974-6610⟧, IMEI máy bé ⟦DEVICE_ID|865437377712128⟧, còn IMEI máy e thì e chỉ nhớ đuôi ⟦DEVICE_ID#b|3905⟧ thui. Vị trí cuối app ghi đc là ⟦LOCATION|21.0284, 105.8127⟧ lúc ⟦NEG:non_dob_date|18h05 ngày 04/12⟧, sau đó ko update j nữa. Tổng đài check giùm e xem máy bé tắt nguồn hay mất sóng z, e lo quá r, có j báo lại số e nha.",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "+84989746610"},
+      {"ref": "b", "form": "partial", "disclosed": true, "owner": "person", "normalized": "860629075133905"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000186",
+    "persona_id": "p-01265",
+    "tagged_text": "PHIEU TIEP NHAN HO SO NHAP HOC LOP 10\nHo va ten hoc sinh: ⟦PERSON|TRAN MY GIANG⟧\nQue quan: ⟦NEG:place_name|Kien Giang⟧\nNgay nop ho so: ⟦NEG:non_dob_date|22/07/2025⟧\nHinh thuc nop: online qua form cua truong\nNgay sinh, so dien thoai phu huynh: bo sung khi nop ban cung\nStatus: cho duyet",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000190",
+    "persona_id": "p-01475",
+    "tagged_text": "{\n  \"task\": \"please summarise the check-in history below into a short formal report for the regional manager. flag any gap longer than 45 minutes.\",\n  \"courier\": {\n    \"f1\": \"⟦PERSON|nguyen ngoc long⟧\",\n    \"f2\": \"⟦USERNAME|nguyenlong.2004⟧\",\n    \"f3\": \"⟦PHONE|+84 933 782 863⟧\",\n    \"f4\": \"⟦EMAIL|long.nguyen@gmail.com⟧\",\n    \"f5\": \"⟦NEG:product_code|sm-a155f⟧\",\n    \"f6a\": \"⟦DEVICE_ID#a|35419362⟧\",\n    \"f6b\": \"⟦DEVICE_ID#a|0090303⟧\",\n    \"f7\": \"⟦NEG:place_name|long an⟧\"\n  },\n  \"rows\": [\n    {\"t\": \"⟦NEG:non_dob_date|2026-12-03 07:52⟧\", \"v\": \"⟦LOCATION|10.6389, 106.4861⟧\", \"s\": \"shift start\"},\n    {\"t\": \"⟦NEG:non_dob_date|2026-12-03 09:17⟧\", \"v\": \"⟦LOCATION|10.5361, 106.4127⟧\", \"s\": \"delivered\"},\n    {\"t\": \"⟦NEG:non_dob_date|2026-12-03 11:40⟧\", \"v\": \"⟦LOCATION|10.6947, 106.2431⟧\", \"s\": \"delivered\"},\n    {\"t\": \"⟦NEG:non_dob_date|2026-12-03 13:05⟧\", \"v\": \"⟦LOCATION|10.6389, 106.4861⟧\", \"s\": \"back at hub\"}\n  ],\n  \"note\": \"⟦PERSON|long⟧ covers the ⟦NEG:place_name|long an⟧ routes until friday. backup is ⟦PERSON|nguyen viet chi kien⟧, ⟦USERNAME|kienpro582⟧, ⟦PHONE|+84 913 590 951⟧.\"\n}",
+    "attrs": [
+      {"ref": "a", "form": "split", "disclosed": true, "owner": "person", "normalized": "354193620090303"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000194",
+    "persona_id": null,
+    "tagged_text": "{\n  \"env\": \"test\",\n  \"mo_ta\": \"cau hinh payroll, chay thu ky luong\",\n  \"hd_dich_vu\": \"⟦NEG:ref_id|hd2026458991⟧\",\n  \"stk_nhan_luong\": \"⟦NEG:placeholder|{{stk_nhan_vien}}⟧\",\n  \"email_thong_bao\": \"⟦NEG:placeholder|{{email_nhan_vien}}⟧\",\n  \"otp_test\": \"⟦NEG:otp|424367⟧\",\n  \"ghi_chu\": \"otp chi dung cho sandbox, khong dung tren production\"\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000198",
+    "persona_id": "p-00426",
+    "tagged_text": "Chị ơi cho e hỏi, bố e mới mất, có để lại cuốn sổ tiết kiệm bên mình, giờ e muốn rút thì cần giấy tờ gì ạ? Số cc e nè ⟦NATIONAL_ID|079-195-044-027⟧. Nghe nói phí công chứng thừa kế tầm ⟦NEG:amount|500k⟧ đúng ko chị, giấy tờ của bố e gửi sau nha.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000200",
+    "persona_id": "p-01295",
+    "tagged_text": "{\n  \"loại hồ sơ\": \"đề nghị mở tài khoản thanh toán tổ chức\",\n  \"ngân hàng tiếp nhận\": \"⟦NEG:provider_org|shb⟧ chi nhánh đà nẵng\",\n  \"ngày nộp hồ sơ\": \"⟦NEG:non_dob_date|03/12/2026⟧\",\n  \"tổ chức\": {\n    \"tên doanh nghiệp\": \"⟦ORGANIZATION|công ty cp dược phẩm thiên an lộc⟧\",\n    \"mã số thuế\": \"⟦TAX_CODE#t|3187 261 274⟧\",\n    \"giấy chứng nhận đăng ký doanh nghiệp\": \"cấp lần đầu ngày ⟦NEG:non_dob_date|18/11/2026⟧\",\n    \"tình trạng\": \"mới thành lập\"\n  },\n  \"người đại diện theo pháp luật\": {\n    \"họ và tên đệm\": \"⟦PERSON#a|trần thị⟧\",\n    \"tên\": \"⟦PERSON#a|hân⟧\",\n    \"chức danh\": \"⟦JOB_TITLE|giám đốc⟧\",\n    \"mã số thuế cá nhân\": \"⟦TAX_CODE|8522 770 164⟧\"\n  },\n  \"giấy tờ đính kèm\": [\"bản sao giấy đăng ký doanh nghiệp\", \"điều lệ công ty\", \"quyết định bổ nhiệm người đại diện\"],\n  \"ghi chú\": \"đề nghị bà ⟦PERSON|hân⟧ trực tiếp đến quầy để đăng ký mẫu chữ ký và mẫu dấu.\"\n}",
+    "attrs": [
+      {"ref": "t", "form": "complete", "disclosed": true, "owner": "org", "normalized": null},
+      {"ref": "a", "form": "split", "disclosed": true, "owner": "person", "normalized": null}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000202",
+    "persona_id": "p-01205",
+    "tagged_text": "ê ⟦PERSON|khoa⟧ xe t dính phạt nguội r, csgt báo qua VNeID vs gửi giấy về nhà lun nè\nghi chu xe ⟦PERSON|Ta Nhat Nam⟧, bien so ⟦LICENSE_PLATE|41-S3 327.46⟧, vuot den do luc ⟦NEG:non_dob_date|21h17 ngay 09/05/2025⟧\ncamera bắt ngay ⟦LOCATION|giao lộ Nguyễn Văn Linh - Nguyễn Hữu Thọ⟧ hướng đi Nhà Bè, bữa đó m mượn xe t chứ ai\nThiệt hả, sr m nha ⟦PERSON|Nam⟧. Giấy gửi về chỗ ⟦ADDRESS|133/25 Nguyễn Hữu Thọ, phường Tân Phú, quận 7, TP. Hồ Chí Minh⟧ hả, hay nhà cũ\nuh cho do. ho keu mang bang lai len doi chieu, bang t so ne ⟦DRIVER_LICENSE|7922-0854-7247⟧, ma m cam lai thi m phai di chung\nOk t đi vs m, tiền phạt t chịu hết. Nghe nói tầm ⟦NEG:amount|5 triệu⟧ lận\nhẹn ⟦NEG:non_dob_date|20/05⟧ lên đội nha, tới thì alo t số mới ⟦PHONE|078-367-7866⟧, sim cũ t bỏ r",
+    "attrs": [],
+    "persona": null
+  }
+]}

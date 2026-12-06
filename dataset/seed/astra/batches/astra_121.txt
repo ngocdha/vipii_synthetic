@@ -1,0 +1,169 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8978003250, 8718514990. TAX_CODE, company: 3721159507, 3146598920. CARD_NUMBER: 9704077880529514 (domestic), 4553426745352112 (Visa).
+
+### Item ac-astra-testood-000048
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000048",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "mixed",
+ "num_fmt": "spaced",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PHONE",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Thanh toán thẻ trên website bán hàng bị lỗi, khách chụp màn hình báo lỗi gửi chăm sóc khách hàng, có số thẻ che một phần, tên và email"
+}
+Persona (use it exactly):
+{"persona_id": "p-00706", "name": "Tạ Thị Loan", "gender": "female", "birth_year": 1994, "birth_province_code": "049", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000048",
+ "CARD_NUMBER": "4599245137869913",
+ "PHONE": "+84979198697",
+ "EMAIL": "loanta94@gmail.com",
+ "LOOKALIKES": {
+  "amount": "163.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: customer with card payment error.",
+  "CARD_NUMBER is an international Visa card."
+ ]
+}
+
+### Item ac-astra-testood-000049
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000049",
+ "fmt": "ocr",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONAL_ID",
+  "DATE_OF_BIRTH",
+  "ADDRESS",
+  "GENDER",
+  "NATIONALITY"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "placeholder"
+ ],
+ "scenario": "Người dùng chụp mặt trước và mặt sau thẻ căn cước rồi dán chữ OCR vào trợ lý AI, nhờ trích các trường thành JSON để điền vào tờ khai trực tuyến"
+}
+Persona (use it exactly):
+{"persona_id": "p-01769", "name": "Nguyễn Đình Minh", "gender": "male", "birth_year": 2011, "birth_province_code": "001", "carrier": "viettel", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000049",
+ "NATIONAL_ID": "001211559083",
+ "DATE_OF_BIRTH": "2011-09-18",
+ "ADDRESS": "số 317 phố Trường Chinh, phường Kim Liên, Hà Nội",
+ "GENDER": "Nam",
+ "NATIONALITY": "Việt Nam",
+ "LOOKALIKES": {
+  "non_dob_date": "17/02/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: ID card holder using OCR."
+ ]
+}
+
+### Item ac-astra-testood-000050
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000050",
+ "fmt": "code",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "BANK_ACCOUNT",
+  "PERSON",
+  "CARD_NUMBER"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Người dùng dán bảng sao kê vào trợ lý AI và nhờ tóm tắt tổng chi tiêu theo nhóm trong tháng, sao kê có số tài khoản, số thẻ và số dư",
+ "disclosed_example": true
+}
+Persona (use it exactly):
+{"persona_id": "p-00892", "name": "Nguyễn Thị Huệ", "gender": "female", "birth_year": 1977, "birth_province_code": "074", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000050",
+ "BANK_ACCOUNT": "47059026756053",
+ "CARD_NUMBER": "9704268334873042",
+ "LOOKALIKES": {
+  "ref_id": "TK2026738559",
+  "amount": "36.100.000 VND"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Bùi Duy Lĩnh",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2001-01-05",
+   "BANK_ACCOUNT": "593734473277",
+   "CARD_NUMBER": "5123593664399651",
+   "card": "mastercard",
+   "bank": "VietinBank"
+  },
+  {
+   "relation": "other",
+   "name": "Nguyễn Gia Xuân",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1993-02-09",
+   "BANK_ACCOUNT": "8669847271",
+   "CARD_NUMBER": "9704221684916408",
+   "bank": "MB"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: account holder in statement.",
+  "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

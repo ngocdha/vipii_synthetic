@@ -1,0 +1,99 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8505491379, 8987951170. TAX_CODE, company: 3553850766, 0147425682. CARD_NUMBER: 9704489583912485 (domestic), 4800819111681943 (Visa).
+
+### Item ac-seed-000662
+Card:
+{
+ "axis_card_id": "ac-seed-000662",
+ "fmt": "support_ticket",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "HEALTH_INSURANCE",
+  "LICENSE_PLATE",
+  "DRIVER_LICENSE"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Biên bản vụ tai nạn giao thông ở phường Thái Bình, tỉnh Hưng Yên ghi nạn nhân tên Thái bị thương, biển số xe, giấy phép lái xe, thẻ BHYT và số tiền bồi thường"
+}
+Persona (use it exactly):
+{"persona_id": "p-00972", "name": "Huỳnh Quốc Thái", "gender": "male", "birth_year": 1990, "birth_province_code": "089", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000662",
+ "HEALTH_INSURANCE": "GD4898940572543",
+ "LICENSE_PLATE": "67L-605.18",
+ "DRIVER_LICENSE": "890147089986",
+ "notes": [
+  "The persona's part in this scene: Thai, accident victim."
+ ]
+}
+
+### Item ac-seed-000676
+Card:
+{
+ "axis_card_id": "ac-seed-000676",
+ "fmt": "llm_output",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ETHNICITY",
+  "DATE_OF_BIRTH",
+  "ADDRESS",
+  "CRIMINAL_RECORD"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Trích bản án hình sự sơ thẩm nêu nhân thân bị cáo: họ tên, ngày sinh, nơi cư trú, dân tộc, quốc tịch, tiền án tiền sự và tội danh bị xét xử"
+}
+Persona (use it exactly):
+{"persona_id": "p-01881", "name": "Hồ Văn Viết Khoa", "gender": "male", "birth_year": 1992, "birth_province_code": "027", "carrier": "viettel", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000676",
+ "ETHNICITY": "Kinh",
+ "DATE_OF_BIRTH": "1992-04-07",
+ "ADDRESS": "315 Nguyễn Gia Thiều, phường Đại Phúc, thành phố Bắc Ninh, tỉnh Bắc Ninh",
+ "ORG": {
+  "name": "Công ty CP May mặc Thái Sơn Bắc",
+  "TAX_CODE": "3587507701",
+  "PHONE": "+842430677849",
+  "ADDRESS": "48 Quang Trung, phường Phan Đình Phùng, thành phố Thái Nguyên, tỉnh Thái Nguyên"
+ },
+ "notes": [
+  "The persona's part in this scene: criminal defendant.",
+  "Write these yourself, fitting the scenario: CRIMINAL_RECORD.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

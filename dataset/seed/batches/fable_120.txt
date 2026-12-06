@@ -1,0 +1,50 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8690214271, 8758773688. TAX_CODE, company: 0319469068, 0390679585. CARD_NUMBER: 9704230358074048 (domestic), 4808327397940837 (Visa).
+
+### Item ac-seed-000776
+Card:
+{
+ "axis_card_id": "ac-seed-000776",
+ "fmt": "multi_turn",
+ "domain": "telecom",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "dense",
+ "length": "xlong",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BIOMETRIC",
+  "NATIONAL_ID",
+  "ADDRESS",
+  "PHONE",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "place_name"
+ ],
+ "scenario": "Chủ thuê bao đến cửa hàng chuẩn hóa thông tin SIM chính chủ, nhân viên quét căn cước và chụp ảnh khuôn mặt để đối chiếu sinh trắc học"
+}
+Persona (use it exactly):
+{"persona_id": "p-01751", "name": "Trần Duy Việt", "gender": "male", "birth_year": 1995, "birth_province_code": "001", "carrier": "vinaphone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000776",
+ "NATIONAL_ID": "001095393053",
+ "ADDRESS": "số 121 ngõ 90 Láng Hạ, phường Trúc Bạch, quận Ba Đình, Hà Nội",
+ "PHONE": "+84884863719",
+ "DATE_OF_BIRTH": "1995-12-03",
+ "notes": [
+  "The persona's part in this scene: SIM owner.",
+  "Write these yourself, fitting the scenario: BIOMETRIC."
+ ]
+}

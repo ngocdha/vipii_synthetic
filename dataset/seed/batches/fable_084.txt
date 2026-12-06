@@ -1,0 +1,86 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8689423055, 8113698982. TAX_CODE, company: 0463209048, 0409976009. CARD_NUMBER: 9704188666183424 (domestic), 4629749444620061 (Visa).
+
+### Item ac-seed-000826
+Card:
+{
+ "axis_card_id": "ac-seed-000826",
+ "fmt": "log",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "USERNAME"
+ ],
+ "negatives_required": [
+  "product_code",
+  "ref_id"
+ ],
+ "scenario": "Kỹ thuật viên báo cáo hoàn thành lắp internet, ghi địa chỉ khách, serial thiết bị ONT, địa chỉ MAC modem, IP cấp phát và tên đăng nhập PPPoE"
+}
+Persona (use it exactly):
+{"persona_id": "p-00779", "name": "Từ Cẩm Hậu", "gender": "female", "birth_year": 1993, "birth_province_code": "001", "carrier": "mobifone", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000826",
+ "USERNAME": "hau.tu60",
+ "notes": [
+  "The persona's part in this scene: internet customer."
+ ]
+}
+
+### Item ac-seed-000842
+Card:
+{
+ "axis_card_id": "ac-seed-000842",
+ "fmt": "email",
+ "domain": "education",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PASSPORT",
+  "DATE_OF_BIRTH",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Lưu học sinh Lào nộp hồ sơ nhập học, nhà trường nhập hộ chiếu, visa, quốc tịch, ngày sinh và mã sinh viên"
+}
+Persona (use it exactly):
+{"persona_id": "p-00035", "name": "Sengchanh Chanthavong", "gender": "male", "nationality": "Lào", "birth_year": 2003, "carrier": "viettel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000842",
+ "PASSPORT": "P0277952",
+ "DATE_OF_BIRTH": "2003-02-07",
+ "OTHER_ID": {
+  "kind": "mã sinh viên",
+  "value": "25354547"
+ },
+ "notes": [
+  "The persona's part in this scene: Lao international student."
+ ]
+}

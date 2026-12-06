@@ -1,0 +1,113 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8487326235, 8763796673. TAX_CODE, company: 3677587740, 3739811096. CARD_NUMBER: 9704039364386423 (domestic), 4858435468820074 (Visa).
+
+### Item ac-astra-train-000096
+Card:
+{
+ "axis_card_id": "ac-astra-train-000096",
+ "fmt": "json",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "CARD_NUMBER",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "product_code"
+ ],
+ "scenario": "Lập trình viên ngân hàng viết script nạp dữ liệu giả vào cơ sở dữ liệu kiểm thử, mỗi dòng có tên, số tài khoản, số thẻ, email và căn cước"
+}
+Persona (use it exactly):
+{"persona_id": "p-01180", "name": "Phạm Gia Sen", "gender": "female", "birth_year": 2001, "birth_province_code": "079", "carrier": "viettel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000096",
+ "CARD_NUMBER": "9704036773669100",
+ "BANK_ACCOUNT": "979199636179",
+ "LOOKALIKES": {
+  "product_code": "ST171K"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Thị Xuyến",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1987-04-19",
+   "CARD_NUMBER": "9704371366099260",
+   "BANK_ACCOUNT": "074380513747457",
+   "bank": "HDBank"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: customer row in test data.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-train-000098
+Card:
+{
+ "axis_card_id": "ac-astra-train-000098",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "hotline",
+  "place_name"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI quy trình đổi giấy phép lái xe khi hết hạn thì cần chuẩn bị những bước nào, trợ lý trả lời tổng quát không cần thông tin cá nhân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "5.800.000 VND", "hotline": "1900884414"}
+
+### Item ac-astra-train-000100
+Card:
+{
+ "axis_card_id": "ac-astra-train-000100",
+ "fmt": "sms_zalo",
+ "domain": "telecom",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "product_code",
+  "hotline",
+  "non_dob_date",
+  "amount"
+ ],
+ "scenario": "Tin nhắn thương hiệu quảng cáo chương trình tặng thêm dung lượng data dịp lễ, nêu điều kiện áp dụng và cú pháp nhận ưu đãi"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "SP141", "hotline": "18007710", "non_dob_date": "18/06/2026", "amount": "5.600.000 VND"}

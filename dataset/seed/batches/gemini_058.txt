@@ -1,0 +1,103 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8358249977, 8900702140. TAX_CODE, company: 4097779754, 0190670715. CARD_NUMBER: 9704367137059674 (domestic), 4315377681091132 (Visa).
+
+### Item ac-seed-000263
+Card:
+{
+ "axis_card_id": "ac-seed-000263",
+ "fmt": "document",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "ref_id"
+ ],
+ "scenario": "Chủ thuê bao đến cửa hàng chuẩn hóa thông tin SIM chính chủ, nhân viên quét căn cước và chụp ảnh khuôn mặt để đối chiếu sinh trắc học"
+}
+Persona (use it exactly):
+{"persona_id": "p-01796", "name": "Bùi Anh Bách", "gender": "male", "birth_year": 1983, "birth_province_code": "095", "carrier": "mobifone", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000263",
+ "notes": [
+  "The persona's part in this scene: SIM owner."
+ ]
+}
+
+### Item ac-seed-000281
+Card:
+{
+ "axis_card_id": "ac-seed-000281",
+ "fmt": "json",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "dense",
+ "length": "long",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "EMAIL",
+  "ADDRESS",
+  "PHONE",
+  "OTHER_ID",
+  "USERNAME"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Hệ thống gửi email hóa đơn cước trả sau hằng tháng cho khách, nội dung có họ tên, địa chỉ nhận hóa đơn, số thuê bao và tổng tiền phải trả"
+}
+Persona (use it exactly):
+{"persona_id": "p-01637", "name": "Võ Mai Thảo", "gender": "female", "birth_year": 1999, "birth_province_code": "042", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000281",
+ "EMAIL": "thaovo99@gmail.com",
+ "ADDRESS": "30 Hải Thượng Lãn Ông, phường Thạch Hưng, thành phố Hà Tĩnh, tỉnh Hà Tĩnh",
+ "PHONE": "+84340615207",
+ "OTHER_ID": {
+  "kind": "mã thuê bao",
+  "value": "HPG363340342"
+ },
+ "USERNAME": "thaoxinh064",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Mai Thị Thắm",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1968-02-03",
+   "EMAIL": "mai.tham.68@gmail.com",
+   "PHONE": "+84334392294",
+   "USERNAME": "tham.mai69",
+   "ADDRESS": "39 Trần Hưng Đạo, phường Bến Thành, quận 1, TP. Hồ Chí Minh"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: postpaid customer.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

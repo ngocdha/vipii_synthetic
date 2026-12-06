@@ -1,0 +1,55 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8793560604, 8022991775. TAX_CODE, company: 4043212510, 3680364631. CARD_NUMBER: 9704030806359284 (domestic), 4638417126202355 (Visa).
+
+### Item ac-astra-train-000133
+Card:
+{
+ "axis_card_id": "ac-astra-train-000133",
+ "fmt": "support_ticket",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "long",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "PHONE",
+  "EMAIL",
+  "MARITAL_STATUS",
+  "AGE",
+  "SEXUAL_ORIENTATION"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "non_dob_date"
+ ],
+ "scenario": "Tư vấn viên đường dây hỗ trợ tâm lý nhờ trợ lý AI tóm tắt ghi chú cuộc gọi thành biên bản nội bộ; người gọi tự nhận đồng tính, bị gia đình ép cưới, ghi tuổi và tỉnh"
+}
+Persona (use it exactly):
+{"persona_id": "p-00265", "name": "Nguyễn Văn Tâm", "gender": "male", "birth_year": 2010, "birth_province_code": "046", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000133",
+ "ADDRESS": "số 99 đường Bà Triệu, phường Kim Long, thành phố Huế, tỉnh Thừa Thiên Huế",
+ "PHONE": "+84366610422",
+ "EMAIL": "tamnguyen10@gmail.com",
+ "MARITAL_STATUS": "Độc thân",
+ "AGE": "16",
+ "LOOKALIKES": {
+  "non_dob_date": "08/08/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: caller to counselling line.",
+  "Write these yourself, fitting the scenario: SEXUAL_ORIENTATION."
+ ]
+}

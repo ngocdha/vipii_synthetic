@@ -1,0 +1,302 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8012530782, 8876430422. TAX_CODE, company: 3786776498, 0525834206. CARD_NUMBER: 9704486209324319 (domestic), 4759852534125769 (Visa).
+
+### Item ac-seed-000248
+Card:
+{
+ "axis_card_id": "ac-seed-000248",
+ "fmt": "email",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DEVICE_ID",
+  "PHONE",
+  "PERSON",
+  "EMAIL",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "otp"
+ ],
+ "scenario": "Khách đổi sang điện thoại mới và kích hoạt eSIM, hệ thống ghi nhận mã EID của máy, số thuê bao và email nhận mã QR"
+}
+Persona (use it exactly):
+{"persona_id": "p-01000", "name": "Nguyễn Anh Hoàng", "gender": "male", "birth_year": 2002, "birth_province_code": "004", "carrier": "vinaphone", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000248",
+ "DEVICE_ID": "865035566209227",
+ "PHONE": "+84839811192",
+ "EMAIL": "ahoang.nguyen@gmail.com",
+ "OTHER_ID": {
+  "kind": "mã thuê bao",
+  "value": "HPG082837989"
+ },
+ "notes": [
+  "The persona's part in this scene: eSIM customer."
+ ]
+}
+
+### Item ac-seed-000250
+Card:
+{
+ "axis_card_id": "ac-seed-000250",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "ORGANIZATION",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "product_code"
+ ],
+ "scenario": "Nhân viên kinh doanh dán hợp đồng thuê bao doanh nghiệp vào trợ lý AI, nhờ trích danh sách SIM, người sử dụng và chức danh thành bảng"
+}
+Persona (use it exactly):
+{"persona_id": "p-00122", "name": "Thái Ngọc Hồng", "gender": "female", "birth_year": 1995, "birth_province_code": "094", "carrier": "mobifone", "bank": "TPBank", "occupation": "thiết kế đồ họa", "employer": "Công ty TNHH Thực phẩm Gia Hòa Phát"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000250",
+ "ORGANIZATION": "Công ty TNHH Thực phẩm Gia Hòa Phát",
+ "ADDRESS": "78/33/12 Nguyễn Trãi, phường Ninh Kiều, TP. Cần Thơ",
+ "notes": [
+  "The persona's part in this scene: employee in corporate SIM list."
+ ]
+}
+
+### Item ac-seed-000252
+Card:
+{
+ "axis_card_id": "ac-seed-000252",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "hotline",
+  "provider_org"
+ ],
+ "scenario": "Trợ lý AI tóm tắt thông báo chính sách đổi trả hàng trong bảy ngày của một cửa hàng, chỉ gồm điều kiện và thời hạn"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "32.700.000 VND", "hotline": "1800250312"}
+
+### Item ac-seed-000254
+Card:
+{
+ "axis_card_id": "ac-seed-000254",
+ "fmt": "email",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "provider_org",
+  "product_code"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI một câu chung rằng SIM trả trước và trả sau khác nhau thế nào về cước, hợp đồng và cách thanh toán"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "207.000đ", "product_code": "MX181-A"}
+
+### Item ac-seed-000258
+Card:
+{
+ "axis_card_id": "ac-seed-000258",
+ "fmt": "multi_turn",
+ "domain": "ecommerce",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete",
+  "partial",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "ADDRESS",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "product_code"
+ ],
+ "scenario": "Anh Hải đặt máy lọc nước giao đến Hải Phòng nhưng nhận hàng bị móp, chụp ảnh gửi shop kèm mã vận đơn và số điện thoại để đổi máy"
+}
+Persona (use it exactly):
+{"persona_id": "p-01725", "name": "Mạc Duy Hải", "gender": "male", "birth_year": 1999, "birth_province_code": "089", "carrier": "viettel", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000258",
+ "PHONE": "+84335145996",
+ "ADDRESS": "203 đường Lê Văn Sỹ, phường Bàn Cờ, TP. Hồ Chí Minh",
+ "OTHER_ID": {
+  "kind": "mã khách hàng",
+  "value": "KH82508684"
+ },
+ "notes": [
+  "The persona's part in this scene: Mr Hai ordering water purifier."
+ ]
+}
+
+### Item ac-seed-000260
+Card:
+{
+ "axis_card_id": "ac-seed-000260",
+ "fmt": "support_ticket",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "placeholder",
+  "otp"
+ ],
+ "scenario": "Log lỗi cổng thanh toán báo timeout khi gọi dịch vụ ngân hàng, chỉ có mã lỗi và thời gian, không có dữ liệu người dùng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "GD2026379743", "otp": "724938"}
+
+### Item ac-seed-000262
+Card:
+{
+ "axis_card_id": "ac-seed-000262",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date",
+  "placeholder"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI cách lập công thức bảng tính lãi suất tiết kiệm kỳ hạn, chỉ dùng số liệu giả định"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "29.100.000 VND", "non_dob_date": "18/02/2026"}
+
+### Item ac-seed-000264
+Card:
+{
+ "axis_card_id": "ac-seed-000264",
+ "fmt": "json",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked",
+  "split"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount",
+  "otp"
+ ],
+ "scenario": "Thẻ tín dụng của khách bị tạm khóa vì giao dịch nước ngoài bất thường, ngân hàng gửi tin nhắn xác minh và ghi log địa chỉ IP thực hiện"
+}
+Persona (use it exactly):
+{"persona_id": "p-01577", "name": "Đoàn Minh Thái", "gender": "male", "birth_year": 2008, "birth_province_code": "080", "carrier": "vinaphone", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000264",
+ "CARD_NUMBER": "2435160344852697",
+ "PHONE": "+84919840763",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Quách Thị Thương",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2005-06-12",
+   "CARD_NUMBER": "2652175470091767",
+   "PHONE": "+84350365749",
+   "card": "mastercard",
+   "bank": "MSB"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: credit card holder.",
+  "CARD_NUMBER is an international Mastercard card.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

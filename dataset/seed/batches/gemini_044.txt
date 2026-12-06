@@ -1,0 +1,241 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8935744582, 8554803038. TAX_CODE, company: 0205918224, 0167873989. CARD_NUMBER: 9704376205903952 (domestic), 4812539147267469 (Visa).
+
+### Item ac-seed-000907
+Card:
+{
+ "axis_card_id": "ac-seed-000907",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "teencode_heavy",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "provider_org",
+  "product_code"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI một câu chung rằng SIM trả trước và trả sau khác nhau thế nào về cước, hợp đồng và cách thanh toán"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "144k", "product_code": "KM151K"}
+
+### Item ac-seed-000915
+Card:
+{
+ "axis_card_id": "ac-seed-000915",
+ "fmt": "chat_turn",
+ "domain": "realestate_utilities",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "placeholder"
+ ],
+ "scenario": "Lập trình viên viết hàm tính tiền điện theo bậc thang cho ứng dụng, hỏi trợ lý AI cách tối ưu hàm, các giá trị chỉ là số liệu thử"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "578.000đ", "product_code": "GOI805"}
+
+### Item ac-seed-000917
+Card:
+{
+ "axis_card_id": "ac-seed-000917",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "provider_org",
+  "product_code"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI một câu chung rằng thanh toán khi nhận hàng COD là gì và có rủi ro gì cho người mua"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "147k", "product_code": "KM997N"}
+
+### Item ac-seed-000919
+Card:
+{
+ "axis_card_id": "ac-seed-000919",
+ "fmt": "multi_turn",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "hotline",
+  "non_dob_date"
+ ],
+ "scenario": "Khách làm mất điện thoại trên xe buýt nên nhắn tổng đài nhờ khóa SIM và chặn IMEI, đọc số IMEI chép từ hộp máy"
+}
+Persona (use it exactly):
+{"persona_id": "p-01942", "name": "Nguyễn Kim Giao", "gender": "female", "birth_year": 1999, "birth_province_code": "092", "carrier": "vinaphone", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000919",
+ "PHONE": "+84948771690",
+ "notes": [
+  "The persona's part in this scene: customer who lost phone."
+ ]
+}
+
+### Item ac-seed-000921
+Card:
+{
+ "axis_card_id": "ac-seed-000921",
+ "fmt": "json",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dashed",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "product_code"
+ ],
+ "scenario": "Công ty đặt mua thiết bị văn phòng và yêu cầu xuất hóa đơn VAT, kế toán gửi tên pháp nhân, mã số thuế, địa chỉ và email nhận hóa đơn"
+}
+Persona (use it exactly):
+{"persona_id": "p-00732", "name": "Nguyễn Tường Thanh Liên", "gender": "female", "birth_year": 1995, "birth_province_code": "004", "carrier": "viettel", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000921",
+ "TAX_CODE": "8056583492",
+ "notes": [
+  "The persona's part in this scene: company accountant ordering equipment."
+ ]
+}
+
+### Item ac-seed-000923
+Card:
+{
+ "axis_card_id": "ac-seed-000923",
+ "fmt": "multi_turn",
+ "domain": "realestate_utilities",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date",
+  "provider_org"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI cách đọc hóa đơn tiền điện tính theo bậc thang và vì sao cùng số điện nhưng tiền khác nhau giữa các tháng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "588.000đ", "non_dob_date": "19/11/2026"}
+
+### Item ac-seed-000927
+Card:
+{
+ "axis_card_id": "ac-seed-000927",
+ "fmt": "form",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Mẫu hợp đồng lao động để trống các ô họ tên, căn cước, mức lương, chỉ in sẵn các điều khoản chung về thử việc và nghỉ phép"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "YC2026722917", "amount": "523k"}
+
+### Item ac-seed-000931
+Card:
+{
+ "axis_card_id": "ac-seed-000931",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "placeholder",
+  "product_code"
+ ],
+ "scenario": "Đoạn code mẫu tính cước cuộc gọi theo block sáu giây, có hằng số đơn giá và vài ca kiểm thử dùng số giả định"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "294k", "product_code": "MX628N"}

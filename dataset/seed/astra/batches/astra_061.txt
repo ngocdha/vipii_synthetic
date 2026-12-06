@@ -1,0 +1,130 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8086958572, 8030008346. TAX_CODE, company: 0204292350, 0446583158. CARD_NUMBER: 9704378879561561 (domestic), 4402884108092738 (Visa).
+
+### Item ac-astra-train-000244
+Card:
+{
+ "axis_card_id": "ac-astra-train-000244",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "hotline"
+ ],
+ "scenario": "Khách nhắn tổng đài vì nạp thẻ 100k chưa được cộng tiền, đọc họ tên và số thuê bao để nhân viên tra soát giao dịch"
+}
+Persona (use it exactly):
+{"persona_id": "p-01045", "name": "Trần Thị Lam", "gender": "female", "birth_year": 2003, "birth_province_code": "079", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000244",
+ "PHONE": "+84333242058",
+ "OTHER_ID": {
+  "kind": "mã thuê bao",
+  "value": "HNI948373967"
+ },
+ "LOOKALIKES": {
+  "hotline": "1800360327"
+ },
+ "notes": [
+  "The persona's part in this scene: customer topping up phone."
+ ]
+}
+
+### Item ac-astra-train-000246
+Card:
+{
+ "axis_card_id": "ac-astra-train-000246",
+ "fmt": "multi_turn",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "place_name",
+  "ref_id"
+ ],
+ "scenario": "Anh Hải thuê nhà ở Hải Phòng cho cả gia đình, nhắn chủ nhà về hợp đồng thuê, gửi số căn cước, số điện thoại và địa chỉ nhà cũ để làm giấy tờ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01136", "name": "Nguyễn Hải", "gender": "male", "birth_year": 1990, "birth_province_code": "004", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000246",
+ "PHONE": "+84963462204",
+ "DATE_OF_BIRTH": "1990-04-23",
+ "LOOKALIKES": {
+  "ref_id": "GD2026115377"
+ },
+ "notes": [
+  "The persona's part in this scene: Hai, man renting a house."
+ ]
+}
+
+### Item ac-astra-train-000247
+Card:
+{
+ "axis_card_id": "ac-astra-train-000247",
+ "fmt": "support_ticket",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "name_as_word"
+ ],
+ "scenario": "Chị Thu đặt áo khoác cho mùa thu nhưng nhận sai màu, nhắn chat cho gian hàng xin đổi và gửi lại thông tin người nhận"
+}
+Persona (use it exactly):
+{"persona_id": "p-00659", "name": "Đặng Thị Thu", "gender": "female", "birth_year": 1999, "birth_province_code": "015", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000247",
+ "notes": [
+  "The persona's part in this scene: Ms Thu exchanging jacket."
+ ]
+}

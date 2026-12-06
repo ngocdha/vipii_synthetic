@@ -1,0 +1,74 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8940036144, 8577565735. TAX_CODE, company: 3652883970, 0530062650. CARD_NUMBER: 9704490860560815 (domestic), 4262884050392051 (Visa).
+
+### Item ac-seed-000391
+Card:
+{
+ "axis_card_id": "ac-seed-000391",
+ "fmt": "multi_turn",
+ "domain": "hr",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "TAX_CODE",
+  "PERSON",
+  "ORGANIZATION",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline"
+ ],
+ "scenario": "Nhân viên nhắn chatbot nhân sự hỏi cách quyết toán thuế thu nhập cá nhân năm nay, đọc mã số thuế, thu nhập chịu thuế và công ty chi trả"
+}
+Persona (use it exactly):
+{"persona_id": "p-01724", "name": "Nguyễn Văn Hào", "gender": "male", "birth_year": 1995, "birth_province_code": "033", "carrier": "viettel", "bank": "BIDV", "occupation": "kỹ sư xây dựng", "employer": "Công ty Cổ phần Truyền thông An Phát"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000391",
+ "TAX_CODE": "8137001992",
+ "ORGANIZATION": "Công ty Cổ phần Truyền thông An Phát",
+ "notes": [
+  "The persona's part in this scene: employee doing tax settlement.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO."
+ ]
+}
+
+### Item ac-seed-000397
+Card:
+{
+ "axis_card_id": "ac-seed-000397",
+ "fmt": "email",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "hotline",
+  "provider_org"
+ ],
+ "scenario": "Nhà mạng đăng bảng giá các gói data tháng này với dung lượng, thời hạn và cú pháp đăng ký, không kèm thông tin khách nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "593k", "product_code": "ST365N", "hotline": "19004654"}

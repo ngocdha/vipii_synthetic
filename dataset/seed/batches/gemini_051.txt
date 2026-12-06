@@ -1,0 +1,107 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8320840027, 8849174593. TAX_CODE, company: 3692741274, 0560163688. CARD_NUMBER: 9704491657846532 (domestic), 4181667605754372 (Visa).
+
+### Item ac-seed-000085
+Card:
+{
+ "axis_card_id": "ac-seed-000085",
+ "fmt": "support_ticket",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "USERNAME",
+  "EMAIL",
+  "IP_ADDRESS",
+  "OTHER_ID",
+  "DEVICE_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "product_code"
+ ],
+ "scenario": "Nhật ký kiểm toán hệ thống ghi nhân viên mở hồ sơ vụ án nhạy cảm ngoài giờ làm, gồm tên đăng nhập, IP, mã thiết bị và mã hồ sơ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01308", "name": "Phạm Ngọc Tài", "gender": "male", "birth_year": 1975, "birth_province_code": "079", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000085",
+ "USERNAME": "taipham_75",
+ "EMAIL": "tai.pn@congnghevanxuanthi.com.vn",
+ "IP_ADDRESS": "27.77.37.68",
+ "OTHER_ID": {
+  "kind": "số thẻ luật sư",
+  "value": "49933/LS"
+ },
+ "DEVICE_ID": "869407315928926",
+ "notes": [
+  "The persona's part in this scene: employee opening sensitive case file."
+ ]
+}
+
+### Item ac-seed-000095
+Card:
+{
+ "axis_card_id": "ac-seed-000095",
+ "fmt": "json",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "EMAIL",
+  "PHONE",
+  "USERNAME"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "place_name"
+ ],
+ "scenario": "Anh Hải đặt máy lọc nước giao đến Hải Phòng nhưng nhận hàng bị móp, chụp ảnh gửi shop kèm mã vận đơn và số điện thoại để đổi máy"
+}
+Persona (use it exactly):
+{"persona_id": "p-01157", "name": "Lê Văn Tuấn Hải", "gender": "male", "birth_year": 1992, "birth_province_code": "048", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000095",
+ "EMAIL": "levthai83@gmail.com",
+ "PHONE": "+84366623241",
+ "USERNAME": "hai9272",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Doãn Phúc Vũ",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1987-02-27",
+   "EMAIL": "vudoan87@yahoo.com.vn",
+   "PHONE": "+84788265349",
+   "USERNAME": "vudoan_87"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: Mr Hai ordering water purifier.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

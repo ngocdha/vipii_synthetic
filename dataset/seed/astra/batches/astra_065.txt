@@ -1,0 +1,126 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8211049640, 8091252461. TAX_CODE, company: 4059714139, 0163799766. CARD_NUMBER: 9704415735298390 (domestic), 4366872081628879 (Visa).
+
+### Item ac-astra-train-000261
+Card:
+{
+ "axis_card_id": "ac-astra-train-000261",
+ "fmt": "json",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "EMAIL",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Lập trình viên dán một đơn hàng JSON lấy từ môi trường thật vào trợ lý AI và nhờ viết unit test cho hàm tính phí vận chuyển"
+}
+Persona (use it exactly):
+{"persona_id": "p-01578", "name": "Nguyễn Thị Thắm", "gender": "female", "birth_year": 1968, "birth_province_code": "040", "carrier": "vinaphone", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000261",
+ "EMAIL": "thamnguyen68@icloud.com",
+ "ADDRESS": "xóm 4, xã Diễn Thành, huyện Diễn Châu, tỉnh Nghệ An",
+ "LOOKALIKES": {
+  "amount": "221k"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trương Nhật Tuấn",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1997-05-18",
+   "EMAIL": "truongntuan17@gmail.com",
+   "ADDRESS": "số 3 phố Đội Cấn, phường Phúc Xá, quận Ba Đình, Hà Nội"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: customer in order JSON.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-train-000262
+Card:
+{
+ "axis_card_id": "ac-astra-train-000262",
+ "fmt": "sms_zalo",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "provider_org",
+  "hotline",
+  "place_name"
+ ],
+ "scenario": "Thông báo thay đổi giờ giao dịch tại các phòng giao dịch dịp nghỉ lễ, đăng trên cửa chi nhánh và gửi tin nhắn thương hiệu"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "10/03/2026", "hotline": "18000997"}
+
+### Item ac-astra-train-000264
+Card:
+{
+ "axis_card_id": "ac-astra-train-000264",
+ "fmt": "json",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "place_name",
+  "product_code"
+ ],
+ "scenario": "Kỹ sư vận hành xuất file CSV các cuộc gọi bị rớt tại một khu vực để phân tích, mỗi dòng có thuê bao, thiết bị và mã trạm phát sóng"
+}
+Persona (use it exactly):
+{"persona_id": "p-01903", "name": "Châu Văn Khôi", "gender": "male", "birth_year": 1963, "birth_province_code": "096", "carrier": "vinaphone", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000264",
+ "PHONE": "+84884398839",
+ "LOOKALIKES": {
+  "product_code": "GOI648"
+ },
+ "notes": [
+  "The persona's part in this scene: typical subscriber in call log."
+ ]
+}

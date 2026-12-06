@@ -1,0 +1,304 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8130121345, 8279503934. TAX_CODE, company: 0335365179, 3549003943. CARD_NUMBER: 9704486411201917 (domestic), 4574505636373397 (Visa).
+
+### Item ac-seed-000513
+Card:
+{
+ "axis_card_id": "ac-seed-000513",
+ "fmt": "chat_turn",
+ "domain": "realestate_utilities",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Chủ nhà nhờ trợ lý AI hướng dẫn kê khai thuế cho thuê nhà, dán doanh thu cả năm, mã số thuế, số căn cước và địa chỉ căn hộ đang cho thuê"
+}
+Persona (use it exactly):
+{"persona_id": "p-01679", "name": "Đoàn Văn Thông", "gender": "male", "birth_year": 1993, "birth_province_code": "001", "carrier": "itel", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000513",
+ "TAX_CODE": "8557418235",
+ "notes": [
+  "The persona's part in this scene: landlord filing rental tax."
+ ]
+}
+
+### Item ac-seed-000515
+Card:
+{
+ "axis_card_id": "ac-seed-000515",
+ "fmt": "table_csv",
+ "domain": "healthcare",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "ref_id"
+ ],
+ "scenario": "Bảng giá dịch vụ xét nghiệm và chẩn đoán hình ảnh của bệnh viện xuất dạng CSV, gồm mã dịch vụ, tên dịch vụ và đơn giá"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "93.000đ", "product_code": "KM002-A", "ref_id": "TK2026466867"}
+
+### Item ac-seed-000517
+Card:
+{
+ "axis_card_id": "ac-seed-000517",
+ "fmt": "sms_zalo",
+ "domain": "ecommerce",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Chị Thu đặt áo khoác cho mùa thu nhưng nhận sai màu, nhắn chat cho gian hàng xin đổi và gửi lại thông tin người nhận"
+}
+Persona (use it exactly):
+{"persona_id": "p-00659", "name": "Đặng Thị Thu", "gender": "female", "birth_year": 1999, "birth_province_code": "015", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000517",
+ "PHONE": "+84358970424",
+ "notes": [
+  "The persona's part in this scene: Ms Thu exchanging jacket."
+ ]
+}
+
+### Item ac-seed-000519
+Card:
+{
+ "axis_card_id": "ac-seed-000519",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "AGE",
+  "SEXUAL_ORIENTATION"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Người dùng nhờ trợ lý AI soạn thư gửi bác sĩ tâm lý mô tả tình trạng lo âu, tự nhận là song tính, kèm tên, tuổi và nghề nghiệp"
+}
+Persona (use it exactly):
+{"persona_id": "p-00376", "name": "Lê Thành Đạt", "gender": "male", "birth_year": 1993, "birth_province_code": "079", "carrier": "itel", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000519",
+ "AGE": "33",
+ "notes": [
+  "The persona's part in this scene: bisexual user with anxiety.",
+  "Write these yourself, fitting the scenario: SEXUAL_ORIENTATION."
+ ]
+}
+
+### Item ac-seed-000521
+Card:
+{
+ "axis_card_id": "ac-seed-000521",
+ "fmt": "email",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "EMAIL",
+  "ADDRESS",
+  "NATIONAL_ID",
+  "CRIMINAL_RECORD"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "ref_id"
+ ],
+ "scenario": "Phòng nhân sự ngân hàng kiểm tra hồ sơ ứng viên giao dịch viên, gồm phiếu lý lịch tư pháp, bản khai sơ yếu lý lịch và giấy tờ cá nhân"
+}
+Persona (use it exactly):
+{"persona_id": "p-00447", "name": "Phạm Bảo Trọng", "gender": "male", "birth_year": 1995, "birth_province_code": "079", "carrier": "vinaphone", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000521",
+ "DATE_OF_BIRTH": "1995-10-24",
+ "EMAIL": "pham.trong.95@yahoo.com",
+ "ADDRESS": "316 đường Đinh Bộ Lĩnh, phường 17, quận Bình Thạnh, TP. Hồ Chí Minh",
+ "NATIONAL_ID": "079095144778",
+ "ORG": {
+  "name": "Công ty TNHH Thương mại Sông Hàn",
+  "TAX_CODE": "3796359334",
+  "PHONE": "+842866374646",
+  "ADDRESS": "211/57 Nguyễn Hồng Đào, phường 2, quận Tân Bình, TP. Hồ Chí Minh"
+ },
+ "notes": [
+  "The persona's part in this scene: bank teller job candidate.",
+  "Write these yourself, fitting the scenario: CRIMINAL_RECORD.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-seed-000523
+Card:
+{
+ "axis_card_id": "ac-seed-000523",
+ "fmt": "chat_turn",
+ "domain": "realestate_utilities",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete",
+  "partial",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OTHER_ID",
+  "EMAIL",
+  "PHONE",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Cư dân nhờ trợ lý AI viết lại email khiếu nại ban quản lý vì thang máy hỏng kéo dài, dán sẵn tên, mã căn hộ, số điện thoại và địa chỉ tòa nhà"
+}
+Persona (use it exactly):
+{"persona_id": "p-01843", "name": "Nguyễn Thùy Mỹ", "gender": "female", "birth_year": 1995, "birth_province_code": "001", "carrier": "vinaphone", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000523",
+ "OTHER_ID": {
+  "kind": "mã khách hàng EVN",
+  "value": "PK01828934021"
+ },
+ "EMAIL": "my.nguyen17@icloud.com",
+ "PHONE": "+84818010359",
+ "ADDRESS": "P.2312 tòa A1, số 79 Hoàng Quốc Việt, phường Nghĩa Đô, Hà Nội",
+ "notes": [
+  "The persona's part in this scene: apartment resident complaining."
+ ]
+}
+
+### Item ac-seed-000527
+Card:
+{
+ "axis_card_id": "ac-seed-000527",
+ "fmt": "sms_zalo",
+ "domain": "ecommerce",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "hotline"
+ ],
+ "scenario": "Hỏi đáp chung về chính sách đổi trả trong bảy ngày, điều kiện hàng còn nguyên tem và ai chịu phí vận chuyển"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "834.000đ", "product_code": "SP343N", "hotline": "1800079233"}
+
+### Item ac-seed-000531
+Card:
+{
+ "axis_card_id": "ac-seed-000531",
+ "fmt": "json",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "hotline",
+  "provider_org"
+ ],
+ "scenario": "Nhà mạng đăng bảng giá các gói data tháng này với dung lượng, thời hạn và cú pháp đăng ký, không kèm thông tin khách nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "249.000đ", "product_code": "KM326K", "hotline": "18004050"}

@@ -1,0 +1,142 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8185458228, 8110412882. TAX_CODE, company: 0301777664, 0275594196. CARD_NUMBER: 9704481251045466 (domestic), 4308641363172323 (Visa).
+
+### Item ac-astra-train-000297
+Card:
+{
+ "axis_card_id": "ac-astra-train-000297",
+ "fmt": "json",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OTHER_ID",
+  "USERNAME",
+  "JOB_TITLE",
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "product_code"
+ ],
+ "scenario": "Lập trình viên viết script SQL tạo dữ liệu mẫu bảng nhân viên cho môi trường test, mỗi dòng có họ tên, ngày sinh, email công ty và chức danh"
+}
+Persona (use it exactly):
+{"persona_id": "p-01985", "name": "Nguyễn Thị Nhi", "gender": "female", "birth_year": 1976, "birth_province_code": "074", "carrier": "vinaphone", "bank": "Agribank", "occupation": "chuyên viên nhân sự", "employer": "Công ty Cổ phần Cơ khí Trường Hải Nam"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000297",
+ "OTHER_ID": {
+  "kind": "mã nhân viên",
+  "value": "NV36734"
+ },
+ "USERNAME": "nhixinh252",
+ "JOB_TITLE": "chuyên viên nhân sự",
+ "DATE_OF_BIRTH": "1976-11-09",
+ "EMAIL": "nhi.nguyen@gmail.com",
+ "ORG": {
+  "name": "Công ty Cổ phần Cơ khí Trường Hải Nam",
+  "TAX_CODE": "3150858709",
+  "PHONE": "+842869547672",
+  "ADDRESS": "87 đường Lê Đức Thọ, phường An Nhơn, TP. Hồ Chí Minh"
+ },
+ "LOOKALIKES": {
+  "ref_id": "GD2026295264",
+  "product_code": "ST948N"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Mai Văn An",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1953-12-09",
+   "USERNAME": "maian.1953",
+   "EMAIL": "van.mai@outlook.com"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: sample employee row.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-train-000299
+Card:
+{
+ "axis_card_id": "ac-astra-train-000299",
+ "fmt": "support_ticket",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "placeholder",
+  "otp"
+ ],
+ "scenario": "Log lỗi cổng thanh toán báo timeout khi gọi dịch vụ ngân hàng, chỉ có mã lỗi và thời gian, không có dữ liệu người dùng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "TK2026527406", "otp": "724460"}
+
+### Item ac-astra-train-000300
+Card:
+{
+ "axis_card_id": "ac-astra-train-000300",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "dashed",
+ "ctx_kw": "english",
+ "code_switch": "heavy",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "otp"
+ ],
+ "scenario": "Khách báo tài khoản sàn thương mại bị người lạ đăng nhập, gửi email kèm tên đăng nhập, địa chỉ IP lạ và mã thiết bị trong thông báo bảo mật"
+}
+Persona (use it exactly):
+{"persona_id": "p-01674", "name": "Vũ Văn Khoa", "gender": "male", "birth_year": 1973, "birth_province_code": "001", "carrier": "vinaphone", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000300",
+ "PHONE": "+84911115686",
+ "LOOKALIKES": {
+  "otp": "326925"
+ },
+ "notes": [
+  "The persona's part in this scene: marketplace account owner."
+ ]
+}

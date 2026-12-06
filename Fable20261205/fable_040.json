@@ -1,0 +1,63 @@
+{"records": [
+  {
+    "axis_card_id": "ac-seed-000820",
+    "persona_id": "p-00598",
+    "tagged_text": "PHIẾU NHẬT KÝ NHẮC NỢ THẺ TÍN DỤNG\nHọ và tên chủ thẻ: ⟦PERSON|TRẦN THỊ NGỌC⟧\nSố thẻ tín dụng: ⟦CARD_NUMBER|5150363469490469⟧\nDư nợ quá hạn: ⟦FINANCIAL_INFO|18.450.000 đồng⟧\nPhí chậm thanh toán: ⟦NEG:amount|200.000 đồng⟧\nNgày nhắc nợ: ⟦NEG:non_dob_date|14/11/2026⟧\nHình thức: tin nhắn, thư gửi địa chỉ nhà\nNgười ghi nhật ký: ⟦PERSON|LÊ QUỐC DŨNG⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000838",
+    "persona_id": null,
+    "tagged_text": "All ơi trường mới send thông báo nè, summer break bắt đầu từ ⟦NEG:non_dob_date|01/07/2026⟧ nha, tựu trường ⟦NEG:non_dob_date|24/08⟧, btw hè này no extra class đâu, mn nhớ check schedule trên ⟦NEG:provider_org|VnEdu⟧ trc khi back to school\nAi hok login đc thì call hotline ⟦NEG:hotline|19004189⟧, đừng ib mk vì mk cx k bít j đâu =))",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000840",
+    "persona_id": "p-01983",
+    "tagged_text": "Cô ơi e là ⟦PERSON|Bảo⟧, ba của bé ⟦PERSON|Nguyễn Mai Đào⟧ lớp 1A3 nè. Hôm ⟦NEG:non_dob_date|02/12⟧ trong giờ thể dục bé bị ngã ⟦HEALTH|trật cổ tay⟧, e đưa đi khám r, hospital bill e vẫn giữ đủ nha. Cho e hỏi ⟦NEG:name_as_word|bảo hiểm⟧ tai nạn đóng đầu năm có cover case này hok ạ, e check app mà k thấy policy detail j hết. Mã PH / số HĐ BH của e nè: ⟦OTHER_ID|18519018⟧ / ⟦NEG:ref_id|26093357⟧, cô check giúp e vs. E mới ⟦AGE|28⟧t, first time có con đi học nên k rành thủ tục claim lắm, if need giấy tờ j thì cô list ra để e prepare, ⟦NEG:name_as_word|mai⟧ e ghé trường nộp lun. Thanks cô nhìu nha",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000844",
+    "persona_id": "p-01537",
+    "tagged_text": "Cô ⟦PERSON|Trâm⟧ ơi cháu ⟦PERSON|Quang⟧ gửi ảnh căn cước rồi ạ\nHợp đồng cô ghi ⟦ADDRESS|P.407 tòa D4, số 291 Trần Phú, phường Phú La, quận Hà Đông, Hà Nội⟧ nhé\nCọc cháu chuyển rồi, thấy hiện tên ⟦PERSON#a|Phạm Thị T***⟧. Biển xe cháu nhắn sau, cô ở ⟦NEG:place_name|Bắc Ninh⟧ lên thì ký ạ",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": null}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000846",
+    "persona_id": "p-00928",
+    "tagged_text": "⟦NEG:non_dob_date|2026-11-20 08:30:02⟧ INFO [nhac-phi] Gửi tin nhắn tới số điện thoại ⟦PHONE|+84988331848⟧, mã khách hàng ⟦OTHER_ID|BH614456146⟧: \"Kính gửi ⟦NEG:name_as_word|quý khách⟧ ⟦PERSON|Phan Nhật Quý⟧, hợp đồng số ⟦NEG:ref_id|HD-2291-004718⟧ còn nợ phí ⟦FINANCIAL_INFO|8.640.000 đ⟧, hạn đóng ⟦NEG:non_dob_date|30/11/2026⟧. Tổng đài ⟦NEG:hotline|19003672⟧.\"\n2026-11-20 08:30:04 INFO [nhac-phi] Gửi bản sao tới thư điện tử ⟦EMAIL|quy.phan@gmail.com⟧, status=delivered\n2026-11-21 19:12:44 INFO [portal] Tên đăng nhập ⟦USERNAME|quy.phan05⟧ đăng nhập thành công từ địa chỉ IP ⟦IP_ADDRESS|115.173.62.11⟧\n2026-11-21 19:14:10 INFO [portal] ⟦USERNAME|quy.phan05⟧ upload ảnh biên lai bienlai_2111.jpg, ghi chú: \"tôi ⟦PERSON|Quý⟧ đã chuyển khoản, nhờ công ty check giúp\"\n2026-11-21 19:14:12 INFO [cskh] Tạo ticket ⟦NEG:ref_id|TK-0088127⟧, giao ⟦JOB_TITLE|chuyên viên đối soát⟧ ⟦PERSON|Nguyễn Sỹ Sang⟧, tên đăng nhập ⟦USERNAME|sang_vn83⟧, địa chỉ IP ⟦IP_ADDRESS|222.153.91.211⟧\n2026-11-22 09:02:37 INFO [cskh] ⟦USERNAME|sang_vn83⟧ đối soát biên lai: mã khách hàng ⟦OTHER_ID|BH614456146⟧ đã đóng đủ, giá trị tài khoản hợp đồng ⟦FINANCIAL_INFO|186.750.000 đ⟧\n2026-11-22 09:03:01 INFO [cskh] Gửi xác nhận tới số điện thoại ⟦PHONE|+84988331848⟧ và thư điện tử ⟦EMAIL|quy.phan@gmail.com⟧, đóng ticket ⟦NEG:ref_id|TK-0088127⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000848",
+    "persona_id": "p-00867",
+    "tagged_text": "# Xuất CSV bệnh nhân hẹn tái khám ⟦NEG:name_as_word|ngày mai⟧\nimport csv\nds = [\n    {\"ma_lich\": \"⟦NEG:ref_id|LH-448120⟧\", \"ma_bn\": \"⟦OTHER_ID|BN0073518⟧\", \"ho_ten\": \"⟦PERSON|Nguyễn Thị Mai⟧\", \"sdt\": \"⟦PHONE|+84323646169⟧\", \"email\": \"⟦EMAIL|mai.nguyen@yahoo.com.vn⟧\"},\n]\n# Bà ⟦PERSON|Mai⟧ dặn gọi SĐT đuôi ⟦PHONE#a|6169⟧, thư nhắc gửi ⟦EMAIL#b|mai.nguyen[at]yahoo.com.vn⟧\nwith open(\"tai_kham.csv\", \"w\", encoding=\"utf-8\") as f:\n    csv.DictWriter(f, ds[0].keys()).writerows(ds)",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "+84323646169"},
+      {"ref": "b", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "mai.nguyen@yahoo.com.vn"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000850",
+    "persona_id": "p-01855",
+    "tagged_text": "Transfer Letter No. ⟦NEG:ref_id|0457/GCT⟧\n⟦PERSON|Phạm Văn Hậu⟧ ⟦DATE_OF_BIRTH|12/10/2019⟧ / ⟦NEG:non_dob_date|03/12/2026⟧\n⟦ORGANIZATION|Trường Tiểu học Lý Tự Trọng⟧, Grade 2\nDiagnosls: ⟦HEALTH|acute appendicitis⟧. Patient is referred to the provincia1 hospital for surgery, health insurance card enc1osed.\nSigned: Dr. ⟦PERSON|Lê Thị Hồng Vân⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000852",
+    "persona_id": "p-00908",
+    "tagged_text": "Ban ke khai tai san chung (trang 2/3)\nHo so so ⟦NEG:ref_id|214/2026/TLST-HNGD⟧ - Joint asset decIaration, prepared for the divorce hearing.\nMuc 3. The tin dung Visa dung ten nguoi vo, so the tin dung: ⟦CARD_NUMBER|4876.2487.4288.7035⟧. The card is still active, hai ben thong nhat se dong the sau khi co ban an. Phi thuong nien ⟦NEG:amount|1.200.000 dong⟧ da thanh toan, no dispute on this item.\nMuc 4. So tiet kiem va tai kh0an thanh toan cua hai vo chong: see Annex 2, gia tri tung khoan se duoc bo sung khi ngan hang cung cap sao ke. Both parties confirm the list above is complete va cam ket khong che giau tai san.\nLe phi cong chung ban ke: ⟦NEG:amount|80.000 dong⟧ (receipt no. ⟦NEG:ref_id|BL-0093715⟧).",
+    "attrs": [],
+    "persona": null
+  }
+]}

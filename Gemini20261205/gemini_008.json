@@ -1,0 +1,83 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000147",
+      "persona_id": "p-01250",
+      "tagged_text": "bạn ơi giúp chú viết cái Email khiếu nại lịch sự gửi bên ⟦NEG:provider_org|vietnamobile⟧ với nha, chú vừa nhận được message báo khóa sim một chiều mà khoong hiểu lý do luôn á. Hôm ⟦NEG:non_dob_date|12/04/2026⟧ chú mới ra điểm giao dịch cập nhật lại giấy tờ xong xuôi rồi, bên quầy cũng báo hệ thống đã check hợp lệ hết rồi. Nguyên văn tin nhắn họ gửi về máy thế này:\n\"[TB] Kính chào Quý khách, số điện thoại ⟦PHONE|0529.407.858⟧ sẽ bị tạm khóa chiều gọi đi từ ngày ⟦NEG:non_dob_date|16/04/2026⟧ do chưa hoàn tất chuẩn hóa thông tin thuê bao. vui lòng liên hệ tổng đài ⟦NEG:hotline|1900 636829⟧ để được hỗ trợ.\"\nbạn draft giúp chú một bản email giọng nhẹ nhàng nhưng rõ ràng, nhấn mạnh là chú đã cập nhật đầy đủ thông tin SIM rồi và cần dduowcj mở lại ngay để tránh ảnh hưởng liên lạc nha. Cảm ơn bạn nhiều nhé!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000149",
+      "persona_id": "p-01297",
+      "tagged_text": "A buu ta oi hom nay mk di vang hok o nha dc, a de don o buu cuc gan trung tam van hoa phuong dum nha. Tên mk nè ⟦PERSON|Nguyễn Văn Thành Trung⟧, số alo ⟦PHONE|0974826319⟧, mã tv ⟦OTHER_ID|VIP2751804⟧. Chiều ⟦NEG:non_dob_date|20/05/2026⟧ 17h30 mk ghé lấy nha, cảm ơn a nhìu",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000153",
+      "persona_id": null,
+      "tagged_text": "Dưới đây là đoạn mã giả minh họa cách tính cước cuộc gọi theo từng khung 6 giây cho gói cước ⟦NEG:product_code|KM912⟧, gồm hằng số đơn giá và một số ca kiểm thử dùng số thuê bao giả định:\n\nHẰNG DON_GIA_6S = ⟦NEG:amount|119 đồng⟧\nHẰNG HAN_MUC_GOI = ⟦NEG:amount|10.500.000 VND⟧\n\nHÀM tinh_cuoc(so_may, so_giay):\n  NẾU so_giay <= 0 THÌ TRẢ_VỀ 0\n  so_khung = LAM_TRON_LEN(so_giay / 6)\n  TRẢ_VỀ so_khung * DON_GIA_6S\n\nCác ca kiểm thử với số điện thoại giả định:\n1. Số điện thoại ⟦NEG:placeholder|09xx xxx xxx⟧, gọi 5 giây: làm tròn thành 1 khung, cước là ⟦NEG:amount|119 đồng⟧.\n2. Số điện thoại ⟦NEG:placeholder|08xx xxx xxx⟧, gọi 19 giây: làm tròn thành 4 khung, cước là ⟦NEG:amount|476 đồng⟧.\n3. Số điện thoại ⟦NEG:placeholder|[Số thuê bao]⟧, đối chiếu tổng cước tháng với ngưỡng cảnh báo ⟦NEG:amount|10.500.000 VND⟧ của gói ⟦NEG:product_code|KM912⟧.\n\nBạn có thể thay hằng số đơn giá theo bảng cước chính thức của nhà mạng khi đưa vào áp dụng thực tế.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000155",
+      "persona_id": "p-01277",
+      "tagged_text": "ticket #⟦NEG:ref_id|lt-2026-49182⟧\ntrạng thái: chờ review pháp lý\nnội dung: nhờ team luật sư kiểm tra hồ sơ vụ tai nạn giao thông xảy ra trên địa bàn ⟦NEG:place_name|phường thái bình, tỉnh hưng yên⟧ để chuẩn bị văn bản yêu cầu bồi thường. phía bị hại là ⟦PERSON|huỳnh văn thái⟧, sau va chạm được bệnh viện kết luận ⟦HEALTH|gãy kín xương đòn trái và chấn thương phần mềm vùng vai⟧. hai bên đã tạm thống nhất mức chi trả ⟦NEG:amount|28.500.000 đồng⟧ nhưng bên gây tai nạn đang chậm chuyển khoản nên ⟦PERSON|thái⟧ cần hỗ trợ xử lý case này trước deadline tuần tới.\n\nthông tin đính kèm từ bản scan biên bản (chưa chuẩn hóa trường):\n- mục 1: ⟦EMAIL|thai.hv@maymacthanhdattin.vn⟧ / ⟦LICENSE_PLATE|57-g4 400.72⟧\n- mục 2: ⟦DRIVER_LICENSE|790 234 136 758⟧/⟦HEALTH_INSURANCE#a|dn479 *** 9195⟧\n- ghi chú file gốc: trang 2 bị mờ phần đầu nên chỉ đối chiếu được phần đuôi ⟦DRIVER_LICENSE#b|6758⟧, cần xác nhận lại trước khi update hồ sơ lên hệ thống.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "DN4797937499195"
+        },
+        {
+          "ref": "b",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "790234136758"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000157",
+      "persona_id": "p-01393",
+      "tagged_text": "Anh cán bộ phường ơi, em mới từ ⟦NEG:place_name|Kiên Giang⟧ lên làm việc hôm ⟦NEG:non_dob_date|03/05/2026⟧ nên hỏi thủ tục đăng ký tạm trú online ạ. Em can chuan bi file gi va dien form nao, có gì anh nhắn qua số điện thoại ⟦PHONE|0813 291 489⟧ giúp em nha!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000159",
+      "persona_id": null,
+      "tagged_text": "{\n  \"he_thong\": \"HIS\",\n  \"ma_gd\": \"⟦NEG:ref_id|TK2026721319⟧\",\n  \"Phan_he\": \"Ke Don Dien Tu\",\n  \"ma_loi\": \"LOI_504\",\n  \"tg_ghi\": \"⟦NEG:non_dob_date|07/06/2026 14:22:09⟧\",\n  \"ma_bn\": \"⟦NEG:placeholder|***⟧\",\n  \"chi_tiet\": \"Qua thoi gian cho khi goi dich vu ke don dien tu, Khong ghi nhan du lieu benh nhan.\"\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000161",
+      "persona_id": "p-00917",
+      "tagged_text": "phiếu hẹn đổi sim ⟦NEG:provider_org|viettel⟧\nhọ và tên: ⟦PERSON|hồ thu mai⟧\nsố điện thoại / số căn cước công dân (đầu): ⟦PHONE|+84 389 224 788⟧/⟦NATIONAL_ID#a|086169⟧\nsố căn cước công dân (cuối): ⟦NATIONAL_ID#a|766333⟧\nlịch hẹn: ngày mai\ngiấy tờ mang theo: căn cước gốc\ntổng đài hỗ trợ: ⟦NEG:hotline|18008098⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "086169766333"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000165",
+      "persona_id": null,
+      "tagged_text": "Subject: Thông báo lịch nghỉ lễ và thời gian nhận kiện hàng tại bưu cục\nNgày gửi: ⟦NEG:non_dob_date|17/05/2026⟧\nNgười gửi: Bộ phận Vận hành Bưu cục - ⟦NEG:provider_org|VNPost⟧\n\nKính gửi Quý khách hàng,\n\nWe are sending this notice to update you on the upcoming holiday schedule, áp dụng cho toàn bộ các bưu cục nhận gửi đơn hàng thương mại điện tử tại khu vực ⟦NEG:place_name|Hà Nội⟧ và ⟦NEG:place_name|Đà Nẵng⟧. Trong thời gian nghỉ lễ từ ngày ⟦NEG:non_dob_date|19/05/2026⟧ đến hết ngày ⟦NEG:non_dob_date|20/05/2026⟧, all pickup counters will operate on shortened hours from 08:00 to 12:00 only.\n\nPlease arrange to collect your incoming parcels early, vì các kiện hàng chưa nhận sẽ được lưu kho miễn phí cho đến khi bưu cục hoạt động bình thường trở lại vào ngày ⟦NEG:non_dob_date|21/05/2026⟧. If you need urgent delivery assistance or parcel status verification, vui lòng liên hệ tổng đài chăm sóc khách hàng ⟦NEG:hotline|1900973677⟧ để được hướng dẫn kịp thời.\n\nThank you for your cooperation and understanding.\nTrân trọng,\nBộ phận Hỗ trợ Khách hàng ⟦NEG:provider_org|VNPost⟧",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

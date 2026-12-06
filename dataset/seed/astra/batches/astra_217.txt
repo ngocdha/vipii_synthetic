@@ -1,0 +1,55 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8050001532, 8004426925. TAX_CODE, company: 0451027205, 0154688851. CARD_NUMBER: 9704439880213715 (domestic), 4662484143090477 (Visa).
+
+### Item ac-astra-train-000053
+Card:
+{
+ "axis_card_id": "ac-astra-train-000053",
+ "fmt": "document",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "xlong",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Luật sư dán bản án sơ thẩm của thân chủ vào trợ lý AI nhờ tóm tắt các tình tiết, bản án nêu họ tên bị cáo, án tích cũ, tội danh và nơi cư trú"
+}
+Persona (use it exactly):
+{"persona_id": "p-01306", "name": "Đinh Văn Tài", "gender": "male", "birth_year": 2003, "birth_province_code": "046", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000053",
+ "ADDRESS": "số nhà 27, ấp Bàu Tre, xã Tân An Hội, TP. Hồ Chí Minh",
+ "NATIONAL_ID": "046203008916",
+ "ORG": {
+  "name": "Công ty TNHH MTV Dịch vụ Phú Quý Hưng",
+  "TAX_CODE": "0244717024",
+  "PHONE": "+842834643422",
+  "ADDRESS": "258 đường Hoàng Hoa Thám, phường Tân Sơn Hòa, TP. Hồ Chí Minh"
+ },
+ "LOOKALIKES": {
+  "ref_id": "HD2026520652",
+  "non_dob_date": "12/02/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: defendant in first-instance verdict.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

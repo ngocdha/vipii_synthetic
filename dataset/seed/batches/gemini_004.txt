@@ -1,0 +1,317 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8347010489, 8391454846. TAX_CODE, company: 0168774620, 3646623558. CARD_NUMBER: 9704328949730050 (domestic), 4854656339842278 (Visa).
+
+### Item ac-seed-000061
+Card:
+{
+ "axis_card_id": "ac-seed-000061",
+ "fmt": "form",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete",
+  "split"
+ ],
+ "labels_required": [
+  "PERSON",
+  "CRIMINAL_RECORD",
+  "EMAIL",
+  "ADDRESS",
+  "DATE_OF_BIRTH",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "provider_org"
+ ],
+ "scenario": "Người dân điền tờ khai xin cấp phiếu lý lịch tư pháp số 2 để làm hồ sơ xin việc, khai họ tên, ngày sinh, căn cước, nơi thường trú và án tích"
+}
+Persona (use it exactly):
+{"persona_id": "p-00945", "name": "Vũ Đức Ngọc", "gender": "male", "birth_year": 1982, "birth_province_code": "079", "carrier": "mobifone", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000061",
+ "EMAIL": "ngoc.vu@icloud.com",
+ "ADDRESS": "155 Thành Thái, phường 12, quận 10, TP. Hồ Chí Minh",
+ "DATE_OF_BIRTH": "1982-02-06",
+ "NATIONAL_ID": "079082672966",
+ "notes": [
+  "The persona's part in this scene: citizen applying for criminal record certificate.",
+  "Write these yourself, fitting the scenario: CRIMINAL_RECORD."
+ ]
+}
+
+### Item ac-seed-000063
+Card:
+{
+ "axis_card_id": "ac-seed-000063",
+ "fmt": "support_ticket",
+ "domain": "education",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "USERNAME"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Em Trang gặp lỗi trên trang web đăng ký môn học, mãi không đăng nhập được, nhắn phòng đào tạo kèm mã sinh viên và ảnh chụp lỗi"
+}
+Persona (use it exactly):
+{"persona_id": "p-00639", "name": "Giang Tuyết Trang", "gender": "female", "birth_year": 2007, "birth_province_code": "075", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000063",
+ "USERNAME": "trangxinh729",
+ "notes": [
+  "The persona's part in this scene: Em Trang student unable to log in."
+ ]
+}
+
+### Item ac-seed-000065
+Card:
+{
+ "axis_card_id": "ac-seed-000065",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "NATIONALITY",
+  "DATE_OF_BIRTH",
+  "PASSPORT"
+ ],
+ "negatives_required": [
+  "product_code",
+  "amount"
+ ],
+ "scenario": "Khách nước ngoài nhờ trợ lý AI dịch sang tiếng Anh thư xác nhận gói roaming của nhà mạng, bản gốc có họ tên, hộ chiếu và quốc tịch"
+}
+Persona (use it exactly):
+{"persona_id": "p-00036", "name": "Suzuki Aoi", "gender": "female", "nationality": "Nhật Bản", "birth_year": 1995, "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000065",
+ "PHONE": "+84349031042",
+ "NATIONALITY": "Nhật Bản",
+ "DATE_OF_BIRTH": "1995-04-14",
+ "PASSPORT": "MY7130638",
+ "notes": [
+  "The persona's part in this scene: foreign roaming customer."
+ ]
+}
+
+### Item ac-seed-000069
+Card:
+{
+ "axis_card_id": "ac-seed-000069",
+ "fmt": "sms_zalo",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "LOCATION",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Hệ thống theo dõi bưu kiện ghi tọa độ GPS từ máy quét của shipper mỗi lần quét, kèm người nhận, địa chỉ và số điện thoại trên đơn"
+}
+Persona (use it exactly):
+{"persona_id": "p-00356", "name": "Phạm Khánh Sen", "gender": "female", "birth_year": 2005, "birth_province_code": "037", "carrier": "mobifone", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000069",
+ "ADDRESS": "số 32 ngõ 37 Tô Hiệu, phường An Dương, quận Lê Chân, TP. Hải Phòng",
+ "notes": [
+  "The persona's part in this scene: parcel recipient.",
+  "Write these yourself, fitting the scenario: LOCATION."
+ ]
+}
+
+### Item ac-seed-000071
+Card:
+{
+ "axis_card_id": "ac-seed-000071",
+ "fmt": "chat_turn",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "dashed",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "placeholder",
+  "product_code"
+ ],
+ "scenario": "Đoạn code mẫu tính lãi tiền gửi theo ngày với vài ca kiểm thử bằng số giả định, nhờ trợ lý AI giải thích từng bước"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "892k", "product_code": "SP217-A"}
+
+### Item ac-seed-000073
+Card:
+{
+ "axis_card_id": "ac-seed-000073",
+ "fmt": "form",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "EMAIL",
+  "ADDRESS",
+  "NATIONALITY",
+  "PASSPORT"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Du học sinh nhờ trợ lý AI điền biểu mẫu xin visa, cung cấp số hộ chiếu, ngày sinh, quốc tịch, địa chỉ thường trú và email để tự động điền"
+}
+Persona (use it exactly):
+{"persona_id": "p-01620", "name": "Nguyễn Gia Trân", "gender": "female", "birth_year": 1992, "birth_province_code": "012", "carrier": "itel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000073",
+ "EMAIL": "tran.ng@baobinamha.vn",
+ "ADDRESS": "số 168 đường Lê Lợi, phường Đoàn Kết, tỉnh Lai Châu",
+ "NATIONALITY": "Việt Nam",
+ "PASSPORT": "B0956420",
+ "notes": [
+  "The persona's part in this scene: international student applying for visa."
+ ]
+}
+
+### Item ac-seed-000077
+Card:
+{
+ "axis_card_id": "ac-seed-000077",
+ "fmt": "json",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "SEXUAL_ORIENTATION"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Học sinh lớp 11 kể với trợ lý AI mình là người đồng tính nữ và hay bị bạn trêu, nhờ cách nói với thầy cô, có tên trường, lớp, nick mạng xã hội"
+}
+Persona (use it exactly):
+{"persona_id": "p-00430", "name": "Trần Bích Gia Đào", "gender": "female", "birth_year": 2010, "birth_province_code": "086", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000077",
+ "notes": [
+  "The persona's part in this scene: lesbian grade 11 student.",
+  "Write these yourself, fitting the scenario: SEXUAL_ORIENTATION."
+ ]
+}
+
+### Item ac-seed-000079
+Card:
+{
+ "axis_card_id": "ac-seed-000079",
+ "fmt": "form",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Một nhân viên văn phòng dán số liệu thu nhập cả năm vào trợ lý AI nhờ tính thuế thu nhập cá nhân khi quyết toán, có mã số thuế, người phụ thuộc và tài khoản nhận hoàn thuế"
+}
+Persona (use it exactly):
+{"persona_id": "p-00834", "name": "Lâm Cẩm Tuyết Lụa", "gender": "female", "birth_year": 1990, "birth_province_code": "074", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000079",
+ "notes": [
+  "The persona's part in this scene: office employee doing tax settlement."
+ ]
+}

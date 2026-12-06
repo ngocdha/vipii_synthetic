@@ -1,0 +1,124 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8777430887, 8643365241. TAX_CODE, company: 3147097557, 0529730085. CARD_NUMBER: 9704181121521536 (domestic), 4897606381038506 (Visa).
+
+### Item ac-astra-train-000257
+Card:
+{
+ "axis_card_id": "ac-astra-train-000257",
+ "fmt": "json",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "provider_org",
+  "hotline"
+ ],
+ "scenario": "Ngân hàng công bố biểu phí chuyển khoản liên ngân hàng theo từng mức giá trị và kênh giao dịch, không có thông tin khách hàng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "471.000đ", "product_code": "KM636K", "hotline": "18009083"}
+
+### Item ac-astra-train-000258
+Card:
+{
+ "axis_card_id": "ac-astra-train-000258",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "PASSPORT"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Du học sinh nhờ trợ lý AI điền biểu mẫu xin visa, cung cấp số hộ chiếu, ngày sinh, quốc tịch, địa chỉ thường trú và email để tự động điền"
+}
+Persona (use it exactly):
+{"persona_id": "p-01325", "name": "Trần Tiến Minh", "gender": "male", "birth_year": 2003, "birth_province_code": "001", "carrier": "mobifone", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000258",
+ "ADDRESS": "P.2008 tòa C6, số 150 Phùng Hưng, phường Dương Nội, quận Hà Đông, Hà Nội",
+ "PASSPORT": "E61435656",
+ "LOOKALIKES": {
+  "non_dob_date": "06/10/2026",
+  "ref_id": "DH2026688906"
+ },
+ "notes": [
+  "The persona's part in this scene: international student applying for visa."
+ ]
+}
+
+### Item ac-astra-train-000260
+Card:
+{
+ "axis_card_id": "ac-astra-train-000260",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PASSPORT",
+  "NATIONAL_ID",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline"
+ ],
+ "scenario": "Người dân hỏi cán bộ qua chat cách làm hộ chiếu mới vì hộ chiếu cũ sắp hết hạn, đọc số hộ chiếu cũ, số căn cước và ngày sinh để cán bộ kiểm tra"
+}
+Persona (use it exactly):
+{"persona_id": "p-01726", "name": "Trần Bá Hoàng Trí", "gender": "male", "birth_year": 2006, "birth_province_code": "042", "carrier": "viettel", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000260",
+ "PASSPORT": "B3223730",
+ "NATIONAL_ID": "042206811502",
+ "PHONE": "+84371446133",
+ "LOOKALIKES": {
+  "non_dob_date": "24/12/2026",
+  "hotline": "19003174"
+ },
+ "notes": [
+  "The persona's part in this scene: citizen renewing passport."
+ ]
+}

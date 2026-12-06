@@ -1,0 +1,61 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8603800346, 8826169614. TAX_CODE, company: 0517182236, 0499375070. CARD_NUMBER: 9704230940807038 (domestic), 4002763839965459 (Visa).
+
+### Item ac-astra-train-000062
+Card:
+{
+ "axis_card_id": "ac-astra-train-000062",
+ "fmt": "email",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "amount"
+ ],
+ "scenario": "Con gái nhắn Zalo cho phòng giao dịch nhờ hướng dẫn rút sổ tiết kiệm của bố vừa mất, gửi kèm thông tin của bố và của mình"
+}
+Persona (use it exactly):
+{"persona_id": "p-01429", "name": "Lê Hồng Hà", "gender": "female", "birth_year": 1996, "birth_province_code": "082", "carrier": "vinaphone", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000062",
+ "PHONE": "+84942453598",
+ "BANK_ACCOUNT": "0942453598",
+ "LOOKALIKES": {
+  "amount": "26.500.000 VND"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "parent",
+   "name": "Lê Văn Thiện",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1963-11-26",
+   "PHONE": "+84839044924",
+   "BANK_ACCOUNT": "91416815786058",
+   "bank": "Techcombank"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: daughter of deceased father.",
+  "BANK_ACCOUNT is the person's phone number used as the account number: tag it BANK_ACCOUNT+PHONE where it is introduced as an account.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

@@ -1,0 +1,62 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8776640144, 8627818511. TAX_CODE, company: 0117222124, 3131242819. CARD_NUMBER: 9704056706910959 (domestic), 4316258646949730 (Visa).
+
+### Item ac-astra-testood-000015
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000015",
+ "fmt": "log",
+ "domain": "insurance",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE",
+  "EMAIL",
+  "IP_ADDRESS",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "product_code",
+  "amount"
+ ],
+ "scenario": "Hệ thống tự động gửi tin nhắn xác nhận đóng phí bảo hiểm, log lưu số điện thoại khách, mã OTP, số hợp đồng và trạng thái gửi"
+}
+Persona (use it exactly):
+{"persona_id": "p-00844", "name": "Phan Chí Long", "gender": "male", "birth_year": 1975, "birth_province_code": "001", "carrier": "mobifone", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000015",
+ "PHONE": "+84903097164",
+ "EMAIL": "longphan75@gmail.com",
+ "IP_ADDRESS": "171.93.28.104",
+ "LOOKALIKES": {
+  "product_code": "SP128N",
+  "amount": "141k"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Hữu Tài",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1986-09-17",
+   "PHONE": "+84938120557",
+   "EMAIL": "tai.nguyen@vnn.vn",
+   "IP_ADDRESS": "115.229.82.204"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: policyholder receiving payment SMS.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

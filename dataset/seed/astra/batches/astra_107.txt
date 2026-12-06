@@ -1,0 +1,124 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8962903471, 8541659845. TAX_CODE, company: 3501786936, 4076491122. CARD_NUMBER: 9704377398169112 (domestic), 4056021373420687 (Visa).
+
+### Item ac-astra-test-000053
+Card:
+{
+ "axis_card_id": "ac-astra-test-000053",
+ "fmt": "email",
+ "domain": "healthcare",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "ref_id"
+ ],
+ "scenario": "Sản phụ nghỉ việc trước khi sinh nộp hồ sơ hưởng chế độ thai sản cho cơ quan BHXH kèm giấy chứng sinh, ghi mã số BHXH, số tài khoản nhận tiền và ngày sinh con"
+}
+Persona (use it exactly):
+{"persona_id": "p-00496", "name": "Đỗ Thanh Hương", "gender": "female", "birth_year": 2005, "birth_province_code": "008", "carrier": "vinaphone", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000053",
+ "BANK_ACCOUNT": "129439174794",
+ "LOOKALIKES": {
+  "ref_id": "DH2026316079"
+ },
+ "notes": [
+  "The persona's part in this scene: woman claiming maternity benefit."
+ ]
+}
+
+### Item ac-astra-test-000055
+Card:
+{
+ "axis_card_id": "ac-astra-test-000055",
+ "fmt": "support_ticket",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "NATIONAL_ID",
+  "ADDRESS",
+  "PHONE",
+  "EMAIL",
+  "OLD_NATIONAL_ID",
+  "DATE_OF_BIRTH",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "product_code"
+ ],
+ "scenario": "Người bán lớn tuổi đăng ký gian hàng bằng chứng minh nhân dân 9 số đã hết hiệu lực, nhân viên sàn yêu cầu chụp thẻ căn cước mới và xác nhận địa chỉ kinh doanh"
+}
+Persona (use it exactly):
+{"persona_id": "p-00379", "name": "Lê Thanh Thúy", "gender": "female", "birth_year": 1967, "birth_province_code": "079", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000055",
+ "NATIONAL_ID": "079167991313",
+ "ADDRESS": "177/22 Nơ Trang Long, phường Bình Quới, TP. Hồ Chí Minh",
+ "PHONE": "+84352664683",
+ "EMAIL": "thuytle1967@outlook.com",
+ "OLD_NATIONAL_ID": "166103772",
+ "DATE_OF_BIRTH": "1967-07-16",
+ "LOOKALIKES": {
+  "non_dob_date": "28/03/2026",
+  "product_code": "MX438N"
+ },
+ "notes": [
+  "The persona's part in this scene: elderly seller."
+ ]
+}
+
+### Item ac-astra-test-000056
+Card:
+{
+ "axis_card_id": "ac-astra-test-000056",
+ "fmt": "json",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "product_code",
+  "non_dob_date"
+ ],
+ "scenario": "Log lỗi timeout của cổng kết nối mô hình AI ghi mã lỗi, độ trễ và tên dịch vụ, hoàn toàn không có dữ liệu người dùng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "HD2026572567", "product_code": "MX545K", "non_dob_date": "10/10/2026"}

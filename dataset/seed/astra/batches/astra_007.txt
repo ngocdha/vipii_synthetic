@@ -1,0 +1,117 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8580578244, 8615458582. TAX_CODE, company: 0519491712, 3762997603. CARD_NUMBER: 9704370836782646 (domestic), 4496753845187720 (Visa).
+
+### Item ac-astra-train-000029
+Card:
+{
+ "axis_card_id": "ac-astra-train-000029",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "FINANCIAL_INFO",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "place_name",
+  "ref_id"
+ ],
+ "scenario": "Luật sư dán bản án sơ thẩm của thân chủ vào trợ lý AI nhờ tóm tắt các tình tiết, bản án nêu họ tên bị cáo, án tích cũ, tội danh và nơi cư trú"
+}
+Persona (use it exactly):
+{"persona_id": "p-01561", "name": "Nguyễn Thị Xuyến", "gender": "female", "birth_year": 1987, "birth_province_code": "079", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000029",
+ "DATE_OF_BIRTH": "1987-04-19",
+ "NATIONAL_ID": "079187753199",
+ "LOOKALIKES": {
+  "ref_id": "TK2026731354"
+ },
+ "notes": [
+  "The persona's part in this scene: defendant in first-instance verdict.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO."
+ ]
+}
+
+### Item ac-astra-train-000032
+Card:
+{
+ "axis_card_id": "ac-astra-train-000032",
+ "fmt": "multi_turn",
+ "domain": "telecom",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "hotline"
+ ],
+ "scenario": "Nhân viên ca sáng nhắn bàn giao cho ca chiều về ba khách đang chờ xử lý, ghi tên khách, số điện thoại liên hệ và việc cần làm"
+}
+Persona (use it exactly):
+{"persona_id": "p-00854", "name": "Nguyễn Hồng Bích", "gender": "female", "birth_year": 1999, "birth_province_code": "019", "carrier": "mobifone", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000032",
+ "PHONE": "+84893180153",
+ "LOOKALIKES": {
+  "hotline": "1800690153"
+ },
+ "notes": [
+  "The persona's part in this scene: waiting customer in handover."
+ ]
+}
+
+### Item ac-astra-train-000033
+Card:
+{
+ "axis_card_id": "ac-astra-train-000033",
+ "fmt": "table_csv",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "mixed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "provider_org",
+  "amount",
+  "ref_id"
+ ],
+ "scenario": "Mẫu giấy đề nghị vay vốn để trống các ô họ tên, số giấy tờ, thu nhập và mục đích vay, chỉ in sẵn hướng dẫn điền"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "889k", "ref_id": "TK2026176420"}

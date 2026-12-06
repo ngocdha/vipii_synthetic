@@ -1,0 +1,153 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8242968700, 8521579454. TAX_CODE, company: 0156460362, 0153140734. CARD_NUMBER: 9704414527498631 (domestic), 4683873324554449 (Visa).
+
+### Item ac-astra-train-000153
+Card:
+{
+ "axis_card_id": "ac-astra-train-000153",
+ "fmt": "table_csv",
+ "domain": "realestate_utilities",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "product_code"
+ ],
+ "scenario": "Điều phối viên giao việc cho thợ thay đồng hồ nước, lệnh gồm tên khách, địa chỉ, số điện thoại, mã danh bạ và tọa độ định vị nhà để thợ tìm cho nhanh"
+}
+Persona (use it exactly):
+{"persona_id": "p-01822", "name": "Võ Thị Khuê", "gender": "female", "birth_year": 1979, "birth_province_code": "034", "carrier": "vietnamobile", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000153",
+ "LOOKALIKES": {
+  "product_code": "MX582"
+ },
+ "notes": [
+  "The persona's part in this scene: customer getting water meter replaced."
+ ]
+}
+
+### Item ac-astra-train-000154
+Card:
+{
+ "axis_card_id": "ac-astra-train-000154",
+ "fmt": "chat_turn",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "telex_leftover",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE",
+  "EMAIL",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "otp"
+ ],
+ "scenario": "Lập trình viên ví điện tử dán payload API chứa dữ liệu thật vào trợ lý AI và nhờ sửa lỗi code xử lý chuyển tiền"
+}
+Persona (use it exactly):
+{"persona_id": "p-01959", "name": "Đỗ Như Thi", "gender": "female", "birth_year": 2007, "birth_province_code": "087", "carrier": "vinaphone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000154",
+ "PHONE": "+84912716271",
+ "EMAIL": "nthi.do@yahoo.com",
+ "BANK_ACCOUNT": "301589913899278",
+ "LOOKALIKES": {
+  "otp": "624258"
+ },
+ "notes": [
+  "The persona's part in this scene: e-wallet user in payload.",
+  "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+ ]
+}
+
+### Item ac-astra-train-000157
+Card:
+{
+ "axis_card_id": "ac-astra-train-000157",
+ "fmt": "json",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "USERNAME",
+  "EMAIL",
+  "ADDRESS",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "place_name",
+  "ref_id"
+ ],
+ "scenario": "Anh Hải đặt máy lọc nước giao đến Hải Phòng nhưng nhận hàng bị móp, chụp ảnh gửi shop kèm mã vận đơn và số điện thoại để đổi máy"
+}
+Persona (use it exactly):
+{"persona_id": "p-01144", "name": "Cao Văn Hải", "gender": "male", "birth_year": 1996, "birth_province_code": "077", "carrier": "vinaphone", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000157",
+ "PHONE": "+84858080162",
+ "USERNAME": "hai_dn96",
+ "EMAIL": "cao.hai.96@gmail.com",
+ "ADDRESS": "số 206 đường Phạm Thái Bường, phường Long Châu, tỉnh Vĩnh Long",
+ "OTHER_ID": {
+  "kind": "mã khách hàng",
+  "value": "KH99469270"
+ },
+ "LOOKALIKES": {
+  "ref_id": "YC2026818583"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Lại Bảo Loan",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1956-07-13",
+   "PHONE": "+84332084119",
+   "USERNAME": "loan_dn56",
+   "EMAIL": "loan.lai@gmail.com",
+   "ADDRESS": "số 84 đường Bùi Văn Hòa, phường Long Bình, tỉnh Đồng Nai"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: Mr Hai ordering water purifier.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

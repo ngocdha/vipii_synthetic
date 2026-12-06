@@ -1,0 +1,47 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8811154189, 8194825139. TAX_CODE, company: 0148391404, 0137392808. CARD_NUMBER: 9704059626704478 (domestic), 4009891834429479 (Visa).
+
+### Item ac-astra-train-000155
+Card:
+{
+ "axis_card_id": "ac-astra-train-000155",
+ "fmt": "document",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "provider_org"
+ ],
+ "scenario": "Cơ quan công an gửi công văn đề nghị nhà mạng cung cấp thông tin đăng ký của một thuê bao liên quan đến vụ việc đang xác minh",
+ "disclosed_example": true
+}
+Persona (use it exactly):
+{"persona_id": "p-01272", "name": "Vũ Ngọc Thanh Thêu", "gender": "female", "birth_year": 1999, "birth_province_code": "033", "carrier": "mobifone", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000155",
+ "PHONE": "+84930488957",
+ "LOOKALIKES": {
+  "ref_id": "GD2026088690"
+ },
+ "notes": [
+  "The persona's part in this scene: subscriber under police inquiry.",
+  "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true."
+ ]
+}

@@ -1,0 +1,99 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000551",
+      "persona_id": "p-01028",
+      "tagged_text": "Bro ơi, giúp mình write a unit test cho hàm calcShippingFee with this prod order JSON dduowcj khoong? {\"f1\":\"⟦PERSON|Nguyễn Thị Diệu⟧\",\"f2\":\"⟦PHONE|+84 583 264 485⟧/⟦OTHER_ID|KH739204⟧\",\"f3\":\"⟦ADDRESS|255 Trần Hưng Đạo, phường Quy Nhơn, tỉnh Gia Lai⟧\",\"f4\":\"⟦NEG:product_code|SP847291⟧\"} Nhớ check edge cases nha, and please mask thành ⟦PHONE#a|+84 583 *** 485⟧ in the output nhé.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84583264485"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000555",
+      "persona_id": "p-01562",
+      "tagged_text": "{\n  \"mã hồ sơ\": \"⟦NEG:ref_id|HS-2026-084912⟧\",\n  \"ngày ghi nhận\": \"⟦NEG:non_dob_date|18/08/2026⟧\",\n  \"họ và tên khách hàng\": \"⟦PERSON|Quách Văn Thành⟧\",\n  \"số điện thoại\": \"⟦PHONE|0396 934 293⟧\",\n  \"khu vực cư trú\": \"⟦NEG:place_name|thành phố Huế⟧\",\n  \"tổng dư nợ\": \"⟦FINANCIAL_INFO|42 triệu đồng⟧\",\n  \"phí lập biên bản\": \"⟦NEG:amount|200.000 đồng⟧\",\n  \"người thân tham chiếu\": {\n    \"họ và tên\": \"⟦PERSON|Quách Khắc Định⟧\",\n    \"bốn số cuối số điện thoại\": \"⟦PHONE#a|7795⟧\"\n  },\n  \"ghi chú cuộc gọi\": \"Đã liên hệ ông ⟦PERSON|Thành⟧ tại ⟦NEG:place_name|thành phố Huế⟧ theo hồ sơ ⟦NEG:ref_id|HS-2026-084912⟧. Ông ⟦PERSON|Thành⟧ xin hẹn trả góp hằng tháng và xác nhận số điện thoại tham chiếu của người thân là ông ⟦PERSON|Quách Khắc Định⟧ có bốn số cuối ⟦PHONE#a|7795⟧ phòng khi không gọi được số điện thoại ⟦PHONE|0396 934 293⟧. Đã thông báo phí lập biên bản ⟦NEG:amount|200.000 đồng⟧ trước ngày ⟦NEG:non_dob_date|25/08/2026⟧.\"\n}",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84811417795"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000557",
+      "persona_id": "p-01044",
+      "tagged_text": "Người dùng: Soạn hộ mk tin báo tăng giá trọ ở ⟦NEG:place_name|Sài Gòn⟧ đc hok, đóng sớm vẫn giữ mức ⟦NEG:name_as_word|bình thường⟧ nha\nTrợ lý: Đc nè, còn ghi thêm j nữa ko bạn?\nNgười dùng: Ghi hộ mk nếu ko thuê nữa thì hoàn cọc về STK ⟦BANK_ACCOUNT|7125-0514-2147-79⟧ nha",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000561",
+      "persona_id": "p-00789",
+      "tagged_text": "Hello ⟦NEG:provider_org|MobiFone⟧ support, I am ⟦PERSON|Nguyen Quang Bach⟧ (registered under ⟦PHONE#a|0901***770⟧). I want to report a scam call I received on ⟦NEG:non_dob_date|14/09/2026⟧. Around noon, someone reached me from ⟦PHONE|0864739219⟧ claiming to be an officer from the police department. They warned that my savings of ⟦FINANCIAL_INFO|65 million VND⟧ would be frozen for a legal investigation unless I cooperated immediately. During the call, they read out the last four of my ⟦NEG:provider_org|HDBank⟧ profile, ⟦BANK_ACCOUNT#b|8891⟧, and ordered me to wire the entire balance right away for verification. I became suspicious because an official agency would never demand a remote transfer like that, so I hung up and called ⟦NEG:hotline|18001090⟧ to report the incident. Please check ⟦PHONE|0864739219⟧ and block it across your network before anyone else gets tricked. I can share the call history from ⟦NEG:non_dob_date|14/09/2026⟧ whenever your team needs it.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84901829770"
+        },
+        {
+          "ref": "b",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "117478840548891"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000565",
+      "persona_id": null,
+      "tagged_text": "Mã phiếu: ⟦NEG:ref_id|YC2026267609⟧\nNgày ghi nhận: ⟦NEG:non_dob_date|27/09/2026⟧\nBộ phận tiếp nhận: Ban quản lý tòa nhà\nTrạng thái: Đang chờ nhà thầu kiểm tra\n\nNội dung ghi nhận:\nTối qua cư dân phản ánh thang máy chở khách sảnh chính chạy khá ồn và rung lúc lên xuống tầng cao nha mọi người. Ca trực có xuống kiểm tra thử, sau hai mươi giờ kêu rõ nhất, cửa vẫn đóng mở bình thường nhưng chạy nhanh là nghe tiếng rít nhẹ, khoong biết có khô dầu ray dẫn hướng hay lỏng cáp không nữa. Ban quản lý đã tạo phiếu ⟦NEG:ref_id|YC2026267609⟧ và báo cho nhà thầu bảo trì ⟦NEG:provider_org|Công ty Thang máy Thiên Nam⟧ từ sáng ⟦NEG:non_dob_date|27/09/2026⟧ rồi ạ. Phía nhà thầu hẹn chiều nay cử đội kỹ thuật qua xem xử lý dduowcj luôn hay phải thay linh kiện. Ca chiều nhớ theo dõi cập nhật lại tiến độ lên phiếu này nhé.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000567",
+      "persona_id": null,
+      "tagged_text": "Here is a draft public notice and FAQ covering the updated clinic schedule, general service fees, and booking policy for patients in ⟦NEG:place_name|Da Nang⟧, effective from ⟦NEG:non_dob_date|15/03/2026⟧.\n\nWorking Hours and Schedule\n- Monday to Saturday: 07:30 to 17:30 (lunch break 12:00 to 13:30)\n- Sunday: 08:00 to 12:00 for general consultations only\n\nGeneral Fee Table\n- Standard general checkup: ⟦NEG:amount|67k⟧\n- Specialist consultation: ⟦NEG:amount|150k⟧\n- Basic laboratory panel: ⟦NEG:amount|220k⟧\n\nFrequently Asked Questions\n1. Do I need to book in advance?\nWalk-in visits are welcome, though booking ahead via our toll-free hotline ⟦NEG:hotline|1800779447⟧ helps reduce waiting times, especially on weekend mornings.\n2. What payment methods are accepted?\nThe front desk accepts cash, domestic ATM cards, bank transfers, and QR payments. Official receipts are issued immediately after checkout.\n3. When do the new hours take effect?\nAll updates apply starting ⟦NEG:non_dob_date|15/03/2026⟧ across our ⟦NEG:place_name|Da Nang⟧ clinic locations.\n\nLet me know if you want to adjust any fee items or add insurance instructions before posting.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000569",
+      "persona_id": "p-00909",
+      "tagged_text": "MÃ HS,GIAI ĐOẠN KHÁM,HỌ TÊN,Đ/C THƯỜNG TRÚ,DÂN TỘC,TÔN GIÁO,ĐOÀN THỂ,TRÌNH ĐỘ,KQ KHÁM,GHI CHÚ\n⟦NEG:ref_id|NVQS-2025-0418⟧,Đăng ký sơ tuyển nghĩa vụ,⟦PERSON|NGUYỄN VIẾT VIỆT⟧,\"⟦ADDRESS|262/2/16 Nguyễn Hữu Thọ, phường Tân Thuận Tây, quận 7, TP. Hồ Chí Minh⟧\",⟦ETHNICITY|Kinh⟧,⟦RELIGION|Phật giáo⟧,⟦POLITICAL_VIEW|Đoàn viên⟧,THPT,Chưa kết luận,\"BCHQS phường lập phiếu tiếp nhận hồ sơ tại ⟦NEG:place_name|TP. Hồ Chí Minh⟧ ngày ⟦NEG:non_dob_date|08/04/2025⟧.\"\n⟦NEG:ref_id|NVQS-2025-0419⟧,Đối chiếu bản quét phiếu khám,⟦PERSON#a|NGUYỄN V1ẾT V1ỆT⟧,\"⟦ADDRESS|262/2/16 Nguyễn Hữu Thọ, phường Tân Thuận Tây, quận 7, TP. Hồ Chí Minh⟧\",⟦ETHNICITY|Kinh⟧,⟦RELIGION|Phật giáo⟧,⟦POLITICAL_VIEW|Đoàn viên⟧,THPT,Đang chờ hội đồng,\"Bản nhập từ phiếu quét kiểm tra lý lịch sơ tuyển tại ⟦NEG:place_name|TP. Hồ Chí Minh⟧, hẹn đối chiếu ngày ⟦NEG:non_dob_date|15/04/2025⟧.\"\n⟦NEG:ref_id|NVQS-2025-0420⟧,Tổng hợp hồ sơ nghĩa vụ,⟦PERSON|NGUYỄN VIẾT VIỆT⟧,\"⟦ADDRESS|262/2/16 Nguyễn Hữu Thọ, phường Tân Thuận Tây, quận 7, TP. Hồ Chí Minh⟧\",⟦ETHNICITY|Kinh⟧,⟦RELIGION|Phật giáo⟧,⟦POLITICAL_VIEW|Đoàn viên⟧,THPT,Chờ phân loại,\"Đã chuyển danh sách lưu trữ tại BCHQS phường thuộc ⟦NEG:place_name|TP. Hồ Chí Minh⟧ theo kế hoạch quý hai.\"",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "obfuscated",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000571",
+      "persona_id": "p-01222",
+      "tagged_text": "Chào anh ⟦PERSON|Lê Tiến Bá Quang⟧, em là ⟦PERSON|Trần Mạnh Hùng⟧, ⟦JOB_TITLE|nhân viên giao hàng⟧ thuộc kho giao nhận khu vực ⟦NEG:place_name|Hà Nội⟧.\nEm có gọi vào số điện thoại ⟦PHONE|096-955-8336⟧ hai lần cho đơn hàng ⟦NEG:ref_id|DH5091827⟧ ngày ⟦NEG:non_dob_date|18/05/2025⟧ nhưng không thấy anh nghe máy.\nHệ thống giao nhận vừa lưu tọa độ định vị của em tại ⟦LOCATION|20.9742, 105.7745⟧, anh vui lòng xác nhận giúp em đúng địa chỉ giao hàng là ⟦ADDRESS|số 256 phố Vạn Phúc, phường Phú La, quận Hà Đông, Hà Nội⟧ hay không ạ.\nXin lỗi anh ⟦PERSON|Hùng⟧, lúc nãy máy tôi để chế độ im lặng, địa chỉ ⟦ADDRESS|số 256 phố Vạn Phúc, phường Phú La, quận Hà Đông, Hà Nội⟧ là chính xác rồi, phiền anh chờ tôi năm phút ra cổng nhận hàng.\nVâng ạ, em đang đứng ngay đầu ngõ phía trước, nếu ra chưa thấy thì anh gọi lại vào số điện thoại ⟦PHONE|035-842-1967⟧ giúp em nhé.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8168476996, 8539440340. TAX_CODE, company: 0576485793, 0346293430. CARD_NUMBER: 9704072727230996 (domestic), 4000138100521053 (Visa).
+
+### Item ac-seed-000285
+Card:
+{
+ "axis_card_id": "ac-seed-000285",
+ "fmt": "multi_turn",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "provider_org",
+  "product_code"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI một câu chung rằng SIM trả trước và trả sau khác nhau thế nào về cước, hợp đồng và cách thanh toán"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "679.000đ", "product_code": "MX965N"}
+
+### Item ac-seed-000311
+Card:
+{
+ "axis_card_id": "ac-seed-000311",
+ "fmt": "support_ticket",
+ "domain": "healthcare",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "otp",
+  "hotline",
+  "non_dob_date"
+ ],
+ "scenario": "Thông báo bảo trì ứng dụng đặt lịch khám cuối tuần, khách chưa nhận được mã xác thực sẽ chờ hệ thống mở lại"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"otp": "512720", "hotline": "1900129888", "non_dob_date": "26/01/2026"}

@@ -1,0 +1,164 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8253322820, 8100630715. TAX_CODE, company: 4002784646, 4094670188. CARD_NUMBER: 9704034077909058 (domestic), 4205720315283745 (Visa).
+
+### Item ac-astra-train-000121
+Card:
+{
+ "axis_card_id": "ac-astra-train-000121",
+ "fmt": "sms_zalo",
+ "domain": "telecom",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Gia đình đăng ký lắp internet cáp quang cho căn hộ chung cư, kỹ thuật viên gửi tin nhắn hẹn giờ và ghim vị trí nhà trên bản đồ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00137", "name": "La Văn Giáp", "gender": "male", "birth_year": 1998, "birth_province_code": "036", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000121",
+ "PHONE": "+84347620299",
+ "LOOKALIKES": {
+  "ref_id": "YC2026511462"
+ },
+ "notes": [
+  "The persona's part in this scene: household internet subscriber.",
+  "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+ ]
+}
+
+### Item ac-astra-train-000123
+Card:
+{
+ "axis_card_id": "ac-astra-train-000123",
+ "fmt": "table_csv",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "JOB_TITLE",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "product_code",
+  "non_dob_date"
+ ],
+ "scenario": "Khách hàng làm hồ sơ vay tiêu dùng, điền đơn gồm nơi làm việc, chức danh, thu nhập hằng tháng, tình trạng hôn nhân và địa chỉ thường trú"
+}
+Persona (use it exactly):
+{"persona_id": "p-01763", "name": "Nguyễn Thị Út", "gender": "female", "birth_year": 1976, "birth_province_code": "075", "carrier": "mobifone", "bank": "Sacombank", "occupation": "tư vấn bảo hiểm", "employer": "Công ty CP Bảo hiểm Sông Hồng Việt"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000123",
+ "JOB_TITLE": "tư vấn bảo hiểm",
+ "NATIONAL_ID": "075176606118",
+ "ORG": {
+  "name": "Công ty CP Bảo hiểm Sông Hồng Việt",
+  "TAX_CODE": "0455472503",
+  "PHONE": "+842869023885",
+  "ADDRESS": "27/54 Lạc Long Quân, phường Tân Sơn Hòa, TP. Hồ Chí Minh"
+ },
+ "LOOKALIKES": {
+  "product_code": "KM794",
+  "non_dob_date": "04/06/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Vũ Thị Thư",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1950-11-24",
+   "NATIONAL_ID": "001150810457"
+  },
+  {
+   "relation": "other",
+   "name": "Chu Văn Hòa",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1988-04-13",
+   "NATIONAL_ID": "084088240339"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: consumer loan applicant.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-train-000124
+Card:
+{
+ "axis_card_id": "ac-astra-train-000124",
+ "fmt": "email",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONAL_ID",
+  "EMAIL",
+  "ADDRESS",
+  "PHONE",
+  "ORGANIZATION"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "provider_org"
+ ],
+ "scenario": "Luật sư đại diện thương hiệu gửi thư cảnh báo một gian hàng bán hàng giả, thư nêu tên chủ gian hàng, địa chỉ, căn cước và email liên hệ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00060", "name": "Vũ Lan Dương", "gender": "female", "birth_year": 1990, "birth_province_code": "096", "carrier": "mobifone", "bank": "Sacombank", "occupation": "giao dịch viên ngân hàng", "employer": "Ngân hàng BIDV, chi nhánh Cầu Giấy"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000124",
+ "NATIONAL_ID": "096190525036",
+ "EMAIL": "vu.duong.90@gmail.com",
+ "ADDRESS": "số 178 phố Duy Tân, phường Nghĩa Tân, quận Cầu Giấy, Hà Nội",
+ "PHONE": "+84778740680",
+ "ORGANIZATION": "Ngân hàng BIDV, chi nhánh Cầu Giấy",
+ "LOOKALIKES": {
+  "non_dob_date": "10/04/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: shop owner selling fakes."
+ ]
+}

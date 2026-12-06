@@ -1,0 +1,47 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8312614137, 8828385931. TAX_CODE, company: 3742824585, 0374558470. CARD_NUMBER: 9704036363576384 (domestic), 4210415053646756 (Visa).
+
+### Item ac-astra-test-000054
+Card:
+{
+ "axis_card_id": "ac-astra-test-000054",
+ "fmt": "multi_turn",
+ "domain": "hr",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "JOB_TITLE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "place_name"
+ ],
+ "scenario": "Nhân viên tuyển dụng nhắn Zalo hẹn ứng viên đến phỏng vấn vòng hai, xác nhận họ tên, số điện thoại và vị trí ứng tuyển"
+}
+Persona (use it exactly):
+{"persona_id": "p-00569", "name": "Võ Thùy Hằng", "gender": "female", "birth_year": 2002, "birth_province_code": "001", "carrier": "viettel", "bank": "OCB", "occupation": "nhân viên chăm sóc khách hàng", "employer": "Công ty CP Xây dựng Hải Đăng Xanh"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000054",
+ "PHONE": "+84323034205",
+ "JOB_TITLE": "nhân viên chăm sóc khách hàng",
+ "LOOKALIKES": {
+  "non_dob_date": "28/09/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: interview candidate."
+ ]
+}

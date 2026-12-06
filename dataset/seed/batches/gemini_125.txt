@@ -1,0 +1,61 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8002134476, 8412264302. TAX_CODE, company: 0532870741, 3139973698. CARD_NUMBER: 9704161347210510 (domestic), 4003449988335913 (Visa).
+
+### Item ac-seed-000989
+Card:
+{
+ "axis_card_id": "ac-seed-000989",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "xlong",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "AGE",
+  "ADDRESS",
+  "LOCATION",
+  "DEVICE_ID"
+ ],
+ "negatives_required": [
+  "product_code",
+  "non_dob_date"
+ ],
+ "scenario": "Phụ huynh dán dữ liệu định vị GPS điện thoại của con vào trợ lý AI nhờ phân tích lộ trình đến trường, dữ liệu có tên bé, tuổi, mã thiết bị và tọa độ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01979", "name": "Nguyễn Thúy Hoa", "gender": "female", "birth_year": 2016, "birth_province_code": "079"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000989",
+ "AGE": "10",
+ "ADDRESS": "134/37/12 Lâm Văn Bền, phường Tân Mỹ, TP. Hồ Chí Minh",
+ "DEVICE_ID": "860520112027988",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "parent",
+   "name": "Vương Như Đan",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1987-09-10",
+   "DEVICE_ID": "862810737873157",
+   "PHONE": "+84878466927"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: schoolchild tracked by GPS.",
+  "Write these yourself, fitting the scenario: LOCATION.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+  "The persona is 10 years old. The parent writes or is the contact; the parent's phone is there if the text needs one."
+ ]
+}

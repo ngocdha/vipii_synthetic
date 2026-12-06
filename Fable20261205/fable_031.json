@@ -1,0 +1,65 @@
+{"records": [
+  {
+    "axis_card_id": "ac-seed-000636",
+    "persona_id": "p-01108",
+    "tagged_text": "Shop ơi e là ⟦PERSON|Hồ Khánh Mai⟧ nè, SIM e bị hỏng r, máy báo no service từ hôm ⟦NEG:non_dob_date|3/12⟧ lun á. E restart máy mấy lần r but still ko có sóng, so I think cái SIM nó die thiệt r. E tính ⟦NEG:name_as_word|ngày mai⟧ tầm 9h qua store làm lại SIM, dc hok ạ, can you giữ chỗ cho e trước nha. SĐT cũ của e là ⟦PHONE|0375 984 574⟧, mã KH ⟦OTHER_ID|KH427530362⟧, đang xài gói ⟦NEG:product_code|SD135⟧, CCCD e đuôi ⟦NATIONAL_ID#a|1693⟧, sn ⟦DATE_OF_BIRTH|14/9/2005⟧. Btw do I need to bring CCCD bản gốc hay chụp hình trong đt là dc z? SIM chính chủ tên e lun nha, ko phải tên ba mẹ j hết. Nếu shop cần confirm thì call bạn e là ⟦PERSON|Vy⟧ SĐT ⟦PHONE|0868 317 492⟧ giúp e nha, vì số e h ko nghe gọi dc. Thanks shop nhìu, see you tomorrow nha",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "004305991693"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000650",
+    "persona_id": "p-00374",
+    "tagged_text": "{\n  \"ticket\": \"⟦NEG:ref_id|his-4812⟧\",\n  \"note\": \"dữ liệu seed bảng bệnh nhân cho môi trường test, các cột còn lại bổ sung sau khi review\",\n  \"rows\": [\n    {\"id\": 1, \"value\": \"⟦HEALTH_INSURANCE|dn4525210701041⟧\", \"status\": \"còn hiệu lực\"}\n  ]\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000652",
+    "persona_id": "p-01323",
+    "tagged_text": "2026-12-04 08:14:02,317 INFO [his-sync] Start push batch ⟦NEG:ref_id|GD-20261204-0031⟧ to cong giam dinh ⟦NEG:provider_org|BHXH Viet Nam⟧, tong so 42 ho so\n2026-12-04 08:14:05,902 WARN [his-sync] Response 400 from gateway: ho so bi tu choi, ho ten benh nhan ⟦PERSON|Ngo Van Bao⟧, ma the bao hiem y te ⟦HEALTH_INSURANCE|HC4797911561119⟧, reason: the het han su dung\n2026-12-04 08:14:05,915 INFO [notify] Queue mail thong bao to dia chi thu dien tu ⟦EMAIL|bao.ngo78@gmail.com⟧, template=bhyt_reject\n2026-12-04 08:14:06,440 WARN [his-sync] Rejected again: ho ten benh nhan ⟦PERSON|Nguyen Nhat Hung⟧, ma the bao hiem y te co 5 so cuoi ⟦HEALTH_INSURANCE#a|22617⟧, reason: sai ma noi dang ky kham chua benh ban dau\n2026-12-04 08:14:09,128 ERROR [his-sync] Sync failed for 2/42 records, retry scheduled sau 15 phut; chi tiet xem ticket ⟦NEG:ref_id|INC-58204⟧\n2026-12-04 08:14:09,130 INFO [his-sync] Batch closed, da ghi nhan ket qua vao bang doi soat",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "DN4010133222617"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000656",
+    "persona_id": "p-01170",
+    "tagged_text": "Phiếu hỗ trợ ⟦NEG:ref_id|HT-2026-048213⟧\nKênh: Ứng dụng đặt lịch khám\nChủ đề: Không đặt được lịch nội soi dạ dày\nNgười gửi: ⟦PERSON|Lương Khắc Long⟧\n\nNội dung:\nChào bệnh viện, anh ở dưới ⟦NEG:place_name|Long An⟧ lên khám nên muốn đặt trước lịch nội soi dạ dày sáng thứ Ba tuần sau cho đỡ phải chờ. Mà điền xong hết rồi, bấm xác nhận thì ứng dụng cứ báo ⟦HEALTH_INSURANCE|DN4757558786309⟧ không hợp lệ, anh gõ đi gõ lại ba lần rồi đó, đúng y như trên thẻ luôn. Phần tiền sử anh có ghi ⟦HEALTH|dị ứng penicillin⟧, không biết có phải vì vậy mà nó chặn không nữa. Bên em kiểm tra giúp anh với nha, có gì gọi anh theo ⟦PHONE|058-012-8715⟧, hoặc gửi về ⟦EMAIL|luongklong10@hotmail.com⟧ cũng được, anh hay coi lắm.\n\nPhản hồi từ CSKH:\nDạ em chào anh ⟦PERSON|Long⟧ ạ, em kiểm tra rồi, hồ sơ có đuôi ⟦HEALTH_INSURANCE#a|86309⟧ bị lỗi đồng bộ bên em chứ thẻ của anh vẫn bình thường nha. Em đặt lại lịch giúp anh rồi, tin xác nhận sẽ gửi về ⟦PHONE#b|058-***-8715⟧ trong hôm nay ạ.",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "DN4757558786309"},
+      {"ref": "b", "form": "masked", "disclosed": true, "owner": "person", "normalized": "+84580128715"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000664",
+    "persona_id": "p-01723",
+    "tagged_text": "Chào ⟦NEG:provider_org|TPBank⟧, em là ⟦PERSON|Trần Bá Hoàng Trí⟧, hiện em đang du học ở Úc. Em cần chuyển ⟦NEG:amount|180 triệu⟧ về cho mẹ ở quê, but the app keeps showing an error when I try to confirm.\nLần gần nhất có mã giao dịch ⟦NEG:ref_id|FT26338QK7M2⟧, tiền chưa trừ nhưng lệnh cũng không đi. Could you check it for me and tell me the transfer fee for this amount ạ?\nThông tin để bên mình làm lệnh: số tài khoản nguồn của em là ⟦BANK_ACCOUNT|1975.2858.813⟧. Người nhận: họ tên ⟦PERSON|Huỳnh Thị Khuê⟧, quốc tịch ⟦NATIONALITY|Việt Nam⟧, số tài khoản ⟦BANK_ACCOUNT|5589.0858.9601⟧ tại VietinBank.\nIf you need any more documents, just message me here vì số Việt Nam của em không roaming được. Mẹ em đang chờ tiền để sửa nhà trước Tết nên em mong được xử lý sớm, em cảm ơn.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000668",
+    "persona_id": "p-00035",
+    "tagged_text": "MÃ PHIẾU KHAI BÁO,HỌ VÀ TÊN NGƯỜI LƯU TRÚ,NGÀY ĐẾN,NGÀY ĐI DỰ KIẾN,MỤC ĐÍCH LƯU TRÚ,TRẠNG THÁI\n⟦NEG:ref_id|KBLT-2026-0058341⟧,⟦PERSON|SENGCHANH CHANTHAVONG⟧,⟦NEG:non_dob_date|01/12/2026⟧,⟦NEG:non_dob_date|28/02/2027⟧,Thuê căn hộ để học tập,Đã tiếp nhận",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000672",
+    "persona_id": "p-01567",
+    "tagged_text": "Tiêu đề: Giấy XN tình trạng hôn nhân của chị - nhờ chị check lại trước khi ký\n\nChị ⟦PERSON|Trâm⟧ ơi,\n\nEm bên Tư pháp - Hộ tịch phường đây ạ. Hồ sơ ⟦NEG:ref_id|000.21.H26-261201-0047⟧ của chị em làm xong bản nháp rồi, chị check giúp em mấy thông tin dưới đây, sai chỗ nào reply luôn cho em nhé:\n\n- Họ tên: ⟦PERSON|Hồ Thị Trâm⟧, sn ⟦DATE_OF_BIRTH|10/01/1980⟧, QT ⟦NATIONALITY|Việt Nam⟧\n- Đ/c: ⟦ADDRESS|số 29 phố Lĩnh Nam, phường Định Công, Hà Nội⟧\n- Tình trạng hôn nhân: ⟦MARITAL_STATUS|độc thân⟧\n- Mục đích: kết hôn với anh ⟦PERSON|Julien Martin⟧, QT ⟦NATIONALITY|Pháp⟧\n- HC của chị/anh ấy: ⟦PASSPORT|P0117090⟧/⟦PASSPORT|25WG82361⟧\n\nNếu ok thì sáng ⟦NEG:non_dob_date|08/12/2026⟧ chị qua bộ phận một cửa ký nhận nha, nhớ mang HC bản gốc. Giấy chỉ có giá trị 6 tháng thôi nên anh chị tranh thủ làm thủ tục sớm ạ.\n\nEm cảm ơn chị,\nBộ phận Tư pháp - Hộ tịch, UBND phường Định Công",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000674",
+    "persona_id": "p-01455",
+    "tagged_text": "sơ yếu lý lịch cán bộ\nfull_name: ⟦PERSON|đặng hồng hải⟧\nusername: ⟦USERNAME|hai.danghong⟧\ndob: ⟦DATE_OF_BIRTH|06/01/1996⟧\nparty_admission_date: ⟦NEG:non_dob_date|03/02/2020⟧\nethnicity: ⟦ETHNICITY|kinh⟧\nreligion: ⟦RELIGION|phật giáo⟧\nmarital_status: ⟦MARITAL_STATUS|độc thân⟧\npolitical_status: ⟦POLITICAL_VIEW|đảng viên đảng cộng sản việt nam⟧",
+    "attrs": [],
+    "persona": null
+  }
+]}

@@ -1,0 +1,99 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000273",
+      "persona_id": "p-01388",
+      "tagged_text": "User: AI oi dich giup minh CV thuc tap nay sang tieng Anh nha, deadline ⟦NEG:non_dob_date|20/06/2026⟧. Name: ⟦PERSON|Nguyen Gia Giang⟧, Gender: ⟦GENDER|Nu⟧, Phone/Email: ⟦PHONE|0386061886⟧/⟦EMAIL|giangnguyen08@gmail.com⟧, Address: ⟦ADDRESS|264 duong Hoang Hoa Tham, phuong Tan Binh, TP. Ho Chi Minh⟧.\nAI: Ok ⟦PERSON|Giang⟧, minh dich ngay theo format CV chuan nhe!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000275",
+      "persona_id": "p-01274",
+      "tagged_text": "Chị ơi cho mik hỏi xíu nha, mik là ⟦PERSON|Nguyễn Trọng Thái⟧ quê ⟦NEG:place_name|Thái Bình⟧ mà h ở Đ/c ⟦ADDRESS|84/39/11 Bạch Đằng, phường Gia Định, TP. Hồ Chí Minh⟧, SĐT ⟦PHONE|0969718827⟧ nè. Bên nước ngoài mới gửi về cho mik món kiều hối mã GD ⟦NEG:ref_id|KH26051904⟧, phí nhận nghe nói tầm ⟦NEG:amount|110.000đ⟧ đúng ko chị. Khổ cái STK đuôi ⟦BANK_ACCOUNT#a|5686⟧ bên ⟦NEG:provider_org|TPBank⟧ của mik bị khóa tạm nên mik ko nhận trực tiếp đc, mà số dư trong đó còn mỗi ⟦FINANCIAL_INFO|1,8 triệu đồng⟧, lương tháng có ⟦FINANCIAL_INFO|14 triệu⟧ chưa về nên kẹt lắm lun á. H mik nhờ cô ruột nhận hộ đc hok chị, cô tên ⟦PERSON|Nguyễn Ngọc Xuân⟧, NS ⟦DATE_OF_BIRTH|27/02/1978⟧, SĐT ⟦PHONE|0818515460⟧, STK ⟦BANK_ACCOUNT|62327539⟧ bên ⟦NEG:provider_org|ACB⟧, Đ/c ⟦ADDRESS|số 320 phố Hồ Sen, phường An Biên, TP. Hải Phòng⟧. Ko bít đổi sang cô nhận z có cần giấy tờ j nữa hok, chị xem r báo lại giúp mik sớm nha!",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "89689595686"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000277",
+      "persona_id": null,
+      "tagged_text": "Để tối ưu hóa function tính tiền điện sinh hoạt theo biểu giá bậc thang, anh/chị nên tách riêng bảng đơn giá vào một mảng config thay vì viết nhiều câu lệnh điều kiện lồng nhau. Cách làm này giúp mã nguồn dễ bảo trì và cập nhật nhanh mỗi khi biểu giá thay đổi.\n\nCụ thể, mỗi phần tử trong array sẽ lưu định mức tiêu thụ tối đa của từng bậc cùng mức đơn giá tương ứng. Khi nhận input là sản lượng tiêu thụ trong kỳ và mã gói biểu giá thử nghiệm như ⟦NEG:product_code|GOI820K⟧, vòng lặp chỉ cần tính phần điện năng vượt ngưỡng theo từng bậc rồi cộng dồn thành tổng tiền. Ví dụ với test case giả định cho mức tiêu thụ 100 kWh, kết quả output dự kiến là ⟦NEG:amount|194.000đ⟧ chưa bao gồm thuế.\n\nKhi hiển thị biên nhận mẫu trong giao diện kiểm thử, anh/chị nên giữ nguyên các trường dữ liệu giả dạng ⟦NEG:placeholder|[Mã khách hàng]⟧ và ⟦NEG:placeholder|<họ tên>⟧ nhằm bảo đảm không đưa thông tin thật vào môi trường thử nghiệm.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000279",
+      "persona_id": "p-01996",
+      "tagged_text": "[⟦NEG:non_dob_date|2026-05-14 08:23:11⟧] [LỖI] quầy_lấy_số dòng_máy=⟦NEG:product_code|QLS-420M⟧ trạng_thái=không_khớp_hồ_sơ HT=\"⟦PERSON|trương Phúc quốc Quân⟧\" mã_phiếu=⟦NEG:ref_id|KT26051408⟧ ghi_chú=\"Quầy tiếp đón báo lỗi đọc hồ sơ khám, bộ phận kỹ thuật đã mở phiếu xử lý và kiểm tra cảm biến máy lấy số.\"",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000283",
+      "persona_id": "p-00504",
+      "tagged_text": "A oi huong dan e lam the can cuoc lan dau z, goi ⟦NEG:hotline|19000368⟧ hok dc\nTen mik ⟦PERSON|Tran Trong The Son⟧, e sinh ⟦DATE_OF_BIRTH|14/08/1996⟧, so e ne ⟦PHONE|0876392419⟧\nNha e o ⟦ADDRESS|ap Binh Tien 2, xa Huu Thanh, huyen Duc Hoa, tinh Long An⟧, thay bao so ⟦PHONE#a|0876***419⟧ ko bit dung k a",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84876392419"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000289",
+      "persona_id": "p-01745",
+      "tagged_text": "MÃ_GD,THỜI_GIAN,CHỦ_TK,TÊN_ĐN,IP,MÃ_TB,VỊ_TRÍ,STK_NHẬN,TRẠNG_THÁI,GHI_CHÚ\n⟦NEG:ref_id|GD2605190841⟧,⟦NEG:non_dob_date|2026-05-19 14:22:05⟧,⟦PERSON|NGUYỄN THỊ LỆ⟧,⟦NEG:placeholder|[TÊN_ĐN]⟧,⟦NEG:placeholder|[ĐỊA_CHỈ_IP]⟧,⟦NEG:placeholder|[MÃ_TB]⟧,⟦NEG:placeholder|[VỊ_TRÍ]⟧,⟦NEG:placeholder|[STK_NHẬN]⟧,ĐÃ CHẶN,\"Hệ thống chống gian lận của ⟦NEG:provider_org|VIB⟧ phát alert theo rule kiểm soát risk và tạm dừng lệnh chuyển ⟦NEG:amount|48.500.000đ⟧ do session truy cập bất thường.\"\n⟦NEG:ref_id|GD2605190842⟧,⟦NEG:non_dob_date|2026-05-19 14:27:19⟧,⟦NEG:placeholder|<chủ tài khoản>⟧,⟦NEG:placeholder|***⟧,⟦NEG:placeholder|[ĐỊA_CHỈ_IP]⟧,⟦NEG:placeholder|[MÃ_TB]⟧,⟦NEG:placeholder|[VỊ_TRÍ]⟧,⟦NEG:placeholder|[STK_NHẬN]⟧,ĐÃ CHẶN,\"Bản ghi log ghi nhận nhiều yêu cầu chuyển khoản ⟦NEG:amount|19.200.000đ⟧ liên tiếp vượt ngưỡng an toàn nên hệ thống yêu cầu xác thực bổ sung.\"\n⟦NEG:ref_id|GD2605190845⟧,⟦NEG:non_dob_date|2026-05-19 14:35:40⟧,⟦NEG:placeholder|<chủ tài khoản>⟧,⟦NEG:placeholder|***⟧,⟦NEG:placeholder|[ĐỊA_CHỈ_IP]⟧,⟦NEG:placeholder|[MÃ_TB]⟧,⟦NEG:placeholder|[VỊ_TRÍ]⟧,⟦NEG:placeholder|[STK_NHẬN]⟧,CHỜ XÁC MINH,\"Lệnh chuyển khoản ⟦NEG:amount|75.000.000đ⟧ kích hoạt rule cảnh báo thiết bị lạ và được chuyển sang bộ phận giám sát giao dịch xử lý theo quy trình.\"",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000291",
+      "persona_id": "p-01240",
+      "tagged_text": "Hi a, I just moved here nên hỏi tạm trú nè, gọi ⟦NEG:hotline|19000368⟧ hok dduowcj khoong bít sao. Mik ⟦PERSON|Ngô Thị Giang⟧, cc e đuôi ⟦NATIONAL_ID#a|3417⟧, số e nè ⟦PHONE|0562.082.941⟧ but app shows ⟦PHONE#b|0562***941⟧. Nhà trọ ⟦ADDRESS|88/14/9 Lý Tự Trọng, phường Bến Thành, TP. Hồ Chí Minh⟧, what docs do I need z?",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "019194583417"
+        },
+        {
+          "ref": "b",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84562082941"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000293",
+      "persona_id": "p-01211",
+      "tagged_text": "Hello management team, I recently moved here from ⟦NEG:place_name|Nam Định⟧ to rent a room and would like to complete the temporary residence registration before ⟦NEG:non_dob_date|05/06/2026⟧. I noticed the draft record on the building portal only displays ⟦NATIONAL_ID#a|008 204 *** 110⟧, so I am sending my full details below for you to update the form directly.\n\n⟦PERSON|Phan Công Tiến Nam⟧ - ⟦GENDER|Nam⟧ - ⟦DATE_OF_BIRTH|12/05/2004⟧\n⟦NATIONAL_ID|008 204 845 110⟧/⟦PHONE|0366 721 247⟧\n⟦ADDRESS|95 Tô Vĩnh Diện, phường Mường Thanh, tỉnh Điện Biên⟧\n\nPlease let me know once the paperwork has been submitted to the ward office, or if I need to bring any extra copies when I check in on ⟦NEG:non_dob_date|01/06/2026⟧. Thank you very much!",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "008204845110"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

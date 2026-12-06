@@ -1,0 +1,136 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8711854469, 8084297863. TAX_CODE, company: 3581845990, 3143024075. CARD_NUMBER: 9704032392549922 (domestic), 4257248898647364 (Visa).
+
+### Item ac-astra-testood-000012
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000012",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "HEALTH",
+  "ORGANIZATION",
+  "JOB_TITLE",
+  "EMAIL",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "placeholder",
+  "non_dob_date"
+ ],
+ "scenario": "Nhân viên văn phòng nhờ trợ lý AI viết lại email xin nghỉ phép gửi trưởng phòng cho lịch sự hơn, có tên, chức danh, mã nhân viên và lý do bệnh"
+}
+Persona (use it exactly):
+{"persona_id": "p-00782", "name": "Phan Ánh Hà", "gender": "female", "birth_year": 2001, "birth_province_code": "031", "carrier": "viettel", "bank": "VietinBank", "occupation": "lập trình viên", "employer": "Công ty CP Công nghệ Bình Minh Số"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000012",
+ "ORGANIZATION": "Công ty CP Công nghệ Bình Minh Số",
+ "JOB_TITLE": "lập trình viên",
+ "EMAIL": "ha.phan@gmail.com",
+ "OTHER_ID": {
+  "kind": "mã nhân viên",
+  "value": "NV46722"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "15/09/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: office employee asking leave.",
+  "Write these yourself, fitting the scenario: HEALTH."
+ ]
+}
+
+### Item ac-astra-testood-000013
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000013",
+ "fmt": "ocr",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Thí sinh khai hồ sơ đăng ký xét tuyển đại học, điền họ tên, căn cước, ngày sinh, dân tộc, khu vực ưu tiên và địa chỉ thường trú"
+}
+Persona (use it exactly):
+{"persona_id": "p-00909", "name": "Nguyễn Viết Việt", "gender": "male", "birth_year": 2009, "birth_province_code": "045", "carrier": "vinaphone", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000013",
+ "DATE_OF_BIRTH": "2009-02-24",
+ "NATIONAL_ID": "045209796494",
+ "LOOKALIKES": {
+  "ref_id": "TK2026393213"
+ },
+ "notes": [
+  "The persona's part in this scene: university applicant."
+ ]
+}
+
+### Item ac-astra-testood-000014
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000014",
+ "fmt": "code",
+ "domain": "healthcare",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "name_as_word"
+ ],
+ "scenario": "Dược sĩ nhà thuốc nhắn anh Bình nhắc lấy thuốc huyết áp hằng tháng, anh hỏi huyết áp dạo này có bình thường không và đọc mã bệnh nhân"
+}
+Persona (use it exactly):
+{"persona_id": "p-00963", "name": "Lê Văn Bình", "gender": "male", "birth_year": 1984, "birth_province_code": "001", "carrier": "vinaphone", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000014",
+ "notes": [
+  "The persona's part in this scene: Mr Binh on blood pressure medication."
+ ]
+}

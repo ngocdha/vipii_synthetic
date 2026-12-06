@@ -1,0 +1,65 @@
+{"records": [
+  {
+    "axis_card_id": "ac-seed-000248",
+    "persona_id": "p-01000",
+    "tagged_text": "from: ⟦EMAIL|ahoang.nguyen@gmail.com⟧\nto: tổ hỗ trợ esim\nsubject: nhờ chị check lại esim máy mới, yc ⟦NEG:ref_id|esim-2611-40718⟧\n\nchào chị ⟦PERSON|trâm⟧,\n\nem là ⟦PERSON|nguyễn anh hoàng⟧, sáng nay có chat với chị vụ đổi sang máy mới á. em scan mã qr kích hoạt esim rồi, nhập otp ⟦NEG:otp|518304⟧ cũng báo thành công, mà tới giờ máy vẫn khoong có sóng chị ơi.\n\nem gửi lại thông tin cho chị dễ tra nha:\n- sđt: ⟦PHONE|0839 811 192⟧\n- mã tb: ⟦OTHER_ID|hpg082837989⟧\n- imei máy mới: ⟦DEVICE_ID|865035566209227⟧\n- imei máy cũ (em gỡ sim rồi): ⟦DEVICE_ID|352914087316408⟧\n- email nhận mã qr: ⟦EMAIL|ahoang.nguyen@gmail.com⟧\n\nnếu phải cấp lại qr thì chị gửi về email trên giúp em, cần gì cứ gọi sđt đó, em nghe máy dduowcj cả ngày.\n\ncảm ơn chị nhiều,\n⟦PERSON|hoàng⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000250",
+    "persona_id": "p-00122",
+    "tagged_text": "Bot ơi lọc hđ này thành bảng giúp mk vs nha: bên thuê ⟦ORGANIZATION|Công ty TNHH Thực phẩm Gia Hòa Phát⟧, gói ⟦NEG:product_code|DN129S⟧, ng dùng ⟦PERSON|Thái Ngọc Hồng⟧, chức danh ⟦JOB_TITLE|thiết kế đồ họa⟧, sim giao về ⟦ADDRESS|78/33/12 Nguyễn Trãi, phường Ninh Kiều, TP. Cần Thơ⟧. Cột nào trống thì kệ, ko cần điền j thêm nè",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000252",
+    "persona_id": null,
+    "tagged_text": "tóm tắt giúp mình cái return policy của ⟦NEG:provider_org|điện máy xanh⟧ với, just the conditions and the deadline thôi nha. mình mới mua cái tủ lạnh ⟦NEG:amount|32.700.000 vnd⟧, within 7 days thì đổi trả được đúng ko? if anything is unclear chắc mình gọi ⟦NEG:hotline|1800250312⟧ hỏi luôn",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000254",
+    "persona_id": null,
+    "tagged_text": "Subject: Hỏi về SIM trả trước và trả sau\n\nKính gửi trợ lý,\n\nTôi muốn hỏi SIM trả trước và trả sau của ⟦NEG:provider_org|Viettel⟧ khác nhau thế nào về cước, hợp đồng và cách thanh toán? Gói ⟦NEG:product_code|MX181-A⟧ giá ⟦NEG:amount|207.000đ⟧/tháng thì dduowcj đăng ký theo hình thức nào, có cần ký contract khoong?\n\nTrân trọng.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000258",
+    "persona_id": "p-01725",
+    "tagged_text": "khách: shop ơi máy lọc nước ⟦NEG:product_code|kg10a4⟧ e mới nhận bị móp nguyên 1 bên hông r nè, ảnh e gửi ở trên đó. đơn ⟦NEG:ref_id|dh2611-70493⟧, vận đơn ⟦NEG:ref_id|ghn7k4tq29vn⟧ nha\nshop: dạ shop xem ảnh r ạ, xl a nhìu nha. hệ thống đang hiện ng nhận ⟦PERSON#b|m** d** hải⟧, ⟦PHONE#a|+84 335 *** 996⟧, đúng của a ko ạ\nkhách: đúng r, ⟦PERSON|mạc duy hải⟧, ⟦PHONE|+84 335 145 996⟧. ⟦OTHER_ID|kh82508684⟧ lun cho shop dễ tìm. h đổi máy mới dc ko z\nshop: dạ dc a ⟦PERSON|hải⟧ ơi, shop lên phiếu đổi cho đuôi ⟦OTHER_ID#c|8684⟧ r nha. máy mới giao về chỗ cũ hay chỗ khác ạ\nkhách: chỗ cũ nha, ⟦ADDRESS|203 đường lê văn sỹ, phường bàn cờ, tp. hồ chí minh⟧. bữa đó e ở nhà cả ngày, bên giao hàng tới thì lấy máy móp về lun dùm e\nshop: ok a, 2-3 hum nữa có máy nha, có j shop nt a liền",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "+84335145996"},
+      {"ref": "b", "form": "masked", "disclosed": true, "owner": "person", "normalized": null},
+      {"ref": "c", "form": "partial", "disclosed": true, "owner": "person", "normalized": "KH82508684"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000260",
+    "persona_id": null,
+    "tagged_text": "Tiêu đề: Cổng thanh toán timeout khi gọi dịch vụ ngân hàng\nMô tả: Giao dịch ⟦NEG:ref_id|GD2026379743⟧ trả mã lỗi 504 lúc 14:32:07, sau bước xác thực mã OTP ⟦NEG:otp|724938⟧. Trường số điện thoại trong log hiển thị ⟦NEG:placeholder|[SĐT]⟧, không chứa dữ liệu người dùng. Đề nghị đội kỹ thuật kiểm tra.\nMức ưu tiên: Cao",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000262",
+    "persona_id": null,
+    "tagged_text": "chao ban, minh dang lam mot cai spreadsheet de tinh lai suat tiet kiem ky han ma chua biet viet cong thuc sao cho dung. so lieu toan la gia dinh thoi nha, no real data here. assume so tien gui la ⟦NEG:amount|29.100.000 vnd⟧, ky han 6 thang, lai suat 5,2%/nam, ngay gui la ⟦NEG:non_dob_date|18/02/2026⟧. i want one cell to calculate tien lai cuoi ky va one cell cho ngay dao han. minh nen dung simple interest hay compound, and which function works better trong google sheets, edate hay cong thang ngay? con o ho ten nguoi gui minh de tam la ⟦NEG:placeholder|<ho ten>⟧ va o so tai khoan la ⟦NEG:placeholder|{{stk}}⟧, se dien sau, ban cu giu nguyen may cho do trong cong thuc mau giup minh. thanks ban nhieu!",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000264",
+    "persona_id": "p-01577",
+    "tagged_text": "{\n  \"su_kien\": \"tam_khoa_the\",\n  \"ma_su_kien\": \"⟦NEG:ref_id|SK-20261203-58147⟧\",\n  \"thoi_gian\": \"⟦NEG:non_dob_date|2026-12-03T02:14:37+07:00⟧\",\n  \"khach_hang\": {\n    \"ten_kh\": \"⟦PERSON|Doan Minh Thai⟧\",\n    \"sdt\": \"⟦PHONE|+84 919 840 763⟧\",\n    \"the_dau\": \"⟦CARD_NUMBER#a|24351603⟧\",\n    \"the_cuoi\": \"⟦CARD_NUMBER#a|44852697⟧\"\n  },\n  \"giao_dich_nghi_van\": {\n    \"so_tien\": \"⟦NEG:amount|1.249,00 USD⟧\",\n    \"quoc_gia\": \"Tay Ban Nha\",\n    \"ip\": \"⟦IP_ADDRESS|185.94.37.212⟧\",\n    \"ly_do\": \"Giao dịch nước ngoài bất thường, lệch múi giờ so với lần đăng nhập gần nhất\"\n  },\n  \"tin_nhan_xac_minh\": {\n    \"gui_den\": \"⟦PHONE|+84919840763⟧\",\n    \"noi_dung\": \"⟦NEG:provider_org|ACB⟧: Thẻ ⟦CARD_NUMBER#b|2435 16** **** 2697⟧ tạm khóa do giao dịch ⟦NEG:amount|1.249,00 USD⟧ ở nước ngoài. Nếu Quý khách thực hiện, nhập mã ⟦NEG:otp|381605⟧ trên ứng dụng để mở lại thẻ. Không chia sẻ mã này cho bất kỳ ai.\",\n    \"trang_thai\": \"da_gui\"\n  },\n  \"ghi_chu\": \"Đã ghi log IP ⟦IP_ADDRESS|185.94.37.212⟧, chờ khách xác minh qua SĐT đăng ký. Chưa liên hệ được chủ thẻ ⟦PERSON|Đoàn Minh Thái⟧ lúc 02:20.\"\n}",
+    "attrs": [
+      {"ref": "a", "form": "split", "disclosed": true, "owner": "person", "normalized": "2435160344852697"},
+      {"ref": "b", "form": "masked", "disclosed": true, "owner": "person", "normalized": "2435160344852697"}
+    ],
+    "persona": null
+  }
+]}

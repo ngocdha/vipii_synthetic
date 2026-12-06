@@ -1,0 +1,98 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8493650751, 8633610624. TAX_CODE, company: 0196754714, 3703227264. CARD_NUMBER: 9704439050485432 (domestic), 4039900042111524 (Visa).
+
+### Item ac-seed-000749
+Card:
+{
+ "axis_card_id": "ac-seed-000749",
+ "fmt": "llm_output",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "long",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "CRIMINAL_RECORD",
+  "NATIONAL_ID",
+  "ADDRESS",
+  "FINANCIAL_INFO",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Luật sư dán bản án sơ thẩm của thân chủ vào trợ lý AI nhờ tóm tắt các tình tiết, bản án nêu họ tên bị cáo, án tích cũ, tội danh và nơi cư trú"
+}
+Persona (use it exactly):
+{"persona_id": "p-01722", "name": "Lê Văn Lâm", "gender": "male", "birth_year": 1972, "birth_province_code": "077", "carrier": "mobifone", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000749",
+ "NATIONAL_ID": "077072130391",
+ "ADDRESS": "kiệt 181, 255 Hoàng Văn Thái, phường Hòa Khánh, TP. Đà Nẵng",
+ "DATE_OF_BIRTH": "1972-12-13",
+ "notes": [
+  "The persona's part in this scene: defendant in first-instance verdict.",
+  "Write these yourself, fitting the scenario: CRIMINAL_RECORD, FINANCIAL_INFO."
+ ]
+}
+
+### Item ac-seed-000751
+Card:
+{
+ "axis_card_id": "ac-seed-000751",
+ "fmt": "document",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "CRIMINAL_RECORD",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "amount"
+ ],
+ "scenario": "Người dân điền đơn đề nghị cấp phiếu lý lịch tư pháp số 2 để xin visa đi nước ngoài, khai nhân thân, từng bị kết án hay chưa, kèm số hộ chiếu"
+}
+Persona (use it exactly):
+{"persona_id": "p-01935", "name": "Vũ Thị Thi", "gender": "female", "birth_year": 1976, "birth_province_code": "031", "carrier": "wintel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000751",
+ "NATIONAL_ID": "031176591574",
+ "ORG": {
+  "name": "Công ty CP Thiết bị Y tế Vạn Xuân Thịnh",
+  "TAX_CODE": "3754813757",
+  "PHONE": "+842475642054",
+  "ADDRESS": "252 Nguyễn Chí Thanh, phường Mường Thanh, tỉnh Điện Biên"
+ },
+ "notes": [
+  "The persona's part in this scene: citizen requesting criminal record certificate.",
+  "Write these yourself, fitting the scenario: CRIMINAL_RECORD.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

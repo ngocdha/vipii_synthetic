@@ -1,0 +1,2650 @@
+{
+ "_status": "Gazetteer covering 60 areas across all 34 post-2025 provinces (39 of 63 pre-2025 provinces). Province mergers match Resolution 202/2025/QH15; all post-2025 ward and commune names in 'wards_new' match the June 16, 2025 UBTVQH resolutions, with old-to-new ward mappings in 'ward_merges' on 46 of 60 areas. Streets are paired at old-district level.",
+ "province_merges": {
+  "note": "province_old -> province_new for the 2025 merger to 34 provinces; pairs appear on each area."
+ },
+ "weights": {
+  "hcm": 30,
+  "hn": 26,
+  "central": 10,
+  "city": 22,
+  "rural": 12
+ },
+ "areas": [
+  {
+   "province_old": "TP. Hồ Chí Minh",
+   "province_new": "TP. Hồ Chí Minh",
+   "cccd": "079",
+   "region": "south",
+   "style": "hcm",
+   "district_old": "quận 1",
+   "wards_old": [
+    "phường Bến Nghé",
+    "phường Bến Thành",
+    "phường Đa Kao",
+    "phường Tân Định",
+    "phường Nguyễn Thái Bình",
+    "phường Cầu Ông Lãnh",
+    "phường Cô Giang",
+    "phường Phạm Ngũ Lão",
+    "phường Cầu Kho",
+    "phường Nguyễn Cư Trinh"
+   ],
+   "wards_new": [
+    "phường Sài Gòn",
+    "phường Tân Định",
+    "phường Bến Thành",
+    "phường Cầu Ông Lãnh"
+   ],
+   "streets": [
+    "Lê Lợi",
+    "Nguyễn Huệ",
+    "Lý Tự Trọng",
+    "Pasteur",
+    "Nguyễn Thị Minh Khai",
+    "Trần Hưng Đạo",
+    "Nguyễn Trãi",
+    "Đinh Tiên Hoàng",
+    "Hai Bà Trưng",
+    "Cô Bắc",
+    "Bùi Viện",
+    "Nguyễn Đình Chiểu"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Bến Nghé": "phường Sài Gòn",
+    "phường Đa Kao": "phường Tân Định",
+    "phường Tân Định": "phường Tân Định",
+    "phường Bến Thành": "phường Bến Thành",
+    "phường Phạm Ngũ Lão": "phường Bến Thành",
+    "phường Cầu Ông Lãnh": "phường Cầu Ông Lãnh",
+    "phường Cô Giang": "phường Cầu Ông Lãnh",
+    "phường Cầu Kho": "phường Cầu Ông Lãnh",
+    "phường Nguyễn Cư Trinh": "phường Cầu Ông Lãnh"
+   }
+  },
+  {
+   "province_old": "TP. Hồ Chí Minh",
+   "province_new": "TP. Hồ Chí Minh",
+   "cccd": "079",
+   "region": "south",
+   "style": "hcm",
+   "district_old": "quận 3",
+   "wards_old": [
+    "phường 1",
+    "phường 2",
+    "phường 3",
+    "phường 4",
+    "phường 5",
+    "phường 9",
+    "phường 10",
+    "phường 11",
+    "phường 12",
+    "phường 13",
+    "phường 14",
+    "phường Võ Thị Sáu"
+   ],
+   "wards_new": [
+    "phường Bàn Cờ",
+    "phường Xuân Hòa",
+    "phường Nhiêu Lộc"
+   ],
+   "streets": [
+    "Võ Văn Tần",
+    "Cách Mạng Tháng Tám",
+    "Nam Kỳ Khởi Nghĩa",
+    "Lê Văn Sỹ",
+    "Trần Quốc Thảo",
+    "Kỳ Đồng",
+    "Nguyễn Thông",
+    "Lý Chính Thắng"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường 1": "phường Bàn Cờ",
+    "phường 2": "phường Bàn Cờ",
+    "phường 3": "phường Bàn Cờ",
+    "phường 4": "phường Bàn Cờ",
+    "phường 5": "phường Bàn Cờ",
+    "phường Võ Thị Sáu": "phường Xuân Hòa",
+    "phường 9": "phường Nhiêu Lộc",
+    "phường 10": "phường Nhiêu Lộc",
+    "phường 11": "phường Nhiêu Lộc",
+    "phường 12": "phường Nhiêu Lộc",
+    "phường 13": "phường Nhiêu Lộc",
+    "phường 14": "phường Nhiêu Lộc"
+   }
+  },
+  {
+   "province_old": "TP. Hồ Chí Minh",
+   "province_new": "TP. Hồ Chí Minh",
+   "cccd": "079",
+   "region": "south",
+   "style": "hcm",
+   "district_old": "quận 10",
+   "wards_old": [
+    "phường 1",
+    "phường 2",
+    "phường 4",
+    "phường 5",
+    "phường 6",
+    "phường 7",
+    "phường 8",
+    "phường 9",
+    "phường 10",
+    "phường 11",
+    "phường 12",
+    "phường 13",
+    "phường 14",
+    "phường 15"
+   ],
+   "wards_new": [
+    "phường Diên Hồng",
+    "phường Vườn Lài",
+    "phường Hòa Hưng"
+   ],
+   "streets": [
+    "Ba Tháng Hai",
+    "Sư Vạn Hạnh",
+    "Lý Thường Kiệt",
+    "Thành Thái",
+    "Tô Hiến Thành",
+    "Nguyễn Tri Phương",
+    "Ngô Gia Tự"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường 1": "phường Vườn Lài",
+    "phường 2": "phường Vườn Lài",
+    "phường 4": "phường Vườn Lài",
+    "phường 9": "phường Vườn Lài",
+    "phường 10": "phường Vườn Lài",
+    "phường 6": "phường Diên Hồng",
+    "phường 8": "phường Diên Hồng",
+    "phường 14": "phường Diên Hồng",
+    "phường 12": "phường Hòa Hưng",
+    "phường 13": "phường Hòa Hưng",
+    "phường 15": "phường Hòa Hưng"
+   }
+  },
+  {
+   "province_old": "TP. Hồ Chí Minh",
+   "province_new": "TP. Hồ Chí Minh",
+   "cccd": "079",
+   "region": "south",
+   "style": "hcm",
+   "district_old": "quận Phú Nhuận",
+   "wards_old": [
+    "phường 1",
+    "phường 2",
+    "phường 3",
+    "phường 4",
+    "phường 5",
+    "phường 7",
+    "phường 8",
+    "phường 9",
+    "phường 10",
+    "phường 11",
+    "phường 13",
+    "phường 15",
+    "phường 17"
+   ],
+   "wards_new": [
+    "phường Đức Nhuận",
+    "phường Cầu Kiệu",
+    "phường Phú Nhuận"
+   ],
+   "streets": [
+    "Phan Xích Long",
+    "Hồ Biểu Chánh",
+    "Nguyễn Văn Trỗi",
+    "Phan Đình Phùng",
+    "Huỳnh Văn Bánh",
+    "Đặng Văn Ngữ",
+    "Hoàng Văn Thụ"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường 4": "phường Đức Nhuận",
+    "phường 5": "phường Đức Nhuận",
+    "phường 9": "phường Đức Nhuận",
+    "phường 11": "phường Phú Nhuận",
+    "phường 13": "phường Phú Nhuận",
+    "phường 15": "phường Phú Nhuận",
+    "phường 1": "phường Cầu Kiệu",
+    "phường 2": "phường Cầu Kiệu",
+    "phường 7": "phường Cầu Kiệu"
+   }
+  },
+  {
+   "province_old": "TP. Hồ Chí Minh",
+   "province_new": "TP. Hồ Chí Minh",
+   "cccd": "079",
+   "region": "south",
+   "style": "hcm",
+   "district_old": "quận Bình Thạnh",
+   "wards_old": [
+    "phường 1",
+    "phường 2",
+    "phường 3",
+    "phường 5",
+    "phường 7",
+    "phường 11",
+    "phường 12",
+    "phường 13",
+    "phường 14",
+    "phường 17",
+    "phường 19",
+    "phường 21",
+    "phường 22",
+    "phường 24",
+    "phường 25",
+    "phường 26",
+    "phường 27",
+    "phường 28"
+   ],
+   "wards_new": [
+    "phường Gia Định",
+    "phường Bình Thạnh",
+    "phường Bình Lợi Trung",
+    "phường Thạnh Mỹ Tây",
+    "phường Bình Quới"
+   ],
+   "streets": [
+    "Điện Biên Phủ",
+    "Xô Viết Nghệ Tĩnh",
+    "Nơ Trang Long",
+    "Phan Văn Trị",
+    "Lê Quang Định",
+    "Bạch Đằng",
+    "Nguyễn Xí",
+    "Đinh Bộ Lĩnh",
+    "Nguyễn Văn Đậu"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường 1": "phường Gia Định",
+    "phường 2": "phường Gia Định",
+    "phường 7": "phường Gia Định",
+    "phường 17": "phường Gia Định",
+    "phường 12": "phường Bình Thạnh",
+    "phường 14": "phường Bình Thạnh",
+    "phường 26": "phường Bình Thạnh",
+    "phường 5": "phường Bình Lợi Trung",
+    "phường 11": "phường Bình Lợi Trung",
+    "phường 13": "phường Bình Lợi Trung",
+    "phường 19": "phường Thạnh Mỹ Tây",
+    "phường 22": "phường Thạnh Mỹ Tây",
+    "phường 25": "phường Thạnh Mỹ Tây",
+    "phường 27": "phường Bình Quới",
+    "phường 28": "phường Bình Quới"
+   }
+  },
+  {
+   "province_old": "TP. Hồ Chí Minh",
+   "province_new": "TP. Hồ Chí Minh",
+   "cccd": "079",
+   "region": "south",
+   "style": "hcm",
+   "district_old": "quận Gò Vấp",
+   "wards_old": [
+    "phường 1",
+    "phường 3",
+    "phường 4",
+    "phường 5",
+    "phường 6",
+    "phường 7",
+    "phường 8",
+    "phường 9",
+    "phường 10",
+    "phường 11",
+    "phường 12",
+    "phường 13",
+    "phường 14",
+    "phường 15",
+    "phường 16",
+    "phường 17"
+   ],
+   "wards_new": [
+    "phường Hạnh Thông",
+    "phường An Nhơn",
+    "phường Gò Vấp",
+    "phường An Hội Đông",
+    "phường Thông Tây Hội",
+    "phường An Hội Tây"
+   ],
+   "streets": [
+    "Quang Trung",
+    "Nguyễn Oanh",
+    "Phan Huy Ích",
+    "Lê Đức Thọ",
+    "Nguyễn Kiệm",
+    "Phạm Văn Chiêu",
+    "Thống Nhất",
+    "Dương Quảng Hàm"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường 1": "phường Hạnh Thông",
+    "phường 3": "phường Hạnh Thông",
+    "phường 5": "phường An Nhơn",
+    "phường 6": "phường An Nhơn",
+    "phường 10": "phường Gò Vấp",
+    "phường 17": "phường Gò Vấp",
+    "phường 15": "phường An Hội Đông",
+    "phường 16": "phường An Hội Đông",
+    "phường 8": "phường Thông Tây Hội",
+    "phường 11": "phường Thông Tây Hội",
+    "phường 12": "phường An Hội Tây",
+    "phường 14": "phường An Hội Tây"
+   }
+  },
+  {
+   "province_old": "TP. Hồ Chí Minh",
+   "province_new": "TP. Hồ Chí Minh",
+   "cccd": "079",
+   "region": "south",
+   "style": "hcm",
+   "district_old": "quận Tân Bình",
+   "wards_old": [
+    "phường 1",
+    "phường 2",
+    "phường 3",
+    "phường 4",
+    "phường 5",
+    "phường 6",
+    "phường 7",
+    "phường 8",
+    "phường 9",
+    "phường 10",
+    "phường 11",
+    "phường 12",
+    "phường 13",
+    "phường 14",
+    "phường 15"
+   ],
+   "wards_new": [
+    "phường Tân Sơn Hòa",
+    "phường Tân Sơn Nhất",
+    "phường Tân Hòa",
+    "phường Tân Sơn",
+    "phường Bảy Hiền",
+    "phường Tân Bình"
+   ],
+   "streets": [
+    "Cộng Hòa",
+    "Trường Chinh",
+    "Hoàng Hoa Thám",
+    "Lạc Long Quân",
+    "Âu Cơ",
+    "Phạm Văn Hai",
+    "Bàu Cát",
+    "Nguyễn Hồng Đào"
+   ],
+   "hamlets": []
+  },
+  {
+   "province_old": "TP. Hồ Chí Minh",
+   "province_new": "TP. Hồ Chí Minh",
+   "cccd": "079",
+   "region": "south",
+   "style": "hcm",
+   "district_old": "quận 7",
+   "wards_old": [
+    "phường Tân Phong",
+    "phường Tân Phú",
+    "phường Tân Quy",
+    "phường Tân Kiểng",
+    "phường Tân Hưng",
+    "phường Tân Thuận Đông",
+    "phường Tân Thuận Tây",
+    "phường Phú Mỹ",
+    "phường Phú Thuận",
+    "phường Bình Thuận"
+   ],
+   "wards_new": [
+    "phường Tân Thuận",
+    "phường Phú Thuận",
+    "phường Tân Mỹ",
+    "phường Tân Hưng"
+   ],
+   "streets": [
+    "Nguyễn Thị Thập",
+    "Huỳnh Tấn Phát",
+    "Nguyễn Văn Linh",
+    "Lê Văn Lương",
+    "Nguyễn Hữu Thọ",
+    "Trần Xuân Soạn",
+    "Lâm Văn Bền"
+   ],
+   "hamlets": []
+  },
+  {
+   "province_old": "TP. Hồ Chí Minh",
+   "province_new": "TP. Hồ Chí Minh",
+   "cccd": "079",
+   "region": "south",
+   "style": "rural",
+   "district_old": "huyện Củ Chi",
+   "wards_old": [
+    "xã Tân Thông Hội",
+    "xã Phước Vĩnh An",
+    "xã Tân An Hội",
+    "xã An Nhơn Tây",
+    "xã Trung An",
+    "thị trấn Củ Chi"
+   ],
+   "wards_new": [
+    "xã Củ Chi",
+    "xã Tân An Hội",
+    "xã An Nhơn Tây",
+    "xã Thái Mỹ",
+    "xã Nhuận Đức",
+    "xã Phú Hòa Đông",
+    "xã Bình Mỹ"
+   ],
+   "streets": [],
+   "hamlets": [
+    "ấp Bàu Tre",
+    "ấp Chợ",
+    "ấp Hậu",
+    "ấp Tân Lập",
+    "ấp Xóm Mới",
+    "ấp Bến Đò"
+   ],
+   "ward_merges": {
+    "xã Tân Thông Hội": "xã Củ Chi",
+    "xã Phước Vĩnh An": "xã Củ Chi",
+    "thị trấn Củ Chi": "xã Tân An Hội",
+    "xã Tân An Hội": "xã Tân An Hội",
+    "xã An Nhơn Tây": "xã An Nhơn Tây"
+   }
+  },
+  {
+   "province_old": "Hà Nội",
+   "province_new": "Hà Nội",
+   "cccd": "001",
+   "region": "north",
+   "style": "hn",
+   "district_old": "quận Hoàn Kiếm",
+   "wards_old": [
+    "phường Hàng Bạc",
+    "phường Hàng Bông",
+    "phường Hàng Đào",
+    "phường Cửa Đông",
+    "phường Cửa Nam",
+    "phường Tràng Tiền",
+    "phường Phan Chu Trinh",
+    "phường Lý Thái Tổ",
+    "phường Hàng Trống",
+    "phường Trần Hưng Đạo"
+   ],
+   "wards_new": [
+    "phường Hoàn Kiếm",
+    "phường Cửa Nam"
+   ],
+   "streets": [
+    "Hàng Bài",
+    "Bà Triệu",
+    "Lý Thường Kiệt",
+    "Hai Bà Trưng",
+    "Tràng Thi",
+    "Hàng Bông",
+    "Phan Chu Trinh",
+    "Lý Thái Tổ"
+   ],
+   "hamlets": []
+  },
+  {
+   "province_old": "Hà Nội",
+   "province_new": "Hà Nội",
+   "cccd": "001",
+   "region": "north",
+   "style": "hn",
+   "district_old": "quận Ba Đình",
+   "wards_old": [
+    "phường Điện Biên",
+    "phường Đội Cấn",
+    "phường Giảng Võ",
+    "phường Kim Mã",
+    "phường Liễu Giai",
+    "phường Ngọc Hà",
+    "phường Ngọc Khánh",
+    "phường Phúc Xá",
+    "phường Quán Thánh",
+    "phường Thành Công",
+    "phường Trúc Bạch",
+    "phường Vĩnh Phúc",
+    "phường Cống Vị"
+   ],
+   "wards_new": [
+    "phường Ba Đình",
+    "phường Ngọc Hà",
+    "phường Giảng Võ"
+   ],
+   "streets": [
+    "Đội Cấn",
+    "Kim Mã",
+    "Hoàng Hoa Thám",
+    "Láng Hạ",
+    "Giảng Võ",
+    "Nguyễn Thái Học",
+    "Vạn Bảo",
+    "Linh Lang",
+    "Đào Tấn"
+   ],
+   "hamlets": []
+  },
+  {
+   "province_old": "Hà Nội",
+   "province_new": "Hà Nội",
+   "cccd": "001",
+   "region": "north",
+   "style": "hn",
+   "district_old": "quận Đống Đa",
+   "wards_old": [
+    "phường Cát Linh",
+    "phường Hàng Bột",
+    "phường Khâm Thiên",
+    "phường Kim Liên",
+    "phường Láng Hạ",
+    "phường Láng Thượng",
+    "phường Nam Đồng",
+    "phường Ô Chợ Dừa",
+    "phường Phương Mai",
+    "phường Quang Trung",
+    "phường Thịnh Quang",
+    "phường Trung Liệt",
+    "phường Văn Miếu"
+   ],
+   "wards_new": [
+    "phường Đống Đa",
+    "phường Kim Liên",
+    "phường Văn Miếu - Quốc Tử Giám",
+    "phường Láng",
+    "phường Ô Chợ Dừa"
+   ],
+   "streets": [
+    "Tôn Đức Thắng",
+    "Xã Đàn",
+    "Chùa Bộc",
+    "Thái Hà",
+    "Tây Sơn",
+    "Nguyễn Lương Bằng",
+    "Trường Chinh",
+    "Phạm Ngọc Thạch",
+    "Khâm Thiên"
+   ],
+   "hamlets": []
+  },
+  {
+   "province_old": "Hà Nội",
+   "province_new": "Hà Nội",
+   "cccd": "001",
+   "region": "north",
+   "style": "hn",
+   "district_old": "quận Cầu Giấy",
+   "wards_old": [
+    "phường Dịch Vọng",
+    "phường Dịch Vọng Hậu",
+    "phường Mai Dịch",
+    "phường Nghĩa Đô",
+    "phường Nghĩa Tân",
+    "phường Quan Hoa",
+    "phường Trung Hòa",
+    "phường Yên Hòa"
+   ],
+   "wards_new": [
+    "phường Nghĩa Đô",
+    "phường Yên Hòa",
+    "phường Cầu Giấy"
+   ],
+   "streets": [
+    "Xuân Thủy",
+    "Cầu Giấy",
+    "Trần Thái Tông",
+    "Duy Tân",
+    "Nguyễn Phong Sắc",
+    "Hoàng Quốc Việt",
+    "Trần Duy Hưng",
+    "Trung Kính"
+   ],
+   "hamlets": []
+  },
+  {
+   "province_old": "Hà Nội",
+   "province_new": "Hà Nội",
+   "cccd": "001",
+   "region": "north",
+   "style": "hn",
+   "district_old": "quận Hai Bà Trưng",
+   "wards_old": [
+    "phường Bách Khoa",
+    "phường Bạch Mai",
+    "phường Đồng Tâm",
+    "phường Lê Đại Hành",
+    "phường Minh Khai",
+    "phường Thanh Nhàn",
+    "phường Trương Định",
+    "phường Vĩnh Tuy",
+    "phường Quỳnh Mai",
+    "phường Bạch Đằng"
+   ],
+   "wards_new": [
+    "phường Hai Bà Trưng",
+    "phường Bạch Mai",
+    "phường Vĩnh Tuy"
+   ],
+   "streets": [
+    "Bạch Mai",
+    "Minh Khai",
+    "Đại Cồ Việt",
+    "Lò Đúc",
+    "Trần Khát Chân",
+    "Phố Huế",
+    "Tạ Quang Bửu",
+    "Kim Ngưu"
+   ],
+   "hamlets": []
+  },
+  {
+   "province_old": "Hà Nội",
+   "province_new": "Hà Nội",
+   "cccd": "001",
+   "region": "north",
+   "style": "hn",
+   "district_old": "quận Thanh Xuân",
+   "wards_old": [
+    "phường Hạ Đình",
+    "phường Khương Đình",
+    "phường Khương Mai",
+    "phường Khương Trung",
+    "phường Nhân Chính",
+    "phường Phương Liệt",
+    "phường Thanh Xuân Bắc",
+    "phường Thanh Xuân Nam",
+    "phường Thanh Xuân Trung",
+    "phường Thượng Đình"
+   ],
+   "wards_new": [
+    "phường Thanh Xuân",
+    "phường Khương Đình",
+    "phường Phương Liệt"
+   ],
+   "streets": [
+    "Nguyễn Trãi",
+    "Khuất Duy Tiến",
+    "Lê Văn Lương",
+    "Vũ Trọng Phụng",
+    "Nguyễn Tuân",
+    "Hoàng Văn Thái",
+    "Giải Phóng"
+   ],
+   "hamlets": []
+  },
+  {
+   "province_old": "Hà Nội",
+   "province_new": "Hà Nội",
+   "cccd": "001",
+   "region": "north",
+   "style": "hn",
+   "district_old": "quận Hoàng Mai",
+   "wards_old": [
+    "phường Đại Kim",
+    "phường Định Công",
+    "phường Giáp Bát",
+    "phường Hoàng Liệt",
+    "phường Hoàng Văn Thụ",
+    "phường Lĩnh Nam",
+    "phường Mai Động",
+    "phường Tân Mai",
+    "phường Thịnh Liệt",
+    "phường Tương Mai",
+    "phường Vĩnh Hưng",
+    "phường Yên Sở"
+   ],
+   "wards_new": [
+    "phường Yên Sở",
+    "phường Hoàng Mai",
+    "phường Lĩnh Nam",
+    "phường Vĩnh Hưng",
+    "phường Tương Mai",
+    "phường Định Công",
+    "phường Hoàng Liệt"
+   ],
+   "streets": [
+    "Giải Phóng",
+    "Tam Trinh",
+    "Lĩnh Nam",
+    "Nguyễn Xiển",
+    "Trương Định",
+    "Kim Đồng",
+    "Tân Mai"
+   ],
+   "hamlets": []
+  },
+  {
+   "province_old": "Hà Nội",
+   "province_new": "Hà Nội",
+   "cccd": "001",
+   "region": "north",
+   "style": "hn",
+   "district_old": "quận Hà Đông",
+   "wards_old": [
+    "phường Văn Quán",
+    "phường Mộ Lao",
+    "phường La Khê",
+    "phường Phú La",
+    "phường Yên Nghĩa",
+    "phường Dương Nội",
+    "phường Kiến Hưng",
+    "phường Vạn Phúc",
+    "phường Quang Trung",
+    "phường Hà Cầu"
+   ],
+   "wards_new": [
+    "phường Hà Đông",
+    "phường Dương Nội",
+    "phường Yên Nghĩa",
+    "phường Phú Lương",
+    "phường Kiến Hưng"
+   ],
+   "streets": [
+    "Quang Trung",
+    "Trần Phú",
+    "Nguyễn Khuyến",
+    "Tố Hữu",
+    "Lê Trọng Tấn",
+    "Vạn Phúc",
+    "Phùng Hưng"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Vạn Phúc": "phường Hà Đông",
+    "phường Quang Trung": "phường Hà Đông",
+    "phường Hà Cầu": "phường Hà Đông",
+    "phường La Khê": "phường Hà Đông",
+    "phường Văn Quán": "phường Hà Đông",
+    "phường Mộ Lao": "phường Hà Đông",
+    "phường Dương Nội": "phường Dương Nội",
+    "phường Phú La": "phường Dương Nội",
+    "phường Yên Nghĩa": "phường Yên Nghĩa",
+    "phường Kiến Hưng": "phường Kiến Hưng"
+   }
+  },
+  {
+   "province_old": "Hà Nội",
+   "province_new": "Hà Nội",
+   "cccd": "001",
+   "region": "north",
+   "style": "rural",
+   "district_old": "huyện Đông Anh",
+   "wards_old": [
+    "xã Kim Chung",
+    "xã Uy Nỗ",
+    "xã Hải Bối",
+    "xã Vĩnh Ngọc",
+    "xã Nguyên Khê",
+    "xã Cổ Loa",
+    "thị trấn Đông Anh"
+   ],
+   "wards_new": [
+    "xã Đông Anh",
+    "xã Thư Lâm",
+    "xã Phúc Thịnh",
+    "xã Thiên Lộc",
+    "xã Vĩnh Thanh"
+   ],
+   "streets": [],
+   "hamlets": [
+    "thôn Đoài",
+    "thôn Bầu",
+    "thôn Nhuế",
+    "thôn Cổ Điển",
+    "xóm Chợ",
+    "thôn Đông"
+   ],
+   "ward_merges": {
+    "xã Cổ Loa": "xã Đông Anh",
+    "xã Uy Nỗ": "xã Đông Anh",
+    "xã Vĩnh Ngọc": "xã Đông Anh",
+    "thị trấn Đông Anh": "xã Đông Anh",
+    "xã Nguyên Khê": "xã Phúc Thịnh"
+   }
+  },
+  {
+   "province_old": "TP. Đà Nẵng",
+   "province_new": "TP. Đà Nẵng",
+   "cccd": "048",
+   "region": "central",
+   "style": "central",
+   "district_old": "quận Hải Châu",
+   "wards_old": [
+    "phường Hải Châu 1",
+    "phường Hải Châu 2",
+    "phường Thạch Thang",
+    "phường Thanh Bình",
+    "phường Thuận Phước",
+    "phường Hòa Thuận Đông",
+    "phường Hòa Thuận Tây",
+    "phường Bình Hiên",
+    "phường Bình Thuận",
+    "phường Nam Dương",
+    "phường Phước Ninh",
+    "phường Hòa Cường Bắc",
+    "phường Hòa Cường Nam"
+   ],
+   "wards_new": [
+    "phường Hải Châu",
+    "phường Hòa Cường"
+   ],
+   "streets": [
+    "Lê Duẩn",
+    "Nguyễn Văn Linh",
+    "Trần Phú",
+    "Bạch Đằng",
+    "Hùng Vương",
+    "Ông Ích Khiêm",
+    "Núi Thành",
+    "Hoàng Diệu",
+    "2 Tháng 9"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Bình Thuận": "phường Hòa Cường",
+    "phường Hòa Thuận Tây": "phường Hòa Cường",
+    "phường Hòa Cường Nam": "phường Hòa Cường",
+    "phường Hòa Cường Bắc": "phường Hòa Cường",
+    "phường Hải Châu 1": "phường Hải Châu",
+    "phường Hải Châu 2": "phường Hải Châu",
+    "phường Thạch Thang": "phường Hải Châu",
+    "phường Thanh Bình": "phường Hải Châu",
+    "phường Thuận Phước": "phường Hải Châu",
+    "phường Phước Ninh": "phường Hải Châu"
+   }
+  },
+  {
+   "province_old": "TP. Đà Nẵng",
+   "province_new": "TP. Đà Nẵng",
+   "cccd": "048",
+   "region": "central",
+   "style": "central",
+   "district_old": "quận Thanh Khê",
+   "wards_old": [
+    "phường An Khê",
+    "phường Chính Gián",
+    "phường Hòa Khê",
+    "phường Tam Thuận",
+    "phường Tân Chính",
+    "phường Thạc Gián",
+    "phường Thanh Khê Đông",
+    "phường Thanh Khê Tây",
+    "phường Vĩnh Trung",
+    "phường Xuân Hà"
+   ],
+   "wards_new": [
+    "phường Thanh Khê"
+   ],
+   "streets": [
+    "Điện Biên Phủ",
+    "Trần Cao Vân",
+    "Hà Huy Tập",
+    "Lê Độ",
+    "Nguyễn Tất Thành",
+    "Thái Thị Bôi"
+   ],
+   "hamlets": []
+  },
+  {
+   "province_old": "TP. Đà Nẵng",
+   "province_new": "TP. Đà Nẵng",
+   "cccd": "048",
+   "region": "central",
+   "style": "central",
+   "district_old": "quận Sơn Trà",
+   "wards_old": [
+    "phường An Hải Bắc",
+    "phường An Hải Đông",
+    "phường An Hải Tây",
+    "phường Mân Thái",
+    "phường Nại Hiên Đông",
+    "phường Phước Mỹ",
+    "phường Thọ Quang"
+   ],
+   "wards_new": [
+    "phường An Hải",
+    "phường Sơn Trà"
+   ],
+   "streets": [
+    "Ngô Quyền",
+    "Võ Văn Kiệt",
+    "Phạm Văn Đồng",
+    "Hồ Nghinh",
+    "Lê Hữu Trác",
+    "Nguyễn Công Trứ"
+   ],
+   "hamlets": []
+  },
+  {
+   "province_old": "TP. Đà Nẵng",
+   "province_new": "TP. Đà Nẵng",
+   "cccd": "048",
+   "region": "central",
+   "style": "central",
+   "district_old": "quận Liên Chiểu",
+   "wards_old": [
+    "phường Hòa Khánh Bắc",
+    "phường Hòa Khánh Nam",
+    "phường Hòa Minh",
+    "phường Hòa Hiệp Bắc",
+    "phường Hòa Hiệp Nam"
+   ],
+   "wards_new": [
+    "phường Hòa Khánh",
+    "phường Hải Vân",
+    "phường Liên Chiểu"
+   ],
+   "streets": [
+    "Tôn Đức Thắng",
+    "Nguyễn Lương Bằng",
+    "Âu Cơ",
+    "Hoàng Văn Thái",
+    "Nam Cao"
+   ],
+   "hamlets": []
+  },
+  {
+   "province_old": "TP. Hải Phòng",
+   "province_new": "TP. Hải Phòng",
+   "cccd": "031",
+   "region": "north",
+   "style": "hn",
+   "district_old": "quận Lê Chân",
+   "wards_old": [
+    "phường An Biên",
+    "phường An Dương",
+    "phường Cát Dài",
+    "phường Dư Hàng",
+    "phường Hàng Kênh",
+    "phường Kênh Dương",
+    "phường Lam Sơn",
+    "phường Nghĩa Xá",
+    "phường Trại Cau",
+    "phường Vĩnh Niệm"
+   ],
+   "wards_new": [
+    "phường Lê Chân",
+    "phường An Biên"
+   ],
+   "streets": [
+    "Tô Hiệu",
+    "Nguyễn Đức Cảnh",
+    "Hai Bà Trưng",
+    "Tôn Đức Thắng",
+    "Thiên Lôi",
+    "Chợ Hàng",
+    "Hồ Sen"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Hàng Kênh": "phường Lê Chân",
+    "phường Kênh Dương": "phường Lê Chân",
+    "phường Vĩnh Niệm": "phường Lê Chân",
+    "phường An Dương": "phường An Biên",
+    "phường An Biên": "phường An Biên"
+   }
+  },
+  {
+   "province_old": "TP. Hải Phòng",
+   "province_new": "TP. Hải Phòng",
+   "cccd": "031",
+   "region": "north",
+   "style": "hn",
+   "district_old": "quận Ngô Quyền",
+   "wards_old": [
+    "phường Cầu Đất",
+    "phường Đằng Giang",
+    "phường Đông Khê",
+    "phường Gia Viên",
+    "phường Lạch Tray",
+    "phường Lạc Viên",
+    "phường Máy Chai",
+    "phường Vạn Mỹ"
+   ],
+   "wards_new": [
+    "phường Gia Viên",
+    "phường Ngô Quyền"
+   ],
+   "streets": [
+    "Lạch Tray",
+    "Lê Lợi",
+    "Đà Nẵng",
+    "Trần Phú",
+    "Văn Cao",
+    "Nguyễn Trãi",
+    "Lê Lai"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Máy Chai": "phường Ngô Quyền",
+    "phường Vạn Mỹ": "phường Ngô Quyền",
+    "phường Đằng Giang": "phường Gia Viên",
+    "phường Gia Viên": "phường Gia Viên",
+    "phường Cầu Đất": "phường Gia Viên",
+    "phường Lạch Tray": "phường Gia Viên",
+    "phường Đông Khê": "phường Gia Viên"
+   }
+  },
+  {
+   "province_old": "TP. Cần Thơ",
+   "province_new": "TP. Cần Thơ",
+   "cccd": "092",
+   "region": "south",
+   "style": "hcm",
+   "district_old": "quận Ninh Kiều",
+   "wards_old": [
+    "phường An Bình",
+    "phường An Cư",
+    "phường An Hòa",
+    "phường An Khánh",
+    "phường An Nghiệp",
+    "phường An Phú",
+    "phường Cái Khế",
+    "phường Hưng Lợi",
+    "phường Tân An",
+    "phường Thới Bình",
+    "phường Xuân Khánh"
+   ],
+   "wards_new": [
+    "phường Ninh Kiều",
+    "phường Cái Khế",
+    "phường Tân An",
+    "phường An Bình"
+   ],
+   "streets": [
+    "30 Tháng 4",
+    "3 Tháng 2",
+    "Nguyễn Văn Cừ",
+    "Mậu Thân",
+    "Trần Hưng Đạo",
+    "Hòa Bình",
+    "Nguyễn Trãi",
+    "Lý Tự Trọng"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Tân An": "phường Ninh Kiều",
+    "phường Thới Bình": "phường Ninh Kiều",
+    "phường Xuân Khánh": "phường Ninh Kiều",
+    "phường An Hòa": "phường Cái Khế",
+    "phường Cái Khế": "phường Cái Khế",
+    "phường An Khánh": "phường Tân An",
+    "phường Hưng Lợi": "phường Tân An",
+    "phường An Bình": "phường An Bình"
+   }
+  },
+  {
+   "province_old": "tỉnh Nam Định",
+   "province_new": "tỉnh Ninh Bình",
+   "cccd": "036",
+   "region": "north",
+   "style": "rural",
+   "district_old": "huyện Hải Hậu",
+   "wards_old": [
+    "xã Hải Minh",
+    "xã Hải Anh",
+    "xã Hải Hưng",
+    "xã Hải Phương",
+    "xã Hải Tân",
+    "thị trấn Yên Định",
+    "thị trấn Cồn"
+   ],
+   "wards_new": [
+    "xã Hải Hậu",
+    "xã Hải Anh",
+    "xã Hải Tiến",
+    "xã Hải Hưng",
+    "xã Hải An"
+   ],
+   "streets": [],
+   "hamlets": [
+    "xóm 3",
+    "xóm 7",
+    "xóm 12",
+    "xóm Tây",
+    "xóm Đông",
+    "xóm Trung"
+   ],
+   "ward_merges": {
+    "thị trấn Yên Định": "xã Hải Hậu",
+    "xã Hải Anh": "xã Hải Anh",
+    "xã Hải Hưng": "xã Hải Hưng"
+   }
+  },
+  {
+   "province_old": "tỉnh Thanh Hóa",
+   "province_new": "tỉnh Thanh Hóa",
+   "cccd": "038",
+   "region": "north",
+   "style": "rural",
+   "district_old": "huyện Hoằng Hóa",
+   "wards_old": [
+    "xã Hoằng Đạo",
+    "xã Hoằng Thắng",
+    "xã Hoằng Phụ",
+    "xã Hoằng Trường",
+    "xã Hoằng Tiến",
+    "thị trấn Bút Sơn"
+   ],
+   "wards_new": [
+    "xã Hoằng Hóa",
+    "xã Hoằng Tiến",
+    "xã Hoằng Thanh",
+    "xã Hoằng Lộc",
+    "xã Hoằng Châu"
+   ],
+   "streets": [],
+   "hamlets": [
+    "thôn 2",
+    "thôn 5",
+    "thôn Bắc",
+    "thôn Nam",
+    "thôn Trung",
+    "thôn Đông Thành"
+   ],
+   "ward_merges": {
+    "thị trấn Bút Sơn": "xã Hoằng Hóa",
+    "xã Hoằng Đạo": "xã Hoằng Hóa",
+    "xã Hoằng Trường": "xã Hoằng Tiến",
+    "xã Hoằng Tiến": "xã Hoằng Tiến",
+    "xã Hoằng Phụ": "xã Hoằng Thanh",
+    "xã Hoằng Thắng": "xã Hoằng Châu"
+   }
+  },
+  {
+   "province_old": "tỉnh Nghệ An",
+   "province_new": "tỉnh Nghệ An",
+   "cccd": "040",
+   "region": "central",
+   "style": "rural",
+   "district_old": "huyện Diễn Châu",
+   "wards_old": [
+    "xã Diễn Kỷ",
+    "xã Diễn Hồng",
+    "xã Diễn Thành",
+    "xã Diễn Ngọc",
+    "xã Diễn Hải",
+    "thị trấn Diễn Châu"
+   ],
+   "wards_new": [
+    "xã Diễn Châu",
+    "xã Đức Châu",
+    "xã Quảng Châu",
+    "xã Hải Châu",
+    "xã Tân Châu",
+    "xã An Châu",
+    "xã Minh Châu",
+    "xã Hùng Châu"
+   ],
+   "streets": [],
+   "hamlets": [
+    "xóm 4",
+    "xóm 9",
+    "xóm Đông Kỷ",
+    "xóm Trung Hồng",
+    "xóm Hải Đông"
+   ],
+   "ward_merges": {
+    "xã Diễn Hồng": "xã Đức Châu",
+    "xã Diễn Kỷ": "xã Đức Châu",
+    "xã Diễn Thành": "xã Diễn Châu",
+    "thị trấn Diễn Châu": "xã Diễn Châu"
+   }
+  },
+  {
+   "province_old": "tỉnh Nghệ An",
+   "province_new": "tỉnh Nghệ An",
+   "cccd": "040",
+   "region": "central",
+   "style": "city",
+   "district_old": "thành phố Vinh",
+   "wards_old": [
+    "phường Bến Thủy",
+    "phường Hưng Bình",
+    "phường Lê Lợi",
+    "phường Trường Thi",
+    "phường Hà Huy Tập",
+    "phường Quán Bàu",
+    "phường Hưng Dũng"
+   ],
+   "wards_new": [
+    "phường Trường Vinh",
+    "phường Thành Vinh",
+    "phường Vinh Hưng",
+    "phường Vinh Phú",
+    "phường Vinh Lộc"
+   ],
+   "streets": [
+    "Nguyễn Văn Cừ",
+    "Lê Hồng Phong",
+    "Quang Trung",
+    "Nguyễn Thị Minh Khai",
+    "Trần Phú",
+    "Lê Lợi",
+    "Hà Huy Tập"
+   ],
+   "hamlets": []
+  },
+  {
+   "province_old": "tỉnh Thừa Thiên Huế",
+   "province_new": "TP. Huế",
+   "cccd": "046",
+   "region": "central",
+   "style": "city",
+   "district_old": "thành phố Huế",
+   "wards_old": [
+    "phường Vĩnh Ninh",
+    "phường Phú Hội",
+    "phường Phú Nhuận",
+    "phường An Cựu",
+    "phường Vỹ Dạ",
+    "phường Xuân Phú",
+    "phường Tây Lộc",
+    "phường Thuận Hòa",
+    "phường Kim Long"
+   ],
+   "wards_new": [
+    "phường Thuận Hóa",
+    "phường Phú Xuân",
+    "phường Vỹ Dạ",
+    "phường An Cựu",
+    "phường Thủy Xuân",
+    "phường Kim Long"
+   ],
+   "streets": [
+    "Lê Lợi",
+    "Hùng Vương",
+    "Bà Triệu",
+    "Nguyễn Huệ",
+    "Trần Hưng Đạo",
+    "Đống Đa",
+    "Bến Nghé"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Vĩnh Ninh": "phường Thuận Hóa",
+    "phường Phú Hội": "phường Thuận Hóa",
+    "phường Phú Nhuận": "phường Thuận Hóa",
+    "phường Tây Lộc": "phường Phú Xuân",
+    "phường Thuận Hòa": "phường Phú Xuân",
+    "phường Vỹ Dạ": "phường Vỹ Dạ",
+    "phường Xuân Phú": "phường Vỹ Dạ",
+    "phường An Cựu": "phường An Cựu",
+    "phường Kim Long": "phường Kim Long"
+   }
+  },
+  {
+   "province_old": "tỉnh Đồng Nai",
+   "province_new": "tỉnh Đồng Nai",
+   "cccd": "075",
+   "region": "south",
+   "style": "city",
+   "district_old": "thành phố Biên Hòa",
+   "wards_old": [
+    "phường Tân Mai",
+    "phường Tân Hiệp",
+    "phường Trảng Dài",
+    "phường Long Bình",
+    "phường Tam Hiệp",
+    "phường Quyết Thắng",
+    "phường Hố Nai",
+    "phường Tân Phong",
+    "phường Bửu Long"
+   ],
+   "wards_new": [
+    "phường Biên Hòa",
+    "phường Trấn Biên",
+    "phường Tam Hiệp",
+    "phường Long Bình",
+    "phường Trảng Dài",
+    "phường Hố Nai",
+    "phường Long Hưng"
+   ],
+   "streets": [
+    "Phạm Văn Thuận",
+    "Đồng Khởi",
+    "Nguyễn Ái Quốc",
+    "Võ Thị Sáu",
+    "Phan Trung",
+    "Bùi Văn Hòa"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Tân Mai": "phường Tam Hiệp",
+    "phường Tân Hiệp": "phường Tam Hiệp",
+    "phường Tam Hiệp": "phường Tam Hiệp",
+    "phường Hố Nai": "phường Long Bình",
+    "phường Long Bình": "phường Long Bình",
+    "phường Trảng Dài": "phường Trảng Dài",
+    "phường Bửu Long": "phường Trấn Biên"
+   }
+  },
+  {
+   "province_old": "tỉnh Bình Dương",
+   "province_new": "TP. Hồ Chí Minh",
+   "cccd": "074",
+   "region": "south",
+   "style": "city",
+   "district_old": "thành phố Thủ Dầu Một",
+   "wards_old": [
+    "phường Phú Cường",
+    "phường Hiệp Thành",
+    "phường Phú Hòa",
+    "phường Phú Lợi",
+    "phường Chánh Nghĩa",
+    "phường Định Hòa",
+    "phường Phú Mỹ",
+    "phường Hòa Phú"
+   ],
+   "wards_new": [
+    "phường Phú Lợi",
+    "phường Thủ Dầu Một",
+    "phường Bình Dương",
+    "phường Chánh Hiệp",
+    "phường Phú An"
+   ],
+   "streets": [
+    "Đại lộ Bình Dương",
+    "Yersin",
+    "Cách Mạng Tháng Tám",
+    "Phú Lợi",
+    "Huỳnh Văn Lũy",
+    "Lê Hồng Phong"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Phú Cường": "phường Thủ Dầu Một",
+    "phường Chánh Nghĩa": "phường Thủ Dầu Một",
+    "phường Phú Hòa": "phường Phú Lợi",
+    "phường Phú Lợi": "phường Phú Lợi",
+    "phường Hiệp Thành": "phường Phú Lợi",
+    "phường Phú Mỹ": "phường Bình Dương",
+    "phường Hòa Phú": "phường Bình Dương",
+    "phường Định Hòa": "phường Chánh Hiệp"
+   }
+  },
+  {
+   "province_old": "tỉnh Khánh Hòa",
+   "province_new": "tỉnh Khánh Hòa",
+   "cccd": "056",
+   "region": "central",
+   "style": "city",
+   "district_old": "thành phố Nha Trang",
+   "wards_old": [
+    "phường Lộc Thọ",
+    "phường Phước Hải",
+    "phường Phước Long",
+    "phường Vĩnh Hải",
+    "phường Vĩnh Phước",
+    "phường Tân Lập",
+    "phường Phương Sài",
+    "phường Vĩnh Nguyên"
+   ],
+   "wards_new": [
+    "phường Nha Trang",
+    "phường Bắc Nha Trang",
+    "phường Tây Nha Trang",
+    "phường Nam Nha Trang"
+   ],
+   "streets": [
+    "Trần Phú",
+    "Nguyễn Thị Minh Khai",
+    "Lê Hồng Phong",
+    "2 Tháng 4",
+    "23 Tháng 10",
+    "Yersin",
+    "Ngô Gia Tự"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Vĩnh Hải": "phường Bắc Nha Trang",
+    "phường Vĩnh Phước": "phường Bắc Nha Trang",
+    "phường Phương Sài": "phường Tây Nha Trang"
+   }
+  },
+  {
+   "province_old": "tỉnh Lâm Đồng",
+   "province_new": "tỉnh Lâm Đồng",
+   "cccd": "068",
+   "region": "central",
+   "style": "city",
+   "district_old": "thành phố Đà Lạt",
+   "wards_old": [
+    "phường 1",
+    "phường 2",
+    "phường 3",
+    "phường 4",
+    "phường 5",
+    "phường 6",
+    "phường 7",
+    "phường 8",
+    "phường 9",
+    "phường 10",
+    "phường 11",
+    "phường 12"
+   ],
+   "wards_new": [
+    "phường Xuân Hương - Đà Lạt",
+    "phường Cam Ly - Đà Lạt",
+    "phường Lâm Viên - Đà Lạt",
+    "phường Xuân Trường - Đà Lạt",
+    "phường Lang Biang - Đà Lạt"
+   ],
+   "streets": [
+    "Phan Đình Phùng",
+    "Bùi Thị Xuân",
+    "Trần Phú",
+    "Hai Bà Trưng",
+    "Nguyễn Văn Trỗi",
+    "Hoàng Diệu",
+    "3 Tháng 2"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường 1": "phường Xuân Hương - Đà Lạt",
+    "phường 2": "phường Xuân Hương - Đà Lạt",
+    "phường 3": "phường Xuân Hương - Đà Lạt",
+    "phường 4": "phường Xuân Hương - Đà Lạt",
+    "phường 10": "phường Xuân Hương - Đà Lạt",
+    "phường 5": "phường Cam Ly - Đà Lạt",
+    "phường 6": "phường Cam Ly - Đà Lạt",
+    "phường 8": "phường Lâm Viên - Đà Lạt",
+    "phường 9": "phường Lâm Viên - Đà Lạt",
+    "phường 12": "phường Lâm Viên - Đà Lạt",
+    "phường 11": "phường Xuân Trường - Đà Lạt",
+    "phường 7": "phường Lang Biang - Đà Lạt"
+   }
+  },
+  {
+   "province_old": "tỉnh Đắk Lắk",
+   "province_new": "tỉnh Đắk Lắk",
+   "cccd": "066",
+   "region": "central",
+   "style": "city",
+   "district_old": "thành phố Buôn Ma Thuột",
+   "wards_old": [
+    "phường Tân Lợi",
+    "phường Tân An",
+    "phường Tự An",
+    "phường Ea Tam",
+    "phường Tân Lập",
+    "phường Thắng Lợi",
+    "phường Thành Công"
+   ],
+   "wards_new": [
+    "phường Buôn Ma Thuột",
+    "phường Tân Lập",
+    "phường Tân An",
+    "phường Thành Nhất",
+    "phường Ea Kao"
+   ],
+   "streets": [
+    "Lê Duẩn",
+    "Nguyễn Tất Thành",
+    "Phan Chu Trinh",
+    "Y Jút",
+    "Hùng Vương",
+    "Lê Thánh Tông"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Ea Tam": "phường Ea Kao",
+    "phường Tân Lập": "phường Tân Lập",
+    "phường Tân An": "phường Tân An"
+   }
+  },
+  {
+   "province_old": "tỉnh An Giang",
+   "province_new": "tỉnh An Giang",
+   "cccd": "089",
+   "region": "south",
+   "style": "city",
+   "district_old": "thành phố Long Xuyên",
+   "wards_old": [
+    "phường Mỹ Bình",
+    "phường Mỹ Long",
+    "phường Mỹ Xuyên",
+    "phường Mỹ Phước",
+    "phường Mỹ Quý",
+    "phường Bình Khánh",
+    "phường Đông Xuyên"
+   ],
+   "wards_new": [
+    "phường Long Xuyên",
+    "phường Bình Đức",
+    "phường Mỹ Thới"
+   ],
+   "streets": [
+    "Trần Hưng Đạo",
+    "Tôn Đức Thắng",
+    "Hà Hoàng Hổ",
+    "Nguyễn Trãi",
+    "Lý Thái Tổ"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Mỹ Bình": "phường Long Xuyên",
+    "phường Mỹ Long": "phường Long Xuyên",
+    "phường Mỹ Xuyên": "phường Long Xuyên",
+    "phường Mỹ Phước": "phường Long Xuyên",
+    "phường Mỹ Quý": "phường Long Xuyên",
+    "phường Bình Khánh": "phường Bình Đức"
+   }
+  },
+  {
+   "province_old": "tỉnh Kiên Giang",
+   "province_new": "tỉnh An Giang",
+   "cccd": "091",
+   "region": "south",
+   "style": "city",
+   "district_old": "thành phố Rạch Giá",
+   "wards_old": [
+    "phường Vĩnh Thanh",
+    "phường Vĩnh Thanh Vân",
+    "phường Vĩnh Lạc",
+    "phường Vĩnh Bảo",
+    "phường An Hòa",
+    "phường An Bình",
+    "phường Rạch Sỏi"
+   ],
+   "wards_new": [
+    "phường Rạch Giá",
+    "phường Vĩnh Thông"
+   ],
+   "streets": [
+    "Nguyễn Trung Trực",
+    "3 Tháng 2",
+    "Lâm Quang Ky",
+    "Trần Phú",
+    "Mạc Cửu"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Vĩnh Thanh": "phường Rạch Giá",
+    "phường Vĩnh Thanh Vân": "phường Rạch Giá",
+    "phường Vĩnh Lạc": "phường Rạch Giá",
+    "phường An Hòa": "phường Rạch Giá",
+    "phường An Bình": "phường Rạch Giá",
+    "phường Rạch Sỏi": "phường Rạch Giá"
+   }
+  },
+  {
+   "province_old": "tỉnh Quảng Ninh",
+   "province_new": "tỉnh Quảng Ninh",
+   "cccd": "022",
+   "region": "north",
+   "style": "city",
+   "district_old": "thành phố Hạ Long",
+   "wards_old": [
+    "phường Bãi Cháy",
+    "phường Hồng Gai",
+    "phường Hồng Hải",
+    "phường Cao Xanh",
+    "phường Hà Khẩu",
+    "phường Giếng Đáy",
+    "phường Trần Hưng Đạo",
+    "phường Hà Tu"
+   ],
+   "wards_new": [
+    "phường Hạ Long",
+    "phường Hồng Gai",
+    "phường Bãi Cháy",
+    "phường Hà Tu",
+    "phường Hà Lầm",
+    "phường Cao Xanh",
+    "phường Việt Hưng",
+    "phường Tuần Châu"
+   ],
+   "streets": [
+    "Lê Thánh Tông",
+    "Nguyễn Văn Cừ",
+    "Hạ Long",
+    "Cao Thắng",
+    "Trần Hưng Đạo",
+    "Kênh Liêm"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Trần Hưng Đạo": "phường Hồng Gai",
+    "phường Hồng Gai": "phường Hồng Gai",
+    "phường Hồng Hải": "phường Hạ Long",
+    "phường Bãi Cháy": "phường Bãi Cháy",
+    "phường Hà Tu": "phường Hà Tu",
+    "phường Cao Xanh": "phường Cao Xanh",
+    "phường Giếng Đáy": "phường Việt Hưng",
+    "phường Hà Khẩu": "phường Việt Hưng"
+   }
+  },
+  {
+   "province_old": "tỉnh Bắc Ninh",
+   "province_new": "tỉnh Bắc Ninh",
+   "cccd": "027",
+   "region": "north",
+   "style": "city",
+   "district_old": "thành phố Bắc Ninh",
+   "wards_old": [
+    "phường Suối Hoa",
+    "phường Tiền An",
+    "phường Đại Phúc",
+    "phường Võ Cường",
+    "phường Kinh Bắc",
+    "phường Ninh Xá",
+    "phường Vũ Ninh"
+   ],
+   "wards_new": [
+    "phường Kinh Bắc",
+    "phường Võ Cường",
+    "phường Vũ Ninh",
+    "phường Hạp Lĩnh",
+    "phường Nam Sơn"
+   ],
+   "streets": [
+    "Trần Hưng Đạo",
+    "Lý Thái Tổ",
+    "Nguyễn Gia Thiều",
+    "Ngô Gia Tự",
+    "Nguyễn Văn Cừ",
+    "Huyền Quang"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Suối Hoa": "phường Kinh Bắc",
+    "phường Kinh Bắc": "phường Kinh Bắc",
+    "phường Đại Phúc": "phường Võ Cường",
+    "phường Võ Cường": "phường Võ Cường",
+    "phường Vũ Ninh": "phường Vũ Ninh"
+   }
+  },
+  {
+   "province_old": "tỉnh Thái Bình",
+   "province_new": "tỉnh Hưng Yên",
+   "cccd": "034",
+   "region": "north",
+   "style": "rural",
+   "district_old": "huyện Tiền Hải",
+   "wards_old": [
+    "xã Đông Minh",
+    "xã Nam Thịnh",
+    "xã Tây Giang",
+    "xã Đông Cơ",
+    "thị trấn Tiền Hải"
+   ],
+   "wards_new": [
+    "xã Tiền Hải",
+    "xã Đông Tiền Hải",
+    "xã Nam Tiền Hải",
+    "xã Tây Tiền Hải"
+   ],
+   "streets": [],
+   "hamlets": [
+    "thôn Đông",
+    "thôn Nam",
+    "thôn Thanh Giám",
+    "thôn Lương Phú",
+    "thôn Bắc Trạch"
+   ],
+   "ward_merges": {
+    "thị trấn Tiền Hải": "xã Tiền Hải"
+   }
+  },
+  {
+   "province_old": "tỉnh Long An",
+   "province_new": "tỉnh Tây Ninh",
+   "cccd": "080",
+   "region": "south",
+   "style": "rural",
+   "district_old": "huyện Đức Hòa",
+   "wards_old": [
+    "xã Đức Hòa Hạ",
+    "xã Đức Hòa Đông",
+    "xã Mỹ Hạnh Nam",
+    "xã Hựu Thạnh",
+    "thị trấn Đức Hòa",
+    "thị trấn Hậu Nghĩa"
+   ],
+   "wards_new": [
+    "xã Đức Hòa",
+    "xã Hậu Nghĩa",
+    "xã Mỹ Hạnh",
+    "xã Đức Lập",
+    "xã An Ninh"
+   ],
+   "streets": [],
+   "hamlets": [
+    "ấp Bình Tiền 2",
+    "ấp Mới 1",
+    "ấp Chánh",
+    "ấp Tân Bình",
+    "ấp Rừng Sến"
+   ],
+   "ward_merges": {
+    "thị trấn Hậu Nghĩa": "xã Hậu Nghĩa"
+   }
+  },
+  {
+   "province_old": "tỉnh Tiền Giang",
+   "province_new": "tỉnh Đồng Tháp",
+   "cccd": "082",
+   "region": "south",
+   "style": "city",
+   "district_old": "thành phố Mỹ Tho",
+   "wards_old": [
+    "phường 1",
+    "phường 2",
+    "phường 3",
+    "phường 4",
+    "phường 5",
+    "phường 6",
+    "phường 7",
+    "phường 8",
+    "phường 9",
+    "phường 10",
+    "phường Tân Long"
+   ],
+   "wards_new": [
+    "phường Mỹ Tho",
+    "phường Đạo Thạnh",
+    "phường Mỹ Phong",
+    "phường Thới Sơn",
+    "phường Trung An"
+   ],
+   "streets": [
+    "Ấp Bắc",
+    "Hùng Vương",
+    "Lê Lợi",
+    "Nam Kỳ Khởi Nghĩa",
+    "Đinh Bộ Lĩnh",
+    "Lý Thường Kiệt"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường 1": "phường Mỹ Tho",
+    "phường 2": "phường Mỹ Tho",
+    "phường Tân Long": "phường Mỹ Tho",
+    "phường 4": "phường Đạo Thạnh",
+    "phường 5": "phường Đạo Thạnh",
+    "phường 9": "phường Mỹ Phong",
+    "phường 6": "phường Thới Sơn",
+    "phường 10": "phường Trung An"
+   }
+  },
+  {
+   "province_old": "tỉnh Bình Định",
+   "province_new": "tỉnh Gia Lai",
+   "cccd": "052",
+   "region": "central",
+   "style": "city",
+   "district_old": "thành phố Quy Nhơn",
+   "wards_old": [
+    "phường Lê Lợi",
+    "phường Trần Phú",
+    "phường Ngô Mây",
+    "phường Nguyễn Văn Cừ",
+    "phường Ghềnh Ráng",
+    "phường Hải Cảng",
+    "phường Đống Đa",
+    "phường Nhơn Bình"
+   ],
+   "wards_new": [
+    "phường Quy Nhơn",
+    "phường Quy Nhơn Đông",
+    "phường Quy Nhơn Tây",
+    "phường Quy Nhơn Nam",
+    "phường Quy Nhơn Bắc"
+   ],
+   "streets": [
+    "Nguyễn Tất Thành",
+    "An Dương Vương",
+    "Trần Hưng Đạo",
+    "Lê Hồng Phong",
+    "Tây Sơn",
+    "Ngô Mây",
+    "Xuân Diệu"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Đống Đa": "phường Quy Nhơn",
+    "phường Hải Cảng": "phường Quy Nhơn",
+    "phường Trần Phú": "phường Quy Nhơn",
+    "phường Nhơn Bình": "phường Quy Nhơn Đông",
+    "phường Ngô Mây": "phường Quy Nhơn Nam",
+    "phường Nguyễn Văn Cừ": "phường Quy Nhơn Nam",
+    "phường Ghềnh Ráng": "phường Quy Nhơn Nam"
+   }
+  },
+  {
+   "province_old": "tỉnh Quảng Nam",
+   "province_new": "TP. Đà Nẵng",
+   "cccd": "049",
+   "region": "central",
+   "style": "city",
+   "district_old": "thành phố Tam Kỳ",
+   "wards_old": [
+    "phường An Mỹ",
+    "phường An Sơn",
+    "phường An Xuân",
+    "phường Tân Thạnh",
+    "phường Hòa Hương",
+    "phường Phước Hòa"
+   ],
+   "wards_new": [
+    "phường Tam Kỳ",
+    "phường Quảng Phú",
+    "phường Hương Trà",
+    "phường Bàn Thạch"
+   ],
+   "streets": [
+    "Phan Chu Trinh",
+    "Hùng Vương",
+    "Trần Cao Vân",
+    "Huỳnh Thúc Kháng",
+    "Nguyễn Chí Thanh"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường An Mỹ": "phường Tam Kỳ",
+    "phường An Xuân": "phường Tam Kỳ",
+    "phường Phước Hòa": "phường Tam Kỳ",
+    "phường An Sơn": "phường Hương Trà",
+    "phường Hòa Hương": "phường Hương Trà",
+    "phường Tân Thạnh": "phường Bàn Thạch"
+   }
+  },
+  {
+   "province_old": "tỉnh Hải Dương",
+   "province_new": "TP. Hải Phòng",
+   "cccd": "030",
+   "region": "north",
+   "style": "city",
+   "district_old": "thành phố Hải Dương",
+   "wards_old": [
+    "phường Trần Phú",
+    "phường Phạm Ngũ Lão",
+    "phường Lê Thanh Nghị",
+    "phường Quang Trung",
+    "phường Thanh Bình",
+    "phường Tân Bình",
+    "phường Hải Tân"
+   ],
+   "wards_new": [
+    "phường Hải Dương",
+    "phường Lê Thanh Nghị",
+    "phường Việt Hòa",
+    "phường Thành Đông",
+    "phường Nam Đồng",
+    "phường Tân Hưng",
+    "phường Thạch Khôi",
+    "phường Tứ Minh",
+    "phường Ái Quốc"
+   ],
+   "streets": [
+    "Nguyễn Lương Bằng",
+    "Thống Nhất",
+    "Trần Hưng Đạo",
+    "Lê Thanh Nghị",
+    "Thanh Niên",
+    "Bạch Đằng"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Lê Thanh Nghị": "phường Lê Thanh Nghị",
+    "phường Thanh Bình": "phường Lê Thanh Nghị",
+    "phường Tân Bình": "phường Lê Thanh Nghị",
+    "phường Hải Tân": "phường Tân Hưng"
+   }
+  },
+  {
+   "province_old": "tỉnh Phú Thọ",
+   "province_new": "tỉnh Phú Thọ",
+   "cccd": "025",
+   "region": "north",
+   "style": "city",
+   "district_old": "thành phố Việt Trì",
+   "wards_old": [
+    "phường Gia Cẩm",
+    "phường Tiên Cát",
+    "phường Nông Trang",
+    "phường Thanh Miếu",
+    "phường Dữu Lâu",
+    "phường Minh Phương",
+    "phường Vân Phú"
+   ],
+   "wards_new": [
+    "phường Việt Trì",
+    "phường Nông Trang",
+    "phường Thanh Miếu",
+    "phường Vân Phú"
+   ],
+   "streets": [
+    "Hùng Vương",
+    "Nguyễn Tất Thành",
+    "Trần Phú",
+    "Châu Phong",
+    "Hòa Phong"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Gia Cẩm": "phường Việt Trì",
+    "phường Dữu Lâu": "phường Việt Trì",
+    "phường Minh Phương": "phường Nông Trang",
+    "phường Nông Trang": "phường Nông Trang",
+    "phường Tiên Cát": "phường Thanh Miếu",
+    "phường Thanh Miếu": "phường Thanh Miếu",
+    "phường Vân Phú": "phường Vân Phú"
+   }
+  },
+  {
+   "province_old": "tỉnh Thái Nguyên",
+   "province_new": "tỉnh Thái Nguyên",
+   "cccd": "019",
+   "region": "north",
+   "style": "city",
+   "district_old": "thành phố Thái Nguyên",
+   "wards_old": [
+    "phường Hoàng Văn Thụ",
+    "phường Phan Đình Phùng",
+    "phường Quang Trung",
+    "phường Đồng Quang",
+    "phường Tân Thịnh",
+    "phường Thịnh Đán",
+    "phường Túc Duyên",
+    "phường Gia Sàng"
+   ],
+   "wards_new": [
+    "phường Phan Đình Phùng",
+    "phường Quyết Thắng",
+    "phường Gia Sàng",
+    "phường Quan Triều",
+    "phường Tích Lương",
+    "phường Linh Sơn"
+   ],
+   "streets": [
+    "Hoàng Văn Thụ",
+    "Lương Ngọc Quyến",
+    "Cách Mạng Tháng Tám",
+    "Quang Trung",
+    "Bắc Kạn",
+    "Minh Cầu"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Hoàng Văn Thụ": "phường Phan Đình Phùng",
+    "phường Phan Đình Phùng": "phường Phan Đình Phùng",
+    "phường Quang Trung": "phường Phan Đình Phùng",
+    "phường Đồng Quang": "phường Phan Đình Phùng",
+    "phường Tân Thịnh": "phường Phan Đình Phùng",
+    "phường Túc Duyên": "phường Phan Đình Phùng",
+    "phường Thịnh Đán": "phường Quyết Thắng",
+    "phường Gia Sàng": "phường Gia Sàng"
+   }
+  },
+  {
+   "province_old": "tỉnh Sóc Trăng",
+   "province_new": "TP. Cần Thơ",
+   "cccd": "094",
+   "region": "south",
+   "style": "rural",
+   "district_old": "huyện Mỹ Xuyên",
+   "wards_old": [
+    "xã Đại Tâm",
+    "xã Tham Đôn",
+    "xã Thạnh Phú",
+    "xã Thạnh Quới",
+    "thị trấn Mỹ Xuyên"
+   ],
+   "wards_new": [
+    "xã Hòa Tú",
+    "xã Nhu Gia",
+    "xã Ngọc Tố",
+    "xã Gia Hòa",
+    "phường Mỹ Xuyên"
+   ],
+   "streets": [],
+   "hamlets": [
+    "ấp Đại Chí",
+    "ấp Tâm Kiên",
+    "ấp Sô La 1",
+    "ấp Hòa Mỹ",
+    "ấp Châu Thành"
+   ],
+   "ward_merges": {
+    "xã Thạnh Quới": "xã Gia Hòa",
+    "xã Thạnh Phú": "xã Nhu Gia",
+    "xã Tham Đôn": "xã Ngọc Tố",
+    "xã Đại Tâm": "phường Mỹ Xuyên",
+    "thị trấn Mỹ Xuyên": "phường Mỹ Xuyên"
+   }
+  },
+  {
+   "province_old": "tỉnh Sơn La",
+   "province_new": "tỉnh Sơn La",
+   "cccd": "014",
+   "region": "north",
+   "style": "city",
+   "district_old": "thành phố Sơn La",
+   "wards_old": [
+    "phường Chiềng Lề",
+    "phường Tô Hiệu",
+    "phường Quyết Thắng",
+    "phường Quyết Tâm",
+    "phường Chiềng An",
+    "phường Chiềng Cơi",
+    "phường Chiềng Sinh"
+   ],
+   "wards_new": [
+    "phường Tô Hiệu",
+    "phường Chiềng An",
+    "phường Chiềng Cơi",
+    "phường Chiềng Sinh"
+   ],
+   "streets": [
+    "Tô Hiệu",
+    "Chu Văn Thịnh",
+    "Trường Chinh",
+    "Lò Văn Giá",
+    "Điện Biên",
+    "3 Tháng 2"
+   ],
+   "hamlets": []
+  },
+  {
+   "province_old": "tỉnh Lạng Sơn",
+   "province_new": "tỉnh Lạng Sơn",
+   "cccd": "020",
+   "region": "north",
+   "style": "city",
+   "district_old": "thành phố Lạng Sơn",
+   "wards_old": [
+    "phường Chi Lăng",
+    "phường Hoàng Văn Thụ",
+    "phường Tam Thanh",
+    "phường Vĩnh Trại",
+    "phường Đông Kinh"
+   ],
+   "wards_new": [
+    "phường Tam Thanh",
+    "phường Lương Văn Tri",
+    "phường Kỳ Lừa",
+    "phường Đông Kinh"
+   ],
+   "streets": [
+    "Trần Đăng Ninh",
+    "Lê Lợi",
+    "Bà Triệu",
+    "Hùng Vương",
+    "Phai Vệ",
+    "Bắc Sơn"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Tam Thanh": "phường Tam Thanh",
+    "phường Chi Lăng": "phường Lương Văn Tri",
+    "phường Hoàng Văn Thụ": "phường Kỳ Lừa",
+    "phường Vĩnh Trại": "phường Đông Kinh",
+    "phường Đông Kinh": "phường Đông Kinh"
+   }
+  },
+  {
+   "province_old": "tỉnh Hà Tĩnh",
+   "province_new": "tỉnh Hà Tĩnh",
+   "cccd": "042",
+   "region": "central",
+   "style": "city",
+   "district_old": "thành phố Hà Tĩnh",
+   "wards_old": [
+    "phường Bắc Hà",
+    "phường Nam Hà",
+    "phường Trần Phú",
+    "phường Hà Huy Tập",
+    "phường Tân Giang",
+    "phường Thạch Quý",
+    "phường Văn Yên",
+    "phường Thạch Hưng",
+    "phường Thạch Trung",
+    "phường Đồng Môn",
+    "phường Thạch Hạ"
+   ],
+   "wards_new": [
+    "phường Thành Sen",
+    "phường Trần Phú"
+   ],
+   "streets": [
+    "Trần Phú",
+    "Phan Đình Phùng",
+    "Nguyễn Du",
+    "Hà Huy Tập",
+    "Hàm Nghi",
+    "Xuân Diệu",
+    "Lê Duẩn",
+    "Nguyễn Công Trứ",
+    "Hải Thượng Lãn Ông",
+    "26 Tháng 3"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Bắc Hà": "phường Thành Sen",
+    "phường Nam Hà": "phường Thành Sen",
+    "phường Trần Phú": "phường Thành Sen",
+    "phường Hà Huy Tập": "phường Thành Sen",
+    "phường Tân Giang": "phường Thành Sen",
+    "phường Thạch Quý": "phường Thành Sen",
+    "phường Văn Yên": "phường Thành Sen",
+    "phường Thạch Hưng": "phường Thành Sen",
+    "phường Thạch Trung": "phường Trần Phú",
+    "phường Đồng Môn": "phường Trần Phú",
+    "phường Thạch Hạ": "phường Trần Phú"
+   },
+   "sources": [
+    "https://hatinh.gov.vn/vi/bai-viet/toan-van-nghi-quyet-so-1665nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-ha-tinh-nam-2025",
+    "https://hatinh.gov.vn/vi/page/du-lich/bai-viet/tp-ha-tinh-san-sang-van-hanh-don-vi-hanh-chinh-cap-phuong-moi",
+    "https://hatinh.gov.vn/vi/bai-viet/6-phuong-moi-o-ha-tinh-duoc-thanh-lap-tu-112025",
+    "https://luatvietnam.vn/hanh-chinh/nghi-quyet-202-2025-qh15-cua-quoc-hoi-ve-viec-sap-xep-don-vi-hanh-chinh-cap-tinh-402728-d1.html"
+   ]
+  },
+  {
+   "province_old": "tỉnh Cao Bằng",
+   "province_new": "tỉnh Cao Bằng",
+   "cccd": "004",
+   "region": "north",
+   "style": "city",
+   "district_old": "thành phố Cao Bằng",
+   "wards_old": [
+    "phường Sông Hiến",
+    "phường Đề Thám",
+    "phường Hợp Giang",
+    "phường Sông Bằng",
+    "phường Ngọc Xuân",
+    "phường Tân Giang",
+    "phường Duyệt Trung",
+    "phường Hòa Chung",
+    "xã Hưng Đạo",
+    "xã Vĩnh Quang",
+    "xã Chu Trinh"
+   ],
+   "wards_new": [
+    "phường Thục Phán",
+    "phường Nùng Trí Cao",
+    "phường Tân Giang"
+   ],
+   "streets": [
+    "Kim Đồng",
+    "Vườn Cam",
+    "Hoàng Đình Giong",
+    "Xuân Trường",
+    "Hoàng Văn Thụ",
+    "Bế Văn Đàn",
+    "Hiến Giang",
+    "Lê Lợi",
+    "Pác Bó",
+    "Nguyễn Du"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Sông Hiến": "phường Thục Phán",
+    "phường Đề Thám": "phường Thục Phán",
+    "phường Hợp Giang": "phường Thục Phán",
+    "xã Hưng Đạo": "phường Thục Phán",
+    "phường Sông Bằng": "phường Nùng Trí Cao",
+    "phường Ngọc Xuân": "phường Nùng Trí Cao",
+    "xã Vĩnh Quang": "phường Nùng Trí Cao",
+    "phường Tân Giang": "phường Tân Giang",
+    "phường Duyệt Trung": "phường Tân Giang",
+    "phường Hòa Chung": "phường Tân Giang",
+    "xã Chu Trinh": "phường Tân Giang"
+   },
+   "sources": [
+    "https://luatvietnam.vn/hanh-chinh/nghi-quyet-1657-nq-ubtvqh15-2025-sap-xep-don-vi-hanh-chinh-cap-xa-tinh-cao-bang-403017-d1.html",
+    "https://luatvietnam.vn/hanh-chinh/nghi-quyet-202-2025-qh15-cua-quoc-hoi-ve-viec-sap-xep-don-vi-hanh-chinh-cap-tinh-402728-d1.html"
+   ]
+  },
+  {
+   "province_old": "tỉnh Tuyên Quang",
+   "province_new": "tỉnh Tuyên Quang",
+   "cccd": "008",
+   "region": "north",
+   "style": "city",
+   "district_old": "thành phố Tuyên Quang",
+   "wards_old": [
+    "phường Tân Quang",
+    "phường Phan Thiết",
+    "phường Minh Xuân",
+    "phường Tân Hà",
+    "phường Ỷ La",
+    "phường Hưng Thành",
+    "phường Nông Tiến",
+    "phường An Tường",
+    "phường Đội Cấn",
+    "phường Mỹ Lâm",
+    "xã Tràng Đà",
+    "xã Lưỡng Vượng"
+   ],
+   "wards_new": [
+    "phường Mỹ Lâm",
+    "phường Minh Xuân",
+    "phường Nông Tiến",
+    "phường An Tường",
+    "phường Bình Thuận"
+   ],
+   "streets": [
+    "17 Tháng 8",
+    "Bình Thuận",
+    "Lương Sơn Tuyết",
+    "Tân Trào",
+    "Quang Trung",
+    "Chiến Thắng Sông Lô",
+    "Phan Thiết",
+    "Trường Chinh",
+    "Nguyễn Văn Cừ",
+    "Lê Duẩn"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Mỹ Lâm": "phường Mỹ Lâm",
+    "phường Ỷ La": "phường Minh Xuân",
+    "phường Tân Hà": "phường Minh Xuân",
+    "phường Phan Thiết": "phường Minh Xuân",
+    "phường Minh Xuân": "phường Minh Xuân",
+    "phường Tân Quang": "phường Minh Xuân",
+    "phường Nông Tiến": "phường Nông Tiến",
+    "xã Tràng Đà": "phường Nông Tiến",
+    "phường Hưng Thành": "phường An Tường",
+    "phường An Tường": "phường An Tường",
+    "xã Lưỡng Vượng": "phường An Tường",
+    "phường Đội Cấn": "phường Bình Thuận"
+   },
+   "sources": [
+    "https://luatvietnam.vn/hanh-chinh/nghi-quyet-1684-nq-ubtvqh15-2025-sap-xep-don-vi-hanh-chinh-cap-xa-tinh-tuyen-quang-403044-d1.html",
+    "https://vi.wikipedia.org/wiki/Tuyên_Quang_(thành_phố)",
+    "https://luatvietnam.vn/hanh-chinh/nghi-quyet-202-2025-qh15-cua-quoc-hoi-ve-viec-sap-xep-don-vi-hanh-chinh-cap-tinh-402728-d1.html"
+   ]
+  },
+  {
+   "province_old": "tỉnh Lào Cai",
+   "province_new": "tỉnh Lào Cai",
+   "cccd": "010",
+   "region": "north",
+   "style": "city",
+   "district_old": "thành phố Lào Cai",
+   "wards_old": [
+    "phường Kim Tân",
+    "phường Cốc Lếu",
+    "phường Duyên Hải",
+    "phường Lào Cai",
+    "phường Bắc Cường",
+    "phường Nam Cường",
+    "phường Bắc Lệnh",
+    "phường Bình Minh",
+    "phường Pom Hán",
+    "phường Xuân Tăng",
+    "xã Vạn Hòa",
+    "xã Cam Đường"
+   ],
+   "wards_new": [
+    "phường Lào Cai",
+    "phường Cam Đường"
+   ],
+   "streets": [
+    "Trần Hưng Đạo",
+    "Hoàng Liên",
+    "Nguyễn Huệ",
+    "Ngô Quyền",
+    "Hàm Nghi",
+    "Phan Bội Châu",
+    "Nguyễn Du",
+    "Đinh Bộ Lĩnh",
+    "Triệu Quang Phục",
+    "Thanh Niên"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Kim Tân": "phường Lào Cai",
+    "phường Cốc Lếu": "phường Lào Cai",
+    "phường Duyên Hải": "phường Lào Cai",
+    "phường Lào Cai": "phường Lào Cai",
+    "xã Vạn Hòa": "phường Lào Cai",
+    "phường Bắc Cường": "phường Cam Đường",
+    "phường Nam Cường": "phường Cam Đường",
+    "phường Bắc Lệnh": "phường Cam Đường",
+    "phường Bình Minh": "phường Cam Đường",
+    "phường Pom Hán": "phường Cam Đường",
+    "phường Xuân Tăng": "phường Cam Đường",
+    "xã Cam Đường": "phường Cam Đường"
+   },
+   "sources": [
+    "https://luatvietnam.vn/hanh-chinh/nghi-quyet-1673-nq-ubtvqh15-2025-sap-xep-don-vi-hanh-chinh-cap-xa-tinh-lao-cai-403033-d1.html",
+    "https://baolaocai.vn/le-cong-bo-cac-nghi-quyet-quyet-dinh-cua-trung-uong-va-dia-phuong-ve-sap-nhap-don-vi-hanh-chinh-cap-xa-post404048.html",
+    "https://vi.wikipedia.org/wiki/Lào_Cai_(thành_phố)",
+    "https://luatvietnam.vn/hanh-chinh/nghi-quyet-202-2025-qh15-cua-quoc-hoi-ve-viec-sap-xep-don-vi-hanh-chinh-cap-tinh-402728-d1.html"
+   ]
+  },
+  {
+   "province_old": "tỉnh Lai Châu",
+   "province_new": "tỉnh Lai Châu",
+   "cccd": "012",
+   "region": "north",
+   "style": "city",
+   "district_old": "thành phố Lai Châu",
+   "wards_old": [
+    "phường Tân Phong",
+    "phường Đông Phong",
+    "phường Đoàn Kết",
+    "phường Quyết Tiến",
+    "phường Quyết Thắng",
+    "xã San Thàng",
+    "xã Sùng Phài"
+   ],
+   "wards_new": [
+    "phường Tân Phong",
+    "phường Đoàn Kết"
+   ],
+   "streets": [
+    "Trần Phú",
+    "Lê Duẩn",
+    "Võ Nguyên Giáp",
+    "Nguyễn Hữu Thọ",
+    "Trường Chinh",
+    "Điện Biên Phủ",
+    "Lê Lợi",
+    "Nguyễn Văn Linh"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Tân Phong": "phường Tân Phong",
+    "phường Đông Phong": "phường Tân Phong",
+    "xã San Thàng": "phường Tân Phong",
+    "phường Đoàn Kết": "phường Đoàn Kết",
+    "phường Quyết Tiến": "phường Đoàn Kết",
+    "phường Quyết Thắng": "phường Đoàn Kết",
+    "xã Sùng Phài": "phường Đoàn Kết"
+   },
+   "sources": [
+    "https://luatvietnam.vn/hanh-chinh/nghi-quyet-1670-nq-ubtvqh15-2025-sap-xep-don-vi-hanh-chinh-cap-xa-tinh-lai-chau-403030-d1.html",
+    "https://thanhtra.com.vn/doi-noi-52FA82FBF/lai-chau-co-38-don-vi-hanh-chinh-cap-xa-sau-sap-xep-5ae8650a3.html",
+    "https://vi.wikipedia.org/wiki/Lai_Châu_(thành_phố)",
+    "https://luatvietnam.vn/hanh-chinh/nghi-quyet-202-2025-qh15-cua-quoc-hoi-ve-viec-sap-xep-don-vi-hanh-chinh-cap-tinh-402728-d1.html"
+   ]
+  },
+  {
+   "province_old": "tỉnh Điện Biên",
+   "province_new": "tỉnh Điện Biên",
+   "cccd": "011",
+   "region": "north",
+   "style": "city",
+   "district_old": "thành phố Điện Biên Phủ",
+   "wards_old": [
+    "phường Him Lam",
+    "phường Tân Thanh",
+    "phường Mường Thanh",
+    "phường Thanh Bình",
+    "phường Thanh Trường",
+    "phường Noong Bua",
+    "phường Nam Thanh",
+    "xã Thanh Minh"
+   ],
+   "wards_new": [
+    "phường Điện Biên Phủ",
+    "phường Mường Thanh"
+   ],
+   "streets": [
+    "Võ Nguyên Giáp",
+    "Hoàng Văn Thái",
+    "Trần Đăng Ninh",
+    "Nguyễn Chí Thanh",
+    "Sùng Phái Sinh",
+    "Lò Văn Hặc",
+    "Phan Đình Giót",
+    "Bế Văn Đàn",
+    "Tô Vĩnh Diện",
+    "Trường Chinh"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Him Lam": "phường Điện Biên Phủ",
+    "phường Tân Thanh": "phường Điện Biên Phủ",
+    "phường Mường Thanh": "phường Điện Biên Phủ",
+    "phường Thanh Bình": "phường Điện Biên Phủ",
+    "phường Thanh Trường": "phường Điện Biên Phủ",
+    "xã Thanh Minh": "phường Điện Biên Phủ",
+    "phường Noong Bua": "phường Mường Thanh",
+    "phường Nam Thanh": "phường Mường Thanh"
+   },
+   "sources": [
+    "https://luatvietnam.vn/co-cau-to-chuc/nghi-quyet-1661-nq-ubtvqh15-cua-uy-ban-thuong-vu-quoc-hoi-ve-viec-sap-xep-cac-don-vi-hanh-chinh-cap-xa-cua-tinh-dien-bien-nam-2025-403021-d1.html",
+    "https://english.luatvietnam.vn/co-cau-to-chuc/resolution-202-2025-qh15-reorganization-of-provincial-level-administrative-divisions-402728-d1.html"
+   ]
+  },
+  {
+   "province_old": "tỉnh Quảng Trị",
+   "province_new": "tỉnh Quảng Trị",
+   "cccd": "045",
+   "region": "central",
+   "style": "city",
+   "district_old": "thành phố Đông Hà",
+   "wards_old": [
+    "phường 1",
+    "phường 2",
+    "phường 3",
+    "phường 4",
+    "phường 5",
+    "phường Đông Giang",
+    "phường Đông Thanh",
+    "phường Đông Lễ",
+    "phường Đông Lương"
+   ],
+   "wards_new": [
+    "phường Đông Hà",
+    "phường Nam Đông Hà"
+   ],
+   "streets": [
+    "Lê Duẩn",
+    "Hùng Vương",
+    "Lê Lợi",
+    "Trần Hưng Đạo",
+    "Nguyễn Huệ",
+    "Hàm Nghi",
+    "Lý Thường Kiệt",
+    "Trần Phú",
+    "Nguyễn Trãi",
+    "Điện Biên Phủ"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường 1": "phường Đông Hà",
+    "phường 3": "phường Đông Hà",
+    "phường 4": "phường Đông Hà",
+    "phường Đông Giang": "phường Đông Hà",
+    "phường Đông Thanh": "phường Đông Hà",
+    "phường 2": "phường Nam Đông Hà",
+    "phường 5": "phường Nam Đông Hà",
+    "phường Đông Lễ": "phường Nam Đông Hà",
+    "phường Đông Lương": "phường Nam Đông Hà"
+   },
+   "sources": [
+    "https://hoatieu.vn/phap-luat/nghi-quyet-1680-nq-ubtvqh15-2025-233566",
+    "https://english.luatvietnam.vn/co-cau-to-chuc/resolution-202-2025-qh15-reorganization-of-provincial-level-administrative-divisions-402728-d1.html"
+   ]
+  },
+  {
+   "province_old": "tỉnh Quảng Ngãi",
+   "province_new": "tỉnh Quảng Ngãi",
+   "cccd": "051",
+   "region": "central",
+   "style": "city",
+   "district_old": "thành phố Quảng Ngãi",
+   "wards_old": [
+    "phường Lê Hồng Phong",
+    "phường Trần Phú",
+    "phường Nguyễn Nghiêm",
+    "phường Trần Hưng Đạo",
+    "phường Nghĩa Chánh",
+    "phường Chánh Lộ",
+    "phường Quảng Phú",
+    "phường Nghĩa Lộ",
+    "phường Trương Quang Trọng",
+    "xã Tịnh Ấn Tây",
+    "xã Tịnh Khê",
+    "xã Nghĩa Dõng"
+   ],
+   "wards_new": [
+    "phường Cẩm Thành",
+    "phường Nghĩa Lộ",
+    "phường Trương Quang Trọng",
+    "xã Tịnh Khê",
+    "xã An Phú"
+   ],
+   "streets": [
+    "Quang Trung",
+    "Hùng Vương",
+    "Phan Đình Phùng",
+    "Lê Lợi",
+    "Nguyễn Nghiêm",
+    "Trần Hưng Đạo",
+    "Lê Trung Đình",
+    "Phạm Văn Đồng",
+    "Nguyễn Công Phương",
+    "Hai Bà Trưng"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường Nguyễn Nghiêm": "phường Cẩm Thành",
+    "phường Trần Hưng Đạo": "phường Cẩm Thành",
+    "phường Nghĩa Chánh": "phường Cẩm Thành",
+    "phường Chánh Lộ": "phường Cẩm Thành",
+    "phường Lê Hồng Phong": "phường Nghĩa Lộ",
+    "phường Trần Phú": "phường Nghĩa Lộ",
+    "phường Quảng Phú": "phường Nghĩa Lộ",
+    "phường Nghĩa Lộ": "phường Nghĩa Lộ",
+    "phường Trương Quang Trọng": "phường Trương Quang Trọng",
+    "xã Tịnh Ấn Tây": "phường Trương Quang Trọng",
+    "xã Tịnh Khê": "xã Tịnh Khê",
+    "xã Nghĩa Dõng": "xã An Phú"
+   },
+   "sources": [
+    "https://hoatieu.vn/phap-luat/nghi-quyet-1677-nq-ubtvqh15-2025-233575",
+    "https://nguoiquansat.vn/chi-tiet-ten-goi-tru-so-96-xa-phuong-dac-khu-cua-tinh-quang-ngai-sau-sap-nhap-227842.html",
+    "https://english.luatvietnam.vn/co-cau-to-chuc/resolution-202-2025-qh15-reorganization-of-provincial-level-administrative-divisions-402728-d1.html"
+   ]
+  },
+  {
+   "province_old": "tỉnh Vĩnh Long",
+   "province_new": "tỉnh Vĩnh Long",
+   "cccd": "086",
+   "region": "south",
+   "style": "city",
+   "district_old": "thành phố Vĩnh Long",
+   "wards_old": [
+    "phường 1",
+    "phường 3",
+    "phường 4",
+    "phường 5",
+    "phường 8",
+    "phường 9",
+    "phường Trường An",
+    "phường Tân Hòa",
+    "phường Tân Hội",
+    "phường Tân Ngãi"
+   ],
+   "wards_new": [
+    "phường Thanh Đức",
+    "phường Long Châu",
+    "phường Phước Hậu",
+    "phường Tân Hạnh",
+    "phường Tân Ngãi"
+   ],
+   "streets": [
+    "Phạm Thái Bường",
+    "Hoàng Thái Hiếu",
+    "Trưng Nữ Vương",
+    "Lê Thái Tổ",
+    "Nguyễn Huệ",
+    "Phó Cơ Điều",
+    "Đinh Tiên Hoàng",
+    "Mậu Thân",
+    "Phạm Hùng",
+    "Trần Phú"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường 5": "phường Thanh Đức",
+    "phường 1": "phường Long Châu",
+    "phường 9": "phường Long Châu",
+    "phường Trường An": "phường Long Châu",
+    "phường 3": "phường Phước Hậu",
+    "phường 4": "phường Phước Hậu",
+    "phường 8": "phường Tân Hạnh",
+    "phường Tân Hòa": "phường Tân Ngãi",
+    "phường Tân Hội": "phường Tân Ngãi",
+    "phường Tân Ngãi": "phường Tân Ngãi"
+   },
+   "sources": [
+    "https://luatvietnam.vn/hanh-chinh/nghi-quyet-1687-nq-ubtvqh15-2025-sap-xep-don-vi-hanh-chinh-cap-xa-tinh-vinh-long-403045-d1.html",
+    "https://english.luatvietnam.vn/co-cau-to-chuc/resolution-202-2025-qh15-reorganization-of-provincial-level-administrative-divisions-402728-d1.html"
+   ]
+  },
+  {
+   "province_old": "tỉnh Cà Mau",
+   "province_new": "tỉnh Cà Mau",
+   "cccd": "096",
+   "region": "south",
+   "style": "city",
+   "district_old": "thành phố Cà Mau",
+   "wards_old": [
+    "phường 1",
+    "phường 2",
+    "phường 5",
+    "phường 8",
+    "phường 9",
+    "phường Tân Xuyên",
+    "phường Tân Thành",
+    "xã An Xuyên",
+    "xã Lý Văn Lâm",
+    "xã Hòa Thành"
+   ],
+   "wards_new": [
+    "phường An Xuyên",
+    "phường Lý Văn Lâm",
+    "phường Tân Thành",
+    "phường Hòa Thành"
+   ],
+   "streets": [
+    "Trần Hưng Đạo",
+    "Phan Ngọc Hiển",
+    "Lý Thường Kiệt",
+    "Nguyễn Tất Thành",
+    "Ngô Quyền",
+    "Hùng Vương",
+    "Lê Lợi",
+    "Nguyễn Trãi",
+    "Phan Đình Phùng",
+    "Quang Trung"
+   ],
+   "hamlets": [],
+   "ward_merges": {
+    "phường 1": "phường An Xuyên",
+    "phường 2": "phường An Xuyên",
+    "phường 9": "phường An Xuyên",
+    "phường Tân Xuyên": "phường An Xuyên",
+    "xã An Xuyên": "phường An Xuyên",
+    "phường 8": "phường Lý Văn Lâm",
+    "xã Lý Văn Lâm": "phường Lý Văn Lâm",
+    "phường 5": "phường Tân Thành",
+    "phường Tân Thành": "phường Tân Thành",
+    "xã Hòa Thành": "phường Hòa Thành"
+   },
+   "sources": [
+    "https://luatvietnam.vn/hanh-chinh/nghi-quyet-1655-nq-ubtvqh15-2025-sap-xep-don-vi-hanh-chinh-cap-xa-tinh-ca-mau-403015-d1.html",
+    "https://english.luatvietnam.vn/co-cau-to-chuc/resolution-202-2025-qh15-reorganization-of-provincial-level-administrative-divisions-402728-d1.html"
+   ]
+  }
+ ]
+}

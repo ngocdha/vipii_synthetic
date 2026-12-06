@@ -1,0 +1,47 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8462652420, 8775618160. TAX_CODE, company: 0594700080, 0272281420. CARD_NUMBER: 9704239245961465 (domestic), 4882129344528536 (Visa).
+
+### Item ac-astra-train-000148
+Card:
+{
+ "axis_card_id": "ac-astra-train-000148",
+ "fmt": "llm_output",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONAL_ID",
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "non_dob_date"
+ ],
+ "scenario": "Một nhân viên văn phòng dán số liệu thu nhập cả năm vào trợ lý AI nhờ tính thuế thu nhập cá nhân khi quyết toán, có mã số thuế, người phụ thuộc và tài khoản nhận hoàn thuế"
+}
+Persona (use it exactly):
+{"persona_id": "p-00789", "name": "Nguyễn Quang Bách", "gender": "male", "birth_year": 2003, "birth_province_code": "079", "carrier": "mobifone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000148",
+ "NATIONAL_ID": "079203698554",
+ "TAX_CODE": "8347671383",
+ "LOOKALIKES": {
+  "non_dob_date": "02/06/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: office employee doing tax settlement."
+ ]
+}

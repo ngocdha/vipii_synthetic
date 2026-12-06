@@ -1,0 +1,52 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8692829792, 8465752906. TAX_CODE, company: 0248398266, 0271061983. CARD_NUMBER: 9704367806436252 (domestic), 4843538570032385 (Visa).
+
+### Item ac-astra-testood-000045
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000045",
+ "fmt": "ocr",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "long",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "ref_id"
+ ],
+ "scenario": "Người dân điền tờ khai xin cấp phiếu lý lịch tư pháp số 2 để làm hồ sơ xin việc, khai họ tên, ngày sinh, căn cước, nơi thường trú và án tích"
+}
+Persona (use it exactly):
+{"persona_id": "p-01378", "name": "Nguyễn Thị Thơ", "gender": "female", "birth_year": 1979, "birth_province_code": "068", "carrier": "mobifone", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000045",
+ "ADDRESS": "271 Hai Bà Trưng, phường Xuân Hương - Đà Lạt, tỉnh Lâm Đồng",
+ "ORG": {
+  "name": "Công ty TNHH Xây dựng Hoàng Gia Phát",
+  "TAX_CODE": "3785401513",
+  "PHONE": "+842346578931",
+  "ADDRESS": "số 22 đường Xuân Diệu, phường Quy Nhơn Đông, tỉnh Gia Lai"
+ },
+ "LOOKALIKES": {
+  "ref_id": "TK2026386079"
+ },
+ "notes": [
+  "The persona's part in this scene: citizen applying for criminal record certificate.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

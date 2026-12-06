@@ -1,0 +1,87 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8168410353, 8552972739. TAX_CODE, company: 3713096726, 0252141746. CARD_NUMBER: 9704437745908438 (domestic), 4913639324742371 (Visa).
+
+### Item ac-seed-000837
+Card:
+{
+ "axis_card_id": "ac-seed-000837",
+ "fmt": "email",
+ "domain": "hr",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OTHER_ID",
+  "EMAIL",
+  "JOB_TITLE",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "place_name"
+ ],
+ "scenario": "Anh Thành xin nghỉ phép tuần sau để về thăm gia đình ở thành phố Đà Nẵng, gửi email cho trưởng phòng và phòng nhân sự kèm mã nhân viên"
+}
+Persona (use it exactly):
+{"persona_id": "p-01263", "name": "Trần Hồng Thành", "gender": "male", "birth_year": 1982, "birth_province_code": "012", "carrier": "vinaphone", "bank": "Agribank", "occupation": "kỹ sư phần mềm", "employer": "Công ty CP Hạ tầng Mạng Thiên Long"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000837",
+ "OTHER_ID": {
+  "kind": "mã nhân viên",
+  "value": "NV98519"
+ },
+ "EMAIL": "thanhhtran1982@yahoo.com",
+ "JOB_TITLE": "kỹ sư phần mềm",
+ "PHONE": "+84856166220",
+ "ORG": {
+  "name": "Công ty CP Hạ tầng Mạng Thiên Long",
+  "TAX_CODE": "3158912549",
+  "PHONE": "+842434714194",
+  "ADDRESS": "số 146 ngách 43/10 phố Lê Trọng Tấn, phường Kiến Hưng, Hà Nội"
+ },
+ "notes": [
+  "The persona's part in this scene: Anh Thanh requesting leave.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-seed-000849
+Card:
+{
+ "axis_card_id": "ac-seed-000849",
+ "fmt": "ocr",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "provider_org",
+  "hotline",
+  "place_name"
+ ],
+ "scenario": "Thông báo thay đổi giờ giao dịch tại các phòng giao dịch dịp nghỉ lễ, đăng trên cửa chi nhánh và gửi tin nhắn thương hiệu"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "26/06/2026", "hotline": "19000648"}

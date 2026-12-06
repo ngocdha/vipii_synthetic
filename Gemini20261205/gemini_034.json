@@ -1,0 +1,76 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000659",
+      "persona_id": "p-01173",
+      "tagged_text": "Chao benh vien, toi la ⟦PERSON|Le Tuan Long⟧, tu ⟦NEG:place_name|Long An⟧ len dat lich noi soi da day vao ngay ⟦NEG:non_dob_date|18/05/2026⟧. Thong tin dang ky: SN ⟦DATE_OF_BIRTH|14/08/1971⟧, SDT ⟦PHONE|0976 513 345⟧, BHYT ⟦HEALTH_INSURANCE|GD4 48 4843189653⟧. Toi co tien su ⟦HEALTH|di ung thuoc khang sinh⟧, nho benh vien ghi chu giup.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000685",
+      "persona_id": "p-00954",
+      "tagged_text": "De nghi dich sang tieng Anh:\nS0 YEU LY LlCH HOC B0NG\nMHS: ⟦NEG:ref_id|HB202604189⟧\nH0 TEN: ⟦PERSON|NGUYEN HA DIEP⟧\nDAN T0C: ⟦ETHNICITY|Kinh⟧ | TG: ⟦RELIGION|Phat giao Hoa Hao⟧\nCHlNH TRI: ⟦POLITICAL_VIEW|Doan vien, Dang vien du bi⟧\nQQ: ⟦NEG:place_name|Ha Noi⟧\nD/C: ⟦ADDRESS|P.401 toa A4, so 266 Trung Kinh, phuong Yen Hoa, quan Cau Giay, Ha Noi⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000693",
+      "persona_id": "p-00019",
+      "tagged_text": "Hey bot oi, can you translate this ⟦NEG:provider_org|Viettel⟧ roaming confirmation letter into English giup mk nha? The package costs ⟦NEG:amount|250k⟧ for 7 days. Ban goc ghi ten mk la ⟦PERSON|Bounmy Vongsa⟧, nguoi ⟦NATIONALITY|Lao⟧, ho chieu mk ne ⟦PASSPORT|P3157413⟧, con so alo mk la ⟦PHONE#a|o977.432.32l⟧. Please make it sound natural for my company reimbursement, thanks nhieu!",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "obfuscated",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84977432321"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000707",
+      "persona_id": "p-01570",
+      "tagged_text": "to khai dang ky thuong tru (ngoi chua trong ⟦NEG:name_as_word|thanh pho⟧)\nngay nop: ⟦NEG:non_dob_date|14/08/2025⟧\nho va ten: ⟦PERSON|le van thanh⟧ (thay ⟦PERSON|thanh⟧)\nton giao: ⟦RELIGION|phat giao⟧\nso can cuoc cong dan / 4 so cuoi can cuoc nguoi dai dien: ⟦NATIONAL_ID|022-066-712-881⟧/⟦NATIONAL_ID#a|4927⟧\ndia chi thuong tru: ⟦ADDRESS|so 172 duong ha long, phuong ha lam, tinh quang ninh⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "022058384927"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000709",
+      "persona_id": "p-00928",
+      "tagged_text": "C0nsumer Loan AppIication - Scan Page 2\nBranch portal: ⟦NEG:provider_org|TPBank⟧ | Subrnission: ⟦NEG:non_dob_date|12/03/2026⟧\nF04: ⟦MARITAL_STATUS|Độc thân⟧\nNote: EmpIoyment certificate, income statement, and residence proof are pending in Section B for loan review.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000711",
+      "persona_id": "p-00554",
+      "tagged_text": "AI oi, nho lap giup minh cai plan thue nha o chung voi nguoi yeu nha. Minh ten ⟦PERSON|Ly Hoang Toan⟧, dung TK FB la ⟦USERNAME|lyhoangtoan04⟧ de lien he chu nha. Tui minh la cap doi ⟦SEXUAL_ORIENTATION|dong gioi nam⟧, ve giay to thi TTHN cua minh van la ⟦MARITAL_STATUS|doc than⟧ nen muon hoi luon thu tuc dang ky tam tru cho hai nguoi sao cho gon. Phong tui minh dinh chot co D/c: ⟦ADDRESS|so 110 ngach 46/12 pho Trang Thi, phuong Cua Nam, Ha Noi⟧, du kien don vao ngay ⟦NEG:non_dob_date|01/06/2026⟧. Tien phong hang thang la ⟦NEG:amount|6 trieu 500 nghin⟧, cong them tien deposit ban dau ⟦NEG:amount|13 trieu⟧ nua, chua ke dien nuoc va phi dich vu. Nho AI len giup list do can mua va chia budget chi tieu theo thu nhap hang thang cua hai dua sao cho hop ly, de tui minh check lai truoc khi ky hop dong nha!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000715",
+      "persona_id": "p-01510",
+      "tagged_text": "ticket: ⟦NEG:ref_id|ls20260841⟧ | trạng thái: mở\nnote nhanh case bào chữa nha team: mới check thì bị can chưa có tiền án tiền sự, hồ sơ sức khỏe đang chờ update thêm. còn vụ vợ con bên đó thì ⟦MARITAL_STATUS|đã kết hôn⟧ rồi á, team lưu lại để làm phương án bào chữa nhé.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000717",
+      "persona_id": "p-00392",
+      "tagged_text": "LS: a ⟦PERSON|Đỗ Văn Đăng⟧ ơi e gửi nháp đơn ly hôn thuận tình r nha xem giùm SN/CCCD ⟦DATE_OF_BIRTH|27/07/1994⟧/⟦NATIONAL_ID|030 094 024 676⟧ với TTHN ⟦MARITAL_STATUS|đã kết hôn⟧ coi đc chưa\nKH: đc r e ơi bên vk ⟦PERSON|lê tuyết⟧ cũng ko sai j hết á\nLS: z hẹn ⟦NEG:non_dob_date|20/05/2026⟧ ký nè a",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8378493356, 8196512117. TAX_CODE, company: 3128351085, 0228864991. CARD_NUMBER: 9704498633442245 (domestic), 4060817629413309 (Visa).
+
+### Item ac-astra-train-000167
+Card:
+{
+ "axis_card_id": "ac-astra-train-000167",
+ "fmt": "multi_turn",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "EMAIL",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "place_name",
+  "product_code"
+ ],
+ "scenario": "Sinh viên tên Giang quê ở Kiên Giang nhờ trợ lý AI dịch CV tiếng Việt sang tiếng Anh, CV có ngày sinh, điện thoại, email, giới tính và trường đang học"
+}
+Persona (use it exactly):
+{"persona_id": "p-01083", "name": "Nguyễn Hoài Giang", "gender": "female", "birth_year": 2008, "birth_province_code": "001", "carrier": "vinaphone", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000167",
+ "EMAIL": "gianghnguyen2008@outlook.com",
+ "PHONE": "+84919422804",
+ "LOOKALIKES": {
+  "product_code": "GOI594K"
+ },
+ "notes": [
+  "The persona's part in this scene: Giang, university student."
+ ]
+}

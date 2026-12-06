@@ -1,0 +1,62 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000219",
+      "persona_id": "p-01106",
+      "tagged_text": "Tu: Phong Kiem toan Noi bo\nGui den: Ban Quan ly Kenh ban hang; Trung tam An toan Thong tin\nChu de: Bao cao kiem toan dot xuat ve gian lan kich hoat SIM hang loat - Ho so ⟦NEG:ref_id|KTNB-2026-0418⟧\nNgay gui: ⟦NEG:non_dob_date|14/05/2026⟧\n\nKinh gui Lanh dao cac don vi,\n\nThuc hien ke hoach ra soat quy II ve tuan thu quy trinh dang ky thong tin thue bao cua ⟦NEG:provider_org|Viettel⟧, Phong Kiem toan Noi bo da kiem tra nhat ky kich hoat SIM tra truoc tu ngay ⟦NEG:non_dob_date|01/05/2026⟧ den ngay ⟦NEG:non_dob_date|12/05/2026⟧ tai mot so diem giao dich uy quyen.\n\nKet qua doi chieu phat hien mot nhan vien ban SIM tai diem giao dich da loi dung ho so khach hang tu cac giao dich hop le truoc do, luu lai ban chup giay to tuy than va hinh anh doi chieu tren thiet bi rieng, sau do tai su dung de kich hoat hang loat bo hoa mang moi nham chay chi tieu. He thong ghi nhan 18 luot kich hoat bat thuong trong 48 gio, tap trung o cac ma giao dich nhu ⟦NEG:ref_id|GDKH-884120⟧ va ⟦NEG:ref_id|GDKH-884127⟧.\n\nToan bo danh sach nghi van da duoc ket xuat thanh phu luc ma hoa mang ma ⟦NEG:ref_id|DSNV-0526-09⟧ dinh kem thu nay. Duoi day la truong hop dien hinh da duoc kiem toan doi soat truc tiep tu danh sach nghi van de cac don vi nam ro phuong thuc vi pham:\n\n- Ho ten KH: ⟦PERSON|Tran Manh Hoang Bao⟧\n- CCCD: ⟦NATIONAL_ID#a|040205***986⟧\n- SDT: ⟦PHONE|0392199039⟧\n- TK: ⟦USERNAME|baopro222⟧\n- Mo ta vi pham: He thong phat hien ⟦BIOMETRIC|anh khuon mat xac thuc sinh trac hoc⟧ va ban chup giay to cua khach hang ⟦PERSON|Tran Manh Hoang Bao⟧ bi chup lai qua man hinh de kich hoat them 05 bo hoa mang moi trong cung mot buoi chieu ma chu thue bao khong he thuc hien giao dich.\n\nPhong Kiem toan Noi bo de nghi cac don vi phoi hop trien khai:\n\n1. Tam khoa quyen truy cap he thong ban hang doi voi nhan vien lien quan va lap bien ban xu ly ky luat truoc ngay ⟦NEG:non_dob_date|18/05/2026⟧.\n2. Ra soat toan bo cac so nam trong danh sach ⟦NEG:ref_id|DSNV-0526-09⟧, tam chan cac SIM kich hoat trai phep va ho tro xac minh lai thue bao cho khach hang ⟦PERSON|Tran Manh Hoang Bao⟧ qua SDT ⟦PHONE|0392199039⟧.\n3. Bo sung canh bao tu dong tren he thong kich hoat cua ⟦NEG:provider_org|Viettel⟧ khi mot bo giay to hoac du lieu khuon mat duoc tai len nhieu lan trong ngay.\n\nDe nghi cac don vi gui bao cao ket qua xu ly truoc ngay ⟦NEG:non_dob_date|20/05/2026⟧.\n\nTran trong,\nPhong Kiem toan Noi bo\nTong cong ty Vien thong ⟦NEG:provider_org|Viettel⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "040205794986"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000223",
+      "persona_id": "p-01508",
+      "tagged_text": "# -*- coding: utf-8 -*-\n\"\"\"\nmodule ghi nhận nhật ký hệ thống gửi mã otp xác thực đổi sim for telecom core gateway.\nevery sim replacement request must be recorded with subscriber phone, active device imei, and client ip address; dữ liệu nhật ký được lưu trữ phục vụ công tác kiểm tra và đối soát an toàn thông tin.\nwhen logs are forwarded to compliance storage, he thong ap dung che do che thong tin hoac luu tru mot phan theo quy dinh bao mat noi bo.\n\"\"\"\n\ngateway_config = {\n    \"carrier\": \"⟦NEG:provider_org|viettel⟧\",\n    \"service_name\": \"sim_swap_otp_audit\",\n    \"otp_ttl_seconds\": 180,\n    \"log_format\": \"key_value_utf8\",\n}\n\n# danh sach ban ghi mau phuc vu kiem thu bo dinh dang nhat ky otp doi sim\n# sample payloads below cover complete, masked, and partial audit views\nsim_swap_otp_events = [\n    {\n        \"request_id\": \"⟦NEG:ref_id|swap-20260514-0192⟧\",\n        \"event_time\": \"⟦NEG:non_dob_date|2026-05-14 08:15:22⟧\",\n        \"subscriber_name\": \"⟦PERSON|châu triết⟧\",\n        \"subscriber_id\": \"⟦OTHER_ID|hni989800146⟧\",\n        \"phone\": \"⟦PHONE|0960352987⟧\",\n        \"device_imei\": \"⟦DEVICE_ID|865952066115425⟧\",\n        \"username\": \"⟦USERNAME|triet6925⟧\",\n        \"email\": \"⟦EMAIL|triet.chau31@gmail.com⟧\",\n        \"ip_address\": \"⟦IP_ADDRESS|118.232.163.135⟧\",\n        \"otp_code\": \"⟦NEG:otp|482917⟧\",\n        \"audit_note\": \"khách hàng yêu cầu đổi sim trực tuyến; otp verification message dispatched via primary gateway.\",\n    },\n    {\n        \"request_id\": \"⟦NEG:ref_id|swap-20260514-0198⟧\",\n        \"event_time\": \"⟦NEG:non_dob_date|2026-05-14 08:19:07⟧\",\n        \"subscriber_name\": \"⟦PERSON|khuong van long⟧\",\n        \"phone_masked\": \"⟦PHONE#a|0982***261⟧\",\n        \"device_imei_masked\": \"⟦DEVICE_ID#b|359644******551⟧\",\n        \"username\": \"⟦USERNAME|long7046⟧\",\n        \"email_masked\": \"⟦EMAIL#c|lo***70@gmail.com⟧\",\n        \"ip_address\": \"⟦IP_ADDRESS|118.42.49.80⟧\",\n        \"otp_code\": \"⟦NEG:otp|739054⟧\",\n        \"audit_note\": \"ban ghi da duoc che thong tin nhay cam; masked payload prepared for compliance log archive.\",\n    },\n    {\n        \"request_id\": \"⟦NEG:ref_id|swap-20260514-0205⟧\",\n        \"event_time\": \"⟦NEG:non_dob_date|2026-05-14 08:24:41⟧\",\n        \"subscriber_name\": \"⟦PERSON|trần đình bình⟧\",\n        \"phone_last4\": \"⟦PHONE#d|3734⟧\",\n        \"device_imei_last6\": \"⟦DEVICE_ID#e|785250⟧\",\n        \"username\": \"⟦USERNAME|tranbinh.1995⟧\",\n        \"email\": \"⟦EMAIL|tran.binh.95@proton.me⟧\",\n        \"ip_address\": \"⟦IP_ADDRESS|123.238.79.98⟧\",\n        \"otp_code\": \"⟦NEG:otp|615283⟧\",\n        \"audit_note\": \"partial verification record for incident review; he thong chi luu bon so cuoi thue bao va sau so cuoi imei.\",\n    },\n]\n\n\ndef format_sim_swap_otp_log(event):\n    \"\"\"\n    build a structured log line theo chuẩn giám sát giao dịch viễn thông.\n    required attributes include phone, device imei, and request ip address; nếu bản ghi ở chế độ che hoặc rút gọn thì hàm tự động lấy trường tương ứng.\n    \"\"\"\n    phone_val = event.get(\"phone\") or event.get(\"phone_masked\") or event.get(\"phone_last4\") or \"missing\"\n    imei_val = event.get(\"device_imei\") or event.get(\"device_imei_masked\") or event.get(\"device_imei_last6\") or \"missing\"\n    # tra ve dong log chuan de day ve he thong giam sat tap trung\n    return (\n        f\"req_id={event['request_id']} \"\n        f\"time={event['event_time']} \"\n        f\"phone={phone_val} \"\n        f\"imei={imei_val} \"\n        f\"ip={event['ip_address']} \"\n        f\"otp={event['otp_code']}\"\n    )\n\n\n# expected log output for primary subscriber verification:\n# req_id=⟦NEG:ref_id|swap-20260514-0192⟧ time=⟦NEG:non_dob_date|2026-05-14 08:15:22⟧ phone=⟦PHONE|0960352987⟧ imei=⟦DEVICE_ID|865952066115425⟧ ip=⟦IP_ADDRESS|118.232.163.135⟧ otp=⟦NEG:otp|482917⟧\nif __name__ == \"__main__\":\n    for item in sim_swap_otp_events:\n        # in tung dong nhat ky de kiem tra dinh dang dau ra before deployment\n        print(format_sim_swap_otp_log(item))",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84982645261"
+        },
+        {
+          "ref": "b",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "359644061618551"
+        },
+        {
+          "ref": "c",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "longkhuong70@gmail.com"
+        },
+        {
+          "ref": "d",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84818033734"
+        },
+        {
+          "ref": "e",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "353454864785250"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

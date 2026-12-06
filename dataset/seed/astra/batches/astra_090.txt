@@ -1,0 +1,178 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8817987028, 8543387509. TAX_CODE, company: 0142272746, 0521797842. CARD_NUMBER: 9704490669515333 (domestic), 4806876984644568 (Visa).
+
+### Item ac-astra-train-000361
+Card:
+{
+ "axis_card_id": "ac-astra-train-000361",
+ "fmt": "table_csv",
+ "domain": "healthcare",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "TAX_CODE",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Công ty đặt khám sức khỏe định kỳ cho nhân viên, gửi email kèm mã số thuế và số tài khoản để xuất hóa đơn VAT cùng danh sách họ tên, ngày sinh, chức danh"
+}
+Persona (use it exactly):
+{"persona_id": "p-01395", "name": "Khổng Văn Hùng", "gender": "male", "birth_year": 1973, "birth_province_code": "074", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000361",
+ "TAX_CODE": "8414817841",
+ "DATE_OF_BIRTH": "1973-09-28",
+ "LOOKALIKES": {
+  "amount": "719k"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Hồ Mạnh Kiên",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1985-03-14",
+   "TAX_CODE": "8643727438"
+  },
+  {
+   "relation": "other",
+   "name": "Trần Thị Tâm",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1996-02-06",
+   "TAX_CODE": "8689628567"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: company employee on checkup list.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-train-000362
+Card:
+{
+ "axis_card_id": "ac-astra-train-000362",
+ "fmt": "table_csv",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OTHER_ID",
+  "TAX_CODE",
+  "EMAIL",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "scenario": "Bảng lương tháng xuất CSV từ hệ thống payroll gồm mã nhân viên, mã số thuế cá nhân, số tài khoản ngân hàng, lương thực nhận và mã số BHXH"
+}
+Persona (use it exactly):
+{"persona_id": "p-01271", "name": "Vũ Viết Sang", "gender": "male", "birth_year": 1998, "birth_province_code": "001", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000362",
+ "OTHER_ID": {
+  "kind": "mã nhân viên",
+  "value": "EMP-00788"
+ },
+ "TAX_CODE": "8827160188",
+ "EMAIL": "sangvu98@gmail.com",
+ "LOOKALIKES": {
+  "amount": "31.100.000 VND",
+  "non_dob_date": "10/03/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trang Gia Hữu Kiên",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2003-03-12",
+   "TAX_CODE": "8689322177",
+   "EMAIL": "kien.trang@yahoo.com.vn"
+  },
+  {
+   "relation": "other",
+   "name": "Nguyễn Thị Lan",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1962-11-19",
+   "TAX_CODE": "8042733211",
+   "EMAIL": "lannguyen62@yahoo.com.vn"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: employee on payroll list.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-astra-train-000363
+Card:
+{
+ "axis_card_id": "ac-astra-train-000363",
+ "fmt": "table_csv",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "product_code"
+ ],
+ "scenario": "Lập trình viên của cổng dịch vụ công viết script khởi tạo dữ liệu mẫu cho bảng công dân để kiểm thử, các dòng mẫu có họ tên, số định danh, ngày sinh và mã số thuế"
+}
+Persona (use it exactly):
+{"persona_id": "p-00200", "name": "Bùi Tú Diệp", "gender": "female", "birth_year": 1989, "birth_province_code": "026", "carrier": "viettel", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000363",
+ "TAX_CODE": "8766656071",
+ "ORG": {
+  "name": "Công ty CP Cơ khí Việt Tín Thành",
+  "TAX_CODE": "0215593568",
+  "PHONE": "+842830334425",
+  "ADDRESS": "149 Đồng Khởi, phường Tam Hiệp, tỉnh Đồng Nai"
+ },
+ "LOOKALIKES": {
+  "product_code": "GOI202"
+ },
+ "notes": [
+  "The persona's part in this scene: sample citizen row.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

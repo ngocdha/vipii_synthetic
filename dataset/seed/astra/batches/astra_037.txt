@@ -1,0 +1,142 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8288960782, 8706060365. TAX_CODE, company: 3653208351, 3553027577. CARD_NUMBER: 9704232537148313 (domestic), 4320662205501960 (Visa).
+
+### Item ac-astra-train-000150
+Card:
+{
+ "axis_card_id": "ac-astra-train-000150",
+ "fmt": "chat_turn",
+ "domain": "education",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date",
+  "provider_org",
+  "hotline"
+ ],
+ "scenario": "Trích quy chế đào tạo giải thích điều kiện xét học bổng khuyến khích học tập và cách tính điểm rèn luyện, nêu chung không cá nhân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "463.000đ", "non_dob_date": "04/02/2026", "hotline": "1900053670", "notes": ["Keep this message very brief (10-25 words), like a real quick chat or SMS."]}
+
+### Item ac-astra-train-000151
+Card:
+{
+ "axis_card_id": "ac-astra-train-000151",
+ "fmt": "document",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "dotted",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONAL_ID",
+  "PHONE",
+  "DATE_OF_BIRTH",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Khách mua hàng nhập khẩu bị hải quan yêu cầu bổ sung giấy tờ nhân thân, nhân viên sàn nhắn xin họ tên, ngày sinh, căn cước và địa chỉ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01999", "name": "Võ Văn Hoàn", "gender": "male", "birth_year": 1990, "birth_province_code": "080", "carrier": "vinaphone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000151",
+ "NATIONAL_ID": "080090175484",
+ "PHONE": "+84917913053",
+ "DATE_OF_BIRTH": "1990-10-15",
+ "ADDRESS": "ấp Mới 1, xã Đức Lập, tỉnh Tây Ninh",
+ "LOOKALIKES": {
+  "non_dob_date": "15/05/2026",
+  "ref_id": "YC2026565738"
+ },
+ "notes": [
+  "The persona's part in this scene: importing customer."
+ ]
+}
+
+### Item ac-astra-train-000152
+Card:
+{
+ "axis_card_id": "ac-astra-train-000152",
+ "fmt": "sms_zalo",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "teencode",
+ "code_switch": "heavy",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "BANK_ACCOUNT",
+  "ADDRESS",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "name_as_word",
+  "non_dob_date"
+ ],
+ "scenario": "Chủ nhà trọ nhờ trợ lý AI soạn thông báo tăng giá thuê gửi người thuê tên Bình, nói giữ mức bình thường nếu đóng sớm, kèm địa chỉ phòng và tài khoản nhận tiền"
+}
+Persona (use it exactly):
+{"persona_id": "p-01044", "name": "Trịnh Tiến Bình", "gender": "male", "birth_year": 2000, "birth_province_code": "079", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000152",
+ "PHONE": "+84974618450",
+ "BANK_ACCOUNT": "71250514214779",
+ "ADDRESS": "281/32/6 Võ Văn Tần, phường 11, quận 3, TP. Hồ Chí Minh",
+ "LOOKALIKES": {
+  "non_dob_date": "11/08/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trịnh Lan Thơ",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1991-11-13",
+   "PHONE": "+84832548368",
+   "BANK_ACCOUNT": "5594217681552",
+   "bank": "Agribank",
+   "ADDRESS": "209 Nguyễn Huệ, phường Đa Kao, quận 1, TP. Hồ Chí Minh"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: Binh, boarding house tenant.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

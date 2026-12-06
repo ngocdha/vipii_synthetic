@@ -1,0 +1,91 @@
+{
+ "records": [
+  {
+   "axis_card_id": "ac-seed-000068",
+   "persona_id": "p-01262",
+   "tagged_text": "plan,region,commission per sim (vnd),bonus from 50 sims (vnd),valid thru,f6\n⟦NEG:product_code|st120k⟧,⟦NEG:place_name|lâm đồng⟧,⟦NEG:amount|18000⟧,3000,⟦NEG:non_dob_date|2026-12-31⟧,\n⟦NEG:product_code|sd135⟧,lâm đồng,20000,3500,2026-12-31,\n⟦NEG:product_code|v90b⟧,⟦NEG:place_name|đà lạt⟧ only,14000,2000,2026-12-31,\nsettlement (⟦NEG:name_as_word|hoa hồng⟧ tháng 12),,,,,⟦BANK_ACCOUNT|1829.0603.4734.060⟧",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000070",
+   "persona_id": "p-00965",
+   "tagged_text": "# Đối soát thanh toán tiền điện, nước qua ví điện tử - kỳ tháng 11/2026\n# Đơn vị lập: Bộ phận Thu ngân. Trích từ lô đối soát ⟦NEG:ref_id|LO-2611-0457⟧.\nBAN_GHI = [\n    {\"ma_kh\": \"⟦OTHER_ID|KH-585448⟧\", \"ten\": \"⟦PERSON|Lê Văn Sang⟧\", \"tk_vi\": \"⟦USERNAME|sangpro995⟧\",\n     \"sdt\": \"⟦PHONE|0365 427 970⟧\", \"stk\": \"⟦BANK_ACCOUNT|888 024 338⟧\", \"email\": \"⟦EMAIL|sang.le@outlook.com⟧\",\n     \"so_tien\": ⟦NEG:amount|1284000⟧, \"ma_gd\": \"⟦NEG:ref_id|GD26110048812⟧\"},\n    {\"ma_kh\": \"⟦OTHER_ID|KH-207913⟧\", \"ten\": \"⟦PERSON|Nguyễn Thu Thúy⟧\", \"tk_vi\": \"⟦USERNAME|thuyxinh397⟧\",\n     \"sdt\": \"⟦PHONE|0326 819 919⟧\", \"stk_4_so_cuoi\": \"⟦BANK_ACCOUNT#a|5410⟧\", \"email\": \"⟦EMAIL|nguyen.thuy.01@gmail.com⟧\",\n     \"so_tien\": ⟦NEG:amount|356500⟧, \"ma_gd\": \"⟦NEG:ref_id|GD26110048827⟧\"},\n    {\"ma_kh\": \"⟦OTHER_ID|KH-731056⟧\", \"ten\": \"⟦PERSON|Nguyễn Hà Diệp⟧\", \"tk_vi\": \"⟦USERNAME|diepnguyen_02⟧\",\n     \"sdt\": \"⟦PHONE#b|O932 579 588⟧\",  # SĐT nhập tay sai ký tự, cần chuẩn hóa trước khi gửi biên nhận\n     \"stk\": \"⟦BANK_ACCOUNT|8017 6455 1009⟧\", \"email\": \"⟦EMAIL|nguyen.diep.02@gmail.com⟧\",\n     \"so_tien\": ⟦NEG:amount|2019000⟧, \"ma_gd\": \"⟦NEG:ref_id|GD26110048840⟧\"},\n]\n\n# Ghi chú: ⟦OTHER_ID|KH-585448⟧ (⟦PERSON|Lê Văn Sang⟧) còn nợ kỳ trước ⟦FINANCIAL_INFO|642.000 đồng⟧, chưa gạch nợ.\n# STK liên kết của ⟦OTHER_ID|KH-207913⟧ chỉ lưu 4 số cuối theo quy định của ví.\n\ndef tong_thu(ban_ghi):\n    return sum(b[\"so_tien\"] for b in ban_ghi)",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "partial",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "9047285410"
+    },
+    {
+     "ref": "b",
+     "form": "obfuscated",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "+84932579588"
+    }
+   ],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000076",
+   "persona_id": "p-00569",
+   "tagged_text": "Shop ơi check gấp giúp mình đơn ⟦NEG:ref_id|#DH2612048873⟧ với ạ. mình là ⟦PERSON|võ thùy hằng⟧, đặt bằng tài khoản có số điện thoại đuôi ⟦PHONE#a|4205⟧. Mình order sữa thủy phân mã ⟦NEG:product_code|PEPTI-400G⟧ cho bé ⟦PERSON|Lê Thu Hậu⟧ nhà mình, bé ⟦AGE|3⟧ tuổi, đang bị ⟦HEALTH|dị ứng đạm sữa bò⟧, mà sáng nay shipper giao tới lại là hộp ⟦NEG:product_code|GOLD3-900G⟧ sữa công thức thường. lần trước uống nhầm sữa thường bé ⟦HEALTH|nổi mề đay⟧ với ⟦HEALTH|nôn trớ⟧ nên mình không dám mở hộp. Mình mới ⟦AGE|24⟧ tuổi, nuôi con đầu nên cuống quá, shop đổi lại giúp mình trong hôm nay được không. Địa chỉ nhận hàng vẫn là ⟦ADDRESS|311 Nguyễn Thị Minh Khai, phường Nam Nha Trang, tỉnh Khánh Hòa⟧, số điện thoại người nhận ⟦PHONE|0323.034.205⟧. Nếu không gọi được thì gọi chồng mình là anh ⟦PERSON|lê quang dũng⟧, số điện thoại ⟦PHONE|+84 975 316 482⟧ nhé. hộp giao sai mình gửi lại shipper luôn ạ.",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "partial",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "+84323034205"
+    }
+   ],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000078",
+   "persona_id": "p-01532",
+   "tagged_text": "Bạn ơi viết lại giúp mình cái đơn xin nghỉ việc này cho lịch sự, formal hơn chút nha. Mình gõ vội trên điện thoại nên phần đơn không dấu, SĐT thì mình che bớt rồi. Giữ nguyên ý thôi, đừng thêm lý do gì khác, deadline nộp cho HR là sáng thứ 2 nên cần gấp ạ:\n\nKinh gui: Ban Giam doc va Phong Nhan su ⟦ORGANIZATION|Cong ty TNHH Phan mem Sao Khue Viet⟧\nEm ten la ⟦PERSON|Duong Thanh Minh⟧, hien la ⟦JOB_TITLE|lap trinh vien⟧ thuoc ⟦ORGANIZATION|Phong Ky thuat⟧, team backend. Vi ly do ca nhan (chuyen ve que song gan gia dinh) nen em xin phep nghi viec tu ngay ⟦NEG:non_dob_date|31/12/2026⟧. Em se ban giao het source code va tai lieu cho team truoc ⟦NEG:non_dob_date|25/12⟧. Khoan tam ung cong tac ⟦NEG:amount|1,5 trieu⟧ em da hoan lai cho ke toan roi. Sau khi nghi neu can hoi gi them thi anh chi goi em qua SDT ⟦PHONE#a|0367***512⟧.\nEm cam on cong ty da tao dieu kien cho em suot 4 nam qua.\nNguoi lam don: ⟦PERSON|Minh⟧",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "masked",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "+84367482512"
+    }
+   ],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000082",
+   "persona_id": "p-01589",
+   "tagged_text": "2026-12-03 09:14:02 INFO [ibank-web] Dang nhap thanh cong. ten dang nhap=⟦USERNAME|trang_hn07⟧ dia chi IP=⟦IP_ADDRESS|171.123.12.139⟧\n2026-12-03 09:16:40 INFO [ibank-web] Khoi tao giao dich chuyen tien hoc phi. so the=⟦CARD_NUMBER|9704-0797-3232-0449⟧ so tien=⟦NEG:amount|8.750.000 VND⟧ ma giao dich=⟦NEG:ref_id|FT26337518204⟧\n2026-12-03 09:17:05 WARN [otp-svc] Ma OTP khong hop le (lan 1/3). ten dang nhap=⟦USERNAME|trang_hn07⟧ ma da nhap=⟦NEG:otp|482917⟧\n2026-12-03 09:17:48 WARN [otp-svc] Ma OTP khong hop le (lan 2/3). ten dang nhap=⟦USERNAME|trang_hn07⟧ ma da nhap=⟦NEG:otp|482971⟧\n2026-12-03 09:18:10 INFO [otp-svc] Gui lai ma OTP qua thu dien tu=⟦EMAIL|trangbnguyen2007@gmail.com⟧\n2026-12-03 09:25:31 INFO [cskh] Ghi chú của giao dịch viên: Khách hàng ⟦PERSON|Nguyễn Bích Trang⟧ nhắn kênh hỗ trợ trực tuyến, báo nhập sai mã OTP hai lần khi chuyển tiền học phí. Đã hướng dẫn khách hàng lấy mã mới qua thư điện tử; số thẻ ⟦CARD_NUMBER|9704-0797-3232-0449⟧ chưa bị khóa.\n2026-12-03 09:27:12 INFO [ibank-web] Giao dich ⟦NEG:ref_id|FT26337518204⟧ thanh cong. dia chi IP=⟦IP_ADDRESS|171.123.12.139⟧",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000084",
+   "persona_id": "p-01838",
+   "tagged_text": "PHIẾU YÊU CẦU BẢO HlỂM NHÂN THỌ          Số HS: ⟦NEG:ref_id|YC-2026-118204⟧\nSản phẩm: An Tâm Trọn Đời . Mã SP: ⟦NEG:product_code|ATTD-UL20⟧ _ Số tiền BH: ⟦NEG:amount|500.000.000 đ⟧\nPhí BH dự kiến: ⟦NEG:amount|1.180.000 đ⟧/tháng\n\nI. BÊN MUA BẢO HIỂM\nHọ tên: ⟦PERSON|Phạm Hồng Hiên⟧     NS: ⟦DATE_OF_BIRTH|03/10/1980⟧    Giới tinh: ⟦GENDER|Nữ⟧\nCCCD: ⟦NATIONAL_ID|001180274963⟧   SĐT: ⟦PHONE|0983416275⟧\nNghề nghiệp: ⟦JOB_TITLE|công nhân⟧  |  Nơi làm việc: ⟦ORGANIZATION|Công ty Cổ phần Nhựa Tân Tiến Phát⟧\nThu nhập: ⟦FINANCIAL_INFO|9.500.000 đ⟧/tháng\n\nII. KHAI BÁO SỨC KHỎE  (tick [x] nếu có)\n1. Bệnh đang điều trị: [x] ⟦HEALTH|tăng huyết áp⟧, uống ⟦HEALTH|Amlodipin 5mg⟧ mỗi ngày\n2. Tiền sử gia đình: bố ruột mắc ⟦HEALTH|đái tháo đường típ 2⟧ ; mẹ: không\n3. Phẫu thuật trong 5 năm : không\n\nIII. NGƯỜI THỤ HƯỞNG\nHọ tên: ⟦PERSON|Trần Gia Bảo⟧ .. Quan hệ: con trai ... Tỷ lệ: 100%\n\nNgày ⟦NEG:non_dob_date|02/12/2026⟧      Người yêu cầu (ký, ghi rõ họ tên)\n                         ⟦PERSON|Phạm Hồng Hiên⟧",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000086",
+   "persona_id": "p-00708",
+   "tagged_text": "09:42  ·  Zal0\nDạ anh ơi, em gửi ảnh căn cước để làm hợp đông thuê phòng rồi ạ.\nSố điện thoại của em: ⟦PHONE|+84 370 093 750⟧\nEm mới từ ⟦NEG:place_name|Vinh⟧ ra ⟦NEG:place_name|Hà Nội⟧, xe máy chưa có biển, tuần sau em bổ sung để đăng ký gửi xe ạ.\nĐã xem",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000088",
+   "persona_id": null,
+   "tagged_text": "cả nhà ơi tb nè: chủ nhật ⟦NEG:non_dob_date|20/09/2026⟧ hệ thống trợ lý ai nội bộ bảo trì từ 22h đến 2h sáng hôm sau nha\ntrong khung giờ đó mn ko hỏi đáp vs trợ lý dc, ko tóm tắt tài liệu, ko tra cứu quy trình dc lun. lịch sử hội thoại cũ vẫn giữ nguyên, k mất j đâu nè\nben ⟦NEG:provider_org|viettel idc⟧ nang cap may chu nen phai tat tam, xong la chay lai bt r\nai can gap thi goi tong dai ⟦NEG:hotline|1900843918⟧ hoac nhan p. ky thuat ho tro nha. mn nho luu cv dang lam do truoc 22h nhe, cam on ca nha",
+   "attrs": [],
+   "persona": null
+  }
+ ]
+}

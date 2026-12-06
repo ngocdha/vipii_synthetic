@@ -1,0 +1,106 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8240421528, 8930069623. TAX_CODE, company: 4072523969, 3510167555. CARD_NUMBER: 9704075367065952 (domestic), 4701518216962873 (Visa).
+
+### Item ac-seed-000447
+Card:
+{
+ "axis_card_id": "ac-seed-000447",
+ "fmt": "table_csv",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated",
+  "split"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "product_code",
+  "ref_id"
+ ],
+ "scenario": "Chủ shop online dán bảng khách hàng vào trợ lý AI nhờ chuẩn hóa số điện thoại, địa chỉ; có khách tên Hoa và cột ghi hoa hồng cộng tác viên, nick Facebook"
+}
+Persona (use it exactly):
+{"persona_id": "p-00757", "name": "Bùi Bích Hoa", "gender": "female", "birth_year": 1959, "birth_province_code": "079", "carrier": "mobifone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000447",
+ "PHONE": "+84892301821",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Khương Tường Linh",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1980-03-13",
+   "PHONE": "+84869429908"
+  },
+  {
+   "relation": "other",
+   "name": "Nguyễn Văn Tâm",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1985-06-11",
+   "PHONE": "+84864554922"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: Hoa, online shop customer.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000453
+Card:
+{
+ "axis_card_id": "ac-seed-000453",
+ "fmt": "support_ticket",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "EMAIL",
+  "NATIONAL_ID",
+  "DATE_OF_BIRTH",
+  "ETHNICITY"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Thầy Thành là tu sĩ đăng ký thường trú tại ngôi chùa trong thành phố, tờ khai ghi pháp danh, tôn giáo, dân tộc, số căn cước và người đại diện cơ sở"
+}
+Persona (use it exactly):
+{"persona_id": "p-01572", "name": "Lê Đình Thành", "gender": "male", "birth_year": 2000, "birth_province_code": "020", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000453",
+ "EMAIL": "thanhle00@gmail.com",
+ "NATIONAL_ID": "020200221299",
+ "DATE_OF_BIRTH": "2000-04-28",
+ "ETHNICITY": "Kinh",
+ "notes": [
+  "The persona's part in this scene: Thay Thanh monk."
+ ]
+}

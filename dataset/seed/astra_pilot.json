@@ -1,0 +1,388 @@
+[
+ {
+  "card": {
+   "axis_card_id": "ac-astra-train-000001",
+   "fmt": "chat_turn",
+   "domain": "ecommerce",
+   "register": "neutral",
+   "diacritics": "mixed",
+   "casing": "lower",
+   "num_fmt": "spaced",
+   "ctx_kw": "none",
+   "code_switch": "light",
+   "density": "zero",
+   "length": "short",
+   "address_era": "na",
+   "form_targets": [],
+   "labels_required": [],
+   "negatives_required": [
+    "product_code",
+    "amount",
+    "non_dob_date",
+    "provider_org"
+   ],
+   "scenario": "Thông báo chương trình giảm giá ngày đôi trên sàn, nêu khung giờ săn mã, điều kiện áp dụng và cách dùng voucher"
+  },
+  "scenario_id": "sc-ecommerce-035",
+  "persona_id": null,
+  "pack": {
+   "product_code": "ST420K",
+   "amount": "29.700.000 VND",
+   "non_dob_date": "23/03/2026"
+  },
+  "others": []
+ },
+ {
+  "card": {
+   "axis_card_id": "ac-astra-train-000004",
+   "fmt": "multi_turn",
+   "domain": "hr",
+   "register": "teencode_heavy",
+   "diacritics": "full",
+   "casing": "mixed",
+   "num_fmt": "plain",
+   "ctx_kw": "abbrev",
+   "code_switch": "none",
+   "density": "medium",
+   "length": "medium",
+   "address_era": "na",
+   "form_targets": [
+    "complete"
+   ],
+   "labels_required": [
+    "PERSON",
+    "OTHER_ID",
+    "BANK_ACCOUNT"
+   ],
+   "negatives_required": [
+    "ref_id",
+    "amount"
+   ],
+   "scenario": "Nhân viên khiếu nại bị trừ lương sai tháng trước, gửi ticket cho phòng nhân sự kèm mã nhân viên, phiếu lương và yêu cầu hoàn trả về số tài khoản ngân hàng"
+  },
+  "scenario_id": "sc-hr-023",
+  "persona_id": "p-00854",
+  "pack": {
+   "value_pack_id": "vp-astra-train-000004",
+   "OTHER_ID": {
+    "kind": "mã nhân viên",
+    "value": "NV42086"
+   },
+   "BANK_ACCOUNT": "5530292451",
+   "LOOKALIKES": {
+    "ref_id": "HD2026707163",
+    "amount": "13.300.000 VND"
+   },
+   "notes": [
+    "The persona's part in this scene: employee disputing salary deduction."
+   ]
+  },
+  "others": []
+ },
+ {
+  "card": {
+   "axis_card_id": "ac-astra-train-000005",
+   "fmt": "support_ticket",
+   "domain": "banking",
+   "register": "chat",
+   "diacritics": "full",
+   "casing": "normal",
+   "num_fmt": "intl",
+   "ctx_kw": "teencode",
+   "code_switch": "none",
+   "density": "dense",
+   "length": "medium",
+   "address_era": "na",
+   "form_targets": [
+    "complete"
+   ],
+   "labels_required": [
+    "PERSON",
+    "PHONE",
+    "EMAIL",
+    "BIOMETRIC",
+    "DATE_OF_BIRTH",
+    "NATIONAL_ID"
+   ],
+   "negatives_required": [
+    "ref_id",
+    "otp"
+   ],
+   "scenario": "Người dùng ví điện tử nâng hạn mức bằng cách xác minh danh tính, tải ảnh giấy tờ, quay video khuôn mặt và liên kết số điện thoại"
+  },
+  "scenario_id": "sc-banking-020",
+  "persona_id": "p-01256",
+  "pack": {
+   "value_pack_id": "vp-astra-train-000005",
+   "PHONE": "+84339393243",
+   "EMAIL": "phong.tang@gmail.com",
+   "DATE_OF_BIRTH": "2006-05-12",
+   "NATIONAL_ID": "054206288637",
+   "LOOKALIKES": {
+    "ref_id": "DH2026178650",
+    "otp": "565786"
+   },
+   "notes": [
+    "The persona's part in this scene: e-wallet user verifying identity.",
+    "Write these yourself, fitting the scenario: BIOMETRIC."
+   ]
+  },
+  "others": []
+ },
+ {
+  "card": {
+   "axis_card_id": "ac-astra-train-000006",
+   "fmt": "sms_zalo",
+   "domain": "education",
+   "register": "chat",
+   "diacritics": "telex_leftover",
+   "casing": "lower",
+   "num_fmt": "plain",
+   "ctx_kw": "teencode",
+   "code_switch": "light",
+   "density": "dense",
+   "length": "medium",
+   "address_era": "na",
+   "form_targets": [
+    "complete",
+    "partial"
+   ],
+   "labels_required": [
+    "PERSON",
+    "PHONE",
+    "HEALTH",
+    "AGE"
+   ],
+   "negatives_required": [
+    "non_dob_date",
+    "amount"
+   ],
+   "scenario": "Phụ huynh nhắn Zalo cho giáo viên chủ nhiệm xin nghỉ cho con vì sốt, báo họ tên con, lớp và bệnh đang bị"
+  },
+  "scenario_id": "sc-education-002",
+  "persona_id": "p-01681",
+  "pack": {
+   "value_pack_id": "vp-astra-train-000006",
+   "AGE": "12",
+   "LOOKALIKES": {
+    "non_dob_date": "13/01/2026",
+    "amount": "985.000đ"
+   },
+   "OTHER_PEOPLE": [
+    {
+     "relation": "parent",
+     "name": "Đoàn Văn Thông",
+     "gender": "male",
+     "DATE_OF_BIRTH": "1993-07-19",
+     "PHONE": "+84872515493"
+    }
+   ],
+   "notes": [
+    "The persona's part in this scene: sick schoolchild.",
+    "Write these yourself, fitting the scenario: HEALTH.",
+    "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+    "The persona is 12 years old and has no PHONE of their own: use the parent's."
+   ]
+  },
+  "others": [
+   [
+    "parent",
+    "p-01679",
+    true
+   ]
+  ]
+ },
+ {
+  "card": {
+   "axis_card_id": "ac-astra-train-000007",
+   "fmt": "chat_turn",
+   "domain": "legal",
+   "register": "neutral",
+   "diacritics": "none",
+   "casing": "normal",
+   "num_fmt": "mixed",
+   "ctx_kw": "formal",
+   "code_switch": "none",
+   "density": "zero",
+   "length": "short",
+   "address_era": "na",
+   "form_targets": [],
+   "labels_required": [],
+   "negatives_required": [
+    "ref_id",
+    "non_dob_date",
+    "provider_org"
+   ],
+   "scenario": "Trích dẫn các điều của Bộ luật Dân sự về thừa kế theo di chúc và theo pháp luật, dùng trong tài liệu hướng dẫn nội bộ của văn phòng luật"
+  },
+  "scenario_id": "sc-legal-037",
+  "persona_id": null,
+  "pack": {
+   "ref_id": "HD2026632128",
+   "non_dob_date": "06/06/2026"
+  },
+  "others": []
+ },
+ {
+  "card": {
+   "axis_card_id": "ac-astra-train-000008",
+   "fmt": "email",
+   "domain": "ecommerce",
+   "register": "chat",
+   "diacritics": "full",
+   "casing": "normal",
+   "num_fmt": "dashed",
+   "ctx_kw": "none",
+   "code_switch": "english_carrier",
+   "density": "single",
+   "length": "short",
+   "address_era": "na",
+   "form_targets": [
+    "complete"
+   ],
+   "labels_required": [
+    "PHONE"
+   ],
+   "negatives_required": [
+    "product_code"
+   ],
+   "scenario": "Khách mua hàng nhập khẩu bị hải quan yêu cầu bổ sung giấy tờ nhân thân, nhân viên sàn nhắn xin họ tên, ngày sinh, căn cước và địa chỉ"
+  },
+  "scenario_id": "sc-ecommerce-020",
+  "persona_id": "p-01288",
+  "pack": {
+   "value_pack_id": "vp-astra-train-000008",
+   "PHONE": "+84865135242",
+   "LOOKALIKES": {
+    "product_code": "SP492N"
+   },
+   "notes": [
+    "The persona's part in this scene: importing customer."
+   ]
+  },
+  "others": []
+ },
+ {
+  "card": {
+   "axis_card_id": "ac-astra-train-000010",
+   "fmt": "table_csv",
+   "domain": "realestate_utilities",
+   "register": "formal",
+   "diacritics": "mixed",
+   "casing": "lower",
+   "num_fmt": "spaced",
+   "ctx_kw": "abbrev",
+   "code_switch": "none",
+   "density": "dense",
+   "length": "medium",
+   "address_era": "post_2025",
+   "form_targets": [
+    "complete"
+   ],
+   "labels_required": [
+    "PERSON",
+    "EMAIL",
+    "ADDRESS",
+    "TAX_CODE",
+    "BANK_ACCOUNT",
+    "FINANCIAL_INFO"
+   ],
+   "negatives_required": [
+    "amount",
+    "non_dob_date"
+   ],
+   "scenario": "Chủ nhà cho thuê xuất hóa đơn tiền thuê nhà cho khách là cá nhân kinh doanh, hóa đơn ghi mã số thuế, họ tên, địa chỉ, số tiền thuê và tài khoản nhận"
+  },
+  "scenario_id": "sc-realestate_utilities-015",
+  "persona_id": "p-01105",
+  "pack": {
+   "value_pack_id": "vp-astra-train-000010",
+   "EMAIL": "nhoa.nguyen@gmail.com",
+   "ADDRESS": "số nhà 49, xóm 4, xã Minh Châu, tỉnh Nghệ An",
+   "TAX_CODE": "8187395904",
+   "BANK_ACCOUNT": "0248445120219",
+   "LOOKALIKES": {
+    "amount": "26.600.000 VND",
+    "non_dob_date": "05/01/2026"
+   },
+   "OTHER_PEOPLE": [
+    {
+     "relation": "other",
+     "name": "La Văn Hào",
+     "gender": "male",
+     "DATE_OF_BIRTH": "1951-02-16",
+     "EMAIL": "vhao.la@gmail.com",
+     "TAX_CODE": "8654953076",
+     "BANK_ACCOUNT": "712986548030749",
+     "bank": "HDBank",
+     "ADDRESS": "số 243 ngách 41/40 phố Giảng Võ, phường Ngọc Hà, Hà Nội"
+    },
+    {
+     "relation": "other",
+     "name": "Lê Xuân Yến",
+     "gender": "female",
+     "DATE_OF_BIRTH": "2001-06-22",
+     "EMAIL": "yen.le@gmail.com",
+     "TAX_CODE": "8536290369",
+     "BANK_ACCOUNT": "8610925167676",
+     "bank": "OCB",
+     "ADDRESS": "109 Nguyễn Oanh, phường Gò Vấp, TP. Hồ Chí Minh"
+    }
+   ],
+   "notes": [
+    "The persona's part in this scene: self-employed tenant billed for rent.",
+    "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+    "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+   ]
+  },
+  "others": [
+   [
+    "other",
+    "p-01998",
+    false
+   ],
+   [
+    "other",
+    "p-01582",
+    false
+   ]
+  ]
+ },
+ {
+  "card": {
+   "axis_card_id": "ac-astra-train-000011",
+   "fmt": "multi_turn",
+   "domain": "telecom",
+   "register": "chat",
+   "diacritics": "full",
+   "casing": "normal",
+   "num_fmt": "intl",
+   "ctx_kw": "formal",
+   "code_switch": "none",
+   "density": "medium",
+   "length": "short",
+   "address_era": "na",
+   "form_targets": [
+    "complete"
+   ],
+   "labels_required": [
+    "PERSON",
+    "PHONE"
+   ],
+   "negatives_required": [
+    "name_as_word"
+   ],
+   "scenario": "Chị Mai nhắn cửa hàng rằng ngày mai sẽ đến làm lại SIM bị hỏng, hỏi cần mang giấy tờ gì và đọc số cũ để giữ chỗ"
+  },
+  "scenario_id": "sc-telecom-012",
+  "persona_id": "p-01197",
+  "pack": {
+   "value_pack_id": "vp-astra-train-000011",
+   "PHONE": "+84555289556",
+   "notes": [
+    "The persona's part in this scene: Ms Mai replacing SIM."
+   ]
+  },
+  "others": []
+ }
+]

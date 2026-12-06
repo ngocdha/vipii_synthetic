@@ -1,0 +1,46 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8888312399, 8885810131. TAX_CODE, company: 3114404851, 3713043072. CARD_NUMBER: 9704377307920217 (domestic), 4807906371942157 (Visa).
+
+### Item ac-astra-testood-000056
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000056",
+ "fmt": "multi_turn",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "name_as_word",
+  "ref_id"
+ ],
+ "scenario": "Anh Trung đi vắng nên nhờ bưu tá để hàng ở bưu cục gần trung tâm văn hóa phường, nhắn tên, số điện thoại và giờ có thể đến lấy"
+}
+Persona (use it exactly):
+{"persona_id": "p-00127", "name": "Đinh Văn Trung", "gender": "male", "birth_year": 1994, "birth_province_code": "052", "carrier": "mobifone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000056",
+ "PHONE": "+84707511631",
+ "LOOKALIKES": {
+  "ref_id": "YC2026576896"
+ },
+ "notes": [
+  "The persona's part in this scene: Mr Trung parcel pickup."
+ ]
+}

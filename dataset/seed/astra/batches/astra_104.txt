@@ -1,0 +1,122 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8008197803, 8635268170. TAX_CODE, company: 3183753116, 0411510952. CARD_NUMBER: 9704485213446373 (domestic), 4349991442219541 (Visa).
+
+### Item ac-astra-test-000041
+Card:
+{
+ "axis_card_id": "ac-astra-test-000041",
+ "fmt": "llm_output",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "placeholder",
+  "amount"
+ ],
+ "scenario": "Kế toán dán danh sách chuyển lương hàng loạt cho nhân viên vào trợ lý AI và nhờ kiểm tra dòng nào thiếu hoặc trùng số tài khoản"
+}
+Persona (use it exactly):
+{"persona_id": "p-01898", "name": "Lê Thanh Tùng", "gender": "male", "birth_year": 1966, "birth_province_code": "079", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000041",
+ "BANK_ACCOUNT": "5889555199331",
+ "LOOKALIKES": {
+  "amount": "34.300.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: employee in payroll list."
+ ]
+}
+
+### Item ac-astra-test-000042
+Card:
+{
+ "axis_card_id": "ac-astra-test-000042",
+ "fmt": "form",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "both",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "ADDRESS",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Khách nhắn shop xin đổi địa chỉ giao hàng của đơn vừa đặt vì chuyển nhà, đọc lại họ tên người nhận, số điện thoại và địa chỉ mới"
+}
+Persona (use it exactly):
+{"persona_id": "p-01693", "name": "Kim Văn Thịnh", "gender": "male", "birth_year": 1961, "birth_province_code": "096", "carrier": "mobifone", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000042",
+ "PHONE": "+84798716714",
+ "ADDRESS": {
+  "pre_2025": "192 Ngô Quyền, xã Lý Văn Lâm, thành phố Cà Mau, tỉnh Cà Mau",
+  "post_2025": "192 Ngô Quyền, phường Lý Văn Lâm, tỉnh Cà Mau"
+ },
+ "OTHER_ID": {
+  "kind": "mã khách hàng",
+  "value": "KH56703117"
+ },
+ "LOOKALIKES": {
+  "ref_id": "GD2026762210"
+ },
+ "notes": [
+  "The persona's part in this scene: online shopper."
+ ]
+}
+
+### Item ac-astra-test-000044
+Card:
+{
+ "axis_card_id": "ac-astra-test-000044",
+ "fmt": "multi_turn",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date",
+  "product_code"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI một câu chung về lãi kép và lãi đơn khác nhau thế nào khi gửi tiết kiệm dài hạn"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "6.200.000 VND", "non_dob_date": "24/10/2026", "product_code": "SP918N"}

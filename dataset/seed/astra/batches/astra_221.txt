@@ -1,0 +1,48 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8409431377, 8915456882. TAX_CODE, company: 4094371068, 3141546460. CARD_NUMBER: 9704165659677869 (domestic), 4237846281654908 (Visa).
+
+### Item ac-astra-train-000113
+Card:
+{
+ "axis_card_id": "ac-astra-train-000113",
+ "fmt": "multi_turn",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "teencode",
+ "code_switch": "heavy",
+ "density": "overlapping",
+ "length": "xlong",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "place_name",
+  "product_code"
+ ],
+ "scenario": "Chị Giang quê Kiên Giang đặt bộ chăn ga, nhắn shop hỏi phí ship ra đặc khu Phú Quốc và cung cấp địa chỉ nhận hàng, số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-01774", "name": "Phạm Thị Mai Giang", "gender": "female", "birth_year": 2003, "birth_province_code": "051", "carrier": "mobifone", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000113",
+ "ADDRESS": "tổ 20, 210 Phan Đình Phùng, phường Trương Quang Trọng, tỉnh Quảng Ngãi",
+ "PHONE": "+84761857674",
+ "LOOKALIKES": {
+  "product_code": "MX138K"
+ },
+ "notes": [
+  "The persona's part in this scene: Ms Giang ordering bedding."
+ ]
+}

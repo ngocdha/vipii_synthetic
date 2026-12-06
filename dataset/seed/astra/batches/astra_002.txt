@@ -1,0 +1,130 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8359252683, 8567058817. TAX_CODE, company: 0207138558, 0361441651. CARD_NUMBER: 9704499506174667 (domestic), 4922806567520025 (Visa).
+
+### Item ac-astra-train-000002
+Card:
+{
+ "axis_card_id": "ac-astra-train-000002",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "hotline"
+ ],
+ "scenario": "Hỏi đáp chung về chính sách đổi trả trong bảy ngày, điều kiện hàng còn nguyên tem và ai chịu phí vận chuyển"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "667.000đ", "product_code": "SP888-A", "hotline": "19000711", "notes": ["Keep this message very brief (10-25 words), like a real quick chat or SMS."]}
+
+### Item ac-astra-train-000012
+Card:
+{
+ "axis_card_id": "ac-astra-train-000012",
+ "fmt": "multi_turn",
+ "domain": "hr",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OTHER_ID",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Nhân viên khiếu nại bị trừ lương sai tháng trước, gửi ticket cho phòng nhân sự kèm mã nhân viên, phiếu lương và yêu cầu hoàn trả về số tài khoản ngân hàng"
+}
+Persona (use it exactly):
+{"persona_id": "p-01583", "name": "Tô Văn Đại", "gender": "male", "birth_year": 2000, "birth_province_code": "046", "carrier": "mobifone", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000012",
+ "OTHER_ID": {
+  "kind": "mã nhân viên",
+  "value": "NV44037"
+ },
+ "BANK_ACCOUNT": "28404637645163",
+ "LOOKALIKES": {
+  "ref_id": "HD2026651560",
+  "amount": "34.800.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: employee disputing salary deduction."
+ ]
+}
+
+### Item ac-astra-train-000013
+Card:
+{
+ "axis_card_id": "ac-astra-train-000013",
+ "fmt": "support_ticket",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "USERNAME",
+  "EMAIL",
+  "DATE_OF_BIRTH",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "name_as_word",
+  "hotline"
+ ],
+ "scenario": "Anh Tài báo tài khoản bị khóa sau khi nhập sai mật khẩu nhiều lần, nhân viên hỏi họ tên và số điện thoại đăng ký để xác minh trước khi mở",
+ "disclosed_example": true
+}
+Persona (use it exactly):
+{"persona_id": "p-01310", "name": "Nguyễn Tiến Tài", "gender": "male", "birth_year": 2006, "birth_province_code": "060", "carrier": "viettel", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000013",
+ "PHONE": "+84981259510",
+ "USERNAME": "tai0664",
+ "EMAIL": "tai.nguyen70@outlook.com",
+ "DATE_OF_BIRTH": "2006-05-16",
+ "BANK_ACCOUNT": "443530481734",
+ "LOOKALIKES": {
+  "hotline": "18009571"
+ },
+ "notes": [
+  "The persona's part in this scene: Mr Tai locked out.",
+  "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true."
+ ]
+}

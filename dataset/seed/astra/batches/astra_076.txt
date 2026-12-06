@@ -1,0 +1,117 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8388408906, 8348349443. TAX_CODE, company: 0224973372, 3665629523. CARD_NUMBER: 9704161043556208 (domestic), 4051084131566758 (Visa).
+
+### Item ac-astra-train-000305
+Card:
+{
+ "axis_card_id": "ac-astra-train-000305",
+ "fmt": "multi_turn",
+ "domain": "telecom",
+ "register": "teencode_heavy",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "DEVICE_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Khách làm mất điện thoại trên xe buýt nên nhắn tổng đài nhờ khóa SIM và chặn IMEI, đọc số IMEI chép từ hộp máy"
+}
+Persona (use it exactly):
+{"persona_id": "p-01810", "name": "Trần Ngọc Hưng", "gender": "male", "birth_year": 1998, "birth_province_code": "079", "carrier": "viettel", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000305",
+ "PHONE": "+84974561995",
+ "DEVICE_ID": "359534047700757",
+ "LOOKALIKES": {
+  "non_dob_date": "02/10/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: customer who lost phone."
+ ]
+}
+
+### Item ac-astra-train-000306
+Card:
+{
+ "axis_card_id": "ac-astra-train-000306",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "amount",
+  "product_code"
+ ],
+ "scenario": "Người dùng chụp phiếu vận đơn giấy, dán chữ nhận dạng được vào trợ lý AI và nhờ trích người nhận, địa chỉ, số điện thoại và tiền thu hộ để điền form"
+}
+Persona (use it exactly):
+{"persona_id": "p-00300", "name": "Phạm Chí Bảo Phong", "gender": "male", "birth_year": 2005, "birth_province_code": "092", "carrier": "mobifone", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000306",
+ "ADDRESS": "308/7/15 Mậu Thân, phường Cái Khế, TP. Cần Thơ",
+ "LOOKALIKES": {
+  "amount": "611k",
+  "product_code": "KM836K"
+ },
+ "notes": [
+  "The persona's part in this scene: waybill recipient."
+ ]
+}
+
+### Item ac-astra-train-000307
+Card:
+{
+ "axis_card_id": "ac-astra-train-000307",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "provider_org",
+  "product_code"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI một câu chung rằng thanh toán khi nhận hàng COD là gì và có rủi ro gì cho người mua"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "42.400.000 VND", "product_code": "ST379K", "notes": ["Keep this message very brief (10-25 words), like a real quick chat or SMS."]}

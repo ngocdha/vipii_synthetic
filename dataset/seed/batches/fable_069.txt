@@ -1,0 +1,96 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8265406828, 8876617861. TAX_CODE, company: 0328082998, 3752779099. CARD_NUMBER: 9704485042623077 (domestic), 4080319983940130 (Visa).
+
+### Item ac-seed-000424
+Card:
+{
+ "axis_card_id": "ac-seed-000424",
+ "fmt": "support_ticket",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "dense",
+ "length": "long",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BANK_ACCOUNT",
+  "ADDRESS",
+  "NATIONAL_ID",
+  "EMAIL",
+  "PHONE",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "scenario": "Khách bị tính cước roaming sai sau chuyến công tác nước ngoài, viết đơn đề nghị hoàn tiền vào tài khoản ngân hàng kèm giấy tờ cá nhân"
+}
+Persona (use it exactly):
+{"persona_id": "p-00320", "name": "Vũ Thị Hoài", "gender": "female", "birth_year": 1967, "birth_province_code": "019", "carrier": "mobifone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000424",
+ "BANK_ACCOUNT": "644907618",
+ "ADDRESS": "tổ 1, 51 Minh Cầu, phường Quyết Thắng, tỉnh Thái Nguyên",
+ "NATIONAL_ID": "019167121919",
+ "EMAIL": "hoaivu67@outlook.com",
+ "PHONE": "+84704866610",
+ "notes": [
+  "The persona's part in this scene: customer with roaming refund.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO."
+ ]
+}
+
+### Item ac-seed-000464
+Card:
+{
+ "axis_card_id": "ac-seed-000464",
+ "fmt": "support_ticket",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "ADDRESS",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "product_code",
+  "ref_id"
+ ],
+ "scenario": "Anh Hải đặt máy lọc nước giao đến Hải Phòng nhưng nhận hàng bị móp, chụp ảnh gửi shop kèm mã vận đơn và số điện thoại để đổi máy"
+}
+Persona (use it exactly):
+{"persona_id": "p-00805", "name": "Phạm Tiến Hải", "gender": "male", "birth_year": 1976, "birth_province_code": "019", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000464",
+ "PHONE": "+84968718668",
+ "ADDRESS": "tổ 30, 219 Cách Mạng Tháng Tám, phường Phan Đình Phùng, tỉnh Thái Nguyên",
+ "EMAIL": "haipham76@gmail.com",
+ "notes": [
+  "The persona's part in this scene: Mr Hai ordering water purifier."
+ ]
+}

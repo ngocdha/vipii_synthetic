@@ -1,0 +1,356 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8355733474, 8912336065. TAX_CODE, company: 3652075821, 0294093903. CARD_NUMBER: 9704222205883820 (domestic), 4580833057846507 (Visa).
+
+### Item ac-seed-000373
+Card:
+{
+ "axis_card_id": "ac-seed-000373",
+ "fmt": "form",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline",
+  "place_name",
+  "provider_org"
+ ],
+ "scenario": "Thông báo giấy dán tại cửa hàng về giờ làm việc dịp nghỉ lễ và danh sách dịch vụ chỉ làm trực tuyến, được quét thành văn bản"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "23/01/2026", "hotline": "19001579"}
+
+### Item ac-seed-000375
+Card:
+{
+ "axis_card_id": "ac-seed-000375",
+ "fmt": "chat_turn",
+ "domain": "banking",
+ "register": "teencode_heavy",
+ "diacritics": "mixed",
+ "casing": "mixed",
+ "num_fmt": "mixed",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BANK_ACCOUNT",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Con gái nhắn Zalo cho phòng giao dịch nhờ hướng dẫn rút sổ tiết kiệm của bố vừa mất, gửi kèm thông tin của bố và của mình"
+}
+Persona (use it exactly):
+{"persona_id": "p-00811", "name": "Vũ Quỳnh Hân", "gender": "female", "birth_year": 2000, "birth_province_code": "031", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000375",
+ "BANK_ACCOUNT": "0812113160577",
+ "PHONE": "+84355026989",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "parent",
+   "name": "Vũ Văn Hải",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1980-07-22",
+   "BANK_ACCOUNT": "74057515987",
+   "PHONE": "+84769978780",
+   "bank": "SHB"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: daughter of deceased father.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000377
+Card:
+{
+ "axis_card_id": "ac-seed-000377",
+ "fmt": "multi_turn",
+ "domain": "healthcare",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Người nhà đưa cụ bà đi khám, nhân viên quầy tiếp đón nhập thẻ BHYT để đăng ký đúng tuyến và hỏi thêm căn cước, địa chỉ thường trú"
+}
+Persona (use it exactly):
+{"persona_id": "p-01989", "name": "Đặng Thị Dương", "gender": "female", "birth_year": 1950, "birth_province_code": "008", "carrier": "mobifone", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000377",
+ "NATIONAL_ID": "008150984273",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "child",
+   "name": "Hoàng Thị Liên",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1982-08-26",
+   "NATIONAL_ID": "008182186917"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: elderly woman patient.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000379
+Card:
+{
+ "axis_card_id": "ac-seed-000379",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "POLITICAL_VIEW"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Cán bộ nhờ trợ lý AI soạn phần tự nhận xét trong sơ yếu lý lịch, có ngày vào Đảng, chức vụ, cơ quan công tác, ngày sinh và họ tên"
+}
+Persona (use it exactly):
+{"persona_id": "p-01084", "name": "Lê Khánh Huế", "gender": "female", "birth_year": 1988, "birth_province_code": "014", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000379",
+ "DATE_OF_BIRTH": "1988-02-18",
+ "notes": [
+  "The persona's part in this scene: Party member civil servant.",
+  "Write these yourself, fitting the scenario: POLITICAL_VIEW."
+ ]
+}
+
+### Item ac-seed-000381
+Card:
+{
+ "axis_card_id": "ac-seed-000381",
+ "fmt": "document",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OLD_NATIONAL_ID",
+  "BANK_ACCOUNT",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Khách xin xác nhận lịch sử tín dụng và nợ xấu từ trung tâm thông tin tín dụng để làm hồ sơ vay, gửi kèm giấy tờ cá nhân"
+}
+Persona (use it exactly):
+{"persona_id": "p-00110", "name": "Trần Văn Trọng", "gender": "male", "birth_year": 1988, "birth_province_code": "001", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000381",
+ "OLD_NATIONAL_ID": "348841081",
+ "BANK_ACCOUNT": "681906796856041",
+ "NATIONAL_ID": "001088199828",
+ "ORG": {
+  "name": "Công ty TNHH Thiết bị Y tế An Phát",
+  "TAX_CODE": "0315124224",
+  "PHONE": "+842439618804",
+  "ADDRESS": "số 42 phố Linh Lang, phường Giảng Võ, Hà Nội"
+ },
+ "notes": [
+  "The persona's part in this scene: borrower requesting credit history.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-seed-000385
+Card:
+{
+ "axis_card_id": "ac-seed-000385",
+ "fmt": "log",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "mixed",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "split"
+ ],
+ "labels_required": [
+  "PHONE",
+  "DEVICE_ID",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "product_code"
+ ],
+ "scenario": "Kỹ sư vận hành xuất file CSV các cuộc gọi bị rớt tại một khu vực để phân tích, mỗi dòng có thuê bao, thiết bị và mã trạm phát sóng"
+}
+Persona (use it exactly):
+{"persona_id": "p-01579", "name": "Nguyễn Văn Lộc", "gender": "male", "birth_year": 1963, "birth_province_code": "040", "carrier": "viettel", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000385",
+ "PHONE": "+84368746903",
+ "DEVICE_ID": "864066009026978",
+ "EMAIL": "locvnguyen1963@gmail.com",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Phạm Văn Long",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1972-09-25",
+   "PHONE": "+84564686752",
+   "DEVICE_ID": "354742563244283",
+   "EMAIL": "vlong.pham@gmail.com"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: typical subscriber in call log.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000389
+Card:
+{
+ "axis_card_id": "ac-seed-000389",
+ "fmt": "chat_turn",
+ "domain": "banking",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PHONE",
+  "EMAIL",
+  "DEVICE_ID"
+ ],
+ "negatives_required": [
+  "otp"
+ ],
+ "scenario": "Lập trình viên ví điện tử dán payload API chứa dữ liệu thật vào trợ lý AI và nhờ sửa lỗi code xử lý chuyển tiền"
+}
+Persona (use it exactly):
+{"persona_id": "p-00772", "name": "Võ Thị Vân", "gender": "female", "birth_year": 2002, "birth_province_code": "094", "carrier": "mobifone", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000389",
+ "PHONE": "+84776042417",
+ "EMAIL": "van.vo65@outlook.com",
+ "DEVICE_ID": "350988945214718",
+ "notes": [
+  "The persona's part in this scene: e-wallet user in payload."
+ ]
+}
+
+### Item ac-seed-000393
+Card:
+{
+ "axis_card_id": "ac-seed-000393",
+ "fmt": "llm_output",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "scenario": "Nhân viên thu cước soạn nháp tin nhắn nhắc nợ cho khách và nhờ trợ lý AI kiểm tra giọng văn có đủ lịch sự, bản nháp có tên và số tiền nợ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01238", "name": "Trần Thị Nhung", "gender": "female", "birth_year": 1958, "birth_province_code": "079", "carrier": "vinaphone", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000393",
+ "notes": [
+  "The persona's part in this scene: customer owing telecom bill."
+ ]
+}

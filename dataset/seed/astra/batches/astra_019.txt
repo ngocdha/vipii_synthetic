@@ -1,0 +1,142 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8909818118, 8254504608. TAX_CODE, company: 3738732596, 0354469208. CARD_NUMBER: 9704320547497513 (domestic), 4788357763028119 (Visa).
+
+### Item ac-astra-train-000077
+Card:
+{
+ "axis_card_id": "ac-astra-train-000077",
+ "fmt": "form",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "dashed",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE",
+  "ADDRESS",
+  "NATIONAL_ID",
+  "ORGANIZATION",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Chủ hộ kinh doanh nhờ trợ lý AI soạn đơn đề nghị cấp lại thông báo mã số thuế, điền mã số thuế, căn cước, tên cửa hàng và địa chỉ kinh doanh"
+}
+Persona (use it exactly):
+{"persona_id": "p-00792", "name": "Nguyễn Thị Linh", "gender": "female", "birth_year": 1975, "birth_province_code": "089", "carrier": "viettel", "bank": "Techcombank", "occupation": "giáo viên", "employer": "Trường THPT Nguyễn Trãi"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000077",
+ "TAX_CODE": "8510740888",
+ "ADDRESS": "34 Hà Hoàng Hổ, phường Long Xuyên, tỉnh An Giang",
+ "NATIONAL_ID": "089175551527",
+ "ORGANIZATION": "Trường THPT Nguyễn Trãi",
+ "EMAIL": "linh.nguyen86@icloud.com",
+ "LOOKALIKES": {
+  "non_dob_date": "12/10/2026",
+  "ref_id": "HD2026183632"
+ },
+ "notes": [
+  "The persona's part in this scene: household business owner."
+ ]
+}
+
+### Item ac-astra-train-000079
+Card:
+{
+ "axis_card_id": "ac-astra-train-000079",
+ "fmt": "multi_turn",
+ "domain": "hr",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OTHER_ID",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Nhân viên khiếu nại bị trừ lương sai tháng trước, gửi ticket cho phòng nhân sự kèm mã nhân viên, phiếu lương và yêu cầu hoàn trả về số tài khoản ngân hàng"
+}
+Persona (use it exactly):
+{"persona_id": "p-01625", "name": "Nguyễn Duy Tâm", "gender": "male", "birth_year": 2001, "birth_province_code": "040", "carrier": "vinaphone", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000079",
+ "OTHER_ID": {
+  "kind": "mã nhân viên",
+  "value": "EMP-73808"
+ },
+ "BANK_ACCOUNT": "83694072791",
+ "LOOKALIKES": {
+  "non_dob_date": "24/06/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: employee disputing salary deduction."
+ ]
+}
+
+### Item ac-astra-train-000080
+Card:
+{
+ "axis_card_id": "ac-astra-train-000080",
+ "fmt": "support_ticket",
+ "domain": "legal",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "HEALTH"
+ ],
+ "negatives_required": [
+  "place_name",
+  "ref_id"
+ ],
+ "scenario": "Ghi chú nội bộ của luật sư bào chữa về bị can: tiền án, tình trạng sức khỏe, hoàn cảnh gia đình, tuổi và việc đã có vợ hay chưa"
+}
+Persona (use it exactly):
+{"persona_id": "p-00471", "name": "Nguyễn Gia Thông", "gender": "male", "birth_year": 1998, "birth_province_code": "019", "carrier": "vinaphone", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000080",
+ "LOOKALIKES": {
+  "ref_id": "TK2026477789"
+ },
+ "notes": [
+  "The persona's part in this scene: criminal suspect.",
+  "Write these yourself, fitting the scenario: HEALTH."
+ ]
+}

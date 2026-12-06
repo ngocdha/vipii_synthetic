@@ -1,0 +1,57 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8126795479, 8326924347. TAX_CODE, company: 3582757391, 0128628366. CARD_NUMBER: 9704186699952732 (domestic), 4663068879469028 (Visa).
+
+### Item ac-astra-train-000248
+Card:
+{
+ "axis_card_id": "ac-astra-train-000248",
+ "fmt": "json",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BIOMETRIC",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "non_dob_date"
+ ],
+ "scenario": "Biên nhận thu nhận vân tay và ảnh khuôn mặt tại công an phường cho một người dân làm thẻ căn cước, ghi họ tên, ngày sinh, nơi cư trú và mã hồ sơ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01723", "name": "Huỳnh Thị Khuê", "gender": "female", "birth_year": 1968, "birth_province_code": "079", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000248",
+ "NATIONAL_ID": "079168389245",
+ "LOOKALIKES": {
+  "non_dob_date": "10/01/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Văn Trí",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1993-09-26",
+   "NATIONAL_ID": "019093190754"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: citizen giving biometrics for ID card.",
+  "Write these yourself, fitting the scenario: BIOMETRIC.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

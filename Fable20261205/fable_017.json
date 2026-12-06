@@ -1,0 +1,60 @@
+{"records": [
+  {
+    "axis_card_id": "ac-seed-000358",
+    "persona_id": null,
+    "tagged_text": "Moi ng oi mk tom tat lai quy dinh chuan hoa thong tin thue bao cua ⟦NEG:provider_org|MobiFone⟧ cho de hieu nha. Thue bao nao thong tin ko khop vs giay to thi phai bo sung truoc deadline ⟦NEG:non_dob_date|26/06/2026⟧, qua ngay do ma chua update la bi khoa 1 chieu, tuc la ko goi di dc nhung van nghe dc. Them 15 ngay nua ma van ko lam j thi khoa lun 2 chieu, het 30 ngay tiep la bi thu hoi so lun do. May truong hop hay bi tam khoa ne: sim ko chinh chu, giay to het han, anh chan dung mo wa ko check dc, hoac dung wa nhieu sim ma ko xac nhan lai. Ai dinh thi len app update giay to or ra cua hang nha, ko bit lam thi goi tong dai ⟦NEG:hotline|19001663⟧ hoi. Dung de sat ngay moi lam, dong lam r ko kip dau",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000360",
+    "persona_id": "p-00718",
+    "tagged_text": "# dữ liệu mẫu cho bộ kiểm thử chấm công khuôn mặt\nluot_vao_ca = {\n    \"mã nhân viên\": \"⟦OTHER_ID|hr-52155⟧\",\n    \"họ và tên\": \"⟦PERSON|bùi thị sen⟧\",\n    \"giờ ghi nhận\": \"07:56:41\",\n    \"thiết bị\": \"⟦NEG:product_code|fk-2840w⟧\",\n    \"sinh trắc học\": \"⟦BIOMETRIC|mẫu khuôn mặt đã đăng ký, điểm tương đồng 0.973⟧\",\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000362",
+    "persona_id": "p-01506",
+    "tagged_text": "Shop ơi chị đặt áo khoác ⟦NEG:product_code|AK2417⟧ màu be mặc ⟦NEG:name_as_word|mùa thu⟧ mà nhận toàn màu xám, cho chị đổi nhé\nShip lại cho chị ⟦PERSON|Trần Thị Thu⟧, SĐT ⟦PHONE|+84 938 515 306⟧, Đ/c ⟦ADDRESS|số 158 đường Huyền Quang, phường Võ Cường, tỉnh Bắc Ninh⟧ nha",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000364",
+    "persona_id": "p-01422",
+    "tagged_text": "Công dân: A ơi e ⟦PERSON|Hà⟧ ở ⟦NEG:place_name|Hà Nội⟧ nè, e phải đi công tác gấp, a làm hộ chiếu nhanh giúp e đc k ạ. Sn ⟦DATE_OF_BIRTH|18/8/2004⟧, hc cũ vs số e nè ⟦PASSPORT|E37763309⟧/⟦PHONE|0782.520.702⟧\nCán bộ: Đc e, t2 lên nộp nha, có j a alo số ⟦PHONE#a|0782.***.702⟧\nCông dân: Dạ e cảm ơn a",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "+84782520702"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000366",
+    "persona_id": "p-00270",
+    "tagged_text": "mã hồ sơ,ngày mở thẻ,loại giấy tờ trên bản quét,số căn cước công dân,trạng thái ánh xạ\n⟦NEG:ref_id|HS-2011-004417⟧,⟦NEG:non_dob_date|14/03/2011⟧,chứng minh nhân dân 9 số,⟦NATIONAL_ID|004086232338⟧,đã ánh xạ\n⟦NEG:ref_id|HS-2012-010936⟧,⟦NEG:non_dob_date|02/10/2012⟧,chứng minh nhân dân 9 số,,chờ khách hàng bổ sung",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000370",
+    "persona_id": "p-01281",
+    "tagged_text": "thầy cô ơi e là ⟦PERSON|trang⟧ sv năm 2 ạ, từ tối ⟦NEG:non_dob_date|3/12⟧ tới h e vô ⟦NEG:name_as_word|trang web⟧ đk môn mà nó cứ báo lỗi hoài, đăng nhập mãi k đc, e gửi ảnh chụp lỗi ở dưới nha. mà ⟦NEG:non_dob_date|6/12⟧ là hết hạn đk r, thầy cô xem giúp e vs ạ",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000372",
+    "persona_id": "p-00030",
+    "tagged_text": "Help me translate cai offer letter nay sang English roi check lai may clause ve probation voi: 'Thu moi nhan viec so ⟦NEG:ref_id|OL-2026-1187⟧: ⟦ORGANIZATION|Cong ty Co phan Giay Thuan Phat⟧ moi ong ⟦PERSON|Wang Haoran⟧, quoc tich ⟦NATIONALITY|Trung Quoc⟧, vi tri ⟦JOB_TITLE|quan ly nha may⟧'. Mail a ay ne ⟦EMAIL|haoran.wang99@outlook.com⟧, need to send today",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000376",
+    "persona_id": "p-00150",
+    "tagged_text": "{\n  \"môi trường\": \"kiểm thử\",\n  \"bảng\": \"nhan_vien\",\n  \"mã yêu cầu\": \"⟦NEG:ref_id|yc-2026-1183⟧\",\n  \"đơn vị\": \"⟦ORGANIZATION|công ty cổ phần du lịch quang minh trí⟧\",\n  \"dữ liệu\": [\n    {\n      \"mã nhân viên\": \"⟦OTHER_ID|nv34571⟧\",\n      \"họ và tên\": \"⟦PERSON|nguyễn văn khoa⟧\",\n      \"ngày sinh\": \"⟦DATE_OF_BIRTH|1994-03-04⟧\",\n      \"thư điện tử\": \"⟦EMAIL|khoa.nguyen93@icloud.com⟧\",\n      \"tên đăng nhập\": \"⟦USERNAME|khoa_vn94⟧\",\n      \"chức danh\": \"⟦JOB_TITLE|lễ tân khách sạn⟧\",\n      \"số hợp đồng lao động\": \"⟦NEG:ref_id|hđlđ-0457/2021⟧\",\n      \"gói phúc lợi\": \"⟦NEG:product_code|pl-bac2⟧\"\n    },\n    {\n      \"mã nhân viên\": \"⟦OTHER_ID|nv40826⟧\",\n      \"họ và tên\": \"⟦PERSON|lê đình thành⟧\",\n      \"ngày sinh\": \"⟦DATE_OF_BIRTH|2000-04-28⟧\",\n      \"thư điện tử\": \"⟦EMAIL|thanhle00@gmail.com⟧\",\n      \"tên đăng nhập\": \"⟦USERNAME|thanh_sg00⟧\",\n      \"chức danh\": \"⟦JOB_TITLE|nhân viên hành lý⟧\",\n      \"số hợp đồng lao động\": \"⟦NEG:ref_id|hđlđ-1129/2023⟧\",\n      \"gói phúc lợi\": \"⟦NEG:product_code|pl-dong1⟧\"\n    }\n  ]\n}",
+    "attrs": [],
+    "persona": null
+  }
+]}

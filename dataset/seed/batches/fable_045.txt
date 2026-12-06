@@ -1,0 +1,278 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8689926820, 8307599370. TAX_CODE, company: 3187503808, 3188658579. CARD_NUMBER: 9704078646232476 (domestic), 4752745730545441 (Visa).
+
+### Item ac-seed-000950
+Card:
+{
+ "axis_card_id": "ac-seed-000950",
+ "fmt": "table_csv",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "provider_org",
+  "place_name"
+ ],
+ "scenario": "Sàn thương mại công bố bảng phí vận chuyển theo khu vực và trọng lượng kiện hàng, không kèm thông tin khách nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "390k", "product_code": "GOI398N"}
+
+### Item ac-seed-000952
+Card:
+{
+ "axis_card_id": "ac-seed-000952",
+ "fmt": "log",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "otp"
+ ],
+ "scenario": "Lập trình viên ví điện tử dán payload API chứa dữ liệu thật vào trợ lý AI và nhờ sửa lỗi code xử lý chuyển tiền"
+}
+Persona (use it exactly):
+{"persona_id": "p-00849", "name": "Trần Thế Thắng", "gender": "male", "birth_year": 1978, "birth_province_code": "079", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000952",
+ "BANK_ACCOUNT": "2873733033398",
+ "notes": [
+  "The persona's part in this scene: e-wallet user in payload."
+ ]
+}
+
+### Item ac-seed-000958
+Card:
+{
+ "axis_card_id": "ac-seed-000958",
+ "fmt": "chat_turn",
+ "domain": "education",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Giáo viên nhờ trợ lý AI viết lại nhận xét học kỳ của học sinh cho nhẹ nhàng hơn rồi gửi Zalo phụ huynh, kèm họ tên và mã học sinh"
+}
+Persona (use it exactly):
+{"persona_id": "p-00926", "name": "Lương Diệu Dương", "gender": "female", "birth_year": 2011, "birth_province_code": "079", "carrier": "wintel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000958",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "parent",
+   "name": "Nguyễn Thị Hằng",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1980-03-05"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: pupil receiving teacher comment.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000960
+Card:
+{
+ "axis_card_id": "ac-seed-000960",
+ "fmt": "support_ticket",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "mixed",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "placeholder",
+  "name_as_word"
+ ],
+ "scenario": "Sinh viên nhờ trợ lý AI giải thích từng bước một bài tập xác suất có điều kiện, đề bài chỉ có quả bóng và hộp"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "27/03/2026"}
+
+### Item ac-seed-000964
+Card:
+{
+ "axis_card_id": "ac-seed-000964",
+ "fmt": "multi_turn",
+ "domain": "hr",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "place_name",
+  "non_dob_date",
+  "hotline"
+ ],
+ "scenario": "Công ty đăng tin tuyển dụng nhân viên kinh doanh với mô tả công việc, quyền lợi và khung lương chung, trợ lý AI trả lời các câu hỏi thường gặp"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "441k", "non_dob_date": "12/12/2026", "hotline": "18005188"}
+
+### Item ac-seed-000966
+Card:
+{
+ "axis_card_id": "ac-seed-000966",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "heavy",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "FINANCIAL_INFO",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "hotline",
+  "amount"
+ ],
+ "scenario": "Trưởng ca dán biên bản cuộc gọi khiếu nại của khách vào trợ lý AI để tóm tắt thành ba ý, biên bản có tên khách, số thuê bao và khoản nợ cước"
+}
+Persona (use it exactly):
+{"persona_id": "p-01826", "name": "Phan Thúy Nga", "gender": "female", "birth_year": 1982, "birth_province_code": "031", "carrier": "viettel", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000966",
+ "PHONE": "+84386719125",
+ "OTHER_ID": {
+  "kind": "mã thuê bao",
+  "value": "CTO926617531"
+ },
+ "notes": [
+  "The persona's part in this scene: complaining customer.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO."
+ ]
+}
+
+### Item ac-seed-000970
+Card:
+{
+ "axis_card_id": "ac-seed-000970",
+ "fmt": "form",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "otp"
+ ],
+ "scenario": "Người dùng ví điện tử nâng hạn mức bằng cách xác minh danh tính, tải ảnh giấy tờ, quay video khuôn mặt và liên kết số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-01069", "name": "Nguyễn Xuân Chính", "gender": "male", "birth_year": 1964, "birth_province_code": "062", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000970",
+ "notes": [
+  "The persona's part in this scene: e-wallet user verifying identity."
+ ]
+}
+
+### Item ac-seed-000972
+Card:
+{
+ "axis_card_id": "ac-seed-000972",
+ "fmt": "json",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "product_code",
+  "ref_id",
+  "placeholder"
+ ],
+ "scenario": "Log hệ thống kho báo cập nhật tồn kho theo mã sản phẩm sau mỗi đợt nhập hàng, không có dữ liệu khách"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "GOI428", "ref_id": "YC2026556701"}

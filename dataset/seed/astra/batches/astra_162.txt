@@ -1,0 +1,48 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8555671433, 8126418858. TAX_CODE, company: 3563205444, 0178988822. CARD_NUMBER: 9704268108646434 (domestic), 4649588713043639 (Visa).
+
+### Item ac-astra-train-000216
+Card:
+{
+ "axis_card_id": "ac-astra-train-000216",
+ "fmt": "document",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "both",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "place_name",
+  "ref_id"
+ ],
+ "scenario": "Chủ thuê bao đến cửa hàng chuẩn hóa thông tin SIM chính chủ, nhân viên quét căn cước và chụp ảnh khuôn mặt để đối chiếu sinh trắc học"
+}
+Persona (use it exactly):
+{"persona_id": "p-00696", "name": "Chu Văn Hùng", "gender": "male", "birth_year": 1983, "birth_province_code": "036", "carrier": "viettel", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000216",
+ "ADDRESS": {
+  "pre_2025": "xóm 7, thị trấn Yên Định, huyện Hải Hậu, tỉnh Nam Định",
+  "post_2025": "xóm 7, xã Hải An, tỉnh Ninh Bình"
+ },
+ "LOOKALIKES": {
+  "ref_id": "GD2026223908"
+ },
+ "notes": [
+  "The persona's part in this scene: SIM owner."
+ ]
+}

@@ -1,0 +1,71 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8586178203, 8091982852. TAX_CODE, company: 3600615473, 0541897309. CARD_NUMBER: 9704037046420198 (domestic), 4192135042858419 (Visa).
+
+### Item ac-astra-testood-000034
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000034",
+ "fmt": "code",
+ "domain": "healthcare",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "USERNAME",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "scenario": "Anh Long quê Long An đặt lịch nội soi dạ dày qua ứng dụng của bệnh viện, điền họ tên, ngày sinh, số điện thoại, mã thẻ BHYT và tiền sử dị ứng thuốc"
+}
+Persona (use it exactly):
+{"persona_id": "p-00848", "name": "Khương Văn Long", "gender": "male", "birth_year": 1970, "birth_province_code": "045", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000034",
+ "PHONE": "+84982645261",
+ "USERNAME": "long7046",
+ "EMAIL": "longkhuong70@gmail.com",
+ "LOOKALIKES": {
+  "non_dob_date": "05/08/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Cao Xuân Minh",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2008-12-18",
+   "PHONE": "+84395813328",
+   "USERNAME": "minh.cao11",
+   "EMAIL": "xminh.cao@gmail.com"
+  },
+  {
+   "relation": "other",
+   "name": "Bùi Văn Nam",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1988-03-11",
+   "PHONE": "+84837721692",
+   "USERNAME": "nampro093",
+   "EMAIL": "nambui88@outlook.com"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the man booking an endoscopy.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

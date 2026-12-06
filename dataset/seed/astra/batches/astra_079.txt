@@ -1,0 +1,121 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8968283778, 8681976178. TAX_CODE, company: 0246278823, 0321339852. CARD_NUMBER: 9704073353379107 (domestic), 4452990785289940 (Visa).
+
+### Item ac-astra-train-000316
+Card:
+{
+ "axis_card_id": "ac-astra-train-000316",
+ "fmt": "support_ticket",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Khách mang tivi mua online đến bảo hành, trung tâm lập phiếu ghi số serial, họ tên, địa chỉ và điện thoại kèm mã đơn mua"
+}
+Persona (use it exactly):
+{"persona_id": "p-01330", "name": "Nguyễn Thị Lan", "gender": "female", "birth_year": 1962, "birth_province_code": "049", "carrier": "vinaphone", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000316",
+ "PHONE": "+84845442860",
+ "LOOKALIKES": {
+  "non_dob_date": "02/01/2026",
+  "ref_id": "HD2026781132"
+ },
+ "notes": [
+  "The persona's part in this scene: customer with TV warranty."
+ ]
+}
+
+### Item ac-astra-train-000317
+Card:
+{
+ "axis_card_id": "ac-astra-train-000317",
+ "fmt": "table_csv",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date",
+  "placeholder"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI cách lập công thức bảng tính lãi suất tiết kiệm kỳ hạn, chỉ dùng số liệu giả định"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "17.900.000 VND", "non_dob_date": "02/03/2026"}
+
+### Item ac-astra-train-000319
+Card:
+{
+ "axis_card_id": "ac-astra-train-000319",
+ "fmt": "email",
+ "domain": "healthcare",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "TAX_CODE",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Công ty đặt khám sức khỏe định kỳ cho nhân viên, gửi email kèm mã số thuế và số tài khoản để xuất hóa đơn VAT cùng danh sách họ tên, ngày sinh, chức danh"
+}
+Persona (use it exactly):
+{"persona_id": "p-01887", "name": "Vũ Tuấn Trường", "gender": "male", "birth_year": 1995, "birth_province_code": "072", "carrier": "vietnamobile", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000319",
+ "TAX_CODE": "8741577861",
+ "DATE_OF_BIRTH": "1995-01-06",
+ "ORG": {
+  "name": "Công ty Cổ phần Đầu tư Phúc Khang Gia",
+  "TAX_CODE": "0392371926",
+  "PHONE": "+842347386139",
+  "ADDRESS": "K216/11 Ông Ích Khiêm, phường Hòa Cường, TP. Đà Nẵng"
+ },
+ "LOOKALIKES": {
+  "ref_id": "HD2026987317"
+ },
+ "notes": [
+  "The persona's part in this scene: company employee on checkup list.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

@@ -1,0 +1,62 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8767077983, 8516047655. TAX_CODE, company: 0543521781, 0132427937. CARD_NUMBER: 9704161524356326 (domestic), 4531309777113056 (Visa).
+
+### Item ac-astra-train-000366
+Card:
+{
+ "axis_card_id": "ac-astra-train-000366",
+ "fmt": "document",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "xlong",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONAL_ID",
+  "ADDRESS",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "place_name",
+  "product_code"
+ ],
+ "scenario": "Ông Kiên ở Kiên Giang nộp hồ sơ vay vốn nuôi tôm tại chi nhánh, cán bộ tín dụng ghi lại tài sản thế chấp và thông tin người bảo lãnh"
+}
+Persona (use it exactly):
+{"persona_id": "p-01463", "name": "Phan Nhật Kiên", "gender": "male", "birth_year": 1986, "birth_province_code": "001", "carrier": "wintel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000366",
+ "NATIONAL_ID": "001086087135",
+ "ADDRESS": "số 262 ngách 83/38 phố Tràng Thi, phường Phan Chu Trinh, quận Hoàn Kiếm, Hà Nội",
+ "PHONE": "+84550122280",
+ "LOOKALIKES": {
+  "product_code": "GOI683K"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Hà Văn Hải",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1958-01-11",
+   "NATIONAL_ID": "001058943308",
+   "PHONE": "+84918718086",
+   "ADDRESS": "P.906 tòa C6, số 227 Hoàng Văn Thái, phường Thượng Đình, quận Thanh Xuân, Hà Nội"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: Mr Kien shrimp farmer loan.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

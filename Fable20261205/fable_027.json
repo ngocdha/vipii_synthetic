@@ -1,0 +1,90 @@
+{
+ "records": [
+  {
+   "axis_card_id": "ac-seed-000558",
+   "persona_id": null,
+   "tagged_text": "anh ơi xem giúp em hàm tính phí vận chuyển theo cân nặng với vùng giao nha. ca kiểm thử em để giá trị giả định thôi: người nhận ⟦NEG:placeholder|<tên khách>⟧, số ⟦NEG:placeholder|09xxxxxxxx⟧, mã hàng ⟦NEG:product_code|goi918n⟧, đơn ⟦NEG:amount|789.000đ⟧ nặng 2kg giao vùng 3 mà phí ra ⟦NEG:amount|35k⟧, sai sai sao á",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000560",
+   "persona_id": null,
+   "tagged_text": "DON XIN XAC NHAN SINH VIEN\nSo phieu: ⟦NEG:ref_id|HD2026783718⟧\nMa dich vu: ⟦NEG:product_code|SP242K⟧\nho ten: ⟦NEG:placeholder|<ho va ten>⟧\nMSSV: ⟦NEG:placeholder|[ma sinh vien]⟧\nNgay sinh: ⟦NEG:placeholder|dd/mm/yyyy⟧\nly do xin xac nhan: ⟦NEG:placeholder|........⟧\nHuong dan: dien du form, nop online qua portal hoac tai phong CTSV, tra ket qua sau 3 ngay.",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000564",
+   "persona_id": "p-00329",
+   "tagged_text": "{\"ho_va_ten\": \"⟦PERSON|Ton Xuan Suong⟧\", \"dia_chi_email\": \"⟦EMAIL|xsuong.ton@gmail.com⟧\", \"ten_tai_khoan\": \"⟦USERNAME|meo.uongtrasua⟧\", \"noi_dung\": \"Em học lớp 11A3 trường ⟦ORGANIZATION|THPT Nguyễn Hữu Huân⟧, mới chuyển từ ⟦NEG:place_name|Đà Lạt⟧ về. Em là người ⟦SEXUAL_ORIENTATION|đồng tính nữ⟧ and my classmates keep teasing me about it. Could you please advise: em nên trình bày với thầy cô như thế nào?\"}",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000566",
+   "persona_id": "p-00309",
+   "tagged_text": "# Ca kiểm thử log chấm công khuôn mặt, check-in đầu giờ\nSAMPLE = \"⟦NEG:non_dob_date|2026-12-04 07:58:12⟧ CHECKIN ⟦OTHER_ID|HR-69626⟧/⟦USERNAME|thuthuy.nguyen⟧ ⟦PERSON|Nguyễn Thu Thúy⟧ ⟦BIOMETRIC|khuôn mặt khớp 0.9731⟧\"\nMASKED = \"Mã NV ⟦OTHER_ID|HR-69626⟧ - ⟦PERSON#a|Nguyễn T. T.⟧\"\nBADGE_OCR = \"⟦OTHER_ID#b|HR-696Z6⟧\"  # máy quét đọc nhầm 2 thành Z\nassert parse(SAMPLE).ma_nv == \"⟦OTHER_ID|HR-69626⟧\"",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "masked",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": null
+    },
+    {
+     "ref": "b",
+     "form": "obfuscated",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "HR-69626"
+    }
+   ],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000570",
+   "persona_id": null,
+   "tagged_text": "Cho mình hỏi chút nha, SIM trả trước với trả sau khác nhau sao về cước, hợp đồng với cách thanh toán? Ví dụ gói data ⟦NEG:product_code|GOI320N⟧ của ⟦NEG:provider_org|Viettel⟧ giá ⟦NEG:amount|776.000đ⟧ một năm thì trả trước đăng ký được không, hay phải ký hợp đồng rồi trả theo bill hàng tháng ạ?",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000572",
+   "persona_id": "p-01333",
+   "tagged_text": "ad oi dich giup mk cai so yeu ly lich xin hoc bong sang tieng anh dc k, ho so ⟦NEG:ref_id|hb2026-04417⟧ cua ⟦PERSON|tran thuy phuong tram⟧ nha. ban quet co may muc dan toc, ton giao, ngay vao doan, vao dang, que quan mk k bit dich sao cho chuan, ti mk gui len nha",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000578",
+   "persona_id": null,
+   "tagged_text": "Tu: Team IT noi bo\nDen: Toan the nhan vien\nNgay gui: ⟦NEG:non_dob_date|18/03/2026⟧\nTieu de: [Thong bao] Bao tri tro ly AI noi bo cuoi tuan nay\n\nChao ca nha,\n\nCuoi tuan nay ben IT se bao tri he thong tro ly AI noi bo de update phien ban moi nha. Khung gio: tu 22h thu Bay ⟦NEG:non_dob_date|21/03⟧ den 6h sang Chu nhat ⟦NEG:non_dob_date|22/03/2026⟧.\n\nTrong luc do may tinh nang sau se tam ngung:\n- Chat hoi dap va tom tat tai lieu\n- Upload file de phan tich\n- Tra cuu quy trinh, bieu mau noi bo\n\nLich su chat cu van giu nguyen, moi nguoi khong can backup gi dau a. Ai co deadline can dung AI thi tranh thu lam truoc toi thu Bay giup nhe.\n\nDot nay lam chung voi ben ha tang ⟦NEG:provider_org|Viettel IDC⟧ nen neu xong som bon minh se bao lai. Can ho tro gap thi goi hotline ⟦NEG:hotline|18009099⟧ hoac tao ticket nhu moi khi.\n\nCam on ca nha nhieu!\nTeam IT",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-seed-000584",
+   "persona_id": "p-01726",
+   "tagged_text": "Họ tên,CCCD,Email,Gói DV,Ghi chú\n⟦PERSON|Trần Bá Hoàng Trí⟧,⟦NATIONAL_ID|042206811502⟧,⟦EMAIL|tritran06@gmail.com⟧,⟦NEG:product_code|TVDS06⟧,đã đối chiếu CCCD đuôi ⟦NATIONAL_ID#a|1502⟧\n⟦PERSON|Phạm Hoài Diệu⟧,⟦NATIONAL_ID#b|040 302 *** 803⟧,,⟦NEG:product_code|TVHN02⟧,chờ bổ sung Email",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "partial",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "042206811502"
+    },
+    {
+     "ref": "b",
+     "form": "masked",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "040302318803"
+    }
+   ],
+   "persona": null
+  }
+ ]
+}

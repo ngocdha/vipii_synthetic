@@ -1,0 +1,113 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8665401694, 8232428061. TAX_CODE, company: 0331388016, 0551714882. CARD_NUMBER: 9704374140037507 (domestic), 4216145098413698 (Visa).
+
+### Item ac-astra-testood-000016
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000016",
+ "fmt": "email",
+ "domain": "hr",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "SOCIAL_INSURANCE",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Nhân viên nhắn phòng nhân sự thắc mắc sổ BHXH chưa được chốt sau khi chuyển công ty, đọc mã số BHXH và ngày sinh để tra cứu"
+}
+Persona (use it exactly):
+{"persona_id": "p-01837", "name": "Mai Văn Dũng", "gender": "male", "birth_year": 1981, "birth_province_code": "001", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000016",
+ "SOCIAL_INSURANCE": "0143412060",
+ "EMAIL": "dung.mai@icloud.com",
+ "LOOKALIKES": {
+  "non_dob_date": "06/04/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: employee checking social insurance."
+ ]
+}
+
+### Item ac-astra-testood-000018
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000018",
+ "fmt": "code",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "mixed",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Khách nước ngoài nhờ trợ lý AI dịch sang tiếng Anh thư xác nhận gói roaming của nhà mạng, bản gốc có họ tên, hộ chiếu và quốc tịch"
+}
+Persona (use it exactly):
+{"persona_id": "p-00024", "name": "Shreya Bhatt", "gender": "female", "nationality": "Ấn Độ", "birth_year": 1984, "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000018",
+ "PHONE": "+84349689036",
+ "LOOKALIKES": {
+  "amount": "267.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: foreign roaming customer."
+ ]
+}
+
+### Item ac-astra-testood-000019
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000019",
+ "fmt": "sms_zalo",
+ "domain": "insurance",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "hotline",
+  "place_name",
+  "provider_org"
+ ],
+ "scenario": "Hướng dẫn các bước báo tai nạn khi xảy ra va chạm: gọi hotline, chụp ảnh hiện trường, không di chuyển xe; trợ lý trả lời chung cho người hỏi"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"hotline": "18008681"}

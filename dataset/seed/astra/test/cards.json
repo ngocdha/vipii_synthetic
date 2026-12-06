@@ -1,0 +1,1532 @@
+[
+ {
+  "axis_card_id": "ac-astra-test-000001",
+  "fmt": "form",
+  "domain": "banking",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "single",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "otp",
+   "ref_id"
+  ],
+  "scenario": "Khách mất SIM nên đến đổi số điện thoại nhận mã xác thực ngân hàng, đồng thời đăng ký thiết bị mới và nhập lại số thẻ"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000002",
+  "fmt": "json",
+  "domain": "ecommerce",
+  "register": "formal",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "long",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "placeholder",
+   "product_code"
+  ],
+  "scenario": "Đoạn code mẫu tính phí vận chuyển theo cân nặng và vùng giao, kèm vài ca kiểm thử bằng giá trị giả định"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000003",
+  "fmt": "multi_turn",
+  "domain": "general_llm",
+  "register": "chat",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "dashed",
+  "ctx_kw": "teencode",
+  "code_switch": "heavy",
+  "density": "dense",
+  "length": "xlong",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "DATE_OF_BIRTH",
+   "CRIMINAL_RECORD",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "place_name"
+  ],
+  "scenario": "Người dùng dán bản án sơ thẩm cũ của mình vào trợ lý AI hỏi có ảnh hưởng gì khi xin việc không; bản án nêu họ tên, ngày sinh, căn cước và án tích"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000004",
+  "fmt": "document",
+  "domain": "realestate_utilities",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "TAX_CODE"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "amount"
+  ],
+  "scenario": "Hợp đồng thuê căn hộ giữa chủ nhà và người thuê ghi họ tên, số căn cước, địa chỉ căn hộ, mã số thuế chủ nhà, tiền cọc và tài khoản nhận tiền thuê hằng tháng"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000005",
+  "fmt": "sms_zalo",
+  "domain": "hr",
+  "register": "teencode_heavy",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "ORGANIZATION",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "place_name"
+  ],
+  "scenario": "Nhân viên tuyển dụng nhắn Zalo hẹn ứng viên đến phỏng vấn vòng hai, xác nhận họ tên, số điện thoại và vị trí ứng tuyển"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000006",
+  "fmt": "email",
+  "domain": "healthcare",
+  "register": "chat",
+  "diacritics": "telex_leftover",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "overlapping",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "EMAIL",
+   "BANK_ACCOUNT"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date"
+  ],
+  "scenario": "Sản phụ nghỉ việc trước khi sinh nộp hồ sơ hưởng chế độ thai sản cho cơ quan BHXH kèm giấy chứng sinh, ghi mã số BHXH, số tài khoản nhận tiền và ngày sinh con"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000007",
+  "fmt": "table_csv",
+  "domain": "education",
+  "register": "formal",
+  "diacritics": "none",
+  "casing": "mixed",
+  "num_fmt": "spaced",
+  "ctx_kw": "english",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "product_code",
+   "ref_id"
+  ],
+  "scenario": "Bảng mức học phí theo ngành và tín chỉ của trường xuất dạng CSV, gồm mã ngành, tên ngành và đơn giá tín chỉ"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000008",
+  "fmt": "support_ticket",
+  "domain": "telecom",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "intl",
+  "ctx_kw": "teencode",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "long",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "place_name",
+   "otp"
+  ],
+  "scenario": "Cháu Khánh ở Khánh Hòa nhập sai mã PUK nhiều lần nên nhờ chú nhắn tổng đài hỏi cách mở khóa SIM, chú gửi giúp họ tên, ngày sinh và số căn cước của Khánh là chủ thuê bao"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000009",
+  "fmt": "chat_turn",
+  "domain": "telecom",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "mixed",
+  "ctx_kw": "none",
+  "code_switch": "english_carrier",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "non_dob_date",
+   "provider_org",
+   "hotline"
+  ],
+  "scenario": "Trích đoạn chính sách quy định về chuẩn hóa thông tin thuê bao, nêu thời hạn bổ sung giấy tờ và các trường hợp bị tạm khóa dịch vụ"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000010",
+  "fmt": "log",
+  "domain": "ecommerce",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "scenario": "Hệ thống theo dõi bưu kiện ghi tọa độ GPS từ máy quét của shipper mỗi lần quét, kèm người nhận, địa chỉ và số điện thoại trên đơn"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000011",
+  "fmt": "llm_output",
+  "domain": "gov",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "single",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON"
+  ],
+  "negatives_required": [
+   "provider_org",
+   "place_name"
+  ],
+  "scenario": "Một viên chức dán bản sơ yếu lý lịch tự thuật của mình vào khung chat, nhờ trợ lý AI viết lại gọn gàng; bản này có dân tộc, tôn giáo, ngày vào Đảng và nơi công tác"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000012",
+  "fmt": "chat_turn",
+  "domain": "banking",
+  "register": "teencode_heavy",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "dotted",
+  "ctx_kw": "abbrev",
+  "code_switch": "heavy",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "otp"
+  ],
+  "scenario": "Khách mất SIM nên đến đổi số điện thoại nhận mã xác thực ngân hàng, đồng thời đăng ký thiết bị mới và nhập lại số thẻ"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000013",
+  "fmt": "chat_turn",
+  "domain": "legal",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dashed",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "post_2025",
+  "form_targets": [
+   "complete",
+   "masked"
+  ],
+  "labels_required": [
+   "PERSON",
+   "ADDRESS",
+   "BANK_ACCOUNT",
+   "NATIONAL_ID",
+   "FINANCIAL_INFO"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date"
+  ],
+  "scenario": "Người thuê nhà dán hợp đồng thuê vào trợ lý AI nhờ tóm tắt điều khoản phạt cọc; hợp đồng có tên chủ nhà, căn cước, địa chỉ và tài khoản nhận tiền thuê"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000014",
+  "fmt": "support_ticket",
+  "domain": "telecom",
+  "register": "formal",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "intl",
+  "ctx_kw": "english",
+  "code_switch": "english_carrier",
+  "density": "medium",
+  "length": "long",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE",
+   "DATE_OF_BIRTH"
+  ],
+  "negatives_required": [
+   "place_name",
+   "otp"
+  ],
+  "scenario": "Cháu Khánh ở Khánh Hòa nhập sai mã PUK nhiều lần nên nhờ chú nhắn tổng đài hỏi cách mở khóa SIM, chú gửi giúp họ tên, ngày sinh và số căn cước của Khánh là chủ thuê bao"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000015",
+  "fmt": "chat_turn",
+  "domain": "hr",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "mixed",
+  "num_fmt": "spaced",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE",
+   "JOB_TITLE"
+  ],
+  "negatives_required": [
+   "place_name"
+  ],
+  "scenario": "Nhân viên tuyển dụng nhắn Zalo hẹn ứng viên đến phỏng vấn vòng hai, xác nhận họ tên, số điện thoại và vị trí ứng tuyển"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000016",
+  "fmt": "multi_turn",
+  "domain": "general_llm",
+  "register": "teencode_heavy",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "DATE_OF_BIRTH"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "scenario": "Người dùng dán bản án sơ thẩm cũ của mình vào trợ lý AI hỏi có ảnh hưởng gì khi xin việc không; bản án nêu họ tên, ngày sinh, căn cước và án tích"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000017",
+  "fmt": "email",
+  "domain": "banking",
+  "register": "neutral",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "long",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "non_dob_date",
+   "product_code"
+  ],
+  "scenario": "Người dùng hỏi trợ lý AI một câu chung về lãi kép và lãi đơn khác nhau thế nào khi gửi tiết kiệm dài hạn"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000018",
+  "fmt": "llm_output",
+  "domain": "banking",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "BANK_ACCOUNT",
+   "OTHER_ID",
+   "ORGANIZATION",
+   "FINANCIAL_INFO"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "placeholder"
+  ],
+  "scenario": "Kế toán dán danh sách chuyển lương hàng loạt cho nhân viên vào trợ lý AI và nhờ kiểm tra dòng nào thiếu hoặc trùng số tài khoản",
+  "disclosed_example": true
+ },
+ {
+  "axis_card_id": "ac-astra-test-000019",
+  "fmt": "json",
+  "domain": "ecommerce",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "short",
+  "address_era": "post_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "LOCATION",
+   "ADDRESS",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "scenario": "Hệ thống theo dõi bưu kiện ghi tọa độ GPS từ máy quét của shipper mỗi lần quét, kèm người nhận, địa chỉ và số điện thoại trên đơn"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000020",
+  "fmt": "sms_zalo",
+  "domain": "telecom",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "mixed",
+  "num_fmt": "plain",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON"
+  ],
+  "negatives_required": [
+   "place_name"
+  ],
+  "scenario": "Cháu Khánh ở Khánh Hòa nhập sai mã PUK nhiều lần nên nhờ chú nhắn tổng đài hỏi cách mở khóa SIM, chú gửi giúp họ tên, ngày sinh và số căn cước của Khánh là chủ thuê bao"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000021",
+  "fmt": "chat_turn",
+  "domain": "gov",
+  "register": "chat",
+  "diacritics": "mixed",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "medium",
+  "address_era": "pre_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "ADDRESS",
+   "ETHNICITY",
+   "RELIGION",
+   "DATE_OF_BIRTH"
+  ],
+  "negatives_required": [
+   "place_name",
+   "non_dob_date"
+  ],
+  "scenario": "Một viên chức dán bản sơ yếu lý lịch tự thuật của mình vào khung chat, nhờ trợ lý AI viết lại gọn gàng; bản này có dân tộc, tôn giáo, ngày vào Đảng và nơi công tác"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000022",
+  "fmt": "table_csv",
+  "domain": "telecom",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "intl",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "post_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "OLD_NATIONAL_ID",
+   "PHONE",
+   "NATIONAL_ID",
+   "ADDRESS",
+   "EMAIL",
+   "PERSON"
+  ],
+  "negatives_required": [
+   "provider_org",
+   "non_dob_date"
+  ],
+  "scenario": "Bác lớn tuổi vẫn dùng chứng minh nhân dân 9 số để đăng ký SIM từ lâu, nhân viên đối chiếu và cập nhật sang căn cước gắn chip"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000023",
+  "fmt": "support_ticket",
+  "domain": "general_llm",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "abbrev",
+  "code_switch": "heavy",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "product_code",
+   "non_dob_date"
+  ],
+  "scenario": "Log lỗi timeout của cổng kết nối mô hình AI ghi mã lỗi, độ trễ và tên dịch vụ, hoàn toàn không có dữ liệu người dùng"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000024",
+  "fmt": "chat_turn",
+  "domain": "realestate_utilities",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "mixed",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "non_dob_date",
+   "hotline",
+   "provider_org"
+  ],
+  "scenario": "Ban quản lý thông báo lịch thu phí quản lý và phí gửi xe hằng tháng, hạn nộp và các kênh thanh toán, gửi chung cho toàn bộ cư dân"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000025",
+  "fmt": "multi_turn",
+  "domain": "hr",
+  "register": "teencode_heavy",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "long",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "TAX_CODE",
+   "PERSON",
+   "FINANCIAL_INFO",
+   "ORGANIZATION"
+  ],
+  "negatives_required": [
+   "hotline",
+   "amount"
+  ],
+  "scenario": "Nhân viên nhắn chatbot nhân sự hỏi cách quyết toán thuế thu nhập cá nhân năm nay, đọc mã số thuế, thu nhập chịu thuế và công ty chi trả"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000026",
+  "fmt": "form",
+  "domain": "education",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "english",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "pre_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "NATIONAL_ID",
+   "ADDRESS"
+  ],
+  "negatives_required": [
+   "place_name"
+  ],
+  "scenario": "Thí sinh Hà thi vào trường đại học tại Hà Nội, điền phiếu đăng ký dự thi gồm họ tên, số căn cước, ngày sinh và ảnh thẻ scan"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000027",
+  "fmt": "sms_zalo",
+  "domain": "realestate_utilities",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "non_dob_date",
+   "hotline",
+   "provider_org"
+  ],
+  "scenario": "Ban quản lý thông báo lịch thu phí quản lý và phí gửi xe hằng tháng, hạn nộp và các kênh thanh toán, gửi chung cho toàn bộ cư dân"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000028",
+  "fmt": "document",
+  "domain": "healthcare",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "upper",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "xlong",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "BANK_ACCOUNT",
+   "HEALTH"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "ref_id"
+  ],
+  "scenario": "Sản phụ nghỉ việc trước khi sinh nộp hồ sơ hưởng chế độ thai sản cho cơ quan BHXH kèm giấy chứng sinh, ghi mã số BHXH, số tài khoản nhận tiền và ngày sinh con"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000029",
+  "fmt": "log",
+  "domain": "ecommerce",
+  "register": "formal",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "intl",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "post_2025",
+  "form_targets": [
+   "complete",
+   "partial"
+  ],
+  "labels_required": [
+   "LOCATION",
+   "USERNAME",
+   "PHONE",
+   "ADDRESS",
+   "DEVICE_ID",
+   "EMAIL"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "place_name"
+  ],
+  "scenario": "Hệ thống theo dõi bưu kiện ghi tọa độ GPS từ máy quét của shipper mỗi lần quét, kèm người nhận, địa chỉ và số điện thoại trên đơn"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000030",
+  "fmt": "llm_output",
+  "domain": "general_llm",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "english_carrier",
+  "density": "single",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "placeholder"
+  ],
+  "scenario": "Chủ nhà trọ nhờ trợ lý AI soạn mẫu cam kết nhân thân cho người thuê, dán kèm phiếu lý lịch tư pháp có họ tên, căn cước, địa chỉ và án tích"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000031",
+  "fmt": "chat_turn",
+  "domain": "legal",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dashed",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "both",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "ADDRESS",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "amount"
+  ],
+  "scenario": "Người thuê nhà dán hợp đồng thuê vào trợ lý AI nhờ tóm tắt điều khoản phạt cọc; hợp đồng có tên chủ nhà, căn cước, địa chỉ và tài khoản nhận tiền thuê"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000032",
+  "fmt": "sms_zalo",
+  "domain": "realestate_utilities",
+  "register": "teencode_heavy",
+  "diacritics": "telex_leftover",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "non_dob_date",
+   "hotline",
+   "provider_org"
+  ],
+  "scenario": "Ban quản lý thông báo lịch thu phí quản lý và phí gửi xe hằng tháng, hạn nộp và các kênh thanh toán, gửi chung cho toàn bộ cư dân"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000033",
+  "fmt": "json",
+  "domain": "healthcare",
+  "register": "formal",
+  "diacritics": "none",
+  "casing": "mixed",
+  "num_fmt": "plain",
+  "ctx_kw": "english",
+  "code_switch": "light",
+  "density": "overlapping",
+  "length": "long",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "USERNAME",
+   "IP_ADDRESS",
+   "EMAIL"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "otp"
+  ],
+  "scenario": "Log dịch vụ telehealth báo cuộc gọi video bị ngắt, ghi tên đăng nhập, địa chỉ IP, mã thiết bị của bệnh nhân và kết quả xác thực khuôn mặt"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000034",
+  "fmt": "multi_turn",
+  "domain": "ecommerce",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PHONE"
+  ],
+  "negatives_required": [
+   "amount"
+  ],
+  "scenario": "Khách nhắn shop xin đổi địa chỉ giao hàng của đơn vừa đặt vì chuyển nhà, đọc lại họ tên người nhận, số điện thoại và địa chỉ mới"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000035",
+  "fmt": "chat_turn",
+  "domain": "telecom",
+  "register": "teencode_heavy",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "mixed",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "hotline"
+  ],
+  "scenario": "Người dùng dán tin nhắn báo khóa SIM một chiều vào trợ lý AI và nhờ viết thành email khiếu nại lịch sự gửi nhà mạng"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000036",
+  "fmt": "email",
+  "domain": "banking",
+  "register": "neutral",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "heavy",
+  "density": "zero",
+  "length": "long",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "non_dob_date",
+   "product_code"
+  ],
+  "scenario": "Người dùng hỏi trợ lý AI một câu chung về lãi kép và lãi đơn khác nhau thế nào khi gửi tiết kiệm dài hạn"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000037",
+  "fmt": "support_ticket",
+  "domain": "telecom",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON"
+  ],
+  "negatives_required": [
+   "place_name"
+  ],
+  "scenario": "Cháu Khánh ở Khánh Hòa nhập sai mã PUK nhiều lần nên nhờ chú nhắn tổng đài hỏi cách mở khóa SIM, chú gửi giúp họ tên, ngày sinh và số căn cước của Khánh là chủ thuê bao"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000038",
+  "fmt": "chat_turn",
+  "domain": "general_llm",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "TAX_CODE"
+  ],
+  "negatives_required": [
+   "name_as_word"
+  ],
+  "scenario": "Kế toán dán bảng lương xuất từ Excel vào trợ lý AI nhờ kiểm tra sai sót thuế, có nhân viên tên Quý, mã số thuế, mã BHXH, số tài khoản và lương quý IV"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000039",
+  "fmt": "email",
+  "domain": "gov",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "intl",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "pre_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "ADDRESS",
+   "NATIONAL_ID",
+   "EMAIL",
+   "PHONE",
+   "DATE_OF_BIRTH"
+  ],
+  "negatives_required": [
+   "place_name",
+   "amount"
+  ],
+  "scenario": "Người dân nhắn Zalo cho công an phường nhờ hướng dẫn làm thẻ căn cước gắn chip lần đầu, gửi kèm họ tên, ngày sinh, số điện thoại và địa chỉ thường trú"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000040",
+  "fmt": "llm_output",
+  "domain": "telecom",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "zero",
+  "length": "xlong",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "non_dob_date",
+   "provider_org",
+   "hotline"
+  ],
+  "scenario": "Trích đoạn chính sách quy định về chuẩn hóa thông tin thuê bao, nêu thời hạn bổ sung giấy tờ và các trường hợp bị tạm khóa dịch vụ"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000041",
+  "fmt": "llm_output",
+  "domain": "banking",
+  "register": "formal",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "english_carrier",
+  "density": "single",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "BANK_ACCOUNT"
+  ],
+  "negatives_required": [
+   "placeholder",
+   "amount"
+  ],
+  "scenario": "Kế toán dán danh sách chuyển lương hàng loạt cho nhân viên vào trợ lý AI và nhờ kiểm tra dòng nào thiếu hoặc trùng số tài khoản"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000042",
+  "fmt": "form",
+  "domain": "ecommerce",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "upper",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "short",
+  "address_era": "both",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE",
+   "ADDRESS",
+   "OTHER_ID"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "scenario": "Khách nhắn shop xin đổi địa chỉ giao hàng của đơn vừa đặt vì chuyển nhà, đọc lại họ tên người nhận, số điện thoại và địa chỉ mới"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000043",
+  "fmt": "json",
+  "domain": "general_llm",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "english",
+  "code_switch": "heavy",
+  "density": "dense",
+  "length": "long",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "EMAIL",
+   "TAX_CODE",
+   "JOB_TITLE",
+   "BANK_ACCOUNT",
+   "SOCIAL_INSURANCE"
+  ],
+  "negatives_required": [
+   "name_as_word",
+   "non_dob_date"
+  ],
+  "scenario": "Kế toán dán bảng lương xuất từ Excel vào trợ lý AI nhờ kiểm tra sai sót thuế, có nhân viên tên Quý, mã số thuế, mã BHXH, số tài khoản và lương quý IV"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000044",
+  "fmt": "multi_turn",
+  "domain": "banking",
+  "register": "chat",
+  "diacritics": "telex_leftover",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "non_dob_date",
+   "product_code"
+  ],
+  "scenario": "Người dùng hỏi trợ lý AI một câu chung về lãi kép và lãi đơn khác nhau thế nào khi gửi tiết kiệm dài hạn"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000045",
+  "fmt": "chat_turn",
+  "domain": "realestate_utilities",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "dashed",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "OTHER_ID",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "amount"
+  ],
+  "scenario": "Khách gọi tổng đài điện lực báo hóa đơn tiền điện tháng này tăng đột biến, đọc tên chủ hộ, mã khách hàng và địa chỉ dùng điện để nhân viên tra cứu"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000046",
+  "fmt": "support_ticket",
+  "domain": "ecommerce",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "teencode",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "NATIONAL_ID",
+   "PERSON"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "scenario": "Người bán lớn tuổi đăng ký gian hàng bằng chứng minh nhân dân 9 số đã hết hiệu lực, nhân viên sàn yêu cầu chụp thẻ căn cước mới và xác nhận địa chỉ kinh doanh"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000047",
+  "fmt": "chat_turn",
+  "domain": "education",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "single",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON"
+  ],
+  "negatives_required": [
+   "place_name",
+   "non_dob_date"
+  ],
+  "scenario": "Thí sinh Hà thi vào trường đại học tại Hà Nội, điền phiếu đăng ký dự thi gồm họ tên, số căn cước, ngày sinh và ảnh thẻ scan"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000048",
+  "fmt": "document",
+  "domain": "gov",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "upper",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "long",
+  "address_era": "pre_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "DATE_OF_BIRTH",
+   "ADDRESS",
+   "RELIGION"
+  ],
+  "negatives_required": [
+   "place_name",
+   "provider_org"
+  ],
+  "scenario": "Một viên chức dán bản sơ yếu lý lịch tự thuật của mình vào khung chat, nhờ trợ lý AI viết lại gọn gàng; bản này có dân tộc, tôn giáo, ngày vào Đảng và nơi công tác"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000049",
+  "fmt": "table_csv",
+  "domain": "education",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "lower",
+  "num_fmt": "mixed",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "product_code",
+   "ref_id"
+  ],
+  "scenario": "Bảng mức học phí theo ngành và tín chỉ của trường xuất dạng CSV, gồm mã ngành, tên ngành và đơn giá tín chỉ"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000050",
+  "fmt": "chat_turn",
+  "domain": "telecom",
+  "register": "teencode_heavy",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "intl",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE",
+   "EMAIL",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "provider_org",
+   "non_dob_date"
+  ],
+  "scenario": "Người dùng dán tin nhắn báo khóa SIM một chiều vào trợ lý AI và nhờ viết thành email khiếu nại lịch sự gửi nhà mạng"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000051",
+  "fmt": "log",
+  "domain": "healthcare",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "formal",
+  "code_switch": "heavy",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "placeholder"
+  ],
+  "scenario": "Log hệ thống HIS ghi lỗi timeout khi gọi dịch vụ kê đơn điện tử, chỉ có mã lỗi, tên module và thời điểm, không có dữ liệu bệnh nhân"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000052",
+  "fmt": "form",
+  "domain": "gov",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "upper",
+  "num_fmt": "dotted",
+  "ctx_kw": "none",
+  "code_switch": "english_carrier",
+  "density": "medium",
+  "length": "long",
+  "address_era": "pre_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "ADDRESS",
+   "EMAIL",
+   "DRIVER_LICENSE"
+  ],
+  "negatives_required": [
+   "amount",
+   "hotline"
+  ],
+  "scenario": "Tài xế làm thủ tục đổi giấy phép lái xe hạng B2 sắp hết hạn, nộp giấy khám sức khỏe và ảnh, hỏi cán bộ qua chat về hồ sơ còn thiếu"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000053",
+  "fmt": "email",
+  "domain": "healthcare",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "single",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "BANK_ACCOUNT"
+  ],
+  "negatives_required": [
+   "provider_org",
+   "ref_id"
+  ],
+  "scenario": "Sản phụ nghỉ việc trước khi sinh nộp hồ sơ hưởng chế độ thai sản cho cơ quan BHXH kèm giấy chứng sinh, ghi mã số BHXH, số tài khoản nhận tiền và ngày sinh con"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000054",
+  "fmt": "multi_turn",
+  "domain": "hr",
+  "register": "teencode_heavy",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "none",
+  "code_switch": "light",
+  "density": "overlapping",
+  "length": "xlong",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PHONE",
+   "JOB_TITLE"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "place_name"
+  ],
+  "scenario": "Nhân viên tuyển dụng nhắn Zalo hẹn ứng viên đến phỏng vấn vòng hai, xác nhận họ tên, số điện thoại và vị trí ứng tuyển"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000055",
+  "fmt": "support_ticket",
+  "domain": "ecommerce",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "intl",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "post_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "NATIONAL_ID",
+   "ADDRESS",
+   "PHONE",
+   "EMAIL",
+   "OLD_NATIONAL_ID",
+   "DATE_OF_BIRTH",
+   "PERSON"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "product_code"
+  ],
+  "scenario": "Người bán lớn tuổi đăng ký gian hàng bằng chứng minh nhân dân 9 số đã hết hiệu lực, nhân viên sàn yêu cầu chụp thẻ căn cước mới và xác nhận địa chỉ kinh doanh"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000056",
+  "fmt": "json",
+  "domain": "general_llm",
+  "register": "neutral",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "product_code",
+   "non_dob_date"
+  ],
+  "scenario": "Log lỗi timeout của cổng kết nối mô hình AI ghi mã lỗi, độ trễ và tên dịch vụ, hoàn toàn không có dữ liệu người dùng"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000057",
+  "fmt": "sms_zalo",
+  "domain": "legal",
+  "register": "chat",
+  "diacritics": "mixed",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "english",
+  "code_switch": "light",
+  "density": "single",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PHONE"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "place_name"
+  ],
+  "scenario": "Tòa án nhân dân gửi tin Zalo nhắc đương sự dự phiên xét xử, nêu họ tên, địa chỉ nhận giấy triệu tập, số điện thoại và tên tòa thụ lý"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000058",
+  "fmt": "chat_turn",
+  "domain": "ecommerce",
+  "register": "teencode_heavy",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "OTHER_ID",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "product_code"
+  ],
+  "scenario": "Khách nhắn shop xin đổi địa chỉ giao hàng của đơn vừa đặt vì chuyển nhà, đọc lại họ tên người nhận, số điện thoại và địa chỉ mới"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000059",
+  "fmt": "chat_turn",
+  "domain": "healthcare",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "mixed",
+  "num_fmt": "plain",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "placeholder"
+  ],
+  "scenario": "Log hệ thống HIS ghi lỗi timeout khi gọi dịch vụ kê đơn điện tử, chỉ có mã lỗi, tên module và thời điểm, không có dữ liệu bệnh nhân"
+ },
+ {
+  "axis_card_id": "ac-astra-test-000060",
+  "fmt": "multi_turn",
+  "domain": "telecom",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dashed",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "long",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "non_dob_date",
+   "provider_org",
+   "hotline"
+  ],
+  "scenario": "Trích đoạn chính sách quy định về chuẩn hóa thông tin thuê bao, nêu thời hạn bổ sung giấy tờ và các trường hợp bị tạm khóa dịch vụ"
+ }
+]

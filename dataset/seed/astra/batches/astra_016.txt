@@ -1,0 +1,119 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8204353424, 8821104638. TAX_CODE, company: 0490094413, 3603406950. CARD_NUMBER: 9704235806339828 (domestic), 4895250208954330 (Visa).
+
+### Item ac-astra-train-000066
+Card:
+{
+ "axis_card_id": "ac-astra-train-000066",
+ "fmt": "multi_turn",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "name_as_word"
+ ],
+ "scenario": "Chị Ngân đến ngân hàng nhờ giao dịch viên cập nhật số điện thoại nhận tin nhắn biến động số dư, phải đọc số tài khoản và giấy tờ tùy thân"
+}
+Persona (use it exactly):
+{"persona_id": "p-01019", "name": "Nguyễn Thị Ngân", "gender": "female", "birth_year": 1955, "birth_province_code": "096", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000066",
+ "BANK_ACCOUNT": "85257280416166",
+ "notes": [
+  "The persona's part in this scene: Ms Ngan."
+ ]
+}
+
+### Item ac-astra-train-000067
+Card:
+{
+ "axis_card_id": "ac-astra-train-000067",
+ "fmt": "sms_zalo",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "OTHER_ID",
+  "JOB_TITLE"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Nhân viên ca sáng nhắn bàn giao cho ca chiều về ba khách đang chờ xử lý, ghi tên khách, số điện thoại liên hệ và việc cần làm"
+}
+Persona (use it exactly):
+{"persona_id": "p-01122", "name": "Nguyễn Văn Việt", "gender": "male", "birth_year": 1968, "birth_province_code": "079", "carrier": "viettel", "bank": "VPBank", "occupation": "trưởng phòng kinh doanh", "employer": "Công ty CP May mặc Kim Ngân Hà"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000067",
+ "PHONE": "+84385219062",
+ "OTHER_ID": {
+  "kind": "mã thuê bao",
+  "value": "HCM982876314"
+ },
+ "JOB_TITLE": "trưởng phòng kinh doanh",
+ "LOOKALIKES": {
+  "ref_id": "TK2026020937",
+  "non_dob_date": "18/12/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: waiting customer in handover."
+ ]
+}
+
+### Item ac-astra-train-000068
+Card:
+{
+ "axis_card_id": "ac-astra-train-000068",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "non_dob_date",
+  "amount"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI mẫu email xin nghỉ phép lịch sự, chỉ yêu cầu khung câu chữ với chỗ trống để tự điền"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "23/10/2026", "amount": "136k"}

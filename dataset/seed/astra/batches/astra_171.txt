@@ -1,0 +1,48 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8269894407, 8622040387. TAX_CODE, company: 0555381105, 0106075728. CARD_NUMBER: 9704070044259276 (domestic), 4896534919745254 (Visa).
+
+### Item ac-astra-train-000266
+Card:
+{
+ "axis_card_id": "ac-astra-train-000266",
+ "fmt": "email",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "JOB_TITLE",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "placeholder"
+ ],
+ "scenario": "Ứng viên từng có án tích nhờ trợ lý AI soạn đoạn giải trình trung thực trong thư xin việc gửi nhà tuyển dụng, nêu tên, vị trí ứng tuyển và email"
+}
+Persona (use it exactly):
+{"persona_id": "p-01877", "name": "Hồ Văn Lĩnh", "gender": "male", "birth_year": 1968, "birth_province_code": "027", "carrier": "vinaphone", "bank": "Vietcombank", "occupation": "viên chức", "employer": "Thuế cơ sở 4 tỉnh Bắc Ninh"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000266",
+ "JOB_TITLE": "viên chức",
+ "EMAIL": "ho.linh.68@hotmail.com",
+ "LOOKALIKES": {
+  "non_dob_date": "03/06/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: job applicant with criminal record."
+ ]
+}

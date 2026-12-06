@@ -1,0 +1,168 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8607112654, 8810933866. TAX_CODE, company: 3538638003, 0322652345. CARD_NUMBER: 9704370357989075 (domestic), 4744702572086001 (Visa).
+
+### Item ac-astra-testood-000001
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000001",
+ "fmt": "ocr",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "LICENSE_PLATE",
+  "OTHER_ID",
+  "NATIONAL_ID",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "place_name",
+  "amount"
+ ],
+ "scenario": "Người mua xe máy mới nộp hồ sơ đăng ký xe lần đầu, khai họ tên chủ xe, số căn cước, địa chỉ, số khung, số máy; cán bộ cấp biển số sau khi kiểm tra"
+}
+Persona (use it exactly):
+{"persona_id": "p-01854", "name": "Doãn Tú Sương", "gender": "female", "birth_year": 1997, "birth_province_code": "089", "carrier": "mobifone", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000001",
+ "LICENSE_PLATE": "67-B6 392.55",
+ "OTHER_ID": {
+  "kind": "mã hồ sơ cư trú",
+  "value": "CT964055339"
+ },
+ "NATIONAL_ID": "089197251569",
+ "ADDRESS": "tổ 19, 117 Nguyễn Trãi, phường Long Xuyên, tỉnh An Giang",
+ "ORG": {
+  "name": "Công ty Cổ phần Nội thất Vạn Xuân Thịnh",
+  "TAX_CODE": "0331682988",
+  "PHONE": "+842861285329",
+  "ADDRESS": "tổ 24, 238 Phan Trung, phường Tam Hiệp, tỉnh Đồng Nai"
+ },
+ "LOOKALIKES": {
+  "amount": "36.300.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: new motorbike owner.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-astra-testood-000003
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000003",
+ "fmt": "llm_output",
+ "domain": "insurance",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "scenario": "Khách bị từ chối bồi thường dán email của công ty bảo hiểm vào trợ lý AI, nhờ soạn thư khiếu nại, email nêu tên, số hợp đồng, chẩn đoán và số tiền yêu cầu"
+}
+Persona (use it exactly):
+{"persona_id": "p-00718", "name": "Bùi Thị Sen", "gender": "female", "birth_year": 1970, "birth_province_code": "001", "carrier": "mobifone", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000003",
+ "PHONE": "+84774143419",
+ "LOOKALIKES": {
+  "ref_id": "DH2026115065",
+  "amount": "294k"
+ },
+ "notes": [
+  "The persona's part in this scene: claimant rejected by insurer."
+ ]
+}
+
+### Item ac-astra-testood-000004
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000004",
+ "fmt": "table_csv",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "BANK_ACCOUNT",
+  "CARD_NUMBER"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Người dùng dán bảng sao kê vào trợ lý AI và nhờ tóm tắt tổng chi tiêu theo nhóm trong tháng, sao kê có số tài khoản, số thẻ và số dư"
+}
+Persona (use it exactly):
+{"persona_id": "p-00920", "name": "Phạm Ánh Diệp", "gender": "female", "birth_year": 2008, "birth_province_code": "006", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000004",
+ "BANK_ACCOUNT": "20283385060471",
+ "CARD_NUMBER": "5413668501154268",
+ "LOOKALIKES": {
+  "non_dob_date": "17/08/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Hoài Mai",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2003-06-12",
+   "BANK_ACCOUNT": "6264208334910",
+   "CARD_NUMBER": "9704489590607573",
+   "bank": "OCB"
+  },
+  {
+   "relation": "other",
+   "name": "Nguyễn Mạnh Lộc",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2005-09-27",
+   "BANK_ACCOUNT": "88197173288",
+   "CARD_NUMBER": "9704235340871336",
+   "bank": "TPBank"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: account holder in statement.",
+  "CARD_NUMBER is an international Mastercard card.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

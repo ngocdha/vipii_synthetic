@@ -1,0 +1,91 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8152774355, 8693981398. TAX_CODE, company: 3710174398, 3510962828. CARD_NUMBER: 9704239734987336 (domestic), 4822568122671427 (Visa).
+
+### Item ac-seed-000046
+Card:
+{
+ "axis_card_id": "ac-seed-000046",
+ "fmt": "document",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "provider_org"
+ ],
+ "scenario": "Công ty mới thành lập làm thủ tục mở tài khoản thanh toán, nộp giấy đăng ký doanh nghiệp, mã số thuế và thông tin người đại diện pháp luật"
+}
+Persona (use it exactly):
+{"persona_id": "p-00495", "name": "Nguyễn Đình Minh Khánh", "gender": "male", "birth_year": 2000, "birth_province_code": "072", "carrier": "vinaphone", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000046",
+ "notes": [
+  "The persona's part in this scene: company legal representative."
+ ]
+}
+
+### Item ac-seed-000072
+Card:
+{
+ "axis_card_id": "ac-seed-000072",
+ "fmt": "email",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "PHONE",
+  "PASSPORT"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "scenario": "Người dân hỏi cán bộ qua chat cách làm hộ chiếu mới vì hộ chiếu cũ sắp hết hạn, đọc số hộ chiếu cũ, số căn cước và ngày sinh để cán bộ kiểm tra"
+}
+Persona (use it exactly):
+{"persona_id": "p-00862", "name": "Ngô Thị Mai", "gender": "female", "birth_year": 1983, "birth_province_code": "020", "carrier": "vinaphone", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000072",
+ "DATE_OF_BIRTH": "1983-10-06",
+ "PHONE": "+84946081630",
+ "PASSPORT": "E28508702",
+ "ORG": {
+  "name": "Công ty TNHH Gỗ Trường Sơn Xanh",
+  "TAX_CODE": "3106940577",
+  "PHONE": "+842873980735",
+  "ADDRESS": "143 Nguyễn Văn Cừ, phường An Bình, TP. Cần Thơ"
+ },
+ "notes": [
+  "The persona's part in this scene: citizen renewing passport.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

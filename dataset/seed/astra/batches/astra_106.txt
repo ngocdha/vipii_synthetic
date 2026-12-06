@@ -1,0 +1,103 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8500156592, 8240317189. TAX_CODE, company: 3517221794, 3681977045. CARD_NUMBER: 9704077509195267 (domestic), 4163611158634971 (Visa).
+
+### Item ac-astra-test-000049
+Card:
+{
+ "axis_card_id": "ac-astra-test-000049",
+ "fmt": "table_csv",
+ "domain": "education",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "mixed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "ref_id"
+ ],
+ "scenario": "Bảng mức học phí theo ngành và tín chỉ của trường xuất dạng CSV, gồm mã ngành, tên ngành và đơn giá tín chỉ"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "35.900.000 VND", "product_code": "ST434", "ref_id": "GD2026150045"}
+
+### Item ac-astra-test-000050
+Card:
+{
+ "axis_card_id": "ac-astra-test-000050",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "EMAIL",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "non_dob_date"
+ ],
+ "scenario": "Người dùng dán tin nhắn báo khóa SIM một chiều vào trợ lý AI và nhờ viết thành email khiếu nại lịch sự gửi nhà mạng"
+}
+Persona (use it exactly):
+{"persona_id": "p-00451", "name": "Trần Kiều Hoa", "gender": "female", "birth_year": 2001, "birth_province_code": "030", "carrier": "mobifone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-test-000050",
+ "PHONE": "+84897018073",
+ "EMAIL": "hoaktran2001@gmail.com",
+ "NATIONAL_ID": "030301708380",
+ "LOOKALIKES": {
+  "non_dob_date": "27/08/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: customer with locked SIM."
+ ]
+}
+
+### Item ac-astra-test-000051
+Card:
+{
+ "axis_card_id": "ac-astra-test-000051",
+ "fmt": "log",
+ "domain": "healthcare",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date",
+  "placeholder"
+ ],
+ "scenario": "Log hệ thống HIS ghi lỗi timeout khi gọi dịch vụ kê đơn điện tử, chỉ có mã lỗi, tên module và thời điểm, không có dữ liệu bệnh nhân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "GD2026862165", "non_dob_date": "27/01/2026"}

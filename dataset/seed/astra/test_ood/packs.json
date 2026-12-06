@@ -1,0 +1,929 @@
+{
+ "ac-astra-testood-000001": {
+  "value_pack_id": "vp-astra-testood-000001",
+  "LICENSE_PLATE": "67-B6 392.55",
+  "OTHER_ID": {
+   "kind": "mã hồ sơ cư trú",
+   "value": "CT964055339"
+  },
+  "NATIONAL_ID": "089197251569",
+  "ADDRESS": "tổ 19, 117 Nguyễn Trãi, phường Long Xuyên, tỉnh An Giang",
+  "ORG": {
+   "name": "Công ty Cổ phần Nội thất Vạn Xuân Thịnh",
+   "TAX_CODE": "0331682988",
+   "PHONE": "+842861285329",
+   "ADDRESS": "tổ 24, 238 Phan Trung, phường Tam Hiệp, tỉnh Đồng Nai"
+  },
+  "LOOKALIKES": {
+   "amount": "36.300.000 VND"
+  },
+  "notes": [
+   "The persona's part in this scene: new motorbike owner.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+  ]
+ },
+ "ac-astra-testood-000002": {
+  "value_pack_id": "vp-astra-testood-000002",
+  "DATE_OF_BIRTH": "2008-06-17",
+  "USERNAME": "haxinh196",
+  "EMAIL": "nha.pham@gmail.com",
+  "NATIONAL_ID": "001308297445",
+  "LOOKALIKES": {
+   "ref_id": "HD2026859340"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Mai Lợi",
+    "gender": "male",
+    "DATE_OF_BIRTH": "2006-11-23",
+    "USERNAME": "beloi06",
+    "EMAIL": "loi.mai@gmail.com",
+    "NATIONAL_ID": "001206255723"
+   },
+   {
+    "relation": "other",
+    "name": "Phạm Ánh Diệp",
+    "gender": "female",
+    "DATE_OF_BIRTH": "2008-03-06",
+    "USERNAME": "phamdiep.2008",
+    "EMAIL": "dieppham08@gmail.com",
+    "NATIONAL_ID": "006308186138"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: citizen applying for criminal record certificate.",
+   "Write these yourself, fitting the scenario: CRIMINAL_RECORD.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-astra-testood-000003": {
+  "value_pack_id": "vp-astra-testood-000003",
+  "PHONE": "+84774143419",
+  "LOOKALIKES": {
+   "ref_id": "DH2026115065",
+   "amount": "294k"
+  },
+  "notes": [
+   "The persona's part in this scene: claimant rejected by insurer."
+  ]
+ },
+ "ac-astra-testood-000004": {
+  "value_pack_id": "vp-astra-testood-000004",
+  "BANK_ACCOUNT": "20283385060471",
+  "CARD_NUMBER": "5413668501154268",
+  "LOOKALIKES": {
+   "non_dob_date": "17/08/2026"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Nguyễn Hoài Mai",
+    "gender": "female",
+    "DATE_OF_BIRTH": "2003-06-12",
+    "BANK_ACCOUNT": "6264208334910",
+    "CARD_NUMBER": "9704489590607573",
+    "bank": "OCB"
+   },
+   {
+    "relation": "other",
+    "name": "Nguyễn Mạnh Lộc",
+    "gender": "male",
+    "DATE_OF_BIRTH": "2005-09-27",
+    "BANK_ACCOUNT": "88197173288",
+    "CARD_NUMBER": "9704235340871336",
+    "bank": "TPBank"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: account holder in statement.",
+   "CARD_NUMBER is an international Mastercard card.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-astra-testood-000005": {
+  "amount": "547.000đ",
+  "non_dob_date": "01/11/2026"
+ },
+ "ac-astra-testood-000006": {
+  "value_pack_id": "vp-astra-testood-000006",
+  "PASSPORT": "E04625106",
+  "LOOKALIKES": {
+   "product_code": "KM147-A"
+  },
+  "notes": [
+   "The persona's part in this scene: foreign roaming customer."
+  ]
+ },
+ "ac-astra-testood-000007": {
+  "value_pack_id": "vp-astra-testood-000007",
+  "PHONE": "+84356242389",
+  "LOOKALIKES": {
+   "product_code": "KM001-A"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Mai Văn Dũng",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1981-12-17",
+    "PHONE": "+84980168662"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: Nga, woman buying travel insurance.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-astra-testood-000008": {
+  "value_pack_id": "vp-astra-testood-000008",
+  "PHONE": "+84851872918",
+  "DATE_OF_BIRTH": "2002-01-11",
+  "LOOKALIKES": {
+   "hotline": "1800774340"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "parent",
+    "name": "Phạm Hồng Hiên",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1980-10-03",
+    "PHONE": "+84391813896"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: son taking over mother's number.",
+   "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-astra-testood-000009": {
+  "value_pack_id": "vp-astra-testood-000009",
+  "ADDRESS": "số 137 ngõ 144 Văn Cao, phường Đông Khê, quận Ngô Quyền, TP. Hải Phòng",
+  "LICENSE_PLATE": "16-C3 842.76",
+  "NATIONAL_ID": "006301509246",
+  "OTHER_ID": {
+   "kind": "mã định danh điện tử",
+   "value": "5399896730"
+  },
+  "LOOKALIKES": {
+   "amount": "48.800.000 VND",
+   "product_code": "GOI919K"
+  },
+  "notes": [
+   "The persona's part in this scene: new motorbike owner."
+  ]
+ },
+ "ac-astra-testood-000010": {
+  "amount": "17.000đ",
+  "product_code": "ST632"
+ },
+ "ac-astra-testood-000011": {
+  "value_pack_id": "vp-astra-testood-000011",
+  "PHONE": "+84968934497",
+  "ADDRESS": "tổ 25, 234 Tôn Đức Thắng, phường Long Xuyên, tỉnh An Giang",
+  "LOOKALIKES": {
+   "amount": "99.000đ"
+  }
+ },
+ "ac-astra-testood-000012": {
+  "value_pack_id": "vp-astra-testood-000012",
+  "ORGANIZATION": "Công ty CP Công nghệ Bình Minh Số",
+  "JOB_TITLE": "lập trình viên",
+  "EMAIL": "ha.phan@gmail.com",
+  "OTHER_ID": {
+   "kind": "mã nhân viên",
+   "value": "NV46722"
+  },
+  "LOOKALIKES": {
+   "non_dob_date": "15/09/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: office employee asking leave.",
+   "Write these yourself, fitting the scenario: HEALTH."
+  ]
+ },
+ "ac-astra-testood-000013": {
+  "value_pack_id": "vp-astra-testood-000013",
+  "DATE_OF_BIRTH": "2009-02-24",
+  "NATIONAL_ID": "045209796494",
+  "LOOKALIKES": {
+   "ref_id": "TK2026393213"
+  },
+  "notes": [
+   "The persona's part in this scene: university applicant."
+  ]
+ },
+ "ac-astra-testood-000014": {
+  "value_pack_id": "vp-astra-testood-000014",
+  "notes": [
+   "The persona's part in this scene: Mr Binh on blood pressure medication."
+  ]
+ },
+ "ac-astra-testood-000015": {
+  "value_pack_id": "vp-astra-testood-000015",
+  "PHONE": "+84903097164",
+  "EMAIL": "longphan75@gmail.com",
+  "IP_ADDRESS": "171.93.28.104",
+  "LOOKALIKES": {
+   "product_code": "SP128N",
+   "amount": "141k"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Nguyễn Hữu Tài",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1986-09-17",
+    "PHONE": "+84938120557",
+    "EMAIL": "tai.nguyen@vnn.vn",
+    "IP_ADDRESS": "115.229.82.204"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: policyholder receiving payment SMS.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-astra-testood-000016": {
+  "value_pack_id": "vp-astra-testood-000016",
+  "SOCIAL_INSURANCE": "0143412060",
+  "EMAIL": "dung.mai@icloud.com",
+  "LOOKALIKES": {
+   "non_dob_date": "06/04/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: employee checking social insurance."
+  ]
+ },
+ "ac-astra-testood-000017": {
+  "non_dob_date": "18/09/2026",
+  "hotline": "1900871002"
+ },
+ "ac-astra-testood-000018": {
+  "value_pack_id": "vp-astra-testood-000018",
+  "PHONE": "+84349689036",
+  "LOOKALIKES": {
+   "amount": "267.000đ"
+  },
+  "notes": [
+   "The persona's part in this scene: foreign roaming customer."
+  ]
+ },
+ "ac-astra-testood-000019": {
+  "hotline": "18008681"
+ },
+ "ac-astra-testood-000020": {
+  "value_pack_id": "vp-astra-testood-000020",
+  "CARD_NUMBER": "9704485510970067",
+  "PHONE": "+84363888208",
+  "EMAIL": "tmanh.pham@yahoo.com",
+  "LOOKALIKES": {
+   "amount": "28.500.000 VND",
+   "otp": "494838"
+  },
+  "notes": [
+   "The persona's part in this scene: customer with card payment error.",
+   "Write these yourself, fitting the scenario: FINANCIAL_INFO."
+  ]
+ },
+ "ac-astra-testood-000021": {
+  "amount": "9.700.000 VND",
+  "non_dob_date": "05/07/2026"
+ },
+ "ac-astra-testood-000022": {
+  "value_pack_id": "vp-astra-testood-000022",
+  "JOB_TITLE": "kỹ sư phần mềm",
+  "LOOKALIKES": {
+   "non_dob_date": "18/01/2026"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Trần Thị Thu",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1991-08-01"
+   },
+   {
+    "relation": "other",
+    "name": "Nguyễn Sỹ Sang",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1983-06-08"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: office employee asking leave.",
+   "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-astra-testood-000023": {
+  "ref_id": "HD2026874699"
+ },
+ "ac-astra-testood-000024": {
+  "value_pack_id": "vp-astra-testood-000024",
+  "PHONE": "+84398491164",
+  "ADDRESS": "tổ 19, 57 Y Jút, phường Tân Lập, thành phố Buôn Ma Thuột, tỉnh Đắk Lắk",
+  "OTHER_ID": {
+   "kind": "mã thành viên",
+   "value": "VIP6825280"
+  },
+  "LOOKALIKES": {
+   "non_dob_date": "11/11/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: Mr Trung parcel pickup."
+  ]
+ },
+ "ac-astra-testood-000025": {
+  "value_pack_id": "vp-astra-testood-000025",
+  "DATE_OF_BIRTH": "2005-11-04",
+  "LOOKALIKES": {
+   "non_dob_date": "22/09/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: university applicant."
+  ]
+ },
+ "ac-astra-testood-000026": {
+  "value_pack_id": "vp-astra-testood-000026",
+  "notes": [
+   "The persona's part in this scene: Mr Trung parcel pickup."
+  ]
+ },
+ "ac-astra-testood-000027": {
+  "value_pack_id": "vp-astra-testood-000027",
+  "PHONE": "+84360807818",
+  "LOOKALIKES": {
+   "amount": "897k",
+   "non_dob_date": "17/03/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: policyholder with premium due."
+  ]
+ },
+ "ac-astra-testood-000028": {
+  "value_pack_id": "vp-astra-testood-000028",
+  "PHONE": "+84707511631",
+  "ADDRESS": "19 Trần Hưng Đạo, phường Ghềnh Ráng, thành phố Quy Nhơn, tỉnh Bình Định",
+  "OTHER_ID": {
+   "kind": "mã khách hàng",
+   "value": "KH71751034"
+  },
+  "LOOKALIKES": {
+   "ref_id": "DH2026790251"
+  },
+  "notes": [
+   "The persona's part in this scene: Mr Trung parcel pickup."
+  ]
+ },
+ "ac-astra-testood-000029": {
+  "value_pack_id": "vp-astra-testood-000029",
+  "NATIONAL_ID": "001059351308",
+  "LOOKALIKES": {
+   "non_dob_date": "13/10/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: elderly Buddhist man writing a will."
+  ]
+ },
+ "ac-astra-testood-000030": {
+  "non_dob_date": "27/10/2026",
+  "product_code": "KM604K"
+ },
+ "ac-astra-testood-000031": {
+  "value_pack_id": "vp-astra-testood-000031",
+  "PHONE": "+84765269483",
+  "ADDRESS": "tổ 3, 149 Bà Triệu, phường An Cựu, TP. Huế",
+  "HEALTH_INSURANCE": "DN4464689259692",
+  "OTHER_ID": {
+   "kind": "mã khách hàng",
+   "value": "BH829949758"
+  },
+  "LOOKALIKES": {
+   "ref_id": "TK2026503820"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "spouse",
+    "name": "Nguyễn Thị Thanh",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1973-07-27",
+    "PHONE": "+84870209698",
+    "HEALTH_INSURANCE": "GD4383829287900"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: An, man asking about wife's insurance.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-astra-testood-000032": {
+  "value_pack_id": "vp-astra-testood-000032",
+  "ADDRESS": "264 Tô Hiệu, phường Chiềng Lề, thành phố Sơn La, tỉnh Sơn La",
+  "DATE_OF_BIRTH": "1987-10-27",
+  "OTHER_ID": {
+   "kind": "mã nhân viên",
+   "value": "HR-29939"
+  },
+  "EMAIL": "trung.nv@giaiphapsokhanhanv.com.vn",
+  "ORG": {
+   "name": "Công ty TNHH Giải pháp Số Khánh An Việt",
+   "TAX_CODE": "3795208131",
+   "PHONE": "+842439092789",
+   "ADDRESS": "65 Hoàng Liên, phường Xuân Tăng, thành phố Lào Cai, tỉnh Lào Cai"
+  },
+  "notes": [
+   "The persona's part in this scene: Anh Trung new hire.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+  ]
+ },
+ "ac-astra-testood-000033": {
+  "value_pack_id": "vp-astra-testood-000033",
+  "LOOKALIKES": {
+   "non_dob_date": "20/08/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: citizen applying for criminal record certificate."
+  ]
+ },
+ "ac-astra-testood-000034": {
+  "value_pack_id": "vp-astra-testood-000034",
+  "PHONE": "+84982645261",
+  "USERNAME": "long7046",
+  "EMAIL": "longkhuong70@gmail.com",
+  "LOOKALIKES": {
+   "non_dob_date": "05/08/2026"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Cao Xuân Minh",
+    "gender": "female",
+    "DATE_OF_BIRTH": "2008-12-18",
+    "PHONE": "+84395813328",
+    "USERNAME": "minh.cao11",
+    "EMAIL": "xminh.cao@gmail.com"
+   },
+   {
+    "relation": "other",
+    "name": "Bùi Văn Nam",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1988-03-11",
+    "PHONE": "+84837721692",
+    "USERNAME": "nampro093",
+    "EMAIL": "nambui88@outlook.com"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the man booking an endoscopy.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-astra-testood-000035": {
+  "hotline": "19008399"
+ },
+ "ac-astra-testood-000036": {
+  "value_pack_id": "vp-astra-testood-000036",
+  "PHONE": "+84372013171",
+  "LOOKALIKES": {
+   "non_dob_date": "14/02/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: employee who lost passport."
+  ]
+ },
+ "ac-astra-testood-000037": {
+  "value_pack_id": "vp-astra-testood-000037",
+  "AGE": "64",
+  "ADDRESS": "số 261 ngách 32/22 phố Hồ Sen, phường Lê Chân, TP. Hải Phòng",
+  "RELIGION": "Phật giáo",
+  "NATIONAL_ID": "031062679833",
+  "LOOKALIKES": {
+   "ref_id": "GD2026732742",
+   "non_dob_date": "15/05/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: elderly Buddhist man writing a will."
+  ]
+ },
+ "ac-astra-testood-000038": {
+  "amount": "22.400.000 VND",
+  "product_code": "SP918-A"
+ },
+ "ac-astra-testood-000039": {
+  "amount": "9.100.000 VND",
+  "product_code": "MX066N",
+  "non_dob_date": "21/12/2026"
+ },
+ "ac-astra-testood-000040": {
+  "value_pack_id": "vp-astra-testood-000040",
+  "PHONE": "+84321156334",
+  "LOOKALIKES": {
+   "non_dob_date": "27/12/2026"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Thạch Minh Giang",
+    "gender": "female",
+    "DATE_OF_BIRTH": "2001-08-12",
+    "PHONE": "+84856319093"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the man booking an endoscopy.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-astra-testood-000041": {
+  "value_pack_id": "vp-astra-testood-000041",
+  "OLD_NATIONAL_ID": "073318986",
+  "LOOKALIKES": {
+   "non_dob_date": "12/11/2026",
+   "hotline": "1800222838"
+  },
+  "notes": [
+   "The persona's part in this scene: son taking over mother's number."
+  ]
+ },
+ "ac-astra-testood-000042": {
+  "value_pack_id": "vp-astra-testood-000042",
+  "PHONE": "+84346373993",
+  "LOOKALIKES": {
+   "amount": "174k"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Nguyễn Thị Thảo",
+    "gender": "female",
+    "DATE_OF_BIRTH": "2005-12-12",
+    "PHONE": "+84327097616"
+   },
+   {
+    "relation": "other",
+    "name": "Châu Thị Hân",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1971-03-03",
+    "PHONE": "+84343681829"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: overdue debtor.",
+   "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-astra-testood-000043": {
+  "ref_id": "YC2026372081",
+  "product_code": "KM792-A",
+  "non_dob_date": "26/11/2026"
+ },
+ "ac-astra-testood-000044": {
+  "value_pack_id": "vp-astra-testood-000044",
+  "NATIONAL_ID": "079300661093",
+  "GENDER": "Nữ",
+  "NATIONALITY": "Việt Nam",
+  "ADDRESS": "192/58 Huỳnh Tấn Phát, phường Tân Kiểng, quận 7, TP. Hồ Chí Minh",
+  "DATE_OF_BIRTH": "2000-02-23",
+  "LOOKALIKES": {
+   "ref_id": "GD2026433967"
+  },
+  "notes": [
+   "The persona's part in this scene: ID card holder using OCR."
+  ]
+ },
+ "ac-astra-testood-000045": {
+  "value_pack_id": "vp-astra-testood-000045",
+  "ADDRESS": "271 Hai Bà Trưng, phường Xuân Hương - Đà Lạt, tỉnh Lâm Đồng",
+  "ORG": {
+   "name": "Công ty TNHH Xây dựng Hoàng Gia Phát",
+   "TAX_CODE": "3785401513",
+   "PHONE": "+842346578931",
+   "ADDRESS": "số 22 đường Xuân Diệu, phường Quy Nhơn Đông, tỉnh Gia Lai"
+  },
+  "LOOKALIKES": {
+   "ref_id": "TK2026386079"
+  },
+  "notes": [
+   "The persona's part in this scene: citizen applying for criminal record certificate.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+  ]
+ },
+ "ac-astra-testood-000046": {
+  "value_pack_id": "vp-astra-testood-000046",
+  "PASSPORT": "E97781423",
+  "LOOKALIKES": {
+   "ref_id": "YC2026427151"
+  },
+  "notes": [
+   "The persona's part in this scene: employee who lost passport."
+  ]
+ },
+ "ac-astra-testood-000047": {
+  "value_pack_id": "vp-astra-testood-000047",
+  "ORG": {
+   "name": "Công ty TNHH Công nghệ Tiến Thành Công",
+   "TAX_CODE": "4000653609",
+   "PHONE": "+842347172176",
+   "ADDRESS": "kiệt 275, 6 Thái Thị Bôi, phường Thanh Khê, TP. Đà Nẵng"
+  },
+  "LOOKALIKES": {
+   "hotline": "1900917173"
+  },
+  "notes": [
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+  ]
+ },
+ "ac-astra-testood-000048": {
+  "value_pack_id": "vp-astra-testood-000048",
+  "CARD_NUMBER": "4599245137869913",
+  "PHONE": "+84979198697",
+  "EMAIL": "loanta94@gmail.com",
+  "LOOKALIKES": {
+   "amount": "163.000đ"
+  },
+  "notes": [
+   "The persona's part in this scene: customer with card payment error.",
+   "CARD_NUMBER is an international Visa card."
+  ]
+ },
+ "ac-astra-testood-000049": {
+  "value_pack_id": "vp-astra-testood-000049",
+  "NATIONAL_ID": "001211559083",
+  "DATE_OF_BIRTH": "2011-09-18",
+  "ADDRESS": "số 317 phố Trường Chinh, phường Kim Liên, Hà Nội",
+  "GENDER": "Nam",
+  "NATIONALITY": "Việt Nam",
+  "LOOKALIKES": {
+   "non_dob_date": "17/02/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: ID card holder using OCR."
+  ]
+ },
+ "ac-astra-testood-000050": {
+  "value_pack_id": "vp-astra-testood-000050",
+  "BANK_ACCOUNT": "47059026756053",
+  "CARD_NUMBER": "9704268334873042",
+  "LOOKALIKES": {
+   "ref_id": "TK2026738559",
+   "amount": "36.100.000 VND"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Bùi Duy Lĩnh",
+    "gender": "male",
+    "DATE_OF_BIRTH": "2001-01-05",
+    "BANK_ACCOUNT": "593734473277",
+    "CARD_NUMBER": "5123593664399651",
+    "card": "mastercard",
+    "bank": "VietinBank"
+   },
+   {
+    "relation": "other",
+    "name": "Nguyễn Gia Xuân",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1993-02-09",
+    "BANK_ACCOUNT": "8669847271",
+    "CARD_NUMBER": "9704221684916408",
+    "bank": "MB"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: account holder in statement.",
+   "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-astra-testood-000051": {
+  "ref_id": "YC2026427965",
+  "product_code": "GOI951",
+  "non_dob_date": "27/02/2026",
+  "notes": [
+   "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+  ]
+ },
+ "ac-astra-testood-000052": {
+  "value_pack_id": "vp-astra-testood-000052",
+  "PHONE": "+84982013042",
+  "JOB_TITLE": "trưởng phòng kinh doanh",
+  "OTHER_ID": {
+   "kind": "số CIF",
+   "value": "460498647"
+  },
+  "ORG": {
+   "name": "Công ty TNHH Bao bì Bình Minh Xanh",
+   "TAX_CODE": "3540057888",
+   "PHONE": "+842473194549",
+   "ADDRESS": "số 99 ngách 11/29 phố Xã Đàn, phường Ô Chợ Dừa, Hà Nội"
+  },
+  "LOOKALIKES": {
+   "ref_id": "YC2026643003",
+   "non_dob_date": "02/12/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: overdue debtor.",
+   "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+  ]
+ },
+ "ac-astra-testood-000053": {
+  "non_dob_date": "20/11/2026",
+  "hotline": "1800193239"
+ },
+ "ac-astra-testood-000054": {
+  "non_dob_date": "07/04/2026",
+  "product_code": "KM551N",
+  "notes": [
+   "Include 1-2 format-example or sample-data PII-shaped values tagged disclosed: false (no disclosed PII)."
+  ]
+ },
+ "ac-astra-testood-000055": {
+  "value_pack_id": "vp-astra-testood-000055",
+  "LOOKALIKES": {
+   "product_code": "GOI949-A",
+   "non_dob_date": "09/06/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: truck driver.",
+   "Write these yourself, fitting the scenario: LOCATION."
+  ]
+ },
+ "ac-astra-testood-000056": {
+  "value_pack_id": "vp-astra-testood-000056",
+  "PHONE": "+84707511631",
+  "LOOKALIKES": {
+   "ref_id": "YC2026576896"
+  },
+  "notes": [
+   "The persona's part in this scene: Mr Trung parcel pickup."
+  ]
+ },
+ "ac-astra-testood-000057": {
+  "value_pack_id": "vp-astra-testood-000057",
+  "NATIONAL_ID": "026087952659",
+  "ORG": {
+   "name": "Công ty TNHH Điện tử Phú Quý Hưng",
+   "TAX_CODE": "3787171953",
+   "PHONE": "+842837077515",
+   "ADDRESS": "tổ 4, 83 Bùi Văn Hòa, phường Long Hưng, tỉnh Đồng Nai"
+  },
+  "LOOKALIKES": {
+   "amount": "440k"
+  },
+  "notes": [
+   "The persona's part in this scene: new motorbike owner.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+  ]
+ },
+ "ac-astra-testood-000058": {
+  "value_pack_id": "vp-astra-testood-000058",
+  "ADDRESS": "264 Tô Hiệu, phường Chiềng Lề, thành phố Sơn La, tỉnh Sơn La",
+  "EMAIL": "trung.nv@giaiphapsokhanhanv.com.vn",
+  "JOB_TITLE": "nhân viên marketing",
+  "ORG": {
+   "name": "Công ty TNHH Giải pháp Số Khánh An Việt",
+   "TAX_CODE": "3795208131",
+   "PHONE": "+842439092789",
+   "ADDRESS": "65 Hoàng Liên, phường Xuân Tăng, thành phố Lào Cai, tỉnh Lào Cai"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Nguyễn Mai Hà",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1984-10-25",
+    "EMAIL": "nguyenmha09@gmail.com",
+    "ADDRESS": "số 265 đường Hàm Nghi, phường Duyên Hải, thành phố Lào Cai, tỉnh Lào Cai"
+   },
+   {
+    "relation": "other",
+    "name": "Tôn Thất Thị Thắm",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1980-08-02",
+    "EMAIL": "tham.ton@gmail.com",
+    "ADDRESS": "P.1808 tòa D5, số 294 Trung Kính, phường Nghĩa Đô, quận Cầu Giấy, Hà Nội"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: Anh Trung new hire.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+   "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-astra-testood-000059": {
+  "value_pack_id": "vp-astra-testood-000059",
+  "EMAIL": "loi.mai@gmail.com",
+  "PHONE": "+84875487481",
+  "LOOKALIKES": {
+   "amount": "96k",
+   "non_dob_date": "13/05/2026"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Trần Thi",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1999-10-07",
+    "EMAIL": "thii99@gmail.com",
+    "PHONE": "+84332419851"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: travel insurance buyer.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-astra-testood-000060": {
+  "value_pack_id": "vp-astra-testood-000060",
+  "PHONE": "+84835890439",
+  "EMAIL": "xuann93@gmail.com",
+  "LOOKALIKES": {
+   "non_dob_date": "06/09/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: employee who lost passport."
+  ]
+ },
+ "ac-astra-testood-000061": {
+  "value_pack_id": "vp-astra-testood-000061",
+  "DATE_OF_BIRTH": "1999-03-03",
+  "PHONE": "+84327185308",
+  "OLD_NATIONAL_ID": "235422839",
+  "ADDRESS": "209/29 Lê Văn Sỹ, phường Nhiêu Lộc, TP. Hồ Chí Minh",
+  "NATIONAL_ID": "079099547924",
+  "LOOKALIKES": {
+   "non_dob_date": "24/10/2026",
+   "hotline": "1800823684"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "parent",
+    "name": "Phan Như",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1978-04-08",
+    "PHONE": "+84902326108",
+    "OLD_NATIONAL_ID": "209026477",
+    "NATIONAL_ID": "079178525695"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: son taking over mother's number.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-astra-testood-000062": {
+  "amount": "8.400.000 VND",
+  "product_code": "MX117",
+  "notes": [
+   "Include 1-2 format-example or sample-data PII-shaped values tagged disclosed: false (no disclosed PII)."
+  ]
+ },
+ "ac-astra-testood-000063": {
+  "value_pack_id": "vp-astra-testood-000063",
+  "NATIONAL_ID": "001302510493",
+  "USERNAME": "nguyentrang.2002",
+  "DATE_OF_BIRTH": "2002-05-14",
+  "LOOKALIKES": {
+   "ref_id": "GD2026360853",
+   "product_code": "KM215K"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Hồ Phương Ly",
+    "gender": "female",
+    "DATE_OF_BIRTH": "2002-06-18",
+    "NATIONAL_ID": "066302845925",
+    "USERNAME": "bely02"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: sample insurance customer.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-astra-testood-000064": {
+  "value_pack_id": "vp-astra-testood-000064",
+  "PHONE": "+84707511631",
+  "ADDRESS": "19 Trần Hưng Đạo, phường Quy Nhơn Nam, tỉnh Gia Lai",
+  "OTHER_ID": {
+   "kind": "mã thành viên",
+   "value": "VIP4115462"
+  },
+  "LOOKALIKES": {
+   "non_dob_date": "25/06/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: Mr Trung parcel pickup."
+  ]
+ },
+ "ac-astra-testood-000065": {
+  "ref_id": "DH2026652431",
+  "amount": "16.600.000 VND"
+ }
+}

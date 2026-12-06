@@ -1,0 +1,53 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8777065916, 8803395913. TAX_CODE, company: 3598419302, 0504510345. CARD_NUMBER: 9704059522868997 (domestic), 4115224943815274 (Visa).
+
+### Item ac-astra-train-000323
+Card:
+{
+ "axis_card_id": "ac-astra-train-000323",
+ "fmt": "llm_output",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "xlong",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Ứng viên gửi CV qua email ứng tuyển vị trí kế toán, trong CV có ngày sinh, địa chỉ, số điện thoại, trường đã học; nhà tuyển dụng nhờ AI tóm tắt"
+}
+Persona (use it exactly):
+{"persona_id": "p-01690", "name": "Nguyễn Thị Sương", "gender": "female", "birth_year": 1985, "birth_province_code": "094", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000323",
+ "DATE_OF_BIRTH": "1985-08-28",
+ "ORG": {
+  "name": "Công ty Cổ phần Điện tử Việt Tín Thành",
+  "TAX_CODE": "3135493228",
+  "PHONE": "+842435724567",
+  "ADDRESS": "số 176 ngách 84/30 phố Lĩnh Nam, phường Tương Mai, Hà Nội"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "04/11/2026",
+  "ref_id": "HD2026039776"
+ },
+ "notes": [
+  "The persona's part in this scene: job applicant.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

@@ -1,0 +1,121 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8504947570, 8784867519. TAX_CODE, company: 0425555625, 0453441884. CARD_NUMBER: 9704180741215008 (domestic), 4086956845845223 (Visa).
+
+### Item ac-astra-testood-000036
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000036",
+ "fmt": "email",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Nhân viên đi công tác nhờ trợ lý AI viết email gửi lãnh sự quán báo mất hộ chiếu, nêu số hộ chiếu cũ, nơi bị mất, chức danh, số điện thoại và email"
+}
+Persona (use it exactly):
+{"persona_id": "p-00713", "name": "Nguyễn Trâm", "gender": "female", "birth_year": 1983, "birth_province_code": "004", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000036",
+ "PHONE": "+84372013171",
+ "LOOKALIKES": {
+  "non_dob_date": "14/02/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: employee who lost passport."
+ ]
+}
+
+### Item ac-astra-testood-000037
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000037",
+ "fmt": "ocr",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "AGE",
+  "ADDRESS",
+  "RELIGION",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Công chứng viên lập di chúc cho cụ ông theo đạo Phật muốn để lại một phần đất cho chùa, ghi tuổi, căn cước, địa chỉ và tôn giáo"
+}
+Persona (use it exactly):
+{"persona_id": "p-01771", "name": "Nguyễn Văn Quang", "gender": "male", "birth_year": 1962, "birth_province_code": "031", "carrier": "vinaphone", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000037",
+ "AGE": "64",
+ "ADDRESS": "số 261 ngách 32/22 phố Hồ Sen, phường Lê Chân, TP. Hải Phòng",
+ "RELIGION": "Phật giáo",
+ "NATIONAL_ID": "031062679833",
+ "LOOKALIKES": {
+  "ref_id": "GD2026732742",
+  "non_dob_date": "15/05/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: elderly Buddhist man writing a will."
+ ]
+}
+
+### Item ac-astra-testood-000038
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000038",
+ "fmt": "code",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "placeholder",
+  "product_code"
+ ],
+ "scenario": "Đoạn code mẫu tính lãi tiền gửi theo ngày với vài ca kiểm thử bằng số giả định, nhờ trợ lý AI giải thích từng bước"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "22.400.000 VND", "product_code": "SP918-A"}

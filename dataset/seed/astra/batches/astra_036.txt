@@ -1,0 +1,115 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8443634786, 8191318878. TAX_CODE, company: 0591340351, 3727469135. CARD_NUMBER: 9704266742807636 (domestic), 4513192257524246 (Visa).
+
+### Item ac-astra-train-000146
+Card:
+{
+ "axis_card_id": "ac-astra-train-000146",
+ "fmt": "json",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "product_code",
+  "hotline",
+  "non_dob_date",
+  "amount"
+ ],
+ "scenario": "Tin nhắn thương hiệu quảng cáo chương trình tặng thêm dung lượng data dịp lễ, nêu điều kiện áp dụng và cú pháp nhận ưu đãi"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "MX582N", "hotline": "18006137", "non_dob_date": "03/07/2026", "amount": "779k"}
+
+### Item ac-astra-train-000147
+Card:
+{
+ "axis_card_id": "ac-astra-train-000147",
+ "fmt": "support_ticket",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "placeholder",
+  "product_code"
+ ],
+ "scenario": "Dòng log lỗi của dịch vụ cấp phát băng thông báo timeout khi gọi hệ thống tính cước, không chứa thông tin người dùng nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "DH2026401360", "product_code": "ST613K"}
+
+### Item ac-astra-train-000149
+Card:
+{
+ "axis_card_id": "ac-astra-train-000149",
+ "fmt": "sms_zalo",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DATE_OF_BIRTH",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Nhân viên nhắn nhóm Zalo phòng nhân sự nhờ thêm con nhỏ vào gói bảo hiểm sức khỏe của công ty, đưa họ tên, ngày sinh của con và mã nhân viên của mình"
+}
+Persona (use it exactly):
+{"persona_id": "p-01845", "name": "Bùi Bích Phượng", "gender": "female", "birth_year": 1980, "birth_province_code": "036", "carrier": "vinaphone", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000149",
+ "DATE_OF_BIRTH": "1980-11-05",
+ "OTHER_ID": {
+  "kind": "mã nhân viên",
+  "value": "EMP-59316"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "23/10/2026",
+  "ref_id": "GD2026695190"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "child",
+   "name": "Vương Hà Út",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2017-03-12"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the employee adding a young child to the company health plan.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

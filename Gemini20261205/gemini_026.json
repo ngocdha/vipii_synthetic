@@ -1,0 +1,91 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000533",
+      "persona_id": "p-01012",
+      "tagged_text": "[⟦NEG:non_dob_date|2026-04-12T09:15:02Z⟧] INFO Seed script initialized for citizen table; he thong ⟦NEG:provider_org|Cong dich vu cong⟧ dang khoi tao du lieu mau cho goi dich vu ⟦NEG:product_code|DVC-V204⟧.\n[⟦NEG:non_dob_date|2026-04-12T09:15:03Z⟧] INFO Sample citizen row loaded; da ghi nhan ma so thue ⟦TAX_CODE|834-688-0433⟧, remaining test columns pending verification.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000535",
+      "persona_id": null,
+      "tagged_text": "Chào anh chị ạ, dịp lễ này bên em tặng theem lưu lượng mạng cho thuê bao tiêu dùng từ ⟦NEG:amount|705.000đ⟧ nhé. Mình soạn ⟦NEG:product_code|ST311⟧ gửi tổng đài trước ⟦NEG:non_dob_date|08/08/2026⟧ là dduowcj cộng ưu đãi liền nha, thắc mắc cứ gọi ⟦NEG:hotline|1800583432⟧ ạ!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000539",
+      "persona_id": "p-01210",
+      "tagged_text": "Tiêu đề: Nhờ trợ lý ảo soạn giúp thư gửi phòng khám tâm lý\nNgười gửi: ⟦PERSON|Vũ Bảo Bích Út⟧\nĐịa chỉ thư điện tử: ⟦EMAIL|bbut.vu@icloud.com⟧\nNgày gửi: ⟦NEG:non_dob_date|18/05/2026⟧\n\nTrợ lý ảo ơi, nhờ bạn soạn giúp mình một bức thư lịch sự để gửi cho ⟦NEG:provider_org|Phòng khám Tâm lý An Nhiên⟧ trước buổi hẹn ngày ⟦NEG:non_dob_date|25/05/2026⟧ nhé. Ngại nói trực tiếp nên muốn gửi thư trước cho dễ chia sẻ ạ.\n\nTrong thư bạn giữ thông tin mình là ⟦PERSON|Vũ Bảo Bích Út⟧, năm nay ⟦AGE|25⟧ tuổi nha. Dạo này mình hay gặp ⟦HEALTH|tình trạng lo âu kéo dài⟧ vì áp lực gia đình và chuyện đi làm, muốn trao đổi thẳng trong thư là mình là người ⟦SEXUAL_ORIENTATION|song tính⟧ để bên phòng khám hiểu rõ hoàn cảnh hơn khi tư vấn ạ. Bạn viết giọng nhẹ nhàng giúp mình nhé, cuối thư ghi lại địa chỉ thư điện tử ⟦EMAIL|bbut.vu@icloud.com⟧ cho tiện phản hồi. Cảm ơn bạn nhiều nha!\n\n⟦PERSON|Út⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000541",
+      "persona_id": "p-01103",
+      "tagged_text": "Alo tổng đài ơi mk mới nạp cái card ⟦NEG:amount|100k⟧ từ nãy r mà vẫn chưa đc cộng tiền z\nGọi lên ⟦NEG:hotline|18008098⟧ mãi ko thấy ai bắt máy lun nên mk nhắn qua đây nhờ check gấp nha\nTên mk là ⟦PERSON|Huỳnh Văn Hoàng⟧ số mk nè ⟦PHONE|+84 363 342 230⟧\nMk nhớ đuôi cái mã sim bên app là ⟦OTHER_ID#a|60779⟧ ak chứ mấy chữ đầu mk ko nhớ hết đc\nBên bạn check history giao dịch giùm mk vs nha chứ đag cần gia hạn gói ⟦NEG:product_code|ST90N⟧ của ⟦NEG:provider_org|Viettel⟧ mà k có tiền trong máy bít làm sao z",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "HPG020260779"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000543",
+      "persona_id": null,
+      "tagged_text": "dạ chào phụ huynh ạ, theo thông báo năm học mới của ⟦NEG:provider_org|trường tiểu học trung hòa⟧ thì mức học phí đợt đầu là ⟦NEG:amount|205k⟧ và hạn chót nộp vào ngày ⟦NEG:non_dob_date|14/10/2026⟧ nhé. nếu cần hỏi thêm về lịch thu, anh chị cứ gọi tổng đài ⟦NEG:hotline|1900959605⟧ nha!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000545",
+      "persona_id": "p-00967",
+      "tagged_text": "# Cấu hình gửi tin nhắn xác nhận đóng phí bảo hiểm tự động (lưu tạm để kiểm tra)\nitems = [\n    {\"f1\": \"⟦PERSON|Nguyễn Văn Toản⟧\", \"f2\": \"⟦PHONE|0568732878⟧\", \"f3\": \"⟦NEG:ref_id|BH-2026-4419⟧\", \"f4\": \"⟦NEG:otp|482917⟧\", \"status\": \"sent\"},\n    {\"f1\": \"⟦PERSON|Lê Bảo Cẩm Tươi⟧\", \"f2\": \"⟦PHONE#a|4943⟧\", \"f3\": \"⟦NEG:ref_id|BH-2026-4482⟧\", \"f4\": \"⟦NEG:otp|739154⟧\", \"status\": \"pending\"},\n]",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84871674943"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000547",
+      "persona_id": "p-00254",
+      "tagged_text": "Phiếu trích xuất vận đơn\nMã vận đơn: ⟦NEG:ref_id|VD-8492017⟧\nĐịa chỉ giao hàng: ⟦ADDRESS|tổ 30, 15 Phan Đình Giót, phường Noong Bua, thành phố Điện Biên Phủ, tỉnh Điện Biên⟧\nTiền thu hộ: ⟦NEG:amount|385.000đ⟧\nGhi chú: Tên người nhận và số điện thoại bị mờ, cần đối chiếu lại.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000549",
+      "persona_id": "p-01687",
+      "tagged_text": "Check file nháp này xem đủ sang tên xe chưa nha, mã hồ sơ ⟦NEG:ref_id|HS-2026-4189⟧:\nBen ban ⟦PERSON|Dang Nhu Ly⟧, nha e o ⟦ADDRESS|4 2 Thang 9, phuong Hai Chau, TP. Da Nang⟧, duoi bien/so ⟦NEG:provider_org|MB⟧ e ne ⟦LICENSE_PLATE#a|456.68⟧/⟦BANK_ACCOUNT|3734 4344 25278⟧, bên mua mới ghi ⟦PERSON#b|Phạm T. T.⟧ có ok ko ạ?",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "43D-456.68"
+        },
+        {
+          "ref": "b",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

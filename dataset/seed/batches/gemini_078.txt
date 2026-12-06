@@ -1,0 +1,99 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8106946218, 8082409571. TAX_CODE, company: 0217600820, 0566971674. CARD_NUMBER: 9704236929066223 (domestic), 4928244558946229 (Visa).
+
+### Item ac-seed-000691
+Card:
+{
+ "axis_card_id": "ac-seed-000691",
+ "fmt": "document",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "mixed",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PASSPORT",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "place_name"
+ ],
+ "scenario": "Phòng công chứng ở Hà Nội soạn giấy ủy quyền cho bà Hà đang định cư nước ngoài, ghi hộ chiếu, quốc tịch và địa chỉ của hai bên"
+}
+Persona (use it exactly):
+{"persona_id": "p-00115", "name": "Trần Thị Hà", "gender": "female", "birth_year": 1952, "birth_province_code": "015", "carrier": "viettel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000691",
+ "PASSPORT": "E22404628",
+ "NATIONAL_ID": "015152302015",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trần Ánh Mỹ",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1977-07-10",
+   "PASSPORT": "E26525839",
+   "NATIONAL_ID": "079177078465"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: Ha, woman living abroad granting authorization.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000697
+Card:
+{
+ "axis_card_id": "ac-seed-000697",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "long",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "RELIGION",
+  "ADDRESS",
+  "SEXUAL_ORIENTATION"
+ ],
+ "negatives_required": [
+  "place_name",
+  "name_as_word"
+ ],
+ "scenario": "Người dùng tâm sự với trợ lý AI rằng mình là người đồng tính, phân vân có nên nói với bố mẹ theo đạo Công giáo ở quê hay không, kể tên, tuổi và nơi ở"
+}
+Persona (use it exactly):
+{"persona_id": "p-00985", "name": "Nguyễn Thị Lan", "gender": "female", "birth_year": 2000, "birth_province_code": "040", "carrier": "viettel", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000697",
+ "RELIGION": "Tin Lành",
+ "ADDRESS": "xóm Hải Đông, xã Hải Châu, tỉnh Nghệ An",
+ "notes": [
+  "The persona's part in this scene: gay user confiding in AI.",
+  "Write these yourself, fitting the scenario: SEXUAL_ORIENTATION."
+ ]
+}

@@ -1,0 +1,111 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8323026930, 8824197817. TAX_CODE, company: 0358283684, 3799053136. CARD_NUMBER: 9704033469689476 (domestic), 4266483385336754 (Visa).
+
+### Item ac-seed-000669
+Card:
+{
+ "axis_card_id": "ac-seed-000669",
+ "fmt": "code",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONALITY",
+  "PASSPORT",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount",
+  "product_code"
+ ],
+ "scenario": "Khách nước ngoài nhờ trợ lý AI dịch sang tiếng Anh thư xác nhận gói roaming của nhà mạng, bản gốc có họ tên, hộ chiếu và quốc tịch"
+}
+Persona (use it exactly):
+{"persona_id": "p-00024", "name": "Shreya Bhatt", "gender": "female", "nationality": "Ấn Độ", "birth_year": 1984, "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000669",
+ "NATIONALITY": "Ấn Độ",
+ "PASSPORT": "B0276456",
+ "PHONE": "+84349689036",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Thế Long",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2001-04-10",
+   "PASSPORT": "C9848951",
+   "PHONE": "+84321156334"
+  },
+  {
+   "relation": "other",
+   "name": "Trương Chí Hoàn",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1988-02-01",
+   "PASSPORT": "P4714049",
+   "PHONE": "+84974441086"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: foreign roaming customer.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-seed-000681
+Card:
+{
+ "axis_card_id": "ac-seed-000681",
+ "fmt": "llm_output",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "ETHNICITY"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "scenario": "Trích bản án hình sự sơ thẩm nêu nhân thân bị cáo: họ tên, ngày sinh, nơi cư trú, dân tộc, quốc tịch, tiền án tiền sự và tội danh bị xét xử"
+}
+Persona (use it exactly):
+{"persona_id": "p-00100", "name": "Vi Hoài Dung", "gender": "female", "birth_year": 1976, "birth_province_code": "011", "carrier": "viettel", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-seed-000681",
+ "ETHNICITY": "Kinh",
+ "ORG": {
+  "name": "Công ty CP Truyền thông Gia Hòa Phát",
+  "TAX_CODE": "0166722793",
+  "PHONE": "+842472153226",
+  "ADDRESS": "tổ 28, 9 Trường Chinh, phường An Tường, tỉnh Tuyên Quang"
+ },
+ "notes": [
+  "The persona's part in this scene: criminal defendant.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

@@ -1,0 +1,62 @@
+{"records": [
+  {
+    "axis_card_id": "ac-seed-000454",
+    "persona_id": null,
+    "tagged_text": "⟦NEG:non_dob_date|14/06/2026 08:42:17⟧ ERROR [HIS.KeDonDienTu] Gọi dịch vụ kê đơn điện tử bị timeout sau 30000 ms, mã lỗi EPR-504, mã yêu cầu ⟦NEG:ref_id|TK2026865962⟧\n⟦NEG:non_dob_date|14/06/2026 08:42:18⟧ WARN [HIS.KeDonDienTu] Retry lần 2/3, mã bệnh nhân=⟦NEG:placeholder|***⟧ (đã ẩn theo cấu hình)\n⟦NEG:non_dob_date|14/06/2026 08:42:49⟧ ERROR [HIS.Gateway] Hết số lần retry, chuyển request vào hàng đợi",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000456",
+    "persona_id": "p-01811",
+    "tagged_text": "chào b, mk bên nhân sự nè, b qua vòng 1 r nha\nvòng 2 pv trực tiếp 9h sáng thứ 5 ở vp ⟦NEG:place_name|đà nẵng⟧, b đi đc ko\nsđt b vẫn là ⟦PHONE|0365 184 602⟧ đúng k, có j bên mk gọi số này nha\nb rep lại họ tên vs vị trí ứng tuyển giúp mk nhé",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000460",
+    "persona_id": "p-00147",
+    "tagged_text": "b ⟦PERSON|nguyet⟧ oi shop ne, don cod ⟦NEG:amount|289k⟧ bi tu choi nhan r, nguoi nha nhan ho la co ⟦PERSON|hien⟧ bao ko dat j het. don ghi ten ⟦PERSON|ha thu nguyet⟧, so dat ne ⟦PHONE|0563.349.452⟧, so ng nhan ho duoi ⟦PHONE#a|351⟧. b co dat hok, dia chi giao dung k, rep shop nha",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "+84339518351"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000462",
+    "persona_id": "p-00545",
+    "tagged_text": "{\n  \"loai_ho_so\": \"tham tra ly lich ung vien\",\n  \"don_vi_tham_tra\": \"phong to chuc can bo\",\n  \"ngay_lap\": \"⟦NEG:non_dob_date|18/11/2026⟧\",\n  \"ung_vien\": {\n    \"ho_va_ten\": \"⟦PERSON|nguyen the an⟧\",\n    \"so_can_cuoc_cong_dan\": \"⟦NATIONAL_ID|001 089 488 015⟧\",\n    \"thu_dien_tu\": \"⟦EMAIL|an.nt@dautuhoanggiaphat.vn⟧\"\n  },\n  \"phieu_ly_lich_tu_phap\": {\n    \"so_phieu\": \"⟦NEG:ref_id|1482/2026/lltp⟧\",\n    \"ngay_cap\": \"⟦NEG:non_dob_date|05/11/2026⟧\",\n    \"co_quan_cap\": \"⟦NEG:provider_org|cong an thanh pho ha noi⟧\",\n    \"so_dinh_danh_ghi_tren_phieu\": {\n      \"sau_so_dau\": \"⟦NATIONAL_ID#a|001089⟧\",\n      \"sau_so_cuoi\": \"⟦NATIONAL_ID#a|488015⟧\"\n    },\n    \"status\": \"da check voi ban goc, trung khop\"\n  },\n  \"qua_trinh_cong_tac\": [\n    {\n      \"tu_thang\": \"06/2012\",\n      \"den_thang\": \"hien nay\",\n      \"don_vi\": \"⟦ORGANIZATION|cong ty cp dau tu hoang gia phat⟧\",\n      \"xac_nhan\": \"don vi da gui van ban xac nhan\"\n    }\n  ],\n  \"chinh_tri\": {\n    \"tinh_trang\": \"⟦POLITICAL_VIEW|dang vien dang cong san viet nam⟧\",\n    \"ngay_ket_nap_dang\": \"⟦NEG:non_dob_date|19/05/2017⟧\",\n    \"ngay_chinh_thuc\": \"⟦NEG:non_dob_date|19/05/2018⟧\"\n  },\n  \"ket_luan\": \"ho so du dieu kien, chuyen hoi dong xet tuyen\"\n}",
+    "attrs": [
+      {"ref": "a", "form": "split", "disclosed": true, "owner": "person", "normalized": "001089488015"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000466",
+    "persona_id": null,
+    "tagged_text": "Thang điểm 4 thường được quy đổi từ thang điểm 10 thông qua điểm chữ như sau (mỗi trường có thể điều chỉnh đôi chút):\n\n- Từ 8,5 đến 10: điểm A, tương đương 4,0\n- Từ 7,0 đến 8,4: điểm B, tương đương 3,0\n- Từ 5,5 đến 6,9: điểm C, tương đương 2,0\n- Từ 4,0 đến 5,4: điểm D, tương đương 1,0\n- Dưới 4,0: điểm F, tương đương 0\n\nHạng tốt nghiệp được xác định theo điểm ⟦NEG:name_as_word|trung bình⟧ tích lũy toàn khóa: Xuất sắc từ 3,60 đến 4,00; Giỏi từ 3,20 đến 3,59; Khá từ 2,50 đến 3,19; ⟦NEG:name_as_word|Trung bình⟧ từ 2,00 đến 2,49.\n\nLưu ý: quy chế đào tạo của từng trường có thể khác nhau, một số trường áp dụng bảng quy đổi mới từ ngày ⟦NEG:non_dob_date|01/04/2026⟧. Bạn nên đối chiếu với sổ tay sinh viên hoặc liên hệ tổng đài tư vấn của phòng đào tạo (ĐT: ⟦NEG:hotline|1900478564⟧) để được xác nhận chính xác.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000468",
+    "persona_id": "p-00620",
+    "tagged_text": "{\n  \"bien_ban_khao_sat\": {\n    \"ma_yeu_cau\": \"⟦NEG:ref_id|YC-2611-048217⟧\",\n    \"loai_dich_vu\": \"Lap moi cap quang cho nha moi xay\",\n    \"khu_vuc\": \"⟦NEG:place_name|Thanh pho Hue⟧\",\n    \"ngay_khao_sat\": \"⟦NEG:non_dob_date|27/11/2026⟧\",\n    \"so_dien_thoai_lien_he\": \"⟦PHONE|0520 181 802⟧\",\n    \"ket_qua\": {\n      \"khoang_cach_den_hop_cap\": \"Khoang 85 m tinh tu cot dien gan nhat\",\n      \"so_cot_can_di_qua\": 3,\n      \"vi_tri_dat_modem\": \"Phong khach tang 1, gan o dien\",\n      \"ha_tang\": \"Hop cap con 4 cong trong, du dieu kien trien khai\"\n    },\n    \"goi_cuoc_de_xuat\": \"⟦NEG:product_code|HOME150⟧\",\n    \"ghi_chu\": \"Khach hang de nghi thi cong vao buoi sang, ky thuat vien se goi truoc 30 phut theo so lien he o tren\",\n    \"trang_thai\": \"Cho thi cong\"\n  }\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000472",
+    "persona_id": "p-00455",
+    "tagged_text": "stt,họ và tên,ngày sinh,email công ty,chức danh,ghi chú\n1,⟦NEG:placeholder|<họ tên>⟧,⟦DATE_OF_BIRTH|13/08/1966⟧,⟦NEG:placeholder|{{email}}⟧,⟦NEG:placeholder|[chức danh]⟧,giữ ngày sinh thật because the retirement check needs a real age\n2,⟦NEG:placeholder|<họ tên>⟧,⟦NEG:placeholder|dd/mm/yyyy⟧,⟦NEG:placeholder|{{email}}⟧,⟦NEG:placeholder|[chức danh]⟧,dòng trống - fill in later khi có thêm data",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-seed-000474",
+    "persona_id": null,
+    "tagged_text": "mn ơi đk kcb bhyt ban đầu thì làm trên app vssid hoặc ra cơ quan ⟦NEG:provider_org|BHXH⟧ nha, hạn đổi nơi kcb quý này là ⟦NEG:non_dob_date|25/07/2026⟧ á. Đi đúng cấp cmkt đc hưởng 80% nè, 1 lần khám dưới ⟦NEG:amount|493.000đ⟧ thì ko phải cùng chi trả lun. Ko rõ j thì gọi ⟦NEG:hotline|1800913593⟧ hỏi nha",
+    "attrs": [],
+    "persona": null
+  }
+]}

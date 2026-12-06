@@ -1,0 +1,448 @@
+{
+ "_note": "Sampling configuration for tools/assets.py. Marginals are target shares in percent. They are coverage weights, not measured gateway traffic.",
+ "reference_year": 2026,
+ "marginals": {
+  "fmt": {
+   "chat_turn": 22,
+   "multi_turn": 10,
+   "support_ticket": 10,
+   "email": 8,
+   "sms_zalo": 8,
+   "json": 8,
+   "table_csv": 5,
+   "log": 4,
+   "form": 6,
+   "code": 3,
+   "ocr": 3,
+   "llm_output": 8,
+   "document": 5
+  },
+  "domain": {
+   "telecom": 18,
+   "banking": 14,
+   "ecommerce": 14,
+   "healthcare": 8,
+   "hr": 8,
+   "education": 5,
+   "gov": 8,
+   "realestate_utilities": 5,
+   "insurance": 4,
+   "legal": 4,
+   "general_llm": 12
+  },
+  "register": {
+   "formal": 25,
+   "neutral": 30,
+   "chat": 30,
+   "teencode_heavy": 15
+  },
+  "diacritics": {
+   "full": 55,
+   "none": 25,
+   "mixed": 15,
+   "telex_leftover": 5
+  },
+  "casing": {
+   "normal": 60,
+   "lower": 25,
+   "upper": 8,
+   "mixed": 7
+  },
+  "num_fmt": {
+   "plain": 38,
+   "dotted": 15,
+   "spaced": 20,
+   "dashed": 8,
+   "intl": 12,
+   "mixed": 7
+  },
+  "ctx_kw": {
+   "formal": 30,
+   "abbrev": 30,
+   "teencode": 15,
+   "english": 10,
+   "none": 15
+  },
+  "code_switch": {
+   "none": 55,
+   "light": 25,
+   "heavy": 10,
+   "english_carrier": 10
+  },
+  "density": {
+   "zero": 25,
+   "single": 20,
+   "medium": 30,
+   "dense": 15,
+   "overlapping": 10
+  },
+  "length": {
+   "short": 40,
+   "medium": 35,
+   "long": 18,
+   "xlong": 7
+  },
+  "address_era": {
+   "pre_2025": 40,
+   "post_2025": 50,
+   "both": 10
+  }
+ },
+ "form_extra": {
+  "partial": 15,
+  "masked": 10,
+  "obfuscated": 8,
+  "split": 5
+ },
+ "compat": {
+  "fmt_register": {
+   "chat_turn": [
+    "neutral",
+    "chat",
+    "teencode_heavy"
+   ],
+   "multi_turn": [
+    "neutral",
+    "chat",
+    "teencode_heavy"
+   ],
+   "support_ticket": [
+    "formal",
+    "neutral",
+    "chat"
+   ],
+   "email": [
+    "formal",
+    "neutral",
+    "chat"
+   ],
+   "sms_zalo": [
+    "neutral",
+    "chat",
+    "teencode_heavy"
+   ],
+   "json": [
+    "formal",
+    "neutral"
+   ],
+   "table_csv": [
+    "formal",
+    "neutral"
+   ],
+   "log": [
+    "formal",
+    "neutral"
+   ],
+   "form": [
+    "formal",
+    "neutral"
+   ],
+   "code": [
+    "formal",
+    "neutral"
+   ],
+   "ocr": [
+    "formal",
+    "neutral"
+   ],
+   "llm_output": [
+    "formal",
+    "neutral"
+   ],
+   "document": [
+    "formal",
+    "neutral"
+   ]
+  },
+  "fmt_length": {
+   "chat_turn": [
+    "short",
+    "medium"
+   ],
+   "multi_turn": [
+    "short",
+    "medium",
+    "long",
+    "xlong"
+   ],
+   "support_ticket": [
+    "short",
+    "medium",
+    "long"
+   ],
+   "email": [
+    "short",
+    "medium",
+    "long"
+   ],
+   "sms_zalo": [
+    "short",
+    "medium"
+   ],
+   "json": [
+    "short",
+    "medium",
+    "long"
+   ],
+   "table_csv": [
+    "short",
+    "medium",
+    "long"
+   ],
+   "log": [
+    "short",
+    "medium",
+    "long"
+   ],
+   "form": [
+    "short",
+    "medium",
+    "long"
+   ],
+   "code": [
+    "short",
+    "medium",
+    "long"
+   ],
+   "ocr": [
+    "short",
+    "medium",
+    "long"
+   ],
+   "llm_output": [
+    "medium",
+    "long",
+    "xlong"
+   ],
+   "document": [
+    "medium",
+    "long",
+    "xlong"
+   ]
+  },
+  "upper_fmts": [
+   "document",
+   "form",
+   "ocr",
+   "table_csv"
+  ],
+  "lower_fmts": [
+   "chat_turn",
+   "multi_turn",
+   "sms_zalo",
+   "support_ticket",
+   "email",
+   "json",
+   "table_csv",
+   "log",
+   "code",
+   "form"
+  ],
+  "telex_fmts": [
+   "chat_turn",
+   "multi_turn",
+   "sms_zalo",
+   "support_ticket",
+   "email"
+  ],
+  "teencode_kw_fmts": [
+   "chat_turn",
+   "multi_turn",
+   "sms_zalo",
+   "support_ticket"
+  ],
+  "structured_fmts": [
+   "json",
+   "table_csv",
+   "log",
+   "code",
+   "form"
+  ],
+  "split_fmts": [
+   "log",
+   "table_csv",
+   "form",
+   "ocr",
+   "json"
+  ]
+ },
+ "labels_by_density": {
+  "single": [
+   1,
+   1
+  ],
+  "medium": [
+   2,
+   4
+  ],
+  "dense": [
+   6,
+   8
+  ],
+  "overlapping": [
+   3,
+   5
+  ]
+ },
+ "label_quota_per_10k": {
+  "PERSON": 6000,
+  "PHONE": 5000,
+  "ADDRESS": 3000,
+  "NATIONAL_ID": 2500,
+  "EMAIL": 2500,
+  "DATE_OF_BIRTH": 2000,
+  "BANK_ACCOUNT": 2000,
+  "TAX_CODE": 1200,
+  "OTHER_ID": 1200,
+  "LICENSE_PLATE": 800,
+  "CARD_NUMBER": 800,
+  "USERNAME": 800,
+  "ORGANIZATION": 800,
+  "HEALTH": 600,
+  "FINANCIAL_INFO": 600,
+  "AGE": 600,
+  "GENDER": 600,
+  "JOB_TITLE": 600,
+  "OLD_NATIONAL_ID": 500,
+  "PASSPORT": 500,
+  "SOCIAL_INSURANCE": 400,
+  "HEALTH_INSURANCE": 400,
+  "LOCATION": 400,
+  "DRIVER_LICENSE": 300,
+  "IP_ADDRESS": 300,
+  "DEVICE_ID": 300,
+  "ETHNICITY": 300,
+  "RELIGION": 300,
+  "NATIONALITY": 300,
+  "MARITAL_STATUS": 300,
+  "POLITICAL_VIEW": 150,
+  "SEXUAL_ORIENTATION": 150,
+  "CRIMINAL_RECORD": 150,
+  "BIOMETRIC": 100
+ },
+ "domain_occupation_kinds": {
+  "education": [
+   "university",
+   "school"
+  ],
+  "hr": [
+   "company",
+   "tech",
+   "factory",
+   "bank",
+   "insurer",
+   "lawfirm",
+   "gov",
+   "hospital",
+   "pharmacy"
+  ]
+ },
+ "org_block": {
+  "domains": [
+   "hr",
+   "legal",
+   "realestate_utilities",
+   "insurance",
+   "gov",
+   "banking"
+  ],
+  "fmts": [
+   "document",
+   "form",
+   "ocr",
+   "email",
+   "llm_output",
+   "table_csv"
+  ]
+ },
+ "households": {
+  "_note": "Share of households by kind. Sizes: single 1, couple 2, partners 2 (same-sex couple), family 3 to 5, three_gen 4 to 6 (a family and a grandparent), single_parent 2 to 4, elder 2 to 3 (an adult and one or both elderly parents).",
+  "single": 38,
+  "couple": 13,
+  "partners": 2,
+  "family": 28,
+  "three_gen": 5,
+  "single_parent": 7,
+  "elder": 7
+ },
+ "fmt_labels": {
+  "_note": "Labels a format carries whatever the scenario: an e-mail has addresses, a ticket or form a contact e-mail, a user table or log an e-mail, a login or an IP address. The sampler may add these to a card although the scenario does not list them.",
+  "email": [
+   "EMAIL"
+  ],
+  "support_ticket": [
+   "EMAIL"
+  ],
+  "form": [
+   "EMAIL"
+  ],
+  "json": [
+   "EMAIL",
+   "USERNAME"
+  ],
+  "table_csv": [
+   "EMAIL"
+  ],
+  "code": [
+   "EMAIL",
+   "USERNAME"
+  ],
+  "log": [
+   "USERNAME",
+   "IP_ADDRESS",
+   "EMAIL"
+  ]
+ },
+ "intl_card_share": 0.25,
+ "undisclosed_example": {
+  "_note": "Share of eligible non-single cards that explicitly request 1-2 disclosed=false format-example / sample-data spans.",
+  "code": 0.4,
+  "document": 0.12,
+  "support_ticket": 0.1,
+  "llm_output": 0.1
+ },
+ "ultra_short_share": 0.3,
+ "persona_splits": {
+  "train": 80,
+  "dev": 5,
+  "test": 10,
+  "test_ood": 5
+ },
+ "holdouts": {
+  "_note": "Axis values reserved for the OOD test. They never appear in train, dev or test cards. Chosen as defaults; change before bulk generation, not after.",
+  "fmt": [
+   "ocr",
+   "code"
+  ],
+  "domain": [
+   "insurance"
+  ],
+  "form": [
+   "obfuscated"
+  ]
+ },
+ "pairwise_min": {
+  "bulk": 20,
+  "seed": 2
+ },
+ "seed_plan": {
+  "n": 1000,
+  "seed_test_share": 0.25,
+  "seed_test_min": 100,
+  "min_axis_value": 20,
+  "min_label": 25,
+  "min_form": 35,
+  "min_collision": 100,
+  "collision_share": 0.13,
+  "form_boost": 2.2
+ },
+ "batching": {
+  "capacity": 8,
+  "weight": {
+   "short": 1,
+   "medium": 1,
+   "long": 3,
+   "xlong": 8
+  }
+ }
+}

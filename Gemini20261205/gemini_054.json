@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000151",
+      "persona_id": "p-01102",
+      "tagged_text": "kính nhờ trợ lý kiểm tra đoạn nhật ký lỗi câu lệnh sql dưới đây và hướng dẫn cách xử lý phù hợp. hệ thống ghi nhận lỗi giới hạn độ dài khi nạp lô dữ liệu khách hàng mẫu; các bản ghi mẫu kế tiếp đã được thay thế bằng ký hiệu giữ chỗ trước khi gửi.\n\n⟦NEG:non_dob_date|2026-08-14 09:12:04.118⟧ [info] khởi tạo tiến trình nạp dữ liệu khách hàng cho phiên xử lý mã ⟦NEG:ref_id|req-20260814-4821⟧, mã lô ⟦NEG:ref_id|batch-20260814-039⟧, tổng số bản ghi mẫu dự kiến: 3.\n2026-08-14 09:12:04.142 [debug] chuẩn bị câu lệnh sql: insert into customers (full_name, email, citizen_id, birth_date, register_ip) values (⟦NEG:placeholder|<họ và tên>⟧, ⟦NEG:placeholder|<địa chỉ thư điện tử>⟧, ⟦NEG:placeholder|[số căn cước công dân]⟧, ⟦NEG:placeholder|yyyy-mm-dd⟧, ⟦NEG:placeholder|<địa chỉ ip>⟧).\n2026-08-14 09:12:04.195 [info] mở giao dịch cơ sở dữ liệu mã ⟦NEG:ref_id|tx-9173405⟧, bảng mã utf-8, bật kiểm tra ràng buộc schema trước khi ghi.\n2026-08-14 09:12:04.231 [warn] bộ phận tiền kiểm định phát hiện định dạng có ký tự gạch nối không tương thích tại bản ghi mẫu thứ nhất có bốn số cuối của số căn cước công dân là ⟦NATIONAL_ID#b|3782⟧.\n2026-08-14 09:12:04.289 [error] thực thi query thất bại: giá trị vượt quá độ dài tối đa của kiểu varchar(12) tại cột lưu trữ mã định danh công dân, vi phạm constraint bảng đích.\n2026-08-14 09:12:04.294 [error] chi tiết bản ghi mẫu thứ nhất gây lỗi tại driver cơ sở dữ liệu:\n  họ và tên: ⟦PERSON|huỳnh văn huy⟧\n  địa chỉ thư điện tử: ⟦EMAIL#a|huy.***@gmail.com⟧\n  số căn cước công dân: ⟦NATIONAL_ID|020-063-363-782⟧\n  ngày tháng năm sinh: ⟦DATE_OF_BIRTH|1963-03-26⟧\n  địa chỉ ip đăng ký: ⟦IP_ADDRESS|123.45.10.51⟧\n2026-08-14 09:12:04.312 [warn] dừng xử lý hai bản ghi mẫu còn lại trong cùng lô do giao dịch gặp lỗi:\n  bản ghi mẫu thứ hai: họ và tên ⟦NEG:placeholder|<họ và tên>⟧, địa chỉ thư điện tử ⟦NEG:placeholder|<địa chỉ thư điện tử>⟧, số căn cước công dân ⟦NEG:placeholder|***⟧, ngày tháng năm sinh ⟦NEG:placeholder|yyyy-mm-dd⟧, địa chỉ ip đăng ký ⟦NEG:placeholder|<địa chỉ ip>⟧.\n  bản ghi mẫu thứ ba: trạng thái bỏ qua trước khi đọc dữ liệu đầu vào.\n2026-08-14 09:12:04.355 [info] thực hiện rollback giao dịch mã ⟦NEG:ref_id|tx-9173405⟧ hoàn tất, số bản ghi được ghi nhận thành công là 0.\n2026-08-14 09:12:04.380 [info] đóng phiên xử lý ⟦NEG:ref_id|req-20260814-4821⟧, lưu mã sự cố ⟦NEG:ref_id|inc-2026-8419⟧ để phục vụ việc kiểm tra và debug.\n\nkính mong trợ lý đề xuất câu lệnh chuẩn hóa bỏ dấu gạch nối trước khi chèn dữ liệu hoặc phương án điều chỉnh cấu trúc bảng phù hợp. trân trọng cảm ơn.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "huy.huynh@gmail.com"
+        },
+        {
+          "ref": "b",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "020063363782"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000163",
+      "persona_id": null,
+      "tagged_text": "ticket id: ⟦NEG:ref_id|tk2026271645⟧\ncreated date: ⟦NEG:non_dob_date|09/08/2026⟧ 21:40\ncategory: bao tri thang may / elevator maintenance\npriority: high\nstatus: waiting for vendor\n\nmọi người ơi, tối nay ca trực nhận được phản ánh lặp lại khá nhiều về thang máy số 2 ở khu vực sảnh chính nhé. basically from around 19:30 onwards, whenever the cabin goes up past the middle floors, it makes a loud grinding sound and vibrates pretty noticeably. mấy anh kỹ thuật ca tối có ra đi thử mấy lượt rồi ạ, we noticed the shaking gets way worse when the elevator stops and levels at upper floors, especially when carrying more than four people at once.\n\nhiện tại cảm biến an toàn vẫn bình thường và cửa mở đóng chưa bị kẹt gì cả, so we haven't taken the unit out of service yet, just posted a quick warning notice in the lobby for everyone to use the other lifts if possible. tuy nhiên tiếng ồn vọng ra hành lang buổi tối khá rõ, definitely affecting the quiet hours after 21:00, nên bên mình cần xử lý gấp trước khi có sự cố nặng hơn nha.\n\n[update - ⟦NEG:non_dob_date|09/08/2026⟧ 22:05]\nben minh da call hotline ⟦NEG:hotline|1900 5858⟧ va gui bao loi sang nha thau bao tri ⟦NEG:provider_org|schindler viet nam⟧ roi nhe. they already logged our request under service order ⟦NEG:ref_id|wo-2026-88412⟧ and confirmed that an emergency technician team will come on-site early tomorrow morning around 08:30. minh co hoi xem co can tat thang may dem nay ko, and their duty engineer advised keeping it on low-load monitoring only, if the noise spikes or any error code pops up on the control panel, we must lock it at the ground floor immediately.\n\n[update - ⟦NEG:non_dob_date|10/08/2026⟧ 07:15]\nca sáng mới kiểm tra lại tình trạng vận hành đầu ngày nè mọi người. morning traffic was relatively light so the vibration felt slightly less intense than last night, nhưng tiếng rít ở phần ray dẫn hướng vẫn còn nghe khá rõ mỗi lần cabin giảm tốc nhé. bên bộ phận vận hành đã chuẩn bị sẵn chìa khóa phòng máy và nhật ký lỗi kỹ thuật để bàn giao khi đội bảo trì của ⟦NEG:provider_org|schindler việt nam⟧ tới nơi.\n\n[update - ⟦NEG:non_dob_date|10/08/2026⟧ 08:20]\nnha thau vua bao dang tren duong qua roi nha, expected arrival in about fifteen minutes. once they finish checking the traction motor, guide shoes, and counterweight alignment, minh se cap nhat bien ban nghiem thu len ticket nay luon a. please keep this ticket open until we run a full load test tonight to confirm the evening noise and vibration are completely gone.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-seed-000603",
+      "persona_id": "p-00972",
+      "tagged_text": "[Trang 1/2 - Bản quét hồ sơ giấy | Cột nhãn trái bị mờ mực]\nHồ sơ bồi thường bảo hiểrn TNDS bắt buộc - ⟦NEG:provider_org|Bảo hiểm Bảo Minh⟧\nMã vụ việc: ⟦NEG:ref_id|BM-TB-2025-04189⟧ | Ngày lập: ⟦NEG:non_dob_date|21/03/2025⟧\n\n--- Phần I (các ô điền tay) ---\n01 | ⟦PERSON|Huỳnh Quốc Thái⟧\n02 | ⟦DATE_OF_BIRTH|14/02/1990⟧ | ⟦GENDER|Nam⟧\n03 | ⟦ADDRESS|tổ 25, 234 Tôn Đức Thắng, phường Mỹ Long, thành phố Long Xuyên, tỉnh An Giang⟧\n04 | ⟦PHONE|+84 968 934 497⟧\n05 | ⟦LICENSE_PLATE|67L-605.18⟧\n06 | ⟦DRIVER_LICENSE|890147089986⟧\n07 | ⟦LOCATION|20.446328, 106.336514⟧\n\n--- Phần II (bên liên quan và nhân chứng) ---\nB1 | ⟦PERSON|Vũ Đình Mạnh⟧\nB2 | ⟦ADDRESS|số 48 đường Lê Quý Đôn, phường Tiền Phong, thành phố Thái Bình, tỉnh Thái Bình⟧\nB3 | ⟦PHONE|+84 914 728 305⟧\nB4 | ⟦LICENSE_PLATE|17-B9 482.63⟧\nC1 | ⟦PERSON|Trần Văn Hưởng⟧\nC2 | ⟦PHONE|+84 376 519 284⟧\n\n--- Phần III (tường trình sự việc) ---\nNgày ⟦NEG:non_dob_date|18/03/2025⟧ , trong chuyến công tác từ ⟦NEG:place_name|An Giang⟧ ra ⟦NEG:place_name|Thái Bình⟧, anh ⟦PERSON|Thái⟧ (⟦AGE|35⟧ tuổi, ⟦JOB_TITLE|kỹ thuật viên điện lạnh⟧ tại ⟦ORGANIZATION|Công ty TNHH Cơ điện lạnh Nam Sông Hậu⟧) chạy xe máy trên tuyến đường nội thành tỉnh ⟦NEG:place_name|Thái Bình⟧. Do đường trơn sau cơn rnưa và khuất tầm nhìn tại ngã rẽ, xe anh ⟦PERSON|Thái⟧ đã va chạm với xe máy của anh ⟦PERSON|Mạnh⟧ đi cùng chiều.\n\nVụ tai nạn làm xe bên thứ ba vỡ yếm, cong vành trước và anh ⟦PERSON|Mạnh⟧ bị ⟦HEALTH|xây xát nhẹ ở cổ tay trái⟧. Anh ⟦PERSON|Thái⟧ đã giữ nguyên hiện trường, chụp ảnh và mời giám định viên lập biên bản có chữ ký của anh ⟦PERSON|Hưởng⟧. Các bản sao giấy tờ và hóa đơn đã nộp đủ trong bộ h0 sơ này.\n[Dấu tròn mờ]\n\n--- Trang 2/2 - Phieu xac nhan (ban quet giay than) ---\nDon vi: ⟦NEG:provider_org|Bao hiem Bao Minh⟧ chi nhanh ⟦NEG:place_name|Thai Binh⟧\nMa tiep nhan: ⟦NEG:ref_id|BM-TB-2025-04189⟧ | Ngay: ⟦NEG:non_dob_date|21/03/2025⟧\nMuc 1 | ⟦PERSON|Huynh Quoc Thai⟧\nMuc 2 | ⟦PHONE#a|+84 968 *** 497⟧\nMuc 3 | ⟦LICENSE_PLATE|67L-605.18⟧\nMuc 4 | ⟦DRIVER_LICENSE#b|8901****9986⟧\nMuc 5 | ⟦LOCATION|20.446328, 106.336514⟧\n\nChi phi de nghi boi thuong (ban quet lech dong):\n- Sua chua xe (ma ⟦NEG:ref_id|HD-0093412⟧): ⟦NEG:amount|4.850.000 dong⟧\n- So cuu y te (ma ⟦NEG:ref_id|BL-2025-1174⟧): ⟦NEG:amount|1.320.000 dong⟧\n- Tong cong: ⟦NEG:amount|6.170.000 dong⟧\n\nGhi chu: Ho so vu va cham tai ⟦NEG:place_name|Thai Binh⟧ ngay ⟦NEG:non_dob_date|18/03/2025⟧ da hop le, thoi gian duyet chi du kien 10 ngay lam viec. Khi can bo sung chung tu, vui long goi tong dai ⟦NEG:hotline|1900 545 458⟧.\nKy nhan | ⟦PERSON|Pham Thi Minh Nguyet⟧\n[Khung chu ky mo]",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84968934497"
+        },
+        {
+          "ref": "b",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "890147089986"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-seed-000609",
+      "persona_id": "p-00622",
+      "tagged_text": "telecom warranty service intake form\noperator: ⟦NEG:provider_org|itel⟧ authorized device warranty center\ndocument status: formal counter intake record\n\nsection 1: service request metadata\nservice ticket reference: ⟦NEG:ref_id|srv-2026-084912⟧\nintake receipt code: ⟦NEG:ref_id|rcp-44109-wty⟧\nrepair order reference: ⟦NEG:ref_id|ord-903715-it⟧\nsubmission date: ⟦NEG:non_dob_date|14/05/2026⟧\nscheduled review date: ⟦NEG:non_dob_date|21/05/2026⟧\nhandset model code: ⟦NEG:product_code|sm-a546e-ds⟧\nactive tariff code: ⟦NEG:product_code|may77-4g⟧\nsim type code: ⟦NEG:product_code|usim-4g-std⟧\n\nsection 2: counter verification entries\nf1: recorded in restricted counter ledger\nf2: verified against sealed chassis label\nf3: ⟦PHONE|0872 601 539⟧\n\nsection 3: reported defect and counter inspection\nfault category: persistent cellular signal failure and intermittent network registration drops\nreported symptom summary: the handset was submitted to the authorized carrier warranty center due to recurring loss of cellular reception, unexpected fallback to no-service status, and inability to sustain stable voice or data connections across multiple coverage zones despite a confirmed active subscription.\npreliminary counter check: a clean test card was inserted at the intake desk and reproduced weak baseband reception and repeated network search cycles. external housing shows minor normal wear with no visible liquid indicator trigger or cracked display glass.\nsubmitted accessories: handset unit only; original sim card and tray pin were returned to the presenter at the counter; charger, cable, and protective sleeve were not left for servicing.\n\nsection 4: formal warranty terms and service conditions\ndiagnostic authorization: by accepting this intake form, the presenter authorizes certified technical personnel to perform radio-frequency diagnostics, firmware verification, and component-level inspection in accordance with standard manufacturer and carrier warranty procedures.\ndata backup responsibility: technical diagnostics and software restoration may erase stored media, messages, and application settings; the warranty center assumes no liability for unbacked user data during authorized servicing.\ncoverage and fee notice: repairs confirmed under valid warranty terms incur a service charge of ⟦NEG:amount|0 vnd⟧; if physical impact or unauthorized modification is discovered during internal inspection, an out-of-warranty inspection fee of ⟦NEG:amount|150,000 vnd⟧ and a written quotation will be issued prior to chargeable work.\nrecord confidentiality: subscriber name and device imei collected during counter verification are maintained exclusively inside the restricted internal warranty ledger and are omitted from this technical service sheet.\ncollection and support inquiries: presentation of the intake receipt reference is mandatory upon device collection; formal status inquiries may be directed to the carrier support line at ⟦NEG:hotline|1900 1087⟧ during standard business hours.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

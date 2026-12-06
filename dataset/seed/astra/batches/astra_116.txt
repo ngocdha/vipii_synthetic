@@ -1,0 +1,136 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8712495519, 8112818623. TAX_CODE, company: 3629374710, 3135770168. CARD_NUMBER: 9704262449516471 (domestic), 4360852516473527 (Visa).
+
+### Item ac-astra-testood-000026
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000026",
+ "fmt": "code",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "name_as_word"
+ ],
+ "scenario": "Anh Trung đi vắng nên nhờ bưu tá để hàng ở bưu cục gần trung tâm văn hóa phường, nhắn tên, số điện thoại và giờ có thể đến lấy"
+}
+Persona (use it exactly):
+{"persona_id": "p-00127", "name": "Đinh Văn Trung", "gender": "male", "birth_year": 1994, "birth_province_code": "052", "carrier": "mobifone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000026",
+ "notes": [
+  "The persona's part in this scene: Mr Trung parcel pickup."
+ ]
+}
+
+### Item ac-astra-testood-000029
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000029",
+ "fmt": "ocr",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "scenario": "Công chứng viên lập di chúc cho cụ ông theo đạo Phật muốn để lại một phần đất cho chùa, ghi tuổi, căn cước, địa chỉ và tôn giáo"
+}
+Persona (use it exactly):
+{"persona_id": "p-00903", "name": "Hoàng Văn Mạnh", "gender": "male", "birth_year": 1959, "birth_province_code": "001", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000029",
+ "NATIONAL_ID": "001059351308",
+ "LOOKALIKES": {
+  "non_dob_date": "13/10/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: elderly Buddhist man writing a will."
+ ]
+}
+
+### Item ac-astra-testood-000032
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000032",
+ "fmt": "form",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "DATE_OF_BIRTH",
+  "OTHER_ID",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "name_as_word"
+ ],
+ "scenario": "Anh Trung bắt đầu làm ở trung tâm đào tạo của công ty, phòng nhân sự điền hồ sơ nhận việc có họ tên, giới tính, chức danh, ngày vào làm và địa chỉ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00998", "name": "Nguyễn Văn Trung", "gender": "male", "birth_year": 1987, "birth_province_code": "014", "carrier": "mobifone", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000032",
+ "ADDRESS": "264 Tô Hiệu, phường Chiềng Lề, thành phố Sơn La, tỉnh Sơn La",
+ "DATE_OF_BIRTH": "1987-10-27",
+ "OTHER_ID": {
+  "kind": "mã nhân viên",
+  "value": "HR-29939"
+ },
+ "EMAIL": "trung.nv@giaiphapsokhanhanv.com.vn",
+ "ORG": {
+  "name": "Công ty TNHH Giải pháp Số Khánh An Việt",
+  "TAX_CODE": "3795208131",
+  "PHONE": "+842439092789",
+  "ADDRESS": "65 Hoàng Liên, phường Xuân Tăng, thành phố Lào Cai, tỉnh Lào Cai"
+ },
+ "notes": [
+  "The persona's part in this scene: Anh Trung new hire.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

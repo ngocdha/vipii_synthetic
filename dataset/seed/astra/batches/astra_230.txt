@@ -1,0 +1,59 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8511678992, 8052669533. TAX_CODE, company: 3504724631, 4057948999. CARD_NUMBER: 9704189827936494 (domestic), 4555191337815615 (Visa).
+
+### Item ac-astra-train-000251
+Card:
+{
+ "axis_card_id": "ac-astra-train-000251",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "overlapping",
+ "length": "xlong",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "ORGANIZATION",
+  "ADDRESS",
+  "TAX_CODE",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "product_code",
+  "ref_id"
+ ],
+ "scenario": "Kế toán dán tệp hóa đơn điện tử XML lỗi vào trợ lý AI nhờ giải thích, tệp có mã số thuế, tên và địa chỉ công ty bán, công ty mua cùng email nhận hóa đơn"
+}
+Persona (use it exactly):
+{"persona_id": "p-01052", "name": "Đoàn Thị Thúy", "gender": "female", "birth_year": 1972, "birth_province_code": "052", "carrier": "mobifone", "bank": "VPBank", "occupation": "kỹ sư xây dựng", "employer": "Công ty TNHH Thương mại Đại Nam Sơn"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-train-000251",
+ "ORGANIZATION": "Công ty TNHH Thương mại Đại Nam Sơn",
+ "ADDRESS": "tổ 15, 294 Xuân Diệu, phường Quy Nhơn Nam, tỉnh Gia Lai",
+ "TAX_CODE": "8688406635",
+ "EMAIL": "thuyy72@hotmail.com",
+ "ORG": {
+  "name": "Công ty TNHH Thương mại Đại Nam Sơn",
+  "TAX_CODE": "3174824610",
+  "PHONE": "+842366228555",
+  "ADDRESS": "K285/20 Nguyễn Công Trứ, phường An Hải, TP. Đà Nẵng"
+ },
+ "LOOKALIKES": {
+  "product_code": "SP510",
+  "ref_id": "TK2026756005"
+ },
+ "notes": [
+  "The persona's part in this scene: company invoice contact.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

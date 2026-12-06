@@ -1,0 +1,61 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8719736058, 8575714131. TAX_CODE, company: 0309722931, 3500012601. CARD_NUMBER: 9704056714103712 (domestic), 4038447183533398 (Visa).
+
+### Item ac-astra-testood-000063
+Card:
+{
+ "axis_card_id": "ac-astra-testood-000063",
+ "fmt": "log",
+ "domain": "insurance",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONAL_ID",
+  "USERNAME",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "product_code"
+ ],
+ "scenario": "Lập trình viên viết script nạp dữ liệu mẫu cho bảng hợp đồng bảo hiểm, các dòng test gồm tên khách, mã hợp đồng, ngày sinh, giới tính, căn cước và điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-00980", "name": "Nguyễn Thị Trang", "gender": "female", "birth_year": 2002, "birth_province_code": "001", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-astra-testood-000063",
+ "NATIONAL_ID": "001302510493",
+ "USERNAME": "nguyentrang.2002",
+ "DATE_OF_BIRTH": "2002-05-14",
+ "LOOKALIKES": {
+  "ref_id": "GD2026360853",
+  "product_code": "KM215K"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Hồ Phương Ly",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2002-06-18",
+   "NATIONAL_ID": "066302845925",
+   "USERNAME": "bely02"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: sample insurance customer.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
