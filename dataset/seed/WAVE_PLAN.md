@@ -351,7 +351,7 @@ Release v0.1 has 2,000 records: Fable 800, Neon 800, Astra 400, split dev 900 / 
 | Kept Seed A and B cards | `fable_081`–`fable_128` (59 cards, Seed A Waves 8–11) and `gemini_105`–`gemini_126` (22 cards, Seed B Waves 10–11), unchanged, under prompt v3 | Pending |
 | Fill plan | `python3 dataset/tools/fill_plan.py plan dataset/fill`: 300 Fable, 300 Neon and 359 Astra cards in 228 batches (`fable_fill_001`–`055`, `gemini_fill_001`–`053`, `astra_fill_001`–`120`); every floor met in `dataset/fill/coverage_report.md` | Done (2026-12-06) |
 | Pilots | One fill batch per model per split (§10.3) | Pending |
-| Fill waves | Fable and Neon fill batches in waves of 10–13; Astra fill batches as §9.2, started first | Pending |
+| Fill waves | Fable and Neon fill batches in 4 waves each of 11–13 batches (§10.4); Astra fill batches one agent at a time as §9.2, started first | Pending |
 | Top-up | About 20 test cards planned once 80% of test is generated, to replace cards that fail twice | Pending |
 | Release | Review (guideline §11), then assembly and audits (§10.6) | Pending |
 
@@ -421,6 +421,48 @@ Run `_fill_001` (dev), `_fill_002` (test) and `_fill_003` (test_ood) of each mod
 ### 10.4 Order and pace
 
 Astra is the critical path: 120 batches at the observed 6–12 quota points each need about 13–23 five-hour windows. Start it first, following §9's quota rules, and run the kept Seed A and B waves and the Fable and Neon fill waves beside it.
+
+Order per model:
+
+1. Fable: Seed A Waves 8–11 (§6.1), then the fill pilot wave, then fill Waves F1–F4. Neon: Seed B Waves 10–11 (§1), then its pilot wave, then Waves N1–N4. The kept cards may run beside the pilots; the fill waves wait until that model's pilots pass §10.3.
+2. A wave is a contiguous range of fill batches, so `wave_check.py check <folder> <first> <last> --plan=dataset/fill` covers it in one command. Unlike the seed waves, a fill wave may mix short/medium batches (8 cards, 8 weight units) and long ones (2 cards, 6 units), because the two weigh about the same; each wave stays at 11–13 concurrent subagents and 70–104 weight units, within the seed's 63–104.
+3. Fill batches are numbered pilots first, then dev, test and test_ood, each split's short/medium batches before its long ones. So the waves finish dev first and test_ood last.
+
+#### Fable fill waves (55 batches / 300 cards)
+
+| Wave | Batch Range | Batches | Cards | Units | Splits and regime | Status | Output Folder | Pass / Total | Notes |
+|---|---|---:|---:|---:|---|---|---|---|---|
+| **Pilot** | `fable_fill_001` – `fable_fill_003` | 3 | 24 | 24 | dev, test, test_ood; short/medium | Pending | — | — | §10.3 checks before Wave F1 |
+| **Wave F1** | `fable_fill_004` – `fable_fill_016` | 13 | 66 | 84 | dev; 8 short/medium (`011` has 1 card), 5 long (`016` has 1) | Pending | — | — | Completes dev |
+| **Wave F2** | `fable_fill_017` – `fable_fill_029` | 13 | 104 | 104 | test; short/medium | Pending | — | — | |
+| **Wave F3** | `fable_fill_030` – `fable_fill_042` | 13 | 50 | 82 | test; 5 short/medium (`034` has 2 cards), 8 long | Pending | — | — | |
+| **Wave F4** | `fable_fill_043` – `fable_fill_055` | 13 | 56 | 80 | test (`043`–`045`, long), test_ood (`046`–`055`: 6 short/medium, 4 long) | Pending | — | — | Completes test and test_ood |
+| **Total** | **`fable_fill_001` – `fable_fill_055`** | **55** | **300** | | | **0 / 5** | — | **0 / 300** | |
+
+#### Neon fill waves (53 batches / 300 cards)
+
+| Wave | Batch Range | Batches | Cards | Units | Splits and regime | Status | Output Folder | Pass / Total | Notes |
+|---|---|---:|---:|---:|---|---|---|---|---|
+| **Pilot** | `gemini_fill_001` – `gemini_fill_003` | 3 | 24 | 24 | dev, test, test_ood; short/medium | Pending | — | — | §10.3 checks before Wave N1 |
+| **Wave N1** | `gemini_fill_004` – `gemini_fill_016` | 13 | 68 | 86 | dev; 8 short/medium (`011` has 3 cards), 5 long (`016` has 1) | Pending | — | — | Completes dev |
+| **Wave N2** | `gemini_fill_017` – `gemini_fill_029` | 13 | 104 | 104 | test; short/medium | Pending | — | — | |
+| **Wave N3** | `gemini_fill_030` – `gemini_fill_042` | 13 | 56 | 88 | test; 5 short/medium, 8 long | Pending | — | — | |
+| **Wave N4** | `gemini_fill_043` – `gemini_fill_053` | 11 | 48 | 70 | test (`043`–`045`, long), test_ood (`046`–`053`: 5 short/medium, 3 long) | Pending | — | — | Completes test and test_ood |
+| **Total** | **`gemini_fill_001` – `gemini_fill_053`** | **53** | **300** | | | **0 / 5** | — | **0 / 300** | |
+
+#### Astra fill batches (120 batches / 359 cards)
+
+Astra has no waves: one fresh Codex agent per batch (§9.2), as many at a time as the quota allows, in batch order. Check each finished stretch with `wave_check.py check AstraYYYYMMDD <first> <last> --plan=dataset/fill`.
+
+| Range | Batches | Cards | Split | Status | Pass / Total |
+|---|---:|---:|---|---|---|
+| `astra_fill_001` – `astra_fill_003` | 3 | 9 | pilots: dev, test, test_ood | Pending | — |
+| `astra_fill_004` – `astra_fill_052` | 49 | 147 | dev | Pending | — |
+| `astra_fill_053` – `astra_fill_101` | 49 | 146 | test | Pending | — |
+| `astra_fill_102` – `astra_fill_120` | 19 | 57 | test_ood | Pending | — |
+| **Total** | **120** | **359** | | **0 / 120** | **0 / 359** |
+
+*Update these tables at the end of every wave or Astra stretch, as for the seed.*
 
 ### 10.5 Retries
 
