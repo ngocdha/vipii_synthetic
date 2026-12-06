@@ -122,7 +122,7 @@ What is stored (`schema/record.schema.json`), produced by `vipii.py convert`:
 
 ```json
 {
-  "id": "vipii-seed-handwritten-000003",
+  "id": "vipii-seed-handwritten-ex-c",
   "text": "ib mk nha, cccd duoi 4 so la 7731, sn 15/8/02, ten le hoang phuc",
   "lang": "vi",
   "axes": {"fmt": "sms_zalo", "domain": "ecommerce", "register": "teencode_heavy", "diacritics": "none",
@@ -376,6 +376,7 @@ F rejects the record. W keeps it and flags it for review. "Tool" marks what `too
 | V18 | `normalized` agrees with the text for its form; split fragments rebuild the value. Phones are read in both their `0` and `84` forms, and dates of birth may use digits, "tháng" or an English month name. Each occurrence of a split value needs its own ref, which the label guide does not say yet | F | yes |
 | V19 | Look-alike tags do not overlap PII (subsumed by V05) | F | yes |
 | V20 | Persona consistency: some PERSON span matches the persona, and where IDs, birth dates or phones occur, at least one agrees with the persona (other people's values appear too) | W | yes |
+| V21 | Record ids are unique within the file. An id is `vipii-<stage>-<model>-<card>`, with the card id's `ac-` prefix dropped, so one model has at most one record per card | F | yes |
 
 Validators cannot see a missing tag on free-text PII, a wrong label, or unnatural Vietnamese. Those are
 the reviewer's job.

@@ -866,12 +866,15 @@ def validate_file(path: Path, personas: dict | None = None, quiet=False, packs: 
     except ImportError:
         sv = _StdlibValidator(schema)
     recs = [json.loads(l) for l in path.read_text(encoding="utf-8").splitlines() if l.strip()]
-    seen, fatal_recs, counts = {}, 0, {}
+    seen, ids, fatal_recs, counts = {}, set(), 0, {}
     for r in recs:
         pers = (personas or {}).get(r.get("persona_id"))
         hh = [personas[rel["persona_id"]] for rel in (pers or {}).get("relations", []) if personas and rel["persona_id"] in personas]
         pack = (packs or {}).get(r["provenance"]["axis_card_id"]) if packs else None
         issues = validate_record(r, pers, sv, pack=pack, household=hh)
+        if r.get("id") in ids:  # V21 ids are unique within the file
+            issues.append(("F", "V21", f"id {r['id']} is used by an earlier record"))
+        ids.add(r.get("id"))
         for s in r["spans"]:  # V15 value reuse across personas inside one file
             n = s.get("normalized")
             if n and s["disclosed"] and s["label"] in STRUCTURED and len(digits(n)) >= 8:
@@ -915,6 +918,16 @@ def prompt_version_of(table: dict, batch: str | None) -> str:
     return table["current"]
 
 
+def record_id(stage: str, model: str, axis_card_id: str) -> str:
+    """The record's id, from its stage, model and card: `ac-seed-000002` by Fable becomes
+    `vipii-seed-claude-fable-5-2-seed-000002`. It does not depend on the record's position, so a record
+    keeps its id in its per-batch file, in a merged file and after a retry, and ids from different
+    batches never repeat. It assumes one record per card and model; convert rejects a second one."""
+    slug = re.sub(r"[^a-z0-9.-]", "-", model.lower())
+    card = re.sub(r"[^a-z0-9.-]", "-", axis_card_id.lower().removeprefix("ac-"))
+    return f"vipii-{stage}-{slug}-{card}"
+
+
 def cmd_convert(gen_path, cards_path, out_path, stage="seed", model="unknown", prompt_version=None, packs=None,
                 assignments=None, prompt_versions=None, effort=None):
     gen = json.loads(Path(gen_path).read_text(encoding="utf-8"))
@@ -926,17 +939,20 @@ def cmd_convert(gen_path, cards_path, out_path, stage="seed", model="unknown", p
     versions = json.loads(Path(prompt_versions).read_text(encoding="utf-8")) if prompt_versions else None
     if versions and not assignments and not prompt_version:
         sys.exit("--prompt_versions needs --assignments, which says the batch of each card")
-    slug = re.sub(r"[^a-z0-9.-]", "-", model.lower())
     ok = bad = 0
+    done = set()
     with open(out_path, "w", encoding="utf-8") as f:
-        for i, g in enumerate(gen, 1):
+        for g in gen:
             card = cards.get(g.get("axis_card_id"))
             try:
                 if not card:
                     raise ValueError(f"unknown axis_card_id {g.get('axis_card_id')!r}")
                 cid = card["axis_card_id"]
+                if cid in done:
+                    raise ValueError("a second record for this card; the record id would repeat")
+                done.add(cid)
                 rec = to_record(g, card, {
-                    "id": f"vipii-{stage}-{slug}-{i:06d}", "stage": stage, "model": model, "effort": effort,
+                    "id": record_id(stage, model, cid), "stage": stage, "model": model, "effort": effort,
                     "prompt_version": prompt_version or (prompt_version_of(versions, batch_of.get(cid)) if versions else "v1"),
                     "value_pack_id": (packs or {}).get(cid, {}).get("value_pack_id"), "batch_id": batch_of.get(cid)})
                 issues = card_issues(rec, card, packs.get(card["axis_card_id"], {}) if packs is not None else None,

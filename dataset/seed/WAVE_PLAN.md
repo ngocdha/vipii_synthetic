@@ -109,7 +109,7 @@ Once a wave's subagents finish, run deterministic checks on every batch:
 
 After all 11 waves finish across daily folders (`GeminiYYYYMMDD/`):
 
-1. Build the corpus from the raw `.json` outputs, not by concatenating the per-batch `.jsonl` files. `vipii.py convert` numbers record ids by position in its input file, so every per-batch file starts again at `vipii-seed-gemini-4-neon-000001`; concatenated, each id would repeat up to 126 times, and `validate` does not check id uniqueness. Merge the `records` arrays of the final `gemini_001.json`–`gemini_126.json` in batch order, convert once (ids `…-000001`–`…-000500`), then validate. The combined pass also catches cross-batch `V15` identifier collisions. With `<last>` as the most recent `GeminiYYYYMMDD` folder:
+1. Build the corpus from the raw `.json` outputs, not by concatenating the per-batch `.jsonl` files, so that the final retry merges are what gets converted. `vipii.py convert` derives each record id from its card (`ac-seed-000001` becomes `vipii-seed-gemini-4-neon-seed-000001`), so ids are the same in the per-batch and combined files and do not repeat across batches; `validate` rejects a repeated id (`V21`). Merge the `records` arrays of the final `gemini_001.json`–`gemini_126.json` in batch order, convert once, then validate. The combined pass also catches cross-batch `V15` identifier collisions. With `<last>` as the most recent `GeminiYYYYMMDD` folder:
 
    ```bash
    python3 -c '
@@ -253,7 +253,7 @@ EOF
 
 ### 6.5 Post-Completion Corpus Check
 
-As §5, with 128 batches: merge `fable_001.json`–`fable_128.json` in batch order (glob `'Fable*/fable_[0-9][0-9][0-9].json'`, output `<last>/fable_all.json`, count `128`), convert once with `--model=claude-fable-5-2 --effort=high` and the same `--assignments` and `--prompt_versions` flags (ids `vipii-seed-claude-fable-5-2-000001`–`…-000500`), validate, then hand off for human review.
+As §5, with 128 batches: merge `fable_001.json`–`fable_128.json` in batch order (glob `'Fable*/fable_[0-9][0-9][0-9].json'`, output `<last>/fable_all.json`, count `128`), convert once with `--model=claude-fable-5-2 --effort=high` and the same `--assignments` and `--prompt_versions` flags (ids `vipii-seed-claude-fable-5-2-seed-<card number>`), validate, then hand off for human review.
 
 ---
 
@@ -269,7 +269,7 @@ cat <last-gemini>/gemini_all.jsonl <last-fable>/fable_all.jsonl > seed_all.jsonl
 python3 dataset/tools/vipii.py validate seed_all.jsonl dataset/seed/personas.json
 ```
 
-The ids stay unique because the model slug is part of the id. 17 personas appear in cards of both halves by design; the same persona repeating its own values does not raise `V15`. Expect 1,000 records, and review any new `V15` line that the two per-model passes did not show.
+The ids stay unique because the model slug and the card are part of the id. 17 personas appear in cards of both halves by design; the same persona repeating its own values does not raise `V15`. Expect 1,000 records, and review any new `V15` line that the two per-model passes did not show.
 
 ---
 
