@@ -534,8 +534,8 @@ def cmd_retry(n: int, card: str, feedback: str):
     retries = out.parent / "retries"
     k = 1 + len(list(retries.glob(f"{stem}_r*.json")))
     if k > 2:
-        sys.exit(f"{stem}: two same-session retries already made; §10.5 now wants one run with a fresh agent "
-                 "and then a replacement. Stop and report it in wave_report.md.")
+        sys.exit(f"{stem}: two same-session retries already made. Stop and report it in wave_report.md "
+                 "(WAVE_PLAN.md §10.5); a rerun or replacement is planned by hand.")
     rstem = f"{stem}_r{k}"
     allowance = allowance_before(n)
     opening, reset = read_balance()

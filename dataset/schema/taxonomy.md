@@ -16,7 +16,7 @@ context keywords, secret formats) are in `formats.json`, which the validator loa
 | quasi | Identifying only in combination; redaction is a policy choice | Article 3(11) catch-all |
 | org | Value belongs to an organization (`owner: org`); not personal data | n/a |
 
-The article mapping below was checked against the Vietnamese text of Decree 356/2025/ND-CP (Articles 3 and 4, effective 1 January 2026). Note that Article 4(1)(i) classifies VNeID account login names as sensitive; have legal confirm whether VNeID account names should be split out of `OTHER_ID` (`basic`) before the dataset card cites it.
+The article mapping below was checked against the Vietnamese text of Decree 356/2025/ND-CP (Articles 3 and 4, in force since 1 January 2026). Open legal readings are listed under Verification status below.
 
 ## Layer 1 scope
 
@@ -75,12 +75,12 @@ context-free mentions so that recall on them can be measured.
 | CRIMINAL_RECORD | sensitive | classifier | 4(1)(g) | The decree's wording is narrower: data held by law enforcement | no |
 | FINANCIAL_INFO | sensitive | classifier | 4(1)(k) | Balance, salary, debt, credit, transactions tied to a person | no |
 | LOCATION | sensitive | classifier | 4(1)(h) | Position from positioning services; city-level mentions are out | no |
-| BIOMETRIC | sensitive | classifier | 4(1)(dd) | Includes genetic characteristics | no |
+| BIOMETRIC | sensitive | classifier | 4(1)(đ) | Includes genetic characteristics | no |
 
 Tier rationale on borderline labels: `HEALTH_INSURANCE` is an identifier rather than health status,
 so it carries the `basic` tier. `BANK_ACCOUNT` carries the `sensitive` tier on the conservative
 reading that an account number falls under financial information in Article 4(1)(k), which names bank
-card data and transaction history explicitly; confirm this reading with legal.
+card data and transaction history explicitly.
 
 ## Deliberately out of scope
 
@@ -106,11 +106,8 @@ card data and transaction history explicitly; confirm this reading with legal.
   `OLD_NATIONAL_ID` stays because old contracts, records and copied forms still carry it.
 - Licence plates follow Circular 79/2024/TT-BCA from 1 January 2025, and the police have issued
   driver's licences since 1 March 2025 (Circular 12/2025/TT-BCA). Neither changes the formats above.
-- The Law on Personal Data Protection (91/2025/QH15) and Decree 356/2025/ND-CP take effect on
+- The Law on Personal Data Protection (91/2025/QH15) and Decree 356/2025/ND-CP took effect on
   1 January 2026. The article numbers in the tables are the decree's.
-
-The fill plan gives about 30% of personal `TAX_CODE` and `SOCIAL_INSURANCE` values as the citizen ID
-number, with the dual tag.
 
 ## Formats
 

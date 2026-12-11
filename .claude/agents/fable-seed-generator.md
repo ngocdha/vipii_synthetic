@@ -1,6 +1,6 @@
 ---
 name: fable-seed-generator
-description: Writes one Seed A batch of the synthetic Vietnamese PII dataset. Launched only by dataset/seed/WAVE_PLAN.md.
+description: Writes one Fable batch (seed, fill or top-up) of the synthetic Vietnamese PII dataset. Launched only by dataset/seed/WAVE_PLAN.md.
 model: claude-fable-5-2
 effort: high
 tools: Read, Write

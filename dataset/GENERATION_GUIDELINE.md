@@ -3,7 +3,9 @@
 Operating manual for generating, validating and releasing the synthetic Vietnamese PII dataset: what
 to generate, with which model, in what format, and what must pass before a record enters the dataset.
 Background literature, evaluation design and source references live in
-[synthetic-vi-pii-dataset-requirements.md](../research/synthetic-vi-pii-dataset-requirements.md).
+[synthetic-vi-pii-dataset-requirements.md](../research/synthetic-vi-pii-dataset-requirements.md); the
+research behind the review plan (§11) is in [human-review-process.md](../research/human-review-process.md)
+and [human-review-bare-minimum.md](../research/human-review-bare-minimum.md).
 
 | File | Use |
 |---|---|
@@ -11,7 +13,7 @@ Background literature, evaluation design and source references live in
 | `prompts/label_guide.md` | Single source for tag syntax, labels and axis definitions; included in every prompt |
 | `prompts/seed_system_prompt.md` | Seed and fill stage system prompt (Fable, Gemini Neon, Astra) |
 | `prompts/bulk_system_prompt.md` | Bulk stage system prompt (Opus, Sonnet; the bulk stage is deferred) |
-| `prompts/review_prompt.md` | Cross-model review system prompt |
+| `prompts/review_prompt.md` | Cross-model review system prompt; not run in v0.1 (§11) |
 | `prompts/rendered/*.txt` | The three prompts with the label guide inlined. These are what you send |
 | `prompts/axis_card_template.md` | Card, persona, value pack shapes; user message layout; sampling targets |
 | `schema/generation_output.schema.json` | What a generator returns. Safe for Claude structured outputs |
@@ -22,15 +24,21 @@ Background literature, evaluation design and source references live in
 | `tools/assets.py` | Stage 0: builds the persona bank, samples axis cards, builds value packs and request messages |
 | `tools/fill_plan.py` | Stage 1b: the scenario partition, the fill plan that takes the release to 2,000 records, and the Fable top-up that takes it to 2,205 |
 | `tools/wave_check.py` | Checks, merges and retries generated batches of the seed, Astra, fill and top-up plans |
+| `tools/astra_wave.py` | Runs the Astra fill waves: quota gate, generation, review notes, retries, corpus checks (`seed/ASTRA_RUNBOOK.md`) |
+| `tools/astra_plan.py` | Built the Seed C plan in `seed/astra/`, retired after `astra_012` |
+| `tools/variants.py` | Builds and checks the robustness variants (§12) |
 | `assets/names.json`, `gazetteer.json`, `occupations.json` | Raw material for personas: names with frequencies, 60 areas in all 34 provinces with streets and wards before and after the 2025 reform, jobs and employers |
 | `assets/personas.jsonl` | Generated locally by `assets.py personas` (git-ignored): 2,000 people in about 960 households, each with a valid, stable set of identifiers that fits their age |
 | `assets/scenarios.json` | The scenario bank: 462 one-line situations, 42 per domain, each tagged with formats, labels, look-alikes and participant roles. Frozen |
 | `assets/scenarios_fill.json` | New scenarios for the fill plan, each bound to one side, and an overlay of secret kinds and labels on existing scenarios. Eight marked `topup` serve only the top-up |
 | `assets/sampling.json` | Target shares, constraints, label quotas, holdouts, seed-plan floors, request sizes. The source of truth for sampling |
 | `seed/` | The seed plan: 1,000 cards with personas and packs, and 254 ready-to-send user messages. See `seed/README.md`. Frozen |
+| `seed/WAVE_PLAN.md` | How every seed, fill and top-up wave was run, with the progress tables; `seed/ASTRA_RUNBOOK.md` holds the steps for an Astra fill wave |
+| `seed/astra/` | The Seed C plan for Astra; only `astra_001`–`012` ran |
 | `topup/` | The Fable top-up: 145 cards for the rare regex labels the fill leaves under their floors and 60 technical PII-free cards, with packs, batches and a coverage report |
 | `fill/` | The fill plan: cards, packs, batches and `partition.json`, which fixes every scenario's side |
 | `examples/worked_examples.*` | Ten hand-written records that pass `vipii.py selftest` |
+| `../variants/` | Robustness variants of release records (§12) |
 
 Commands in this manual run from the repository root. After editing `label_guide.md` or a prompt, run:
 
@@ -68,40 +76,41 @@ stage, deferred), and real personal data of any kind. Every person and value is 
 ```
 Stage 0  Assets    persona bank, value generators, scenario bank, axis sampler
 Stage 1  Seed      Fable + Gemini Neon (1,000 cards planned), Astra astra_001-012
-Stage 1b Fill      959 new cards that take the release to 2,000 records, then a Fable top-up of 205
+Stage 1b Fill      959 new cards that take the release to 2,000 records
+Stage 1c Top-up    205 Fable cards for the rare regex labels and technical look-alikes: 2,205 records
 Stage 2  Bulk      deferred: Opus (hard axes) + Sonnet (volume), Batches API, for classifier training
-Stage 3  Review    validators, cross-model review, human review of all test and OOD records
+Stage 3  Review    validators, disagreement review against the redactor, live leak check
 Stage 4  Gold      ~1K human-written texts, double annotated, never model-written
 Stage 5  Release   v0.1: 2,205 records split by scenario, audits, dataset card
 ```
 
-The seed and fill plans give 2,000 records:
+Release v0.1 has 2,205 records:
 
 | | dev | test | test_ood | Total |
 |---|---|---|---|---|
-| Claude Fable 5.2 | 365 | 324 | 122 | 811 |
+| Claude Fable 5.2 | 421 | 447 | 148 | 1,016 |
 | Gemini 4 Neon | 355 | 316 | 118 | 789 |
 | GPT-6.2 Astra | 180 | 160 | 60 | 400 |
-| **Total** | **900** | **800** | **300** | **2,000** |
+| **Total** | **956** | **923** | **326** | **2,205** |
 
 All 960 records generated by 2026-12-06 are kept (Fable 441, Neon 478, Astra 41), and so are the 81
-planned Seed A and B cards not yet sent. The fill plan (§7) supplies the rest: 300 Fable, 300 Neon and
+Seed A and B cards then unsent, all since generated. The fill plan (§7) supplies the rest: 300 Fable, 300 Neon and
 359 Astra cards. The dev/test cut of existing records is set by `fill/partition.json` (§9), and the
 fill plan makes each cell exact. The plan dealt 800 records to each of Fable and Neon; Seed B Wave 11
 (`gemini_116`–`gemini_126`: dev 5, test 4, test_ood 2) is written by Fable because Neon's quota ran out
-(decided 2026-12-08), which gives the table above.
+(decided 2026-12-08). That gives 2,000 records: dev 900, test 800, test_ood 300, with Fable at 811.
 
-A Fable top-up of 205 cards (§7) adds to these cells: dev 56, test 123 and test_ood 26. It takes release v0.1
-to 2,205 records: dev 956, test 923, test_ood 326, with Fable at 1,016 and Neon at 789 (decided 2026-12-08).
+A Fable top-up of 205 cards (§7) adds dev 56, test 123 and test_ood 26, which gives the table above
+(decided 2026-12-08).
 
 | Stage | Model | Why |
 |---|---|---|
-| Seed A | Claude Fable 5.2 (`claude-fable-5-2`, effort `high`) | Best adherence on the hardest cards |
-| Seed B | Gemini 4 Neon (`gemini-4-neon`, effort `xhigh`); Wave 11 (11 cards) by Fable 5.2 | A second model family at matching capability, so the seed style is not one model's style |
+| Seed A, fill, top-up | Claude Fable 5.2 (`claude-fable-5-2`, effort `high`) | Best adherence on the hardest cards |
+| Seed B, fill | Gemini 4 Neon (`gemini-4-neon`, effort `xhigh`); Seed B Wave 11 (11 cards) by Fable 5.2 | A second model family at matching capability, so the seed style is not one model's style |
 | Seed C and fill | GPT-6.2 Astra (`gpt-6.2-astra`, effort `xhigh`) | A third model family: 400 records, from `astra_001`–`012` and the fill plan |
 | Bulk, hard axes (deferred) | Claude Opus 5.5 (`claude-opus-5-5`) | Teencode, heavy code-switching, long documents, non-complete forms, code, OCR, logs |
 | Bulk, volume (deferred) | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | Everything else |
-| Review | Never the record's generator | Fable reviews Neon and Astra records, Neon reviews Fable records; in bulk, Opus reviews Sonnet and Sonnet or Gemini reviews Opus |
+| Review | People, against the redactor (§11) | No model review in v0.1; if §11 adds it back, a blind re-tag by the two families that did not write the record |
 | Gold | Native speakers | Not generated |
 
 ## 3. Design decisions
@@ -291,26 +300,25 @@ Known limits of the assets are listed in section 15.
 
 ## 7. Stage 1: seed
 
-Seed A and B planned 1,000 records, half per model. 919 have been generated (Fable 441, Neon 478),
-and the 81 cards left (59 in `fable_081`–`fable_128`, 22 in `gemini_105`–`gemini_126`, long and xlong)
-are sent unchanged; Seed B Wave 11 (`gemini_116`–`gemini_126`) is sent to Fable instead of Neon (`seed/WAVE_PLAN.md`
-§6.6). Seed C planned 500 Astra records; `astra_001`–`astra_012` gave 41, and
+Seed A and B are complete: Seed A 500/500 on Fable, and Seed B 500/500, of which Wave 11
+(`gemini_116`–`gemini_126`, 11 cards) was written by Fable after Neon's quota ran out
+(`seed/WAVE_PLAN.md` §6.6). Seed C planned 500 Astra records; `astra_001`–`astra_012` gave 41, and
 the rest of its plan is retired in favour of the fill. See [the wave plan](seed/WAVE_PLAN.md).
 
 The original plan in `seed/` covers every axis value at least 20 times, every
 label in at least 25 cards, every non-complete form at least 35 times, all 1,492 compatible value pairs
 at least once, a PII-free card for every format (24.8% PII-free overall), and 199 planted name
 collisions. 32 cards have a persona under 18 and 16 a foreign one. `seed/coverage_report.md` shows the
-full breakdown. Seeds serve as bulk exemplars, as the first regression test, and as reference for the
-people writing gold. Human review covers every test and OOD record of the release (§11).
+full breakdown. Seed records are release records, split by scenario like the rest (§9). The release
+review is in §11.
 
 Per batch, which is one file in `seed/batches/`:
 
 1. Send `prompts/rendered/seed_system_prompt.txt` as the system prompt and the batch file, unchanged,
    as the user message. `fable_001`–`fable_128` go to Claude Fable 5.2 (`high` effort),
    `gemini_001`–`gemini_126` go to Gemini 4 Neon (`xhigh` effort). If the API
-   offers schema-constrained JSON, give it `generation_output.schema.json`. `seed/README.md` covers
-   running a batch from a chat app.
+   offers schema-constrained JSON, give it `generation_output.schema.json`. Every seed batch ran in a
+   subagent (`seed/WAVE_PLAN.md`).
 2. Convert and validate:
 
    ```bash
@@ -325,9 +333,9 @@ Per batch, which is one file in `seed/batches/`:
    An invented value for a person the pack does not cover is expected. An extra identifier for the
    persona is a defect: regenerate the record. A pack value written with different digits never
    reaches this step, because `convert` rejects it.
-4. Regenerate records with fatal issues; do not hand-edit text. Tag fixes by a human reviewer are
-   allowed and recorded in `review`.
-5. Human review of every record: missed mentions, boundaries, naturalness, card compliance.
+4. Regenerate records with fatal issues; do not hand-edit text or record files. Label fixes go into
+   `dataset/review/label_fixes.jsonl` (§11 step 4).
+5. Review follows §11; the per-record human review first planned here is dropped.
 
 Each card belongs to a pool, recorded in `seed/assignments.json` and, for Seed C,
 `seed/astra/assignments.json`. The pools did not keep scenarios apart (47 of 54 Fable `seed_test`
@@ -467,9 +475,6 @@ Handling results:
 - Write a manifest per batch: model, prompt version, effort, card distribution, value pack ids,
   `custom_id` to card ids.
 
-Fable 5.2 is not available to organizations on zero data retention. If that applies to the account
-used for seeding, generate seeds with Opus 5.5 at high effort instead and keep Gemini as the second
-family.
 
 ## 9. Splits and leakage control
 
@@ -481,11 +486,12 @@ Release v0.1 is split by scenario:
   records go to `test`. The remaining scenarios are dealt to dev or test whole, balancing rare-label
   spans and scenario counts. Unused scenarios go to test, insurance ones to OOD.
 - Dev shares no scenario with test or test_ood. A fictional person's values may appear in more than
-  one split: the bank has too few personas to keep them apart at 2,000 records, so new cards prefer
+  one split: the bank has too few personas to keep them apart at 2,205 records, so new cards prefer
   unused personas and avoid personas already used on the other side.
 - `fill/partition.json` records every scenario's side and every existing record's split; a top-up
-  record's split is its pool in `topup/assignments.json`. The release
-  assembly proves the isolation and fails on any dev record near-duplicating a held-out one.
+  record's split is its pool in `topup/assignments.json`. The release assembly (to be written,
+  `seed/WAVE_PLAN.md` §10.7) must prove the isolation and fail on any dev record near-duplicating a
+  held-out one.
 
 The rules below apply to the bulk stage, when it runs.
 
@@ -494,8 +500,7 @@ The rules below apply to the bulk stage, when it runs.
   Households built around a collision name are dealt evenly instead, so that small splits have them,
   which leaves the bank at about 66% train, 10% dev, 13% test and 11% OOD test.
 - Partition scenarios the same way, so test situations are not paraphrases of train situations.
-- Seeds split into an exemplar pool (shown inside bulk prompts, train only) and a seed-test pool that
-  no model ever sees.
+- Bulk exemplars come from dev records only (§8); no model sees test or test_ood records.
 - The OOD test holds out whole axis values chosen before bulk generation: two `fmt` values, one
   `domain`, one non-complete form. The defaults in `assets/sampling.json` are `ocr` and `code`,
   `insurance`, and `obfuscated`. The sampler keeps them out of train, dev and test cards and puts at
@@ -540,25 +545,60 @@ F rejects the record. W keeps it and flags it for review. "Tool" marks what `too
 | V22 | Secrets: a known kind, the kind's format (`secret_formats`), no real provider's API key prefix, no placeholder OTP or PIN, no untagged repeat | F | yes |
 | V23 | On a `ctx_kw: none` card, no strong keyword stands next to a disclosed regex-label span | W | yes |
 
-Validators cannot see a missing tag on free-text PII, a wrong label, or unnatural Vietnamese. Those are
-the reviewer's job.
+Validators cannot see a missing tag on free-text PII, a wrong label, or unnatural Vietnamese. In
+release v0.1 review catches these only where they change a Layer 1 score (§11).
 
 ## 11. Stage 3: review
 
-1. Validators first. Only clean records go to model review.
-2. Cross-model review with `prompts/rendered/review_prompt.txt`. Show the reviewer the record rendered
-   back to tagged text (`to_tagged` in the tool), its card, persona and pack. A `fix` verdict returns a
-   corrected tagged text, which must equal the original once tags are stripped and must pass the
-   validators again. `reject` drops the record.
-3. Track the fix and reject rates per generator model and per axis value. A value with a reject rate
-   far above the rest points at a prompt problem, not at bad luck.
-4. Human review in release v0.1: every test and test_ood record (about 1,100), focused on regex
-   labels, secrets, look-alikes and boundaries; in dev, the records flagged by a validator or the
-   cross-model review plus a 15% sample. This relaxes the earlier rule that every seed record is
-   human-reviewed, and the dataset card says so.
-5. Agreement sample: 300-500 records stratified by label and axis, two annotators. Report agreement on
-   boundaries, labels and `disclosed`. Any label under 0.8 agreement goes back to the label guide
-   before release.
+Release v0.1 has no up-front human review. The Layer 1 redactor is built on dev and launched, review
+effort goes only where it changes a decision, and more is added when the live check below shows it is
+needed (decided 2026-12-11). This replaces the earlier plan of a cross-model review with
+`prompts/rendered/review_prompt.txt`, a human review of every test and test_ood record, a dev sample
+and a two-annotator agreement sample; none of them runs in v0.1. The research behind both plans is in
+`research/human-review-process.md` and `research/human-review-bare-minimum.md`.
+
+1. Validators on every record, as each wave already does. Only records that pass enter the release.
+2. Build the redactor on dev. Dev records are read for formats and edge cases; nobody reviews them in
+   advance. A label error found along the way is fixed as in step 4.
+3. Before scoring, set the launch thresholds: recall and precision per Layer 1 label and per secret
+   kind on test, and precision on look-alikes.
+4. Disagreement review. Score the redactor on test and test_ood. A person checks every span where the
+   redactor and the labels disagree: each miss, each extra redaction, each look-alike it redacted. Each
+   one is either a redactor bug or a label error. A label error goes into
+   `dataset/review/label_fixes.jsonl` (record id, old and new span, reason), which the release assembly
+   applies after reconversion so that a rebuild keeps it, and the record's `review` gets `status:
+   fixed`, `human: true` and the fix in `notes`. Count the fixes per split, label and generator model,
+   then score again.
+5. Decide the launch on the new test scores against the thresholds of step 3. Read low-support labels
+   (§12) one by one: their intervals are wide.
+6. Shadow mode first: the redactor runs on live gateway traffic and logs what it would redact without
+   changing any prompt. That adds no risk only where the gateway already sends this traffic without a
+   redactor. If it does not, starting in shadow mode means starting unprotected, which is a separate
+   decision.
+7. Live leak check, written down before launch: who checks (someone authorised to read real traffic),
+   how many prompts a week, how they are drawn (including prompts the redactor left untouched, where
+   misses hide), and the miss rate that means more investment. Over-redaction is counted from the same
+   sample and from user reports.
+
+Left unchecked in v0.1, and stated on the dataset card:
+
+- A span that both the labels and the redactor miss counts as correct. Only a blind read or the live
+  check finds it.
+- Labels the redactor does not predict (names, addresses and the other labels outside Layer 1) get no
+  review. They are reviewed before a classifier is trained on them (Stage 2).
+- The rate of label errors left in test and test_ood is not measured.
+- Nobody checks that the Vietnamese reads naturally.
+
+Added back when needed:
+
+- Before the dataset is published or its scores are quoted outside the team: a blind random read of
+  100 test and 100 test_ood records, with no tags, flags or generator shown, continued to 171 and 134
+  records if exactly one error turns up. If none turns up, the card can say that at most 2.7% of test
+  records and 2.5% of test_ood records contain a span error (95%, exact hypergeometric).
+- When the live check misses more than its threshold, or step 4 finds label errors bunched in one label
+  or generator model: automated sweeps for untagged PII-shaped text, and a blind re-tag of test and
+  test_ood by the two model families that did not write each record, with every disagreement checked
+  by a person.
 
 ## 12. Release audits
 
@@ -574,11 +614,11 @@ Publish in the dataset card:
 - The rare regex labels are upsampled (§7): report scores per label and macro-averaged, and reweight
   any pooled score by a natural prior such as `label_quota_per_10k`.
 - Counts per axis value and the pairwise coverage table.
-- Unique-value ratio per structured label (target above 0.6 in train) and unique-name ratio for PERSON
+- Unique-value ratio per structured label (target above 0.6 per split) and unique-name ratio for PERSON
   (target above 0.5).
 - Near-duplicate rate after deduplication (target under 0.5%).
-- Reviewer fix and reject rates by generator model.
-- Human agreement figures.
+- Review figures (§11): spans checked in the disagreement review and label fixes per split, label and
+  generator model; live leak-check results once there are any.
 - Baseline results for the rule-based detector per label, per form, per `ctx` and per axis value,
   with undisclosed and org-owned spans scored separately, precision on look-alikes by
   `confusable_with`, and secret detection per kind.
@@ -616,9 +656,10 @@ PII, and how a span marks a value that fails its format check, which V06 now rej
 
 Name and version; purpose; taxonomy with the tier source and its verification status; generation
 models, prompt versions and effort settings; persona, value and scenario generator versions; axis
-definitions and target proportions; OOD holdouts; validator pass rates; the audit numbers above; known
+definitions and target proportions; OOD holdouts; how labels were made (inline by the writing model,
+checked by validators, not correct by construction); validator pass rates; the audit numbers above; known
 limitations (synthetic, no real text, address era mix, low-support labels, format assumptions listed in
-`taxonomy.md`); license; contact.
+`taxonomy.md`, what the review leaves unchecked in §11); license; contact.
 
 ## 14. Worked examples
 
@@ -649,7 +690,7 @@ personas beside them. `selftest` converts and validates them, so they cannot dri
 | Release v0.1 splits | dev 900, test 800, test_ood 300 before the top-up (decided 2026-12-06); dev 956, test 923, test_ood 326 with it. Isolated by scenario only |
 | Secrets | Their own `SECRET` tag family, not PII; the 74 `NEG:otp` tags moved there (decided 2026-12-06) |
 | Bulk stage | Deferred until a classifier is built |
-| Human review scope in v0.1 | All test and test_ood records; dev records flagged by checks plus a 15% sample |
+| Human review scope in v0.1 | None up front: a disagreement review against the redactor on test and test_ood, then a live leak check; a blind random read before any public release (§11, decided 2026-12-11) |
 | Gemini-written seeds as exemplars for Claude bulk models | Yes; that is the point of two families |
 | Bank account numbers as sensitive tier | Sensitive, pending a legal reading of Article 4(1)(k) |
 | VNeID account login names | Under `OTHER_ID` (`basic`); Decree 356 Article 4(1)(i) lists them as sensitive — confirm with legal |

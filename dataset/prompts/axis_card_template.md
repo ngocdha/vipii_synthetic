@@ -43,8 +43,8 @@ output can be read, checked and, where needed, written by hand. Field meanings a
 | address_era | pre_2025, post_2025, both, na |
 | form_targets | any of complete, partial, masked, obfuscated, split |
 | negatives_required | any of hotline, amount, ref_id, non_dob_date, product_code, provider_org, place_name, name_as_word, placeholder; `otp` only on cards planned before prompt v3, where it is written as a secret |
-| secrets_required | fill cards only: any of otp, pin, cvv, card_expiry, password, api_key |
-| confusables_required | fill cards only: regex labels whose shape a look-alike in the record must copy (NATIONAL_ID, OLD_NATIONAL_ID, PHONE, CARD_NUMBER, PASSPORT, LICENSE_PLATE, DATE_OF_BIRTH) |
+| secrets_required | fill and top-up cards only: any of otp, pin, cvv, card_expiry, password, api_key |
+| confusables_required | fill and top-up cards only: regex labels whose shape a look-alike in the record must copy (NATIONAL_ID, OLD_NATIONAL_ID, PHONE, CARD_NUMBER, PASSPORT, LICENSE_PLATE, DATE_OF_BIRTH) |
 
 ## Scenario
 
@@ -249,7 +249,7 @@ other people in the scene; bulk messages end with exemplars.
 Write one record per item below, in order.
 
 Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE,
-personal: ... TAX_CODE, company: ... CARD_NUMBER: ...          <- seed stage only
+personal: ... TAX_CODE, company: ... CARD_NUMBER: ...          <- seed, fill and top-up
 
 ### Item ac-seed-000017
 Card:
@@ -331,12 +331,14 @@ the records at release.
 
 ## Seed plan
 
-`assets.py seed-plan` writes 400 cards to `seed/`, split evenly between the two seed models. Beyond
-the bulk sampling it guarantees: every axis value at least 10 times, every label in at least 15 cards,
-every non-complete form at least 20 times, at least one PII-free card for every format, and at least
-40 planted name collisions. A quarter of the cards go to the seed-test pools, with at least 40 that use
-no held-out value. `seed/coverage_report.md` shows what was reached. Meeting the label floors
-costs some PII-free share and a few value pairs, which the report lists.
+`assets.py seed-plan` wrote the 1,000 cards in `seed/`, split evenly between the two seed models
+(floors in `sampling.json` `seed_plan`). Beyond the bulk sampling it guarantees: every axis value at
+least 20 times, every label in at least 25 cards, every non-complete form at least 35 times, at least
+one PII-free card for every format, and at least 100 planted name collisions (199 were reached). A
+quarter of the cards go to the seed-test pools, with at least 100 that use no held-out value; release
+v0.1 ignores the pools (guideline §7). `seed/coverage_report.md` shows what was reached. Meeting the
+label floors costs some PII-free share and a few value pairs, which the report lists. The plan is
+frozen: do not rerun `seed-plan`.
 
 ## Fill plan
 
@@ -350,7 +352,9 @@ differs from the seed plan as follows:
   held, 10 of them PII-free) are in `assets/scenarios_fill.json`, each bound to a side. Its `overlay`
   adds rare labels to 16 scenarios of the frozen `assets/scenarios.json` and secret kinds to 21; the
   frozen file is not changed. The deal of the frozen scenarios ignores the new scenarios and the
-  overlay labels, so an edit to `scenarios_fill.json` does not move it.
+  overlay labels, so an edit to `scenarios_fill.json` does not move it. Eight more scenarios, marked
+  `topup` (`sc-fill-075`–`082`), serve only `fill_plan.py topup`, which wrote the 205 Fable cards in
+  `dataset/topup/` under the same rules.
 - Labels are dealt by shortfall against the support floors (§12 of the guideline), not by
   `label_quota_per_10k`, so the nine rare regex labels are upsampled. In dev and test every PII card
   takes one while any is short, and a scenario that lists two still-needed rare labels is much likelier,
