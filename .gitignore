@@ -13,3 +13,6 @@ dataset/assets/personas.jsonl
 
 # Claude Code personal settings; .claude/agents/ is tracked
 .claude/settings.local.json
+
+# Astra wave run logs, balances and session ids (dataset/tools/astra_wave.py)
+.astra_runs/

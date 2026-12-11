@@ -452,6 +452,8 @@ Order per model:
 
 #### Astra fill batches (120 batches / 359 cards)
 
+From Wave 13, each Astra wave runs with `dataset/tools/astra_wave.py` as [ASTRA_RUNBOOK.md](ASTRA_RUNBOOK.md) describes, from the launch prompt `Launch Astra fill wave <N>. Follow dataset/seed/ASTRA_RUNBOOK.md.` The runbook fixes the steps and the checks, so the orchestrating session no longer rebuilds them from earlier reports and scripts in `/tmp`.
+
 Astra has no waves: one fresh Codex agent per batch (§9.2), as many at a time as the quota allows, in batch order. Check each finished stretch with `wave_check.py check AstraYYYYMMDD <first> <last> --plan=dataset/fill`.
 
 | Range | Batches | Cards | Split | Status | Pass / Total |

@@ -26,7 +26,7 @@ Progress on 2026-12-06: Seed A has 441/500 records passing, Seed B 478/500 and S
 | `dataset/prompts/` | Label guide and system prompts for the seed, bulk and review stages. `rendered/*.txt` holds the versions you send |
 | `dataset/schema/` | Generator output schema, stored record schema, the taxonomy of 34 labels with their Layer 1 scope, and format rules |
 | `dataset/assets/` | Names, gazetteer, occupations, scenarios (frozen bank plus `scenarios_fill.json`), sampling targets |
-| `dataset/tools/` | `vipii.py` (render prompts, convert, validate), `assets.py` (Stage 0), `astra_plan.py`, `fill_plan.py` (Stage 1b), `wave_check.py` |
+| `dataset/tools/` | `vipii.py` (render prompts, convert, validate), `assets.py` (Stage 0), `astra_plan.py`, `fill_plan.py` (Stage 1b), `wave_check.py`, `astra_wave.py` (Astra fill waves, [runbook](dataset/seed/ASTRA_RUNBOOK.md)) |
 | `dataset/seed/` | Frozen seed plan: cards, personas, value packs, assignments, ready-to-send batches. See [its README](dataset/seed/README.md) |
 | `dataset/fill/` | The fill plan and `partition.json`, which puts every scenario on one side of the split |
 | `dataset/examples/` | Ten hand-written worked examples |
