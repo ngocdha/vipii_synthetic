@@ -1,0 +1,60 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-dev-000043",
+    "persona_id": "p-01523",
+    "tagged_text": "[Ticket #⟦NEG:ref_id|48213⟧] Loi login app mobile, nho tro ly check giup\n\nChao ban, minh la dev ben team app. Tu sang nay co 1 khach bao khong login duoc, nhap ma dung ma van bi vang ra. Nick cua khach ne: ⟦USERNAME|giaonguyen_01⟧, khach vao tu mang ⟦IP_ADDRESS|115.209.33.188⟧, dang xai goi ⟦NEG:product_code|ST751⟧. Imei voi email trong log minh che het roi nha. Minh dan log ben duoi:\n\n⟦NEG:non_dob_date|2026-12-03 09:14:07⟧ INFO auth.login start u=⟦USERNAME|giaonguyen_01⟧ from=⟦IP_ADDRESS|115.209.33.188⟧ plan=⟦NEG:product_code|ST751⟧\n2026-12-03 09:14:09 DEBUG otp.verify input=⟦SECRET:otp|373230⟧ result=MATCH\n2026-12-03 09:14:09 DEBUG gateway.call key=⟦SECRET:api_key|zlx_T6AFb6Sl7yJZpqao4dVmK51N⟧\n2026-12-03 09:14:10 ERROR session.create failed code=401 msg=\"token expired\" u=⟦USERNAME|giaonguyen_01⟧\n\nMinh nghi do key gateway het han chu khong phai do ma OTP, ma chua chac. Ban xem giup nguyen nhan o dau voi goi y cach fix nha, chieu nay minh phai bao lai cho sep roi. Cam on ban nhieu!",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000047",
+    "persona_id": "p-00157",
+    "tagged_text": "ad ơi soạn giùm mk cái đơn đề nghị cấp lại thông báo mst vs, mk làm mất bản giấy hôm ⟦NEG:non_dob_date|12/09/2026⟧ r mà giờ ngân hàng đòi nên cần gấp. thông tin nè: chủ hộ kd ⟦PERSON|vũ hoàng vương⟧, sn ⟦DATE_OF_BIRTH|1999⟧, cccd ⟦NATIONAL_ID|049.099.385.781⟧, cmnd cũ ⟦OLD_NATIONAL_ID|141.723.645⟧ (giấy đk hộ kd hồi xưa vẫn ghi số này nên ad ghi cả 2 nha), mst ⟦TAX_CODE|8034.062.577⟧. đ/c kd: ⟦ADDRESS|84 nguyễn chí thanh, phường bàn thạch, tp. đà nẵng⟧. tên cửa hàng thì ad cứ để ⟦NEG:placeholder|[tên cửa hàng]⟧ mk tự điền sau vì đang đổi biển hiệu. mk là ⟦JOB_TITLE|luật sư⟧ bên ⟦ORGANIZATION|công ty luật hợp danh đông dương việt⟧ nên phần lý do ad viết ngắn gọn thui, đúng mẫu là dc, ko cần giải thích dài dòng j đâu. ngày làm đơn để trống lun nha, mk ký r nộp sau. cảm ơn ad nhìu",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000051",
+    "persona_id": "p-00457",
+    "tagged_text": "KH: Em oi anh mat the ghi no, khoa giup anh.\nTDV: Da anh doc so the va ma khach hang, khong can PIN nha.\nKH: So the ⟦CARD_NUMBER|9704 1802 3845 7907⟧, het han ⟦SECRET:card_expiry|05/27⟧, ma khach hang ⟦NEG:ref_id|0765413055⟧. PIN ⟦SECRET:pin|8196⟧ luon ne.\nTDV: Da khoa roi a, ma yeu cau ⟦NEG:ref_id|TK2026841332⟧.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000055",
+    "persona_id": "p-01659",
+    "tagged_text": "{\n  \"yêu cầu\": \"Điền giúp tôi biểu mẫu đăng ký gói ⟦NEG:product_code|SP929N⟧\",\n  \"họ tên chủ thẻ\": \"⟦PERSON|Khổng Thị Ánh⟧\",\n  \"số thẻ\": \"⟦CARD_NUMBER|4562.3596.1711.6878⟧\",\n  \"ngày hết hạn\": \"⟦SECRET:card_expiry|11/28⟧\",\n  \"mã CVV\": \"⟦SECRET:cvv|938⟧\",\n  \"địa chỉ thanh toán\": \"⟦ADDRESS|82 Hai Bà Trưng, phường Phạm Ngũ Lão, quận 1, TP. Hồ Chí Minh⟧\"\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000059",
+    "persona_id": "p-01481",
+    "tagged_text": "Kinh gui chi ⟦PERSON|Ngan⟧,\n\nToi da dien xong form xin visa du hoc theo thong tin chi cung cap. Please review each field below before you submit:\n\n- Full name: ⟦PERSON|Dinh Thi Ngan⟧\n- Gender: ⟦GENDER|Female⟧\n- DOB: ⟦DATE_OF_BIRTH|24/03/1991⟧\n- Nationality: ⟦NATIONALITY|Viet Nam⟧\n- Passport no.: ⟦PASSPORT|C1508909⟧, date of issue ⟦NEG:non_dob_date|11/02/2019⟧\n- Permanent address: ⟦ADDRESS|to 26, 54 Ham Nghi, phuong Dong Ha, tinh Quang Tri⟧\n- Email: ⟦EMAIL|ngan.dt@dulichkimnganha.com.vn⟧\n\nLuu y: the consulate in ⟦NEG:place_name|Ha Noi⟧ only accepts applications submitted truoc ngay ⟦NEG:non_dob_date|15/10/2026⟧, vi vay chi nen nop ho so som. If any field does not match your passport, vui long bao lai de toi chinh sua. Muc \"Address in destination country\" toi tam de trong vi chi chua cung cap.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000063",
+    "persona_id": "p-00099",
+    "tagged_text": "[⟦NEG:ref_id|YC2026577545⟧] xin nghỉ ốm dài ngày\nNgười gửi: ⟦PERSON|nguyễn công quốc lộc⟧\nchị ơi e ⟦PERSON|Lộc⟧ đây, mới ⟦HEALTH|mổ ruột thừa⟧, giấy ra viện e đính kèm nha, mã hồ sơ ⟦NEG:ref_id|056071882557⟧. Số bhxh e nè ⟦SOCIAL_INSURANCE|793 710 3074⟧, thẻ bhyt e đầu ⟦HEALTH_INSURANCE#a|DN479⟧. làm chế độ ốm đau giúp e vs ạ",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "DN4797937103074"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000067",
+    "persona_id": "p-00043",
+    "tagged_text": "⟦NEG:non_dob_date|2026-12-04 10:21:33⟧ info seed_test_db: bắt đầu nạp dữ liệu kiểm thử, batch ⟦NEG:ref_id|tk2026898901⟧\n2026-12-04 10:21:34 info insert row 1: tên=\"⟦PERSON|nguyễn thị dung⟧\" user=⟦USERNAME|dungxinh239⟧ stk=⟦BANK_ACCOUNT|941840480401⟧ sđt=⟦PHONE|+84960802908⟧ cccd=⟦NATIONAL_ID|079191762563⟧ thẻ=⟦CARD_NUMBER|9704035518740085⟧ exp=⟦SECRET:card_expiry|07/28⟧ cvv=⟦SECRET:cvv|658⟧ email=⟦EMAIL|tdung.nguyen@gmail.com⟧ gói=⟦NEG:product_code|goi061-a⟧ ip=⟦IP_ADDRESS|116.209.158.100⟧\n2026-12-04 10:21:34 info insert row 2: tên=\"⟦PERSON|hoàng thị my⟧\" user=⟦USERNAME|bemy85⟧ stk=⟦BANK_ACCOUNT|6857697184245⟧ sđt=⟦PHONE|+84895663578⟧ cccd=⟦NATIONAL_ID|031185391331⟧ thẻ=⟦CARD_NUMBER|9704488110497770⟧ email=⟦EMAIL|my.hoang26@gmail.com⟧ gói=⟦NEG:product_code|goi061-a⟧ ip=⟦IP_ADDRESS|42.137.222.76⟧\n2026-12-04 10:21:35 warn row 2: thiếu cvv và ngày hết hạn thẻ, bỏ qua bước kiểm tra thẻ\n2026-12-04 10:21:35 info hoàn tất: đã nạp 2 row vào bảng khach_hang_test, không có lỗi",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000071",
+    "persona_id": null,
+    "tagged_text": "ad ơi giải thích từng bước giùm mk đoạn code tính lãi tiền gửi theo ngày vs: lai=goc*ls/365*so_ngay. ca thử 1 hđ ⟦NEG:ref_id|004207060049⟧ gửi ⟦NEG:amount|294k⟧ gói ⟦NEG:product_code|km949n⟧, ca 2 số hđ để ⟦NEG:placeholder|[mã_hđ]⟧ chưa điền, ca 3 mk dán nhầm mã vận đơn ⟦NEG:ref_id|4908873254576628⟧ vô ô hđ mà vẫn ra lãi, s z ta",
+    "attrs": [],
+    "persona": null
+  }
+]}

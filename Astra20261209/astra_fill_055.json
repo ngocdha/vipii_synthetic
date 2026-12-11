@@ -1,0 +1,41 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000032",
+      "persona_id": null,
+      "tagged_text": "to khai thay doi thong tin cu tru\nma phieu: ⟦NEG:ref_id|tk2026950023⟧\nngay in: ⟦NEG:non_dob_date|23/12/2026⟧\nho va ten: ⟦NEG:placeholder|........................⟧\ncccd: ⟦NEG:placeholder|................⟧\nnoi dung thay doi: ⟦NEG:placeholder|........................⟧\nhuong dan: ghi ro thong tin cu va thong tin moi.\ndoi chieu lo in:\nma yeu cau: ⟦NEG:ref_id|0329471199⟧\nma khach hang: ⟦NEG:ref_id|044663534⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000035",
+      "persona_id": "p-00683",
+      "tagged_text": "Con mik: ⟦PERSON|Trần Văn Minh Khải⟧, ⟦DATE_OF_BIRTH|03/08/2008⟧, ⟦PASSPORT|E73895524⟧. Học phí ⟦NEG:amount|856.000đ⟧ từ đuôi ⟦CARD_NUMBER#a|0035⟧ nè: ⟦CARD_NUMBER|4903 9025 4896 0035⟧, ⟦SECRET:card_expiry|10/31⟧, ⟦SECRET:cvv|215⟧. Check đc hok ạ?",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "4903902548960035"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000038",
+      "persona_id": "p-01629",
+      "tagged_text": "Người dân: Tôi là ⟦PERSON|Lê Mai Xuân⟧. Giấy phép lái xe số ⟦DRIVER_LICENSE#a|561156***779⟧ và đăng ký xe biển số ⟦LICENSE_PLATE|79-P6 650.71⟧ đã tích hợp mà ứng dụng định danh chưa hiện.\nTổng đài ⟦NEG:hotline|18009056⟧: Chị đọc giúp tôi mã vận đơn trả giấy tờ, rồi nhập số định danh theo hướng dẫn nhé.\nNgười dân: Dạ, ⟦NEG:ref_id|5694743477886990⟧.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "561156025779"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

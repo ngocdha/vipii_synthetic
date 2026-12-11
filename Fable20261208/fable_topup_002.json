@@ -1,0 +1,64 @@
+{"records": [
+  {
+    "axis_card_id": "ac-topup-dev-000006",
+    "persona_id": "p-00314",
+    "tagged_text": "cô ơi e ba bé ⟦PERSON|Thư⟧ 5A3 nè, cô gia hạn bảo hiểm giúp bé vs nha\n⟦PERSON|Ngô Xuân Thư⟧ ⟦DATE_OF_BIRTH|09/04/2015⟧, ⟦SOCIAL_INSURANCE|144-302-9282⟧/⟦HEALTH_INSURANCE|HS4141443029282⟧\ntrên vssid nó hiện ⟦HEALTH_INSURANCE#a|HS414******9282⟧ á cô, k bít đúng hok\ne ck ⟦NEG:amount|30.100.000 VND⟧ học phí r nha, số hđ ⟦NEG:ref_id|0381438802⟧\ncần j cô ới e ⟦PHONE|086-206-0337⟧ nha",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "HS4141443029282"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000010",
+    "persona_id": "p-01543",
+    "tagged_text": "Minh da soan don khieu nai dua tren thong tin ban gui, ban xem lai roi gui cho bo phan ho tro cua ⟦NEG:provider_org|Garena⟧ nhe:\n\nKinh gui: Bo phan Cham soc khach hang ⟦NEG:provider_org|Garena⟧\n\nToi ten la ⟦PERSON|Bui Van Hiep⟧, chu TK game ⟦USERNAME|behiep10⟧. Ngay ⟦NEG:non_dob_date|02/12/2026⟧ TK cua toi bi khoa voi ly do \"su dung phan mem thu ba\", trong khi toi chi choi tren mot may duy nhat va khong cai bat ky cong cu gian lan nao.\n\nThong tin de doi chieu:\n- TK: ⟦USERNAME|behiep10⟧\n- Chu TK: ⟦PERSON|Bui Van Hiep⟧\n- IP dang nhap gan nhat: ⟦IP_ADDRESS|116.140.42.219⟧\n- ID thiet bi: ⟦DEVICE_ID|4c9e17a2b85f30d6⟧\n- Ma YC ho tro da gui: ⟦NEG:ref_id|YC2026490960⟧\n\nKinh de nghi quy cong ty kiem tra lai lich su dang nhap va mo khoa TK cho toi. Toi xin cam on.\n\nLuu y: ban chua gui email dang ky nen minh chua dien muc do, ban nho bo sung truoc khi gui nhe.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000011",
+    "persona_id": "p-00261",
+    "tagged_text": "shop ơi e ⟦PERSON|sơn⟧ thuê xe tự lái nè, mã yc ⟦NEG:ref_id|0398409383⟧ á. bằng lái e ⟦DRIVER_LICENSE|110184085588⟧, cc e ⟦NATIONAL_ID|011098796972⟧ nha, số đt e nhắn sau dduowcj hok. e nhận xe ⟦NEG:non_dob_date|23/01/2026⟧, xe giao e biển ⟦LICENSE_PLATE|27b-096.87⟧ đúng k shop, app chuwa thấy cập nhật j hết",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000012",
+    "persona_id": "p-01246",
+    "tagged_text": "⟦NEG:non_dob_date|2026-11-27 22:41:07⟧ WARN audit: tên đăng nhập ⟦USERNAME|hau0281⟧ (⟦PERSON|Nguyễn Ngọc Hậu⟧) opened case file ⟦NEG:ref_id|HS-2026-0457⟧ ngoài giờ làm việc, địa chỉ IP ⟦IP_ADDRESS|115.176.241.14⟧, device model ⟦NEG:product_code|KM403K⟧\n⟦NEG:non_dob_date|2026-11-27 22:41:09⟧ INFO audit: access flagged as sensitive, đã gửi cảnh báo tới tên đăng nhập ⟦USERNAME|nguyennga.2002⟧ (⟦PERSON|Nguyễn Thị Nga⟧)",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000014",
+    "persona_id": "p-01766",
+    "tagged_text": "Subject: Hỏi về hồ sơ xin giấy xác nhận tình trạng hôn nhân nộp online\n\nDạ em chào anh chị bộ phận một cửa ⟦NEG:provider_org|UBND phường Tân Định⟧ ạ,\n\nEm nộp hồ sơ xin giấy xác nhận tình trạng hôn nhân trên Cổng Dịch vụ công hôm ⟦NEG:non_dob_date|17/11/2026⟧ để làm thủ tục đăng ký kết hôn với người nước ngoài, mà tới giờ vẫn chưa thấy ai check ạ. Căn cước em đang chờ cấp lại nên trong form em điền passport no. ⟦PASSPORT|E58607152⟧ thay cho giấy tờ tùy thân, không biết vậy có được không anh chị nhỉ. Nếu cần bổ sung bản scan gì thì anh chị báo em sớm nha, tại bên lãnh sự họ cho deadline tới cuối tháng này thôi ạ.\n\nEm cảm ơn anh chị nhiều ạ.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000015",
+    "persona_id": "p-00220",
+    "tagged_text": "{\n  \"loai_phieu\": \"phieu thong tin nhan su moi\",\n  \"ngay_lap\": \"⟦NEG:non_dob_date|13/04/2026⟧\",\n  \"don_vi\": \"⟦ORGANIZATION|cong ty cp ha tang mang thien long⟧\",\n  \"f1\": \"⟦PERSON|nguyen hue⟧\",\n  \"f2\": \"⟦DATE_OF_BIRTH|20/06/1986⟧\",\n  \"f3\": \"⟦NATIONAL_ID|082 186 256 990⟧\",\n  \"f4\": \"⟦NEG:non_dob_date|20/01/2020⟧\",\n  \"f5\": \"⟦SOCIAL_INSURANCE|825 205 1466⟧\",\n  \"f6\": \"⟦HEALTH_INSURANCE|dn4828252051466⟧\",\n  \"f7\": \"⟦NEG:provider_org|benh vien da khoa buu dien⟧\",\n  \"f8\": \"⟦EMAIL|hue.nguyen@yahoo.com⟧\",\n  \"f9\": \"⟦USERNAME|hue.nguyen16⟧\",\n  \"ghi_chu\": \"nhân viên mới nhận việc tại văn phòng ⟦NEG:place_name|tp. hồ chí minh⟧, đề nghị phòng nhân sự đăng ký tham gia bảo hiểm từ tháng 5; thẻ cũ còn hạn đến hết quý 2.\",\n  \"tiep_nhan\": {\"f1\": \"⟦PERSON|tong thi oanh⟧\", \"f9\": \"⟦USERNAME|oanh.tong46⟧\"}\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000016",
+    "persona_id": "p-00358",
+    "tagged_text": "Dưới đây là thông tin tôi trích được từ hợp đồng lao động số ⟦NEG:ref_id|HD2026068696⟧ mà bạn đã dán:\n\n```json\n{\n  \"ho_ten\": \"⟦PERSON|Trần Thị Yên⟧\",\n  \"chuc_danh\": \"⟦JOB_TITLE|Giám đốc⟧\",\n  \"luong_co_ban\": \"⟦FINANCIAL_INFO|62.000.000 đồng⟧/tháng\",\n  \"mst\": \"⟦NATIONAL_ID+TAX_CODE|010-186-077-342⟧\",\n  \"ma_bhxh\": \"⟦SOCIAL_INSURANCE|754-728-5391⟧\"\n}\n```\n\nMột số lưu ý khi đối chiếu:\n- MST của bà ⟦PERSON|Yên⟧ gồm 12 chữ số, trùng với số định danh cá nhân theo quy định áp dụng từ ⟦NEG:non_dob_date|01/07/2025⟧; tôi giữ nguyên cách viết có gạch nối như trong bản quét.\n- Tại trang ký, số BHXH bị mờ, chỉ đọc được 4 số cuối ⟦SOCIAL_INSURANCE#a|5391⟧, khớp với mã ghi ở Điều 1.\n- Khoản ⟦NEG:amount|918.000đ⟧ tại Điều 5 là chi phí khám sức khỏe đầu vào do công ty thanh toán, không phải tiền lương nên tôi không đưa vào JSON.\n\nBạn nên kiểm tra lại với bản gốc trước khi nhập vào hồ sơ.",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "7547285391"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000017",
+    "persona_id": "p-01059",
+    "tagged_text": "Bạn ơi soạn giúp mình đơn xin cấp lại thông báo mã số thuế hộ kinh doanh nha. Mình là ⟦PERSON|Nguyễn Mạnh Bảo⟧, số thuế với cmt cũ nè ⟦TAX_CODE|8604.801.575⟧/⟦OLD_NATIONAL_ID|051.859.826⟧ cấp ⟦NEG:non_dob_date|07/10/2010⟧, app eTax thì hiện có ⟦TAX_CODE#a|8604.***.575⟧ thui. Tên shop để ⟦NEG:placeholder|[tên cửa hàng]⟧, mình fill sau nha.",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "8604801575"}
+    ],
+    "persona": null
+  }
+]}

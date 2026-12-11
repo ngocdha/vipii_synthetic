@@ -1,0 +1,63 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-test-000374",
+    "persona_id": null,
+    "tagged_text": "Tuyển sales ⟦NEG:place_name|Đà Nẵng⟧, phụ cấp ⟦NEG:amount|590k⟧, hạn ⟦NEG:non_dob_date|21/02/2026⟧, hotline ⟦NEG:hotline|19006442⟧.\nMa khach hang ⟦NEG:ref_id|110778046⟧, ma tra cuu hoa don ⟦NEG:ref_id|3437490250873509⟧ khong phai ho so.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000380",
+    "persona_id": "p-00434",
+    "tagged_text": "c oi e nghi viec tu ⟦NEG:non_dob_date|25/10/2026⟧ r ma toi h van chua thay cty chot so bao hiem cho e. e dang can lam ho so tro cap that nghiep, deadline nop co 3 thang ke tu ngay nghi nen e hoi gap a. c check giup e vs nha, ⟦NATIONAL_ID+SOCIAL_INSURANCE|011-202-370-893⟧ do c, h ngta tra theo day so nay lun chu ko can ma cu nua. e ve que r, ve xe len cty mat ⟦NEG:amount|550k⟧ lan nen chot xong c ship chuyen phat giup e dc ko, phi e chiu. stk vs mail ca nhan e gui sau nha, h e dang ko cam may. co j thieu c nhan e bit de e bo sung lun. e cam on c nhiu",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000382",
+    "persona_id": "p-01302",
+    "tagged_text": "⟦PERSON|Hường⟧: ⟦PERSON|Huyền⟧ ơi, can you order giúp chị cái serum nhé, total ⟦NEG:amount|616.000đ⟧. Thẻ JCB: ⟦CARD_NUMBER|3537 1584 1327 3451⟧, exp ⟦SECRET:card_expiry|05/27⟧, CVV ⟦SECRET:cvv|685⟧.\n⟦PERSON|Huyền⟧: Ok chị, em checkout rồi, bank just sent an OTP, đọc em với.\n⟦PERSON|Hường⟧: OTP ⟦SECRET:otp|1711 7804⟧ em nhé.\n⟦PERSON|Huyền⟧: Done, payment went through, thẻ đuôi ⟦CARD_NUMBER#a|3451⟧ charged rồi.",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "3537158413273451"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000385",
+    "persona_id": "p-01166",
+    "tagged_text": "Toi da ra soat ban thao don khoi kien, xin gui lai phan thong tin nguyen don da chinh loi chinh ta va bo cuc:\n\n1. Nguyen don: ⟦ORGANIZATION|Cong ty Co phan Thiet bi Y te Minh Long⟧, ma so thue ⟦TAX_CODE#a|3186054839⟧, dia chi tru so: ⟦ADDRESS#b|so 320 ngo 206 Kim Dong, phuong Hoang Liet, quan Hoang Mai, Ha Noi⟧.\n2. Nguoi dai dien theo phap luat: ba ⟦PERSON|Nguyen Gia Quyen⟧, nghe nghiep ⟦JOB_TITLE|ky su xay dung⟧, ma so thue ca nhan ⟦TAX_CODE|8608826813⟧, thuong tru tai ⟦ADDRESS|so 250 duong Vo Nguyen Giap, xa San Thang, thanh pho Lai Chau, tinh Lai Chau⟧; dia chi thu dien tu: ⟦EMAIL|quyen.ng@thietbiyteminhlong.vn⟧.\n3. Chung cu kem theo: ma hoa don ⟦NEG:ref_id|0870324285⟧ thanh toan qua ⟦NEG:provider_org|Techcombank⟧ va to khai so ⟦NEG:ref_id|TK2026134166⟧.\n\nLuu y: toi da sua loi chinh ta (tru xo thanh tru so), viet hoa thong nhat ten cong ty va tach rieng muc chung cu; noi dung va so lieu giu nguyen nhu ban goc.",
+    "attrs": [
+      {"ref": "a", "form": "complete", "disclosed": true, "owner": "org", "normalized": null},
+      {"ref": "b", "form": "complete", "disclosed": true, "owner": "org", "normalized": null}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000388",
+    "persona_id": "p-01526",
+    "tagged_text": "tiêu đề: cho khách nước ngoài thuê biệt thự ở ⟦NEG:place_name|phú quốc⟧\nnội dung: chào em, anh muốn đưa căn biệt thự vào cho thuê theo hợp đồng số ⟦NEG:ref_id|067307125120⟧ nhé. mã số thuế của anh là ⟦TAX_CODE|8011914828⟧, giấy tờ chủ sở hữu với tài khoản nhận tiền anh gửi sau nha.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000391",
+    "persona_id": "p-00323",
+    "tagged_text": "Khách hàng: Chào em, chị là ⟦PERSON|Phan Khánh Trang⟧. Chị đang chuyển ⟦NEG:amount|781k⟧ học phí cho con trên ⟦NEG:name_as_word|trang web⟧ ngân hàng điện tử thì nhập mã OTP bị báo sai, giờ giao dịch đang treo.\nNhân viên: Dạ em chào chị ⟦PERSON|Trang⟧. Chị cho em xin số thẻ và SĐT đăng ký để em kiểm tra ạ.\nKhách hàng: Số thẻ ⟦CARD_NUMBER|4054 6224 4946 1613⟧, SĐT ⟦PHONE|0363145025⟧ em nhé. Mã chị nhận được là ⟦SECRET:otp|714022⟧, chị gõ đúng vậy mà vẫn báo lỗi.\nNhân viên: Dạ, mã OTP chỉ có hiệu lực 2 phút nên mã ⟦SECRET:otp|714022⟧ đã hết hạn rồi ạ, lần sau chị đừng gửi mã cho ai kể cả nhân viên nhé. Chị ⟦PERSON|Trang⟧ tải lại ⟦NEG:name_as_word|trang web⟧, tạo lệnh mới rồi nhập mã mới giúp em. Nếu vẫn lỗi em sẽ gọi lại SĐT ⟦PHONE|0363.145.025⟧ cho chị.\nKhách hàng: Ừ được rồi, cảm ơn em.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000397",
+    "persona_id": "p-00087",
+    "tagged_text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\n\nĐƠN KHIẾU NẠI\nV/v: quyết định tạm giữ giấy phép lái xe ngày ⟦NEG:non_dob_date|01/05/2026⟧\n\nKính gửi: Trưởng phòng Cảnh sát giao thông Công an tỉnh Nghệ An\n\nI. CLIENT INFO\nFull name: ⟦PERSON|HUYNH VAN DUC⟧\nAddress: ⟦ADDRESS|to 23, 177 Le Loi, phuong Le Loi, thanh pho Vinh, tinh Nghe An⟧\nDriver license No.: ⟦DRIVER_LICENSE|4002 5896 2852⟧\nPlate No.: ⟦LICENSE_PLATE|37-B7 172.64⟧\n\nII. NỘI DUNG KHIẾU NẠI\nTheo biên bản vi phạm số ⟦NEG:ref_id|0038214/BB-VPHC⟧, ông ⟦PERSON|HUỲNH VĂN ĐỨC⟧ bị tạm giữ giấy phép lái xe vì lỗi vượt đèn đỏ. Tuy nhiên, dữ liệu camera cho thấy xe của thân chủ tôi đã qua vạch dừng khi đèn còn vàng. Thân chủ cũng đã nộp phí lưu giữ hồ sơ ⟦NEG:amount|96.000đ⟧ nhưng chưa nhận được biên lai. Tôi đề nghị Quý cơ quan hủy quyết định nêu trên, trả lại giấy phép và trả lời bằng văn bản trong thời hạn luật định.\n\nLUẬT SƯ ĐƯỢC ỦY QUYỀN\n(Ký, ghi rõ họ tên)",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000400",
+    "persona_id": "p-01802",
+    "tagged_text": "Hi, mình là ⟦PERSON|Trang⟧, làm ⟦JOB_TITLE|freelancer⟧. Can you double-check số liệu quyết toán thuế for my income từ thiết kế ⟦NEG:name_as_word|trang web⟧? MST ⟦NATIONAL_ID+TAX_CODE|056.171.801.480⟧, mã hồ sơ ⟦NEG:ref_id|002311196125⟧, total revenue 2025 là ⟦FINANCIAL_INFO|186 triệu⟧, tiền về STK ⟦NEG:provider_org|Agribank⟧ ⟦BANK_ACCOUNT|0174.534.425.863⟧. Thanks nha!",
+    "attrs": [],
+    "persona": null
+  }
+]}

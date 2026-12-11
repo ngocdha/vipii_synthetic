@@ -1,0 +1,64 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-test-000163",
+    "persona_id": "p-00200",
+    "tagged_text": "2026-03-14 09:12:41 INFO [cskh-hoantien] Người xử lý ⟦PERSON|Nguyễn Thế Long⟧ mở phiếu hoàn tiền cho đơn hàng đã hủy, mã giao dịch ⟦NEG:ref_id|HD2026587072⟧\n2026-03-14 09:12:43 INFO [cskh-hoantien] ho ten khach hang=⟦PERSON|Bui Tu Diep⟧; dia chi IP dang nhap=⟦IP_ADDRESS|27.139.138.107⟧\n2026-03-14 09:12:58 INFO [cskh-hoantien] phuong thuc hoan=the noi dia ⟦NEG:provider_org|VIB⟧; so the=⟦CARD_NUMBER#a|9704 41** **** 3660⟧; ngay het han=⟦SECRET:card_expiry|01/28⟧\n2026-03-14 09:13:05 WARN [cskh-hoantien] Thư điện tử của khách hàng chưa được xác minh, chuyển sang gửi thông báo qua ứng dụng\n2026-03-14 09:13:20 INFO [cskh-hoantien] Số tiền hoàn ⟦NEG:amount|585.000đ⟧, trạng thái: chờ ngân hàng xử lý, dự kiến 5-7 ngày làm việc\n2026-03-14 09:14:02 INFO [cskh-hoantien] Ghi chú: đã gọi xác nhận với khách hàng ⟦PERSON|Bùi Tú Diệp⟧, khách đồng ý nhận hoàn về thẻ đã thanh toán\n2026-03-14 09:14:09 INFO [cskh-hoantien] Đóng phiếu, mã giao dịch ⟦NEG:ref_id|HD2026587072⟧, người xử lý: ⟦PERSON|Nguyễn Thế Long⟧",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "9704412556753660"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000166",
+    "persona_id": "p-00538",
+    "tagged_text": "ad ơi cho mk hỏi xíu nha, mk đang đóng học phí kỳ 1 cho bé nhà mk đi ⟦NEG:place_name|melbourne⟧ theo số hợp đồng ⟦NEG:ref_id|054214413751⟧ mà hệ thống cứ báo lỗi hoài z, ko bít bị j nữa. thẻ tín dụng mk nhập đúng hết r nè, hết hạn ⟦SECRET:card_expiry|06/29⟧, cvv ⟦SECRET:cvv|051⟧, mà bấm thanh toán xong nó quay vòng vòng r out lun. phí xử lý ⟦NEG:amount|719k⟧ thì trừ r mà học phí thì chưa đc. vp tuyển sinh kêu deadline là thứ 6 tuần này nên mk lo quá à. ad check giúp mk vs nha, cần đối chiếu ng đóng tiền thì số hc của mk là ⟦PASSPORT|c4068552⟧ nè. có j ad nhắn lại mk sớm nha, mk cảm ơn nhìu",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000169",
+    "persona_id": "p-00780",
+    "tagged_text": "{\n  \"ho_ten\": \"⟦PERSON|Hua Duc Phong⟧\",\n  \"ngay_sinh\": \"⟦DATE_OF_BIRTH|08/02/1989⟧\",\n  \"so_chung_minh_nhan_dan\": \"⟦OLD_NATIONAL_ID|235.945.352⟧\",\n  \"so_can_cuoc_cong_dan\": null,\n  \"ma_so_bao_hiem_xa_hoi\": \"⟦SOCIAL_INSURANCE|0170.076.987⟧\",\n  \"goi_bao_hiem_bo_sung\": \"⟦NEG:product_code|ST974-A⟧\",\n  \"ghi_chu\": \"Ho so con ghi so chung minh nhan dan 9 so, cho cap nhat so can cuoc. Da doi chieu ma so bao hiem xa hoi, 4 so cuoi ⟦SOCIAL_INSURANCE#a|6987⟧ khop.\"\n}",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "0170076987"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000172",
+    "persona_id": "p-00711",
+    "tagged_text": "LAST WILL AND TESTAMENT - TESTATOR INFORMATION FORM\nFile no.: ⟦NEG:ref_id|TK2026871886⟧\nFull name: ⟦PERSON|VO VAN VUONG⟧\nAge: ⟦AGE|65⟧\nGender: ⟦GENDER|Male⟧\nNationality: ⟦NATIONALITY|Vietnamese⟧\nReligion: ⟦RELIGION|Phat giao⟧\nID no. (first 6 digits): ⟦NATIONAL_ID#a|079061⟧\nID no. (last 6 digits): ⟦NATIONAL_ID#a|098247⟧\nFormer ID no. (9 digits, as printed on the land title): ⟦OLD_NATIONAL_ID|108674898⟧\nPermanent address: ⟦ADDRESS|297/8 No Trang Long, phuong 25, quan Binh Thanh, TP. Ho Chi Minh⟧\nEmail: ⟦EMAIL|vuongvvo1961@gmail.com⟧\nBequest: The testator leaves one part of his residential land in ⟦NEG:place_name|Hoc Mon⟧ to the pagoda where he has worshipped for many years. The remaining part passes to his children in equal shares.\nNotarization fee: paid by bank transfer, transaction no. ⟦NEG:ref_id|077188721257⟧\nDeclaration: I make this will voluntarily and in sound mind.",
+    "attrs": [
+      {"ref": "a", "form": "split", "disclosed": true, "owner": "person", "normalized": "079061098247"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000175",
+    "persona_id": "p-01025",
+    "tagged_text": "Dạ chào anh chị, em đăng ký chạy giao hàng cho ⟦NEG:provider_org|Shopee⟧ khu ⟦NEG:place_name|Cầu Giấy⟧ mà hồ sơ ⟦NEG:ref_id|DH2026157008⟧ báo thiếu thông tin, em gửi lại ở đây luôn nha. ảnh bằng lái với cà vẹt xe em tải đủ 2 mặt lên ứng dụng rồi đó ạ, anh chị xem giúp em có bị mờ không.\n⟦PERSON|tạ văn hiệp⟧, ⟦GENDER|nam⟧, ⟦AGE|37⟧t\n⟦NATIONAL_ID|006089172982⟧\n⟦DRIVER_LICENSE|010227745960⟧\n⟦LICENSE_PLATE|29K-155.84⟧ (wave đỏ)\n⟦PHONE|+84 979 836 168⟧, gọi không được thì nhắn tin giúp em ạ\nAnh ⟦PERSON|Quân⟧ ⟦JOB_TITLE|tổ trưởng kho⟧ giới thiệu em qua, ảnh dặn ghi tên ảnh vô mục người giới thiệu mà em tìm không thấy mục đó đâu. anh chị duyệt sớm giúp để tuần sau em nhận đơn nha, em ⟦PERSON|Hiệp⟧ cảm ơn ạ",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000181",
+    "persona_id": "p-01257",
+    "tagged_text": "⟦PERSON|Huyền⟧: C ơi e nghỉ bên cũ từ ⟦NEG:non_dob_date|10/01/2026⟧ r mà sổ BHXH chưa chốt, still pending on app, k hỉu lun\nHR: E gửi tên vs mã BHXH, I'll check now nha\n⟦PERSON|Huyền⟧: Dạ ⟦PERSON|Hồ Thị Phương Huyền⟧, mã BHXH ⟦SOCIAL_INSURANCE|1917.471.360⟧, sn ⟦DATE_OF_BIRTH|23/09/2002⟧ ạ. Pls update giúp e, new company hối r",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000184",
+    "persona_id": null,
+    "tagged_text": "Ticket ⟦NEG:ref_id|#4471⟧ - Hoi phi cong chung\nTrang thai: mo\nAd oi, ho so ⟦NEG:ref_id|227788637⟧ cong chung hop dong mua ban nha, bang niem yet ghi goi ⟦NEG:product_code|SP555-A⟧ phi ⟦NEG:amount|10.200.000 VND⟧ ma hoa don tinh cao hon. Minh chuyen khoan qua ⟦NEG:provider_org|Vietcombank⟧ roi, ma tra cuu hoa don ⟦NEG:ref_id|6851581222669487⟧. Check lai giup minh nha.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000187",
+    "persona_id": null,
+    "tagged_text": "tuan,den_ngay,don_vi,ho_so_tiep_nhan,ho_so_da_giai_quyet,ho_so_qua_han,ma_ho_so_qua_han_lau_nhat,ma_hoa_don_le_phi,le_phi_hoan_tra,ma_yeu_cau_xuat,ghi_chu\n20,⟦NEG:non_dob_date|15/05/2026⟧,⟦NEG:place_name|phường hoa lư⟧,386,381,0,,⟦NEG:ref_id|0883916877⟧,0đ,⟦NEG:ref_id|yc2026171010⟧,giải quyết đúng hạn toàn bộ hồ sơ trong tuần\n20,⟦NEG:non_dob_date|15/05/2026⟧,⟦NEG:place_name|xa gia vien⟧,174,169,1,⟦NEG:ref_id|002304100958⟧,⟦NEG:ref_id|0883916891⟧,0đ,⟦NEG:ref_id|yc2026171010⟧,con mot ho so dat dai cho bo sung giay to\n20,⟦NEG:non_dob_date|15/05/2026⟧,⟦NEG:place_name|phường tam điệp⟧,243,243,0,,⟦NEG:ref_id|0883916902⟧,⟦NEG:amount|30.000đ⟧,⟦NEG:ref_id|yc2026171010⟧,hoàn lệ phí một hồ sơ chứng thực nộp trùng\n20,⟦NEG:non_dob_date|15/05/2026⟧,⟦NEG:place_name|xa yen mo⟧,129,121,0,,⟦NEG:ref_id|0883916905⟧,0đ,⟦NEG:ref_id|yc2026171010⟧,tam ngung tiep nhan chieu thu sau de bao tri he thong\n21,⟦NEG:non_dob_date|22/05/2026⟧,⟦NEG:place_name|phường hoa lư⟧,412,398,2,⟦NEG:ref_id|002304101306⟧,⟦NEG:ref_id|0883916920⟧,⟦NEG:amount|54.000đ⟧,⟦NEG:ref_id|yc2026171010⟧,hai hồ sơ hộ tịch quá hạn đã gửi thư xin lỗi\n21,⟦NEG:non_dob_date|22/05/2026⟧,⟦NEG:place_name|xa gia vien⟧,188,185,0,,⟦NEG:ref_id|0883916933⟧,0đ,⟦NEG:ref_id|yc2026171010⟧,da giai quyet xong ho so ton tuan truoc\n21,⟦NEG:non_dob_date|22/05/2026⟧,⟦NEG:place_name|phường tam điệp⟧,251,247,0,,⟦NEG:ref_id|0883916941⟧,0đ,⟦NEG:ref_id|yc2026171010⟧,bốn hồ sơ chuyển sang tuần sau vẫn trong hạn\n21,⟦NEG:non_dob_date|22/05/2026⟧,⟦NEG:place_name|xa yen mo⟧,137,137,0,,⟦NEG:ref_id|0883916956⟧,0đ,⟦NEG:ref_id|yc2026171010⟧,khong co ho so qua han",
+    "attrs": [],
+    "persona": null
+  }
+]}

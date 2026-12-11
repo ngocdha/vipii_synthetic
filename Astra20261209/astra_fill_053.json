@@ -1,0 +1,40 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000012",
+      "persona_id": null,
+      "tagged_text": "Mn ơi, trích quy chế cho dễ hỉu nè: “Kết quả học tập và kết quả rèn luyện của học kỳ xét học bổng đều phải từ loại khá trở lên.” That gets you on the list, it doesn't guarantee a scholarship. Điểm rèn luyện thì cộng theo từng mục có minh chứng, mục nào vượt trần chỉ tính tới trần thui nha. Vd trong phụ lục có ca trực hội sách: ⟦NEG:product_code|50B2778⟧ là mã kệ trên phiếu bàn giao, còn ⟦NEG:ref_id|3500758192046539⟧ là mã giao dịch của khoản bán sách ⟦NEG:amount|240.000đ⟧ qua ⟦NEG:provider_org|MoMo⟧. It's the shift that counts, not the money :)) Up phiếu có xác nhận ca trực chứ đừng up mỗi biên lai nhe. Lỡ gửi nhầm thì sua truoc ngay ⟦NEG:non_dob_date|16/08/2026⟧, k đổi file dc thì alo ⟦NEG:hotline|19008287⟧ nha",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000015",
+      "persona_id": "p-01758",
+      "tagged_text": "chủ đề: nhờ kiểm tra lượt đăng nhập lạ\n\nchào anh chị, tên đăng nhập của em là ⟦USERNAME|hau_dn80⟧. tối qua em đang ngủ mà sàn lại báo có lượt đăng nhập mới, trong thông báo ghi địa chỉ ip ⟦IP_ADDRESS|123.93.30.47⟧ và mã thiết bị ⟦DEVICE_ID|86836734.930609.6⟧. trước đó em còn nhận được mã xác thực ⟦SECRET:otp|239027⟧ dù chẳng yêu cầu gì ạ. em đã đổi mật khẩu cũ ⟦SECRET:password|bienxanh*5286⟧ rồi, nhờ anh chị đăng xuất giúp em khỏi thiết bị lạ nhé. em thấy có cả hóa đơn ⟦NEG:ref_id|hd2026431872⟧, trên biên lai ghi mã giao dịch ⟦NEG:ref_id|052303438382⟧ mà em không đặt mua. nếu cần đối chiếu anh chị gọi giúp em theo số điện thoại ⟦PHONE|0584.095.875⟧ ạ.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000018",
+      "persona_id": "p-00712",
+      "tagged_text": "Theo sao kê của ông ⟦PERSON|Trần Thanh Bình⟧ (STK/đuôi thẻ: ⟦BANK_ACCOUNT|408758894⟧/⟦CARD_NUMBER#a|2321⟧), trong tháng có hai nhóm phát sinh chi tiêu:\n- Mua sắm: một lần thanh toán ⟦NEG:amount|913.000đ⟧ cho hóa đơn ⟦NEG:ref_id|HD2026043875⟧.\n- Đi lại: một lần mua vé xe, giá ⟦NEG:amount|86.000đ⟧.\n\nMỗi nhóm chỉ có một giao dịch nên số tiền trên cũng là tổng chi của từng nhóm. Tôi không cộng số dư cuối kỳ ⟦FINANCIAL_INFO|7.462.800đ⟧ vào chi tiêu. Dòng có STK ⟦BANK_ACCOUNT#b|701946825⟧ thuộc phần ví dụ hướng dẫn đọc sao kê, không phải giao dịch của ông.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "4587643239842321"
+        },
+        {
+          "ref": "b",
+          "form": "complete",
+          "disclosed": false,
+          "owner": "person",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

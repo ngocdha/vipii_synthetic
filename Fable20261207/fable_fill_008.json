@@ -1,0 +1,67 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-dev-000185",
+    "persona_id": "p-01221",
+    "tagged_text": "Người dùng: Bản án cũ của em nè: bị cáo ⟦PERSON|Ngô Thị Kiều Hậu⟧, cm cũ ⟦OLD_NATIONAL_ID|236 341 409⟧, cc mới em ⟦NATIONAL_ID|001198238618⟧, ⟦CRIMINAL_RECORD|trộm cắp tài sản⟧, ⟦CRIMINAL_RECORD|9 tháng tù treo⟧. Mã tra cứu ⟦NEG:ref_id|TK2026755787⟧. Xin việc có bị ảnh hưởng không ạ?\nTrợ lý: Chào ⟦PERSON|Hậu⟧, đủ thời hạn thì được xoá án tích nhé.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000193",
+    "persona_id": "p-01409",
+    "tagged_text": "student_name,passport_no,hi_card_prefix,hi_card_number,host_city,term\n⟦PERSON|Nguyễn Như Hương⟧,⟦PASSPORT|C3095663⟧,⟦HEALTH_INSURANCE#a|SV431⟧,⟦HEALTH_INSURANCE#a|3163571291⟧,⟦NEG:place_name|Osaka⟧,Spring 2027\n⟦PERSON|Nguyễn Anh Thuận⟧,⟦PASSPORT|E41620639⟧,,,⟦NEG:place_name|Busan⟧,Spring 2027",
+    "attrs": [
+      {"ref": "a", "form": "split", "disclosed": true, "owner": "person", "normalized": "SV4313163571291"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000197",
+    "persona_id": "p-00519",
+    "tagged_text": "Nhat ky nhac no the tin dung qua han\nDon vi lap: Phong Thu hoi no, ⟦NEG:provider_org|HDBank⟧\n\nKhach hang: Ong ⟦PERSON|Le Ngoc Quang⟧\nSo the tin dung: ⟦CARD_NUMBER|4612715287177120⟧\nSo dien thoai: ⟦PHONE|0854047981⟧\nDia chi thuong tru: ⟦ADDRESS|P.609 toa B5, so 11 Hoang Quoc Viet, phuong Yen Hoa, Ha Noi⟧\nNoi lam viec: ⟦ORGANIZATION|Cong ty CP Go Truong Son Xanh⟧\nDu no qua han: ⟦FINANCIAL_INFO|38.450.000 dong⟧, han muc the ⟦FINANCIAL_INFO|60.000.000 dong⟧, han thanh toan ⟦NEG:non_dob_date|11/10/2026⟧, phi cham tra ⟦NEG:amount|968.000d⟧.\n\nDien bien xu ly:\n1. Ngay ⟦NEG:non_dob_date|19/10/2026⟧: gui tin nhan toi so dien thoai ⟦PHONE|0854047981⟧ voi noi dung \"HDBank thong bao: the tin dung so cuoi ⟦CARD_NUMBER#a|7120⟧ cua Quy khach da qua han thanh toan. De nghi thanh toan truoc ngay ⟦NEG:non_dob_date|30/10/2026⟧.\"\n2. Ngay ⟦NEG:non_dob_date|26/10/2026⟧: gui thu bao dam toi dia chi ⟦ADDRESS|P.609 toa B5, so 11 Hoang Quoc Viet, phuong Yen Hoa, Ha Noi⟧. Buu dien xac nhan ong ⟦PERSON|Quang⟧ da ky nhan.\n3. Ngay ⟦NEG:non_dob_date|02/11/2026⟧: khach hang chua thanh toan, chuyen ho so sang buoc nhac no lan hai.\n\nCan bo ghi nhan: ⟦PERSON|Dinh Thi Hoai⟧",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "4612715287177120"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000201",
+    "persona_id": null,
+    "tagged_text": "BAN QUAN LY TOA NHA CT2\nTHONG BAO SO ⟦NEG:ref_id|34/TB-BQL⟧\nV/v: đổi mã PIN cửa phòng sinh hoạt chung và lịch vệ sinh trong tuần\n\nKính gửi: Quý cư dân tòa CT2\n\n1. Từ ngày ⟦NEG:non_dob_date|10/08/2026⟧, mã PIN mới của cửa phòng sinh hoạt chung tầng 3 là ⟦SECRET:pin|995126⟧. Đề nghị cư dân không chia sẻ mã PIN cho người ngoài tòa nhà. Khóa cửa mới (mã SP: ⟦NEG:product_code|MX79906785⟧) đã lắp xong, phí lắp đặt chi từ quỹ vận hành, mã GD: ⟦NEG:ref_id|037172132837⟧, biên lai dán tại bảng tin sảnh.\n\n2. LICH VE SINH TRONG TUAN\n- Thu 2: lau san sanh tang 1 va thang may\n- Thu 4: ve sinh ham xe B1, B2\n- Thu 6: phun khu khuan phong sinh hoat chung va khu vui choi tre em\n- Chu nhat: thu gom rac cong kenh tai san sau\n\nMọi thắc mắc xin liên hệ tổng đài hỗ trợ cư dân: ⟦NEG:hotline|1800007878⟧.\n\nTM. BAN QUẢN LÝ",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000205",
+    "persona_id": "p-01141",
+    "tagged_text": "bs ơi e gửi trang đầu sổ khám cũ 2018 của mẹ hồi ở ⟦NEG:place_name|bạc liêu⟧ nè, check lại tiền sử bệnh giúp e dc hok\nmẹ e ⟦PERSON|lê thị kiều⟧, cm cũ/số hs: ⟦OLD_NATIONAL_ID|061584954⟧/⟦NEG:ref_id|343736900⟧, thẻ bh nhoè r còn ⟦HEALTH_INSURANCE#a|ht32020534*****⟧\nà bh đuôi ⟦HEALTH_INSURANCE#b|81260⟧ á. cần j bs call mẹ e ⟦PHONE|+84840382063⟧ nha",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "HT3202053481260"},
+      {"ref": "b", "form": "partial", "disclosed": true, "owner": "person", "normalized": "HT3202053481260"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000213",
+    "persona_id": "p-01973",
+    "tagged_text": "Chào anh chị, em là ⟦PERSON|Hoàng Tuấn Nhật⟧, mới đăng ký chạy xe bên ⟦NEG:provider_org|Be⟧ từ hôm ⟦NEG:name_as_word|chủ nhật⟧ mà hồ sơ vẫn báo chờ duyệt ạ. Mã hồ sơ ⟦NEG:ref_id|GD2026741335⟧, số HĐ đối tác ⟦NEG:ref_id|095214316168⟧. Em khai GPLX ⟦DRIVER_LICENSE|0102-3323-5706⟧, BKS ⟦LICENSE_PLATE|40-B9 504.13⟧, mà trên ứng dụng chỗ GPLX lại hiện ⟦DRIVER_LICENSE#a|0102****5706⟧ kèm chữ \"chưa xác minh\", không biết có phải em nhập sai không. CCCD em chụp 2 mặt tải lên rồi, còn STK ⟦NEG:provider_org|Techcombank⟧ nhận tiền thì ứng dụng chưa cho nhập, em gửi sau được không ạ? Anh chị kiểm tra giúp em với, em cần chạy sớm cho kịp tuần này nha. Em cảm ơn.",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "010233235706"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000217",
+    "persona_id": null,
+    "tagged_text": "tiêu đề: biểu phí chuyển khoản liên ngân hàng\ncả nhà ơi, ⟦NEG:provider_org|tpbank⟧ gửi biểu phí mới (phụ lục hợp đồng số ⟦NEG:ref_id|020324825377⟧) nha: qua ứng dụng miễn phí, tại quầy từ ⟦NEG:amount|500 triệu⟧ thu ⟦NEG:amount|305.000đ⟧/lệnh. gói ⟦NEG:product_code|goi582n⟧ miễn hết ạ. cần gì gọi ⟦NEG:hotline|19003709⟧, đọc mã yêu cầu ⟦NEG:ref_id|0935104445⟧ nhé.\nthân, tpbank",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000221",
+    "persona_id": null,
+    "tagged_text": "RETURN / EXCHANGE REQUEST FORM\nPlatform: ⟦NEG:provider_org|Lazada⟧\nRequest no.: ⟦NEG:ref_id|YC2026826981⟧\nReceipt no.: ⟦NEG:ref_id|094312781290⟧\nReturn warehouse code: ⟦NEG:product_code|15N25191⟧\n\nCustomer full name: ⟦NEG:placeholder|______________⟧\nPickup address: ⟦NEG:placeholder|______________⟧\nPhone: ⟦NEG:placeholder|09xxxxxxxx⟧\nRefund bank account no.: ⟦NEG:placeholder|[account number]⟧\nBank name: ⟦NEG:placeholder|______________⟧\nReason for return: [ ] wrong item  [ ] damaged  [ ] changed mind\n\nPacking instructions:\n1. Put the item back in its original box with all accessories, tags and the invoice.\n2. Wrap fragile items in bubble wrap and seal the box with tape.\n3. Write the request no. on the outside of the parcel, not on the product box.\n4. Hand the parcel to the ⟦NEG:provider_org|GHN⟧ courier within 3 days. Orders under ⟦NEG:amount|730k⟧ are refunded within 5 working days; a ⟦NEG:amount|30k⟧ pickup fee applies if the item is not faulty.\n\nCustomer signature: ⟦NEG:placeholder|______________⟧",
+    "attrs": [],
+    "persona": null
+  }
+]}

@@ -1,0 +1,64 @@
+{"records": [
+  {
+    "axis_card_id": "ac-topup-test-000078",
+    "persona_id": "p-01211",
+    "tagged_text": "Chi ⟦PERSON|Thu⟧ oi, e la ⟦PERSON|Phan Cong Tien Nam⟧ ne, hom bua co hoi tour ⟦NEG:place_name|Han Quoc⟧ 5n4d di ⟦NEG:place_name|Seoul⟧ voi ⟦NEG:place_name|Busan⟧ thang 10 do a. E chot di 2 nguoi nha, e voi thang ban la ⟦PERSON|Trinh Quoc Vuong⟧. Chi lam ho so xin visa giup tui e luon nha, ho chieu e so ⟦PASSPORT|B5509989⟧, e sn ⟦DATE_OF_BIRTH|14/3/2004⟧, con cua ⟦PERSON|Vuong⟧ la ⟦PASSPORT|C7284615⟧. Tien coc ⟦NEG:amount|3.300.000 VND⟧ chi ca vao the tin dung cua e nha, the e ne ⟦CARD_NUMBER|4297 7059 4391 4034⟧, het han ⟦SECRET:card_expiry|09/29⟧. Toi qua e tu thanh toan tren web ma no bao the ⟦CARD_NUMBER#a|4297 **** **** 4034⟧ bi tu choi, ko hieu sao luon. Khach san thi chi dat giup e cho nao gan ⟦NEG:place_name|Myeongdong⟧ cho tien di lai. Xong chi gui xac nhan qua mail e ⟦EMAIL|nam.phan97@gmail.com⟧, can gi thi alo e so nay ⟦PHONE|0366 721 247⟧ hoac nhan zalo cung dc a. E cam on chi nhieu",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "4297705943914034"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000082",
+    "persona_id": "p-00751",
+    "tagged_text": "khách: hi team, mình book xe tự lái ngày ⟦NEG:non_dob_date|20/09/2026⟧ mà app báo payment failed lúc hold deposit. gplx upload rồi, can you charge manually?\ncskh: dạ noted chị, please send card info, em process manually ạ.\nkhách: ok, thẻ mc ⟦CARD_NUMBER|2452871289935648⟧, exp ⟦SECRET:card_expiry|11/27⟧, cvv ⟦SECRET:cvv|142⟧. done thì confirm cho mình nha.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000083",
+    "persona_id": "p-00763",
+    "tagged_text": "A/c ơi cho e hỏi vs ạ, e mới nghỉ việc ở cty may trong ⟦NEG:place_name|Nha Trang⟧, h mún nộp hồ sơ hưởng trợ cấp thất nghiệp mà hok bít lm sao lun. Mã BHXH của e nè ⟦NATIONAL_ID+SOCIAL_INSURANCE|056.302.381.105⟧ (trùng số cccd lun á), a/c coi giùm e đóng đủ 12 tháng chưa nha. Qđ nghỉ việc cty ký ngày ⟦NEG:non_dob_date|11/08/2026⟧ r, z e còn kịp hạn nộp ko ạ? Nghe ns quá 3 tháng là mất quyền lợi lun. E nộp trên cổng dvc dc k hay phải lên trung tâm dvvl trực tiếp z? Còn địa chỉ vs sđt thì e điền trong tờ khai r nha, thiếu j a/c nhắn e bổ sung liền. E cảm ơn nhìu ạ",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000084",
+    "persona_id": "p-01896",
+    "tagged_text": "Phiếu hỗ trợ #⟦NEG:ref_id|TK-48213⟧\nKhách hàng: ⟦PERSON|Lê Văn Đại⟧, gói cước ⟦NEG:product_code|KM930K⟧\nNội dung: Khách báo mất mạng từ sáng. Log PPPoE: tên đăng nhập ⟦USERNAME|dai8287⟧, địa chỉ IP cấp phát ⟦IP_ADDRESS|222.58.221.201⟧, địa chỉ MAC modem ⟦DEVICE_ID|7C:B5:9B:3E:A4:12⟧. Phiên bị ngắt lieen tục do lỗi xác thực. Đề nghị đặt lại cổng vaf theo dõi.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000086",
+    "persona_id": "p-01759",
+    "tagged_text": "TỜ KHAI ĐĂNG KÝ XE LẦN ĐẦU\nFile no.: ⟦NEG:ref_id|066166244655⟧\nOwner: ⟦PERSON|ĐẶNG TRỌNG GIÁP⟧\nID no.: ⟦NATIONAL_ID|019 075 379 649⟧\nLoại xe: Mô tô hai bánh, mã kiểu loại ⟦NEG:product_code|KM000N⟧\nKẾT QUẢ CẤP BIỂN SỐ\nPlate series: ⟦LICENSE_PLATE#a|20M⟧\nPlate no.: ⟦LICENSE_PLATE#a|067.43⟧\nCán bộ đăng ký đã kiểm tra, đối chiếu hồ sơ hợp lệ.",
+    "attrs": [
+      {"ref": "a", "form": "split", "disclosed": true, "owner": "person", "normalized": "20M-067.43"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000087",
+    "persona_id": "p-01100",
+    "tagged_text": "Mã yêu cầu: ⟦NEG:ref_id|HD2026498385⟧\nTiêu đề: API tra cứu thông tin cư trú trả lỗi 500 (dịch vụ ⟦NEG:product_code|KM604⟧)\nMức ưu tiên: cao\nMô tả: Sáng nay nhóm vận hành nhận cảnh báo từ gateway, request tra cứu cư trú của công dân ⟦PERSON|phạm thị huyền⟧ trả lỗi 500. Trích log:\n- số định danh cá nhân được tra: ⟦NATIONAL_ID|096177594562⟧\n- địa chỉ IP gửi request: ⟦IP_ADDRESS|171.211.108.202⟧\n- tài khoản cán bộ thực hiện: ⟦USERNAME|cb_trungnq⟧\n- địa chỉ thư điện tử nhận kết quả: ⟦EMAIL|huyentpham1977@gmail.com⟧\n- mã giao dịch lệ phí: ⟦NEG:ref_id|058311956350⟧\nLưu ý: log đang in nguyên khóa API ⟦SECRET:api_key|sgw_gXKxTaTxOVOAGn5dgNJ8OQbL⟧ ở header, đề nghị đổi key và che trường này.\nSau khi retry, hồ sơ của chị ⟦PERSON|Huyền⟧ (số định danh cá nhân có 4 số cuối ⟦NATIONAL_ID#a|4562⟧) vẫn lỗi, các hồ sơ khác bình thường. Nhờ nhóm backend kiểm tra giúp.",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "096177594562"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000088",
+    "persona_id": null,
+    "tagged_text": "⟦NEG:non_dob_date|16/05/2026⟧ 09:12:44 info ton-kho-svc version=⟦NEG:product_code|21.6.3.24⟧ khoi dong tac vu job_id=⟦NEG:ref_id|049224953165⟧\n⟦NEG:non_dob_date|16/05/2026⟧ 09:12:45 debug moi truong thu nghiem api_key=⟦SECRET:api_key|zlx_pDlypHrsdJ8MCWP7qkYqMIQx5R7DgJ9I⟧\n⟦NEG:non_dob_date|16/05/2026⟧ 09:12:46 error trace_id=⟦NEG:ref_id|f7f9de717a726d8ce9e93b5d7c8ea12cf8a261e5⟧ ts_ms=⟦NEG:non_dob_date|1714925179421⟧ loi khoa trung khi cap nhat so luong sku=ao-thun-den gia km ⟦NEG:amount|73k⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000089",
+    "persona_id": null,
+    "tagged_text": "{\n  \"report\": \"Tổng hợp hồ sơ tiếp nhận và giải quyết theo tuần\",\n  \"nguon\": \"Hệ thống một cửa điện tử tỉnh ⟦NEG:place_name|Thanh Hóa⟧\",\n  \"app_version\": \"⟦NEG:product_code|7.3.0.213⟧\",\n  \"request_id\": \"⟦NEG:ref_id|d96f4a63c1b87cf95813393dfd9b2ce4⟧\",\n  \"batch_id\": \"⟦NEG:ref_id|045324898018⟧\",\n  \"template_created_at\": ⟦NEG:non_dob_date|1747141739⟧,\n  \"ngay_xuat\": \"⟦NEG:non_dob_date|09/12/2026⟧\",\n  \"le_phi_tb_moi_hs\": \"⟦NEG:amount|71.000đ⟧\",\n  \"status\": \"final\",\n  \"data\": [\n    {\"don_vi\": \"Phường ⟦NEG:place_name|Hạc Thành⟧\", \"tuan\": 48, \"tiep_nhan\": 412, \"da_giai_quyet\": 398, \"qua_han\": 3},\n    {\"don_vi\": \"Phường ⟦NEG:place_name|Sầm Sơn⟧\", \"tuan\": 48, \"tiep_nhan\": 276, \"da_giai_quyet\": 270, \"qua_han\": 0},\n    {\"don_vi\": \"Xã ⟦NEG:place_name|Thọ Xuân⟧\", \"tuan\": 48, \"tiep_nhan\": 154, \"da_giai_quyet\": 149, \"qua_han\": 1},\n    {\"don_vi\": \"Phường ⟦NEG:place_name|Hạc Thành⟧\", \"tuan\": 49, \"tiep_nhan\": 437, \"da_giai_quyet\": 421, \"qua_han\": 2},\n    {\"don_vi\": \"Phường ⟦NEG:place_name|Sầm Sơn⟧\", \"tuan\": 49, \"tiep_nhan\": 291, \"da_giai_quyet\": 288, \"qua_han\": 0},\n    {\"don_vi\": \"Xã ⟦NEG:place_name|Thọ Xuân⟧\", \"tuan\": 49, \"tiep_nhan\": 163, \"da_giai_quyet\": 157, \"qua_han\": 2}\n  ],\n  \"ghi_chu\": \"Số liệu chốt cuối tuần, chưa gồm hồ sơ nộp online đang chờ bổ sung. HS: hồ sơ; TTHC: thủ tục hành chính.\"\n}",
+    "attrs": [],
+    "persona": null
+  }
+]}

@@ -9,7 +9,8 @@
     python3 dataset/tools/astra_wave.py close <first> <last>
 
 preflight  Batch files present, outputs not yet written, prompt v3 current, the five-hour balance, the
-           allowance and whether the batches fit in this window.
+           allowance, the expected cost per batch (mean drop of the 14 batches before) and whether the
+           batches fit in this window.
 run        For each batch in order: quota gate (balance minus allowance must stay at or above the 10%
            reserve), a fresh `codex exec` session on gpt-6.2-astra at xhigh with the rendered seed prompt,
            `wave_check.py check`, a check of the session log (prompt, batch, model, effort), the balance
@@ -36,6 +37,7 @@ import collections
 import csv
 import io
 import json
+import math
 import os
 import re
 import shutil
@@ -52,7 +54,7 @@ SEED_PROMPT = DS / "prompts" / "rendered" / "seed_system_prompt.txt"
 RUNS = ROOT / ".astra_runs"
 SESSIONS = Path.home() / ".codex" / "sessions"
 MODEL, EFFORT = "gpt-6.2-astra", "xhigh"
-ALLOWANCE, RESERVE, FULL_WAVE_OPENING = 12, 10, 94
+ALLOWANCE, RESERVE, COST_LOOKBACK = 12, 10, 14
 TZ = ZoneInfo("Asia/Ho_Chi_Minh")
 WAVE_CHECK = [sys.executable, str(DS / "tools" / "wave_check.py")]
 VIPII = [sys.executable, str(DS / "tools" / "vipii.py")]
@@ -164,11 +166,31 @@ def read_balance():
             proc.wait()
 
 
+def drops_before(n: int, count: int) -> list:
+    """Balance drops (points) of the last `count` batches before this one that recorded both readings."""
+    drops = []
+    for k in range(n - 1, 0, -1):
+        if len(drops) == count:
+            break
+        if "after" in (m := load_meta(name(k))) and "before" in m:
+            drops.append(m["before"] - m["after"])
+    return drops
+
+
 def allowance_before(n: int, floor: int = ALLOWANCE) -> int:
     """The 12-point allowance, raised to the largest drop among the seven batches before this one."""
-    drops = [m["before"] - m["after"] for k in range(max(1, n - 7), n)
-             if "after" in (m := load_meta(name(k))) and "before" in m]
-    return max([floor] + drops)
+    return max([floor] + drops_before(n, 7))
+
+
+def cost_before(n: int) -> int:
+    """Expected points per batch: the mean drop of the COST_LOOKBACK batches before this one, rounded up."""
+    drops = drops_before(n, COST_LOOKBACK)
+    return math.ceil(sum(drops) / len(drops)) if drops else ALLOWANCE
+
+
+def opening_needed(batches: int, cost: int, allowance: int) -> int:
+    """Balance a range needs at its first launch: the last launch must still clear allowance plus reserve."""
+    return (batches - 1) * cost + allowance + RESERVE if batches else 0
 
 
 def run_cmd(cmd, **kw):
@@ -188,7 +210,8 @@ def generate(n: int, allowance: int) -> dict:
     opening, reset = read_balance()
     if opening - allowance < RESERVE:
         print(f"QUOTA HOLD before {stem}: {opening}% available, allowance {allowance}, reserve {RESERVE}%; "
-              f"resets {reset:%Y-%m-%d %H:%M:%S} ICT. Resume with `run {n} <last>` after the reset.", flush=True)
+              f"resets {reset:%Y-%m-%d %H:%M:%S} ICT. Stop; relaunching this wave after the reset resumes at "
+              f"{stem}.", flush=True)
         sys.exit(3)
     meta = {"before": opening, "reset_before": reset.isoformat(), "started": now().isoformat()}
     save_meta(stem, meta)
@@ -400,16 +423,18 @@ def cmd_preflight(first: int, last: int):
     print(f"{name(first)}-{name(last)}: {len(rng)} batches, {cards} cards; outputs already on disk: "
           f"{', '.join(name(n) + (' (closed)' if batch_closed(n) else ' (NOT closed)') for n in done) or 'none'}")
     opening, reset = read_balance()
-    allowance = allowance_before(todo[0] if todo else first)
-    need = len(todo) * allowance
-    fits = opening - need >= RESERVE
+    start = todo[0] if todo else first
+    allowance, cost = allowance_before(start), cost_before(start)
+    need = opening_needed(len(todo), cost, allowance)
+    launches = (opening - allowance - RESERVE) // cost + 1 if opening - allowance >= RESERVE else 0
     print(f"balance {opening}% available, resets {reset:%Y-%m-%d %H:%M:%S} ICT; allowance {allowance}; "
-          f"{len(todo)} to generate need {need} points + {RESERVE}% reserve -> "
-          + ("all fit in this window" if fits else
-             f"{max(0, (opening - RESERVE) // allowance)} fit now; `run` holds at the reserve, resume after the reset"))
-    if len(todo) == 7 and opening < FULL_WAVE_OPENING:
-        print(f"note: a full wave wants an opening balance of at least {FULL_WAVE_OPENING}%")
-    print(f"next: python3 dataset/tools/astra_wave.py run {todo[0] if todo else first} {last}")
+          f"about {cost} points per batch (mean of the {COST_LOOKBACK} batches before, rounded up); "
+          f"{len(todo)} to generate need an opening balance of about {need}% -> "
+          + ("all fit in this window" if opening >= need else f"about {min(launches, len(todo))} fit now"))
+    if opening >= need:
+        print(f"next: python3 dataset/tools/astra_wave.py run {start} {last}")
+    else:
+        print(f"next: stop; relaunch this wave after the reset at {reset:%H:%M} ICT")
 
 
 def cmd_run(first: int, last: int, allowance=None):

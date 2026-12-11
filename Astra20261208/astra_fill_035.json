@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000194",
+      "persona_id": null,
+      "tagged_text": "{\n  \"yeu_cau\": \"kinh de nghi kiem tra cau hinh gui tin nhan thuong hieu duoi day. toi van dang nhap duoc vao cong dich vu, nhung khi gui tin tu chuong trinh thi he thong bao loi xac thuc. hien chuong trinh dat ca khoa truy cap va mat khau trong phan noi dung cua yeu cau. xin cho biet khoa truy cap co can chuyen sang phan tieu de hay khong.\",\n  \"cau_hinh\": {\n    \"noi_dung_gui\": {\n      \"khoa_api\": \"⟦SECRET:api_key|zlx_3qBTkhgmwhgJRrjiU2zLrTs9⟧\",\n      \"mat_khau_tai_khoan_dich_vu\": \"⟦NEG:placeholder|******⟧\",\n      \"ma_goi\": \"⟦NEG:product_code|st925k⟧\"\n    }\n  },\n  \"thong_tin_doi_chieu\": {\n    \"so_hop_dong\": \"⟦NEG:ref_id|0527269215⟧\",\n    \"ma_tra_cuu_hoa_don\": \"⟦NEG:ref_id|5202847351000417⟧\",\n    \"tong_dai_ho_tro\": \"⟦NEG:hotline|1900 586 900⟧\"\n  }\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000196",
+      "persona_id": "p-00753",
+      "tagged_text": "Nhờ luật sư xem giúp giấy vay viết tay năm ⟦NEG:non_dob_date|2016⟧. Tôi là bên cho vay: ⟦PERSON|Khổng Thị Út⟧, ⟦OLD_NATIONAL_ID|075408057⟧; bên vay: ⟦PERSON|Đỗ Ngọc Long⟧, ⟦OLD_NATIONAL_ID|257933947⟧. Tôi hiện ở ⟦ADDRESS|số 12 đường Lương Ngọc Quyến, phường Phan Đình Phùng, tỉnh Thái Nguyên⟧. Giấy ghi nơi ở hai bên, số tiền và hạn trả ⟦NEG:non_dob_date|12/02/2026⟧. Vậy đủ chưa ạ?",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000198",
+      "persona_id": null,
+      "tagged_text": "Đoạn mã Python có hai giá trị cần thay trước khi thử gửi lại: khóa API ⟦SECRET:api_key|sgw_cJ0dubmksf7Acm5x6Yj5KFTZ⟧ và mật khẩu SMTP ⟦SECRET:password|Meonho.8669⟧. Cả hai đã xuất hiện trong mã nguồn. Hãy thu hồi khóa cũ, đổi mật khẩu và đọc các giá trị mới từ biến môi trường.\n\nVới thư xác nhận đăng ký gói ⟦NEG:product_code|ST044N⟧ ngày ⟦NEG:non_dob_date|01/03/2024⟧, mã hồ sơ ⟦NEG:ref_id|030303206680⟧, chỉ cần nạp mẫu thư một lần trước vòng lặp, rồi điền trường ⟦NEG:placeholder|{{nguoi_nhan}}⟧ riêng cho từng thư. Nên dùng lại kết nối khi gửi nhiều thư liên tiếp. Nếu API đã xác nhận tiếp nhận một thư thì không gửi thêm bản sao qua SMTP.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

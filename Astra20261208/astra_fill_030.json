@@ -1,0 +1,29 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000164",
+      "persona_id": "p-00921",
+      "tagged_text": "⟦PERSON|hưng⟧: a gửi ảnh cà vẹt nè, tên trên đó là ⟦PERSON|phạm hưng⟧, xe ⟦LICENSE_PLATE|33-n6 880.78⟧ nha. cà vẹt cấp năm ⟦NEG:non_dob_date|2014⟧ nên vẫn ghi số chứng minh cũ của a á\n⟦PERSON|hà⟧: e nhìn rõ mỗi đuôi ⟦OLD_NATIONAL_ID#a|3671⟧ à, a gõ lại cả dòng cho e đc ko\n⟦PERSON|hưng⟧: chứng minh cũ a nè ⟦OLD_NATIONAL_ID|241123671⟧ ngày cấp ⟦NEG:non_dob_date|19/10/2007⟧, còn cc mới của a là ⟦NATIONAL_ID|001095457053⟧ nha\n⟦PERSON|hà⟧: dạ hôm ⟦NEG:non_dob_date|18/02/2026⟧ a có ở ⟦NEG:place_name|hà nội⟧ ko, mình đi sang tên lun đc hok a\n⟦PERSON|hưng⟧: đc á, tới nơi alo a số này ⟦PHONE|+84 379 198 466⟧ nha",
+      "attrs": [
+        {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "241123671"}
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000166",
+      "persona_id": "p-00138",
+      "tagged_text": "GIẤY ỦY QUYỀN\nMã hồ sơ: ⟦NEG:ref_id|GD2026194349⟧\nBên ủy quyền: Bà ⟦PERSON|NGUYỄN HÀ⟧, quốc tịch ⟦NATIONALITY|Việt Nam⟧, hiện định cư ở nước ngoài.\nSố hộ chiếu/số căn cước công dân: ⟦PASSPORT|C3237932⟧/⟦NATIONAL_ID|074190125069⟧.\nBên được ủy quyền: Ông ⟦PERSON|TRẦN MINH⟧. Địa chỉ liên hệ của hai bên được ghi tại phụ lục kèm theo.\nBà ⟦PERSON|HÀ⟧ ủy quyền cho ông ⟦PERSON|MINH⟧ thay mặt bà nộp đơn đề nghị cấp bản sao văn bản công chứng, ký giấy giao nhận và nhận bản sao tại phòng công chứng ở ⟦NEG:place_name|Hà Nội⟧. Việc ủy quyền chấm dứt khi ông ⟦PERSON|MINH⟧ bàn giao bản sao cho bà ⟦PERSON|HÀ⟧.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000168",
+      "persona_id": "p-00605",
+      "tagged_text": "Chủ đề: Nhận lại giấy tờ sau khi nộp phạt\nNội dung: Em điền đủ các ô rồi, trên cổng đang hiện ⟦LICENSE_PLATE|30-V4 952.69⟧ với ⟦DRIVER_LICENSE#a|0112.****.0694⟧. Em nộp phạt hôm ⟦NEG:non_dob_date|10/09/2026⟧ rồi ạ. Giờ muốn lấy lại bằng đang bị giữ thì có cần đặt lịch trước không ạ?",
+      "attrs": [
+        {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "011242520694"}
+      ],
+      "persona": null
+    }
+  ]
+}

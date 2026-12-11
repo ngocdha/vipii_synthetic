@@ -1,0 +1,62 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-dev-000225",
+    "persona_id": "p-00692",
+    "tagged_text": "[Ticket #⟦NEG:ref_id|TK-84213⟧ - Zalo OA]\nChào trung tâm, mình vừa pass sát hạch hạng B tuần trước ở ⟦NEG:place_name|Sóc Sơn⟧. Tra online da thay ⟦DRIVER_LICENSE|010146412453⟧ roi nhung the cung chua ve, so when can I pick it up? ⟦PERSON|Đỗ Minh Phong⟧, ⟦DATE_OF_BIRTH|23/08/1981⟧. Any update please ping ⟦PHONE|+84 985 356 058⟧, thanks nhiều ạ.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000229",
+    "persona_id": "p-01216",
+    "tagged_text": "Chào bệnh viện, tôi gọi tổng đài ⟦NEG:hotline|1800407126⟧ mấy lần không được nên nhắn qua đây nhờ đặt lịch tái khám. Tôi tên là ⟦PERSON|Nguyễn Mỹ Nga⟧, ngày sinh ⟦DATE_OF_BIRTH|17/07/1985⟧, đang điều trị ⟦HEALTH|viêm loét dạ dày⟧ tại khoa Tiêu hóa, bác sĩ ⟦PERSON|Trần Quốc Vinh⟧ hẹn tái khám ngày ⟦NEG:non_dob_date|02/02/2026⟧. Mã thẻ bảo hiểm y tế của tôi là ⟦HEALTH_INSURANCE|GD4898985372310⟧, mã số bảo hiểm xã hội in trên thẻ là ⟦SOCIAL_INSURANCE|8985372310⟧, nhờ anh chị kiểm tra giúp tôi có đúng tuyến không. Số điện thoại liên hệ của tôi là ⟦PHONE|+84 343 130 211⟧. Nếu được thì xếp cho tôi buổi sáng, tôi cảm ơn.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000233",
+    "persona_id": "p-01394",
+    "tagged_text": "{\n  \"loai\": \"giay uy quyen\",\n  \"office\": \"phong cong chung, ⟦NEG:place_name|ha noi⟧\",\n  \"ben_uy_quyen\": {\"name\": \"⟦PERSON|dang minh ha⟧\", \"doc\": \"⟦PASSPORT|c7724498⟧\", \"nationality\": \"⟦NATIONALITY|viet nam⟧\"},\n  \"ben_duoc_uy_quyen\": {\"name\": \"⟦PERSON|dang nhu ly⟧\", \"doc\": \"⟦PASSPORT#a|p38***73⟧\"},\n  \"note\": \"ba ⟦PERSON|ha⟧ dang dinh cu abroad, se sign qua lanh su quan; ben nhan nop original tai ⟦NEG:place_name|ha noi⟧ office\"\n}",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "P3802873"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000241",
+    "persona_id": "p-00206",
+    "tagged_text": "Shop ơi e bên vận chuyển nè, e gửi thông tin tích hợp nha. mã cửa hàng thì vẫn xài mã cũ hok đổi j hết. khóa API mới của shop nè ⟦SECRET:api_key|tmx_prod_bn5myVE763L8mV4g35VrurYERK91A9v1Oa6kAXET⟧ dán vô phần cài đặt là đc, đừng gửi cho ai khác nha. E có tạo 1 đơn thử mã ⟦NEG:ref_id|GD2026359628⟧ r, shop vô coi nó lên trạng thái chưa, đơn bên ⟦NEG:provider_org|Shopee⟧ đẩy qua cũng z lun. có j trục trặc thì alo a ⟦PERSON|Luân⟧ bên kỹ thuật nha, số a ấy nè ⟦PHONE|0526 293 865⟧, hok bắt máy thì gửi thư qua ⟦EMAIL|luan.do77@outlook.com⟧. mà thư tự động bên e nó hiện kiểu ⟦EMAIL#a|lu***77@outlook.com⟧ á, shop đừng tưởng thư rác r xóa nha. tên đầy đủ a ấy là ⟦PERSON|đỗ tiến luân⟧, shop lưu lại cho dễ tìm. cảm ơn shop nhìu",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "luan.do77@outlook.com"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000245",
+    "persona_id": "p-00244",
+    "tagged_text": "1,⟦PERSON|Nguyen Thi Linh⟧,⟦DRIVER_LICENSE|7912.5783.3373⟧/⟦LICENSE_PLATE|56K-677.03⟧,C,⟦NEG:non_dob_date|18/09/2029⟧,full-time,moi thay lop ⟦NEG:product_code|KM438K⟧\n2,⟦PERSON|Tran Thi Lam⟧,⟦DRIVER_LICENSE|7932.5351.4278⟧,B2,⟦NEG:non_dob_date|04/11/2032⟧,part-time,chua giao xe - can check lai lich chay",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000249",
+    "persona_id": null,
+    "tagged_text": "Để đăng ký khai sinh cho trẻ, anh/chị cần chuẩn bị các giấy tờ sau:\n\n1. Tờ khai đăng ký khai sinh theo mẫu.\n2. Giấy chứng sinh do cơ sở y tế cấp (bản chính).\n3. CCCD hoặc tài khoản VNeID mức 2 của người đi đăng ký; giấy chứng nhận kết hôn của cha mẹ, nếu có.\n\nNơi nộp: UBND cấp xã nơi cha hoặc mẹ cư trú, ví dụ tại ⟦NEG:place_name|Hà Nội⟧ là UBND phường nơi gia đình đang ở, hoặc nộp trực tuyến trên Cổng Dịch vụ công quốc gia. Thời hạn là 60 ngày kể từ ngày trẻ được sinh ra; đăng ký đúng hạn được miễn lệ phí.\n\nLưu ý: khoản ⟦NEG:amount|430.000đ⟧ trong đơn hàng số ⟦NEG:ref_id|004058114523⟧ (mã hàng ⟦NEG:product_code|37B4627⟧) mà anh/chị nhắc tới là phí dịch vụ làm hộ của bên trung gian trên ⟦NEG:provider_org|Shopee⟧, không phải lệ phí nhà nước, nên không bắt buộc phải mua.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000253",
+    "persona_id": "p-00619",
+    "tagged_text": "user: hi bot, minh can quyet toan thue tncn nam nay, how do i do it?\nbot: chào anh/chị, để check em cần full name, tax code và đơn vị chi trả income ạ.\nuser: ⟦PERSON|nguyen ngoc nhat⟧, tax code ⟦TAX_CODE|8477218791⟧, working at ⟦ORGANIZATION|bao hiem xa hoi ha noi⟧. taxable income ca nam khoang ⟦FINANCIAL_INFO|312 trieu⟧, only one employer thoi.\nbot: dạ anh ⟦PERSON|nhật⟧, vì chỉ có một nguồn income nên anh có thể authorize cho ⟦ORGANIZATION|bảo hiểm xã hội hà nội⟧ quyết toán thay, sign mẫu 08/uq-qtt-tncn gửi phòng kế toán là xong ạ.\nuser: nhung minh lo submit tren etax roi, application no. ⟦NEG:ref_id|064068374158⟧, ngay ⟦NEG:non_dob_date|14/03/2026⟧, status van pending.\nbot: vậy anh cứ giữ hồ sơ đó, đừng nộp trùng nữa. if pending quá lâu thì call hotline ⟦NEG:hotline|19004581⟧ để được support nha.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000257",
+    "persona_id": null,
+    "tagged_text": "LMS bảo trì từ 22h tối thứ Bảy, hạn nộp bài dời sang ⟦NEG:non_dob_date|17/03/2026⟧. Chưa nhận mã xác thực thì thử lại khi hệ thống mở lại.\nMã xác thực LMS: ⟦SECRET:otp|258196⟧, không chia sẻ cho ai.\nĐã ghi nhận yêu cầu, số HS ⟦NEG:ref_id|152707803⟧, mã KH ⟦NEG:ref_id|0924027235⟧. Hỗ trợ: ⟦NEG:hotline|1900 3747⟧.",
+    "attrs": [],
+    "persona": null
+  }
+]}

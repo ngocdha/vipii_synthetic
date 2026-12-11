@@ -3,12 +3,20 @@
 
     python3 dataset/tools/fill_plan.py partition
     python3 dataset/tools/fill_plan.py plan dataset/fill
+    python3 dataset/tools/fill_plan.py topup [--margin=1.15] [--write]
 
 partition  Splits the generated records and the kept Seed A and B cards by scenario, then prints, per
            regex label, secret kind and side, what those records hold, what the floors still need, and
            how much room the scenarios have left. Writes nothing.
 plan OUT   Writes the fill plan to OUT, which must not exist yet: partition.json, cards.json,
            packs.json, personas.json, assignments.json, batches/ and coverage_report.md.
+topup      Sizes the Fable top-up for the regex labels the release will still lack: the records on disk
+           plus the cards not yet generated (estimated at their model's yield), against the floors times
+           the margin; then an estimate of the Fable cards per split, packed on scenarios with room.
+           Writes nothing, and counts a written top-up plan as pending cards; run it again as the Astra
+           waves land. With --write, samples the cards with the fill sampler (Fable only, PII cards,
+           short or medium), adds TECH_CARDS PII-free cards in technical formats with machine-made
+           look-alikes, and writes the plan to dataset/topup/, which must not exist yet.
 
 Release v0.1 is fixed at Fable 800, Neon 800, Astra 400 records, split dev 900 / test 800 /
 test_ood 300 (CELLS). The split is by scenario only: a record that uses a held-out axis value is
@@ -39,6 +47,10 @@ SEED = DS / "seed"
 MODELS = {"fable": "claude-fable-5-2", "gemini": "gemini-4-neon", "astra": "gpt-6.2-astra"}
 GENERATED = {"fable": (1, 80), "gemini": (1, 104), "astra": (1, 12)}  # batches with outputs, kept as they are
 KEPT = {"fable": (81, 128), "gemini": (105, 126)}  # planned Seed A and B batches still to send, unchanged
+# Kept batches written by another model than planned: Seed B Wave 11 by Fable, because Neon's quota ran out
+# (decided 2026-12-08). The fill plan (units, partition.json, CELLS) still counts them as Neon, so it stays as
+# it was written; release_units counts them under the model that writes them.
+MOVED = {f"gemini_{n:03d}": "fable" for n in range(116, 127)}
 SPLITS = ("dev", "test", "test_ood")
 CELLS = {"fable": {"dev": 360, "test": 320, "test_ood": 120},
          "gemini": {"dev": 360, "test": 320, "test_ood": 120},
@@ -96,12 +108,12 @@ def load_fill_scenarios():
     return d["scenarios"], d.get("overlay", {})
 
 
-def all_scenarios():
+def all_scenarios(topup=False):
     """Every scenario by id, with the overlay applied and `secrets` set (empty when none). `base_labels`
-    keeps the labels a scenario had before the overlay."""
+    keeps the labels a scenario had before the overlay. The scenarios added for the top-up only with topup."""
     fill, overlay = load_fill_scenarios()
     out = {}
-    for s in assets.load_scenarios() + fill:
+    for s in assets.load_scenarios() + [s for s in fill if topup or not s.get("topup")]:
         s = dict(s, labels=list(s["labels"]), base_labels=list(s["labels"]), secrets=list(s.get("secrets", [])))
         extra = overlay.get(s["id"], {})
         s["labels"] += [l for l in extra.get("labels", []) if l not in s["labels"]]
@@ -484,9 +496,9 @@ def top_up(c, sc, nd, label, rng):
             return
 
 
-def finish(S, nd, rng, c, sc, secret, label, seen_specs):
-    """Fill-only parts of a card: the rare-label cap, secrets, ctx_kw none and confusables. False if the
-    card has to be sampled again."""
+def finish(S, nd, rng, c, sc, secret, label, seen_specs, shape_pool=None, n_shapes=None):
+    """Fill-only parts of a card: the rare-label cap, secrets, ctx_kw none and confusables (n_shapes of
+    shape_pool when given). False if the card has to be sampled again."""
     labels = c["labels_required"]
     if label and label not in labels:
         return False
@@ -512,8 +524,8 @@ def finish(S, nd, rng, c, sc, secret, label, seen_specs):
     if any(l in TIER_B for l in labels) and c["ctx_kw"] != "none" and nd.ctx_none < CTX_NONE[nd.split] * (nd.tier_b + 1):
         c["ctx_kw"] = "none"
     shapes = []
-    n = 2 if c["density"] == "zero" else int(rng.random() < CONFUSABLE_SHARE)
-    pool = dict(SHAPES)
+    n = n_shapes if n_shapes is not None else 2 if c["density"] == "zero" else int(rng.random() < CONFUSABLE_SHARE)
+    pool = dict(shape_pool or SHAPES)
     for _ in range(n):
         keys = list(pool)
         pick = rng.choices(keys, weights=[pool[k] * (3 if k in labels else 1) for k in keys])[0]
@@ -602,11 +614,13 @@ def commit(S, nd, c, sc, hold, hold_count):
         hold_count[hold] += 1
 
 
-def sample_split(split, cells, nd, scs, sc_use, seen_specs, notes, attempt=0):
+def sample_split(split, cells, nd, scs, sc_use, seen_specs, notes, attempt=0, pii_free=PII_FREE, lengths=None, seed="fill"):
     """The split's new cards, the models interleaved so that each gets its share of the rare labels."""
     tag = f"-{attempt}" if attempt else ""
-    samplers = {m: FillSampler(random.Random(f"fill-{m}-{split}{tag}"), scs, split, cells[m], m, nd, sc_use) for m in cells}
-    zeros = {m: round(PII_FREE * cells[m]) for m in cells}
+    samplers = {m: FillSampler(random.Random(f"{seed}-{m}-{split}{tag}"), scs, split, cells[m], m, nd, sc_use) for m in cells}
+    for S in samplers.values():
+        S.lengths = lengths or S.lengths
+    zeros = {m: round(pii_free * cells[m]) for m in cells}
     done, zdone, hold_count, out = collections.Counter(), collections.Counter(), collections.Counter(), []
     order = list(cells)
     while sum(done.values()) < sum(cells.values()):
@@ -723,6 +737,46 @@ def gen_confusable(shape, card, rng, taken):
     return {"shape": shape, "kind": SHAPE_KIND[shape], "value": v, "how": how}
 
 
+TECH_SHAPES = {"SOCIAL_INSURANCE": 30, "CARD_NUMBER": 25, "IP_ADDRESS": 25, "NATIONAL_ID": 20}  # technical look-alikes
+TECH_KIND = {"SOCIAL_INSURANCE": "non_dob_date", "CARD_NUMBER": "non_dob_date", "IP_ADDRESS": "product_code", "NATIONAL_ID": "ref_id"}
+TECH_HOW = {"SOCIAL_INSURANCE": "as a Unix time in seconds (ts, time, created_at, exp)",
+            "CARD_NUMBER": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime)",
+            "IP_ADDRESS": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion)",
+            "NATIONAL_ID": "as a numeric job, batch, request or message ID in a log line, JSON field or table column"}
+TECH_NOTE = ("Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, "
+             "trace or commit ID, in machine form.")
+
+
+def tech_confusable(shape, card, rng, taken):
+    """A look-alike that machines write and that has a regex label's shape: a Unix time in seconds (ten
+    digits, a social insurance number's shape) or in milliseconds (thirteen digits that pass the Luhn check,
+    a card number's), a four-part version number (an IPv4 address), a numeric job ID that passes the
+    citizen ID structure."""
+    if shape == "NATIONAL_ID":
+        return dict(gen_confusable(shape, card, rng, taken), how=TECH_HOW[shape] + ", written bare, never as anyone's own identifier")
+    while True:
+        if shape == "SOCIAL_INSURANCE":
+            v = str(rng.randint(1_700_000_000, 1_790_000_000))  # November 2023 to September 2026
+        elif shape == "CARD_NUMBER":
+            head = str(rng.randint(170_000_000_000, 179_000_000_000))
+            v = next(head + d for d in "0123456789" if V.luhn_ok(head + d))
+        else:
+            v = f"{rng.randint(1, 24)}.{rng.randint(0, 40)}.{rng.randint(0, 20)}.{rng.randint(1, 250)}"
+        if v not in taken and shape in V.lookalike_of(v):
+            taken.add(v)
+            return {"shape": shape, "kind": TECH_KIND[shape], "value": v,
+                    "how": TECH_HOW[shape] + ", written bare, never as anyone's own identifier"}
+
+
+def tech_ref(rng):
+    """A machine-made reference: a UUID, a trace ID, a commit hash or a request ID."""
+    hexs = lambda n: "".join(rng.choice("0123456789abcdef") for _ in range(n))
+    kind = rng.choice(["uuid", "trace", "sha1", "req"])
+    if kind == "uuid":
+        return f"{hexs(8)}-{hexs(4)}-4{hexs(3)}-{rng.choice('89ab')}{hexs(3)}-{hexs(12)}"
+    return hexs(32) if kind == "trace" else hexs(40) if kind == "sha1" else "req_" + hexs(16)
+
+
 def dual_role(pack, card, p, rng, notes):
     """Since 1 July 2025 a citizen's tax code, and since 1 August 2025 their social insurance number, is
     the citizen ID number. About 30% of such values in the fill say so, and all where the scenario does. A
@@ -743,8 +797,8 @@ def dual_role(pack, card, p, rng, notes):
     return n
 
 
-def fill_blocks(pack, card, rng, taken, notes):
-    """The SECRETS and CONFUSABLES blocks the card asks for."""
+def fill_blocks(pack, card, rng, taken, notes, technical=False):
+    """The SECRETS and CONFUSABLES blocks the card asks for; technical look-alikes on a technical card."""
     if card.get("secrets_required"):
         secrets = {}
         for k in card["secrets_required"]:
@@ -756,23 +810,29 @@ def fill_blocks(pack, card, rng, taken, notes):
                     break
         pack["SECRETS"] = secrets
     if card.get("confusables_required"):
-        pack["CONFUSABLES"] = [gen_confusable(s, card, rng, taken) for s in card["confusables_required"]]
+        make = tech_confusable if technical else gen_confusable
+        pack["CONFUSABLES"] = [make(s, card, rng, taken) for s in card["confusables_required"]]
     if card["density"] == "zero" and ("SECRETS" in pack or "CONFUSABLES" in pack):
         notes.append("Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled.")
 
 
-def assemble_fill(cards, picker, side, rng, taken):
-    """Persona, other people and pack for each card, as assets.assemble does, plus the fill blocks."""
+def assemble_fill(cards, picker, side, rng, taken, technical=frozenset()):
+    """Persona, other people and pack for each card, as assets.assemble does, plus the fill blocks. Cards
+    whose id is in technical get a machine-made ref_id and technical confusables."""
     rows, duals = [], 0
     for c, sc, model, split in cards:
         if c["density"] == "zero":
             pack = assets.lookalike_pack(c, rng)
             notes = []
+            tech = c["axis_card_id"] in technical
+            if tech:
+                pack["ref_id"] = tech_ref(rng)
+                notes.append(TECH_NOTE)
             if c.get("disclosed_example"):
                 notes.append("Include 1-2 format-example or sample-data PII-shaped values tagged disclosed: false (no disclosed PII).")
             elif c["length"] == "short" and c["fmt"] in ("chat_turn", "sms_zalo") and rng.random() < assets.CFG.get("ultra_short_share", 0):
                 notes.append("Keep this message very brief (10-25 words), like a real quick chat or SMS.")
-            fill_blocks(pack, c, rng, taken, notes)
+            fill_blocks(pack, c, rng, taken, notes, tech)
             if notes:
                 pack["notes"] = notes
             rows.append({"card": c, "scenario": sc, "persona": None, "pack": pack, "pool": split, "model": model, "others": []})
@@ -1013,6 +1073,15 @@ def cmd_plan(out):
     report, low = fill_report(P, rows, rec, lab, sec, nds, duals, sc_use, notes, batches, attempts)
     generic = assets.coverage_report(rows, S_all, [], "Axis coverage of the new cards")
 
+    write_plan(out, batches, brng, report, generic, {"partition.json": P.to_json()})
+    print(f"wrote {sum(len(b) for _, b in batches)} cards in {len(batches)} batches to {out}")
+    print("below target: " + (", ".join(low) if low else "nothing"))
+    return 1 if low else 0
+
+
+def write_plan(out, batches, brng, report, generic, extra=None):
+    """Writes a plan directory: batches/, cards.json, packs.json, personas.json, assignments.json,
+    coverage_report.md and the extra files given."""
     out.mkdir(parents=True)
     (out / "batches").mkdir()
     dump = lambda name, obj: (out / name).write_text(json.dumps(obj, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -1021,7 +1090,8 @@ def cmd_plan(out):
                "\n".join(assets.item_text(r["card"], r["persona"], r["pack"]) for r in batch)
         (out / "batches" / f"{name}.txt").write_text(text, encoding="utf-8")
     order = [r for _, b in batches for r in b]
-    dump("partition.json", P.to_json())
+    for name, obj in (extra or {}).items():
+        dump(name, obj)
     dump("cards.json", [r["card"] for r in order])
     dump("packs.json", {r["card"]["axis_card_id"]: r["pack"] for r in order})
     personas = {}
@@ -1034,14 +1104,441 @@ def cmd_plan(out):
                                "model": MODELS[r["model"]], "batch": r["batch"]} for r in order])
     (out / "coverage_report.md").write_text(report + "\n" + generic.replace("# Axis coverage", "## Axis coverage", 1)
                                             .replace("\n## ", "\n### "), encoding="utf-8")
-    print(f"wrote {len(order)} cards in {len(batches)} batches to {out}")
-    print("below target: " + (", ".join(low) if low else "nothing"))
-    return 1 if low else 0
 
 
 def cmd_partition():
     print(Partition(units(), all_scenarios()).report())
     return 0
+
+
+# ---------------------------------------------------------------- top-up
+TOPUP = DS / "topup"
+TOPUP_MODEL = "fable"
+TOPUP_LENGTHS = {"short": 50, "medium": 50}  # one batch regime; at most RARE_CAP["medium"] rare labels a card
+TECH_CARDS = {"dev": 12, "test": 36, "test_ood": 12}  # PII-free cards in technical formats, for over-redaction
+TECH_FMTS = ("log", "json", "table_csv")  # and code, a held-out format, on test_ood
+MIN_YIELD_N = 15  # fill cards a per-label yield needs; below it the model's pooled yield over the rare labels
+
+
+def release_units():
+    """Every card of the release: the generated seed records and kept cards of partition.json, the fill cards
+    and, once written, the top-up cards, each with its model, split, scenario, persona and card, and its
+    record once the output is on disk. A kept batch in MOVED counts under the model that writes it."""
+    plans = [SEED, SEED / "astra", DS / "fill"] + ([TOPUP] if (TOPUP / "assignments.json").exists() else [])
+    cards, persona = {}, {}
+    for p in plans:
+        cards.update({c["axis_card_id"]: c for c in read(p / "cards.json")})
+        persona.update({a["axis_card_id"]: a["persona_id"] for a in read(p / "assignments.json")})
+    us = {(r["axis_card_id"], MODELS[MOVED[r["batch"]]] if r["batch"] in MOVED else r["model"]):
+          {"split": r["split"], "sc": r["scenario_id"]} for r in read(DS / "fill" / "partition.json")["records"]}
+    for p in plans[2:]:
+        us.update({(a["axis_card_id"], a["model"]): {"split": a["pool"], "sc": a["scenario_id"]}
+                   for a in read(p / "assignments.json")})
+    for (cid, m), u in us.items():
+        u.update(card=cards[cid], model=m, persona=persona.get(cid), record=None)
+    for f in sorted(WS.glob("*2026*/*.jsonl")):
+        for line in f.read_text(encoding="utf-8").splitlines():
+            rec = json.loads(line)
+            key = (rec["provenance"]["axis_card_id"], rec["provenance"]["model"])
+            if key not in us:  # outputs of the retired Astra batches are not part of the release
+                continue
+            if us[key]["record"] is not None:
+                sys.exit(f"{key[0]} ({key[1]}): two outputs on disk, the second in {f.relative_to(WS)}")
+            us[key]["record"] = rec
+    return list(us.values())
+
+
+def yields(us):
+    """Disclosed person-owned spans per required regex label, per model and label, on the model's fill and
+    top-up records (prompt v3, cards planned as a top-up card is). The seed records yield more and are left
+    out. Returns (yield, cards), cards negative where the pooled yield stands in."""
+    tot, n = collections.Counter(), collections.Counter()
+    for u in us:
+        if u["record"] is None or not u["card"]["axis_card_id"].startswith(("ac-fill-", "ac-topup-")):
+            continue
+        have = collections.Counter(l for s in u["record"]["spans"] for l in span_labels(s))
+        for l in u["card"]["labels_required"]:
+            if l in REGEX:
+                tot[(u["model"], l)] += have[l]
+                n[(u["model"], l)] += 1
+    out = {}
+    for m in {u["model"] for u in us}:
+        pn = sum(n[(m, l)] for l in RARE)
+        pooled = sum(tot[(m, l)] for l in RARE) / pn if pn else 1.0
+        for l in REGEX:
+            out[(m, l)] = (tot[(m, l)] / n[(m, l)], n[(m, l)]) if n[(m, l)] >= MIN_YIELD_N else (pooled, -n[(m, l)])
+    return out
+
+
+def topup_need(us, margin):
+    """What the release lacks: spans per split and regex label on disk, the estimate for the cards not yet
+    generated at their model's yield, the Fable slots (cards requiring the label) that reach the floor
+    times the margin, and the secrets per kind short of the secret floor times the margin."""
+    T = {"rate": yields(us), "left": collections.Counter()}
+    for k in ("have", "pend", "sec_have", "sec_pend"):
+        T[k] = {sp: collections.Counter() for sp in SPLITS}
+    for u in us:
+        sp = u["split"]
+        if u["record"] is not None:
+            T["have"][sp].update(l for s in u["record"]["spans"] for l in span_labels(s) if l in REGEX)
+            T["sec_have"][sp].update(x["kind"] for x in u["record"].get("secrets", []))
+            continue
+        T["left"][(u["model"], sp)] += 1
+        for l in u["card"]["labels_required"]:
+            if l in REGEX:
+                T["pend"][sp][l] += T["rate"][(u["model"], l)][0]
+        T["sec_pend"][sp].update(u["card"].get("secrets_required", []) + [k for k in u["card"]["negatives_required"] if k == "otp"])
+    T["goal"] = {sp: {l: math.ceil(FLOOR[sp][l] * margin) for l in REGEX} for sp in SPLITS}
+    T["proj"] = {sp: {l: T["have"][sp][l] + T["pend"][sp][l] for l in REGEX} for sp in SPLITS}
+    T["slots"] = {sp: {l: math.ceil((T["goal"][sp][l] - T["proj"][sp][l]) / T["rate"][(MODELS[TOPUP_MODEL], l)][0])
+                       for l in REGEX if T["goal"][sp][l] > T["proj"][sp][l]} for sp in SPLITS}
+    T["sec_goal"] = {sp: math.ceil(SECRET_FLOOR[sp] * margin) for sp in SPLITS}
+    T["sec_short"] = {sp: {k: max(0, T["sec_goal"][sp] - T["sec_have"][sp][k] - T["sec_pend"][sp][k]) for k in SECRET_KINDS}
+                      for sp in SPLITS}
+    return T
+
+
+def topup_pools(scen):
+    """The scenarios a top-up card of each split may use: the split's side, and the held-out domain only on
+    test_ood (as in the fill plan)."""
+    part = read(DS / "fill" / "partition.json")["scenarios"]
+    hold_dom = set(assets.CFG["holdouts"]["domain"])
+    side = lambda s: s.get("side") or part.get(s["id"], "held")
+    return {sp: [s for s in scen.values() if (side(s) == "dev") == (sp == "dev") and (sp == "test_ood" or s["domain"] not in hold_dom)]
+            for sp in SPLITS}
+
+
+def can_carry(s, label, split):
+    """A card on scenario s can require label: the scenario lists it, or a format it may use carries it
+    (the held-out formats only on test_ood)."""
+    hold = set(assets.CFG["holdouts"]["fmt"])
+    return label in s["labels"] or any(label in assets.CFG["fmt_labels"].get(f, [])
+                                       for f in s["fmts"] if split == "test_ood" or f not in hold)
+
+
+def pack(slots, scs, use, split):
+    """An estimate of the cards that carry the slots: each card goes to the PII scenario with room that
+    carries the most still-needed labels (at most RARE_CAP['medium'], the largest needs first). Returns the
+    cards as (scenario id, labels) and the slots no scenario has room for. Updates use."""
+    rem, cards = dict(slots), []
+    while any(v > 0 for v in rem.values()):
+        best = None
+        for s in scs:
+            if s["pii_free"] or use[s["id"]] >= MAX_USES:
+                continue
+            ls = sorted((l for l in rem if rem[l] > 0 and can_carry(s, l, split)), key=lambda l: (-rem[l], l))
+            ls = ls[:RARE_CAP["medium"]]
+            if ls:
+                key = (len(ls), sum(rem[l] for l in ls), MAX_USES - use[s["id"]], s["id"])
+                if best is None or key > best[0]:
+                    best = (key, s["id"], ls)
+        if best is None:
+            break
+        _, sid, ls = best
+        cards.append((sid, ls))
+        use[sid] += 1
+        for l in ls:
+            rem[l] -= 1
+    return cards, {l: v for l, v in rem.items() if v > 0}
+
+
+def pack_values(path):
+    """The secrets and look-alikes of a plan's packs, so that no top-up value repeats one."""
+    out = set()
+    for pk in read(path).values():
+        out.update(pk.get("SECRETS", {}).values())
+        out.update(c["value"] for c in pk.get("CONFUSABLES", []))
+    return out
+
+
+def sample_topup(T, scs, sc_use, seen_specs):
+    """The top-up cards of each split: Fable only, PII cards only, short or medium. From the packing
+    estimate up, the fewest cards for which one of ATTEMPTS seeds covers every rare-label slot and secret;
+    failing that, the best seed at twice the estimate. test before test_ood, which share the held scenarios."""
+    cards, nds, notes, tried, samplers = {}, {}, [], {}, []
+    for sp in SPLITS:
+        want = T["slots"][sp]
+        if not any(l in RARE for l in want):
+            cards[sp], tried[sp] = [], None
+            continue
+        n0, best = max(1, len(pack(want, scs[sp], collections.Counter(sc_use), sp)[0])), None
+        for n in range(n0, 2 * n0 + 1):
+            for attempt in range(ATTEMPTS):
+                nd = Need(sp, {l: want.get(l, 0) for l in REGEX}, dict(T["sec_short"][sp]), n, n)
+                use, specs, nts = collections.Counter(sc_use), set(seen_specs), list(notes)
+                got, S = sample_split(sp, {TOPUP_MODEL: n}, nd, scs[sp], use, specs, nts, attempt,
+                                      pii_free=0, lengths=TOPUP_LENGTHS, seed="topup")
+                short = sum(max(0, nd.rem[l]) for l in RARE) + sum(max(0, v) for v in nd.sec_rem.values())
+                if best is None or (short, n) < best[0][:2]:
+                    best = ((short, n, attempt), nd, got, S, use, specs, nts)
+                if not short:
+                    break
+            if not best[0][0]:
+                break
+        (short, n, attempt), nds[sp], got, S, sc_use, seen_specs, notes = best
+        tried[sp] = (n0, n, attempt)
+        samplers += list(S.values())
+        cards[sp] = [({"axis_card_id": f"ac-topup-{ID_TAG[sp]}-{i:06d}", **c}, sc, m, sp) for i, (c, sc, m) in enumerate(got, 1)]
+    return cards, nds, notes, tried, samplers, sc_use, seen_specs
+
+
+def gen_tech_card(S, nd, rng, hold_count, seen_specs):
+    """A PII-free card in a technical format (TECH_FMTS; on test_ood, code or the held-out domain), with
+    three technical look-alikes (TECH_SHAPES) and a ref_id."""
+    hold, fmts = None, set(TECH_FMTS)
+    if nd.split == "test_ood":
+        items = [h for h in HOLD_ITEMS if h == ("fmt", "code") or h[0] == "domain"]
+        hold = min(items, key=lambda h: (hold_count[h], HOLD_ITEMS.index(h)))
+        fmts = {"code"} if hold == ("fmt", "code") else fmts
+    cands = [s for s in candidates(S, True, hold=hold) if fmts & set(fmts_for(s, None, hold))]
+    if not cands:
+        sys.exit(f"{nd.split}: no PII-free scenario with room in {sorted(fmts)} (hold {hold})")
+    S.pii, S.must_secret = False, None
+    S.fmt_allow = fmts & {f for s in cands for f in s["fmts"]}
+    fixed = {"density": "zero", **({hold[0]: hold[1]} if hold else {})}
+    if "fmt" not in fixed:  # the formats in turn, so that logs are not left to their small share of the mix
+        fixed["fmt"] = min(S.fmt_allow, key=lambda f: (S.count["fmt"][f], TECH_FMTS.index(f)))
+    for i in range(60):
+        if i == 30 and hold != ("fmt", "code"):
+            fixed.pop("fmt")
+        got = S.card(fixed)
+        if got and finish(S, nd, rng, got[0], got[1], None, None, seen_specs, shape_pool=TECH_SHAPES, n_shapes=3):
+            if "ref_id" not in got[0]["negatives_required"]:
+                got[0]["negatives_required"].append("ref_id")
+            return got[0], got[1], hold
+    sys.exit(f"{nd.split}: no technical card could be sampled (hold {hold})")
+
+
+def sample_tech(scs, sc_use, seen_specs, start):
+    """TECH_CARDS technical PII-free cards per split, numbered after the split's other top-up cards. test
+    before test_ood, which share the held scenarios. Updates sc_use and seen_specs."""
+    out, samplers = {}, []
+    for sp in SPLITS:
+        n = TECH_CARDS[sp]
+        nd = Need(sp, {l: 0 for l in REGEX}, {k: 0 for k in SECRET_KINDS}, n, 0)
+        S = FillSampler(random.Random(f"topup-tech-{sp}"), scs[sp], sp, n, TOPUP_MODEL, nd, sc_use)
+        S.lengths = TOPUP_LENGTHS
+        hold_count, got = collections.Counter(), []
+        for _ in range(n):
+            c, sc, hold = gen_tech_card(S, nd, S.rng, hold_count, seen_specs)
+            commit(S, nd, c, sc, hold, hold_count)
+            got.append((c, sc))
+        samplers.append(S)
+        out[sp] = [({"axis_card_id": f"ac-topup-{ID_TAG[sp]}-{start[sp] + i:06d}", **c}, sc, TOPUP_MODEL, sp)
+                   for i, (c, sc) in enumerate(got, 1)]
+    return out, samplers
+
+
+def topup_report(T, rows, nds, tried, sc_use, notes, duals, batches, scen, us, margin, technical=frozenset()):
+    yl = {l: T["rate"][(MODELS[TOPUP_MODEL], l)][0] for l in REGEX}
+    n_sp = collections.Counter(r["pool"] for r in rows)
+    fab = collections.Counter(u["split"] for u in us if u["model"] == MODELS[TOPUP_MODEL])
+    out = ["# Fable top-up coverage", "",
+           f"{len(rows)} Fable cards on top of the {len(us)} cards of the seed and fill plans, for the regex labels the "
+           "fill leaves under the floors of GENERATION_GUIDELINE.md §12. Written by `dataset/tools/fill_plan.py topup "
+           f"--write`; the target is the floor times {margin:g}.", "",
+           "Records on disk when it was written: " + str(sum(u["record"] is not None for u in us)) + "; cards not yet generated: "
+           + ", ".join(f"{m} {sp} {k}" for (m, sp), k in sorted(T["left"].items())) + ". Those count at their model's "
+           "yield on its fill records, and the top-up cards at Fable's.", "", "## Cards per split", "",
+           "| Split | Cards | Batches | Fable records after the top-up | Split after the top-up |", "|---|---:|---:|---:|---:|"]
+    total_sp = collections.Counter(u["split"] for u in us)
+    nb = collections.Counter(next(r["pool"] for r in b) for _, b in batches)
+    for sp in SPLITS:
+        out.append(f"| {sp} | {n_sp[sp]} | {nb[sp]} | {fab[sp]} + {n_sp[sp]} = {fab[sp] + n_sp[sp]} | "
+                   f"{total_sp[sp]} + {n_sp[sp]} = {total_sp[sp] + n_sp[sp]} |")
+    out.append(f"| total | {len(rows)} | {len(batches)} | {sum(fab.values()) + len(rows)} | {len(us) + len(rows)} |")
+    out += ["", "Cards per split: " + "; ".join(f"{sp} {tried[sp][1]} (packing estimate {tried[sp][0]}, seed {tried[sp][2]})"
+                                                 for sp in SPLITS if tried[sp]) + "."]
+    planned = {sp: collections.Counter() for sp in SPLITS}
+    scen_of = {sp: collections.defaultdict(set) for sp in SPLITS}
+    for r in rows:
+        for l in r["card"]["labels_required"]:
+            if l in REGEX:
+                planned[r["pool"]][l] += 1
+                scen_of[r["pool"]][l].add(r["scenario"]["id"])
+    out += ["", "## Regex labels", "",
+            "Disclosed person-owned spans: on disk + estimate for the pending cards = projected; then + top-up cards requiring the "
+            "label (slots asked) × Fable's yield → estimate / target. Scenarios: distinct scenarios of the top-up cards with the label.", "",
+            "| Label | Fable yield | dev | test | test_ood |", "|---|---:|---|---|---|"]
+    low = []
+    for l in REGEX:
+        cells = []
+        for sp in SPLITS:
+            est = T["proj"][sp][l] + planned[sp][l] * yl[l]
+            bad = est < T["goal"][sp][l]
+            if bad:
+                low.append(f"{l} in {sp}")
+            add = f" + {planned[sp][l]} ({T['slots'][sp].get(l, 0)}) → {est:.0f}" if planned[sp][l] or T["slots"][sp].get(l) else ""
+            sc = f" ({len(scen_of[sp][l])})" if planned[sp][l] else ""
+            cells.append(f"{T['proj'][sp][l]:.0f}{add} / {T['goal'][sp][l]}{sc}{' **LOW**' if bad else ''}")
+        out.append(f"| {l} | {yl[l]:.2f} | " + " | ".join(cells) + " |")
+    sec_new = {sp: collections.Counter(k for r in rows if r["pool"] == sp for k in r["card"].get("secrets_required", [])) for sp in SPLITS}
+    out += ["", "## Secrets", "", "On disk + pending cards requiring the kind + top-up cards requiring it = estimate / target.", "",
+            "| Kind | dev | test | test_ood |", "|---|---|---|---|"]
+    for k in SECRET_KINDS:
+        cells = []
+        for sp in SPLITS:
+            est = T["sec_have"][sp][k] + T["sec_pend"][sp][k] + sec_new[sp][k]
+            if est < T["sec_goal"][sp]:
+                low.append(f"secret {k} in {sp}")
+            cells.append(f"{T['sec_have'][sp][k]} + {T['sec_pend'][sp][k]} + {sec_new[sp][k]} = {est} / {T['sec_goal'][sp]}")
+        out.append(f"| {k} | " + " | ".join(cells) + " |")
+    out += ["", "## Cards", ""]
+    for sp in SPLITS:
+        mine = [r for r in rows if r["pool"] == sp]
+        if not mine:
+            continue
+        k = collections.Counter(sum(l in RARE for l in r["card"]["labels_required"]) for r in mine)
+        tb = [r for r in mine if any(l in TIER_B for l in r["card"]["labels_required"])]
+        cn = sum(r["card"]["ctx_kw"] == "none" for r in tb)
+        out.append(f"- {sp}: rare labels per card {dict(sorted(k.items()))}; `ctx_kw: none` on {cn} of {len(tb)} cards with a "
+                   f"tier B label (target {100 * CTX_NONE[sp]:.0f}%); confusables on {sum(bool(r['card'].get('confusables_required')) for r in mine)}; "
+                   f"lengths {dict(collections.Counter(r['card']['length'] for r in mine))}")
+    ood = [r for r in rows if r["pool"] == "test_ood"]
+    out += ["- Extra forms: " + ", ".join(f"{f} {sum(f in r['card']['form_targets'] for r in rows)}" for f in FORM_EXTRA),
+            f"- Packs whose TAX_CODE or SOCIAL_INSURANCE is the citizen ID number (dual role): {duals}"]
+    if ood:
+        out.append("- test_ood cards by held-out value: " + ", ".join(
+            f"{a.lstrip('_')}={v} {sum(1 for r in ood if (r['card'].get(a) == v if a != '_form' else v in r['card']['form_targets']))}"
+            for a, v in HOLD_ITEMS))
+    tech = [r for r in rows if r["card"]["axis_card_id"] in technical]
+    if tech:
+        ref = lambda v: "UUID" if re.fullmatch(r"[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}", v) else \
+            "request ID" if v.startswith("req_") else "trace ID" if len(v) == 32 else "commit hash"
+        free = collections.Counter(u["split"] for u in us if u["card"]["density"] == "zero")
+        free_new = collections.Counter(r["pool"] for r in rows if r["card"]["density"] == "zero")
+        size = collections.Counter(u["split"] for u in us) + collections.Counter(r["pool"] for r in rows)
+        out += ["", "## Technical look-alikes", "",
+                f"{len(tech)} PII-free cards in technical formats, each with three machine-made look-alikes shaped like a regex "
+                "label and a machine-made ref_id: " + ", ".join(f"{sp} {sum(r['pool'] == sp for r in tech)}" for sp in SPLITS) + ".", "",
+                "- Formats: " + ", ".join(f"{f} {k}" for f, k in collections.Counter(r["card"]["fmt"] for r in tech).most_common()),
+                "- Look-alikes: " + ", ".join(f"{TECH_HOW[sh].split(' (')[0].removeprefix('as ')} ({sh}) {k}" for sh, k in
+                                              collections.Counter(x for r in tech for x in r["card"]["confusables_required"]).most_common()),
+                "- ref_id: " + ", ".join(f"{k} {n}" for k, n in collections.Counter(ref(r["pack"]["ref_id"]) for r in tech).most_common()),
+                f"- With a secret: {sum(bool(r['card'].get('secrets_required')) for r in tech)}",
+                "- PII-free share after the top-up: " + ", ".join(
+                    f"{sp} {free[sp] + free_new[sp]} of {size[sp]} ({100 * (free[sp] + free_new[sp]) / size[sp]:.0f}%)" for sp in SPLITS)]
+    new_sc = collections.Counter(r["scenario"]["id"] for r in rows)
+    added = sorted(s for s in new_sc if scen[s].get("topup"))
+    out += ["", "## Scenarios", "",
+            f"- The top-up uses {len(new_sc)} scenarios, {len(added)} of them added for it ({', '.join(added) or 'none'}); "
+            f"the most used now has {max(sc_use[s] for s in new_sc)} cards (cap {MAX_USES}); over the cap: "
+            f"{[s for s in new_sc if sc_use[s] > MAX_USES] or 'none'}"]
+    pii = [r for r in rows if r["persona"]]
+    before = {u["persona"] for u in us if u["persona"]}
+    other_side = {u["persona"] for u in us if u["persona"] and (u["split"] == "dev")} , {u["persona"] for u in us if u["persona"] and u["split"] != "dev"}
+    cross = sum(1 for r in pii if r["persona"]["persona_id"] in other_side[r["pool"] == "dev"])
+    out += ["", "## Personas", "",
+            f"- {len({r['persona']['persona_id'] for r in pii})} personas, {len({r['persona']['persona_id'] for r in pii} - before)} never used before; "
+            f"{cross} cards use a persona already used on the other side"]
+    out += ["", "## Batches", ""] + [f"- {sp}: " + ", ".join(f"`{n}`" for n, b in batches if b[0]["pool"] == sp) for sp in SPLITS if nb[sp]]
+    if low:
+        out += ["", "## Below target", ""] + [f"- {x}" for x in low]
+    if notes:
+        out += ["", "## Notes", ""] + [f"- {n} ({k} cards)" for n, k in sorted(collections.Counter(notes).items())]
+    return "\n".join(out) + "\n", low
+
+
+def cmd_topup(margin=MARGIN, write=False):
+    us = release_units()
+    T = topup_need(us, margin)
+    scen = all_scenarios(topup=True)
+    scs = topup_pools(scen)
+    if write:
+        return topup_write(T, us, scen, scs, margin)
+    rate, fab = T["rate"], MODELS[TOPUP_MODEL]
+    out = [f"Release units: {len(us)} cards{' (the top-up plan included)' if (TOPUP / 'assignments.json').exists() else ''}, "
+           f"{sum(u['record'] is not None for u in us)} with a record on disk; not yet generated: "
+           + ", ".join(f"{m} {sp} {k}" for (m, sp), k in sorted(T["left"].items())) + ".",
+           f"Target: the floor times {margin:g}. Pending cards count at their model's yield on its fill records "
+           f"(pooled over the rare labels where a label has fewer than {MIN_YIELD_N} cards, marked *).", "",
+           "Yield, spans per required label on fill records (cards):"]
+    for m in sorted({u["model"] for u in us}):
+        out.append(f"  {m:17s} " + " ".join(f"{l}={rate[(m, l)][0]:.2f}({abs(rate[(m, l)][1])}{'*' if rate[(m, l)][1] < 0 else ''})"
+                                            for l in REGEX))
+    out += ["", "Per split and label: on disk + pending estimate = projected / floor, target; short in spans; Fable slots."]
+    for sp in SPLITS:
+        out.append(f"  {sp}")
+        for l in REGEX:
+            short = T["goal"][sp][l] - T["proj"][sp][l]
+            out.append(f"    {l:17s} {T['have'][sp][l]:4d} + {T['pend'][sp][l]:5.1f} = {T['proj'][sp][l]:5.0f} / {FLOOR[sp][l]:3d}, "
+                       f"{T['goal'][sp][l]:3d}" + (f"  short {short:5.1f} -> {T['slots'][sp][l]:3d} slots at {rate[(fab, l)][0]:.2f}"
+                                                   if l in T["slots"][sp] else ""))
+    use, total = collections.Counter(u["sc"] for u in us), 0
+    out += ["", f"Packing estimate: Fable cards, short or medium, at most {RARE_CAP['medium']} regex labels each, on "
+                f"scenarios of the split's side with room (cap {MAX_USES} cards per scenario):"]
+    for sp in SPLITS:  # test before test_ood: the two share the held scenarios
+        cards, unmet = pack(T["slots"][sp], scs[sp], use, sp)
+        total += len(cards)
+        per = collections.Counter(len(ls) for _, ls in cards)
+        scen_of = collections.defaultdict(set)
+        for sid, ls in cards:
+            for l in ls:
+                scen_of[l].add(sid)
+        out.append(f"  {sp:8s} {sum(T['slots'][sp].values()):3d} slots -> {len(cards):3d} cards ({per[2]} with two labels, "
+                   f"{per[1]} with one), {math.ceil(len(cards) / CAPACITY[TOPUP_MODEL])} batches" + (f"; no room for {unmet}" if unmet else ""))
+        for l in T["slots"][sp]:
+            room = sum(MAX_USES - use[s["id"]] for s in scs[sp] if not s["pii_free"] and use[s["id"]] < MAX_USES and can_carry(s, l, sp))
+            out.append(f"    {l:17s} {T['slots'][sp][l]:3d} slots on {len(scen_of[l]):2d} scenarios; room left {room:4d} cards")
+    n_fab = collections.Counter(u["split"] for u in us if u["model"] == fab)
+    out += ["", f"Total: {total} Fable cards. Fable records per split now planned: "
+            + ", ".join(f"{sp} {n_fab[sp]}" for sp in SPLITS) + f" ({sum(n_fab.values())}).",
+            "", "Secrets: on disk + pending required = projected / target (floor times the margin)."]
+    for k in SECRET_KINDS:
+        out.append(f"  {k:12s} " + "  ".join(
+            f"{sp} {T['sec_have'][sp][k]} + {T['sec_pend'][sp][k]} = {T['sec_have'][sp][k] + T['sec_pend'][sp][k]} / {T['sec_goal'][sp]}"
+            for sp in SPLITS))
+    print("\n".join(out))
+    return 0
+
+
+def topup_write(T, us, scen, scs, margin):
+    if TOPUP.exists():
+        sys.exit(f"{TOPUP.relative_to(WS)} exists. The top-up plan is written once; `topup` without --write sizes "
+                 "what is still short with it counted.")
+    assets.CFG["form_extra"] = dict(FORM_EXTRA)
+    sc_use = collections.Counter(u["sc"] for u in us)
+    seen_specs = {astra_plan.card_spec(c) for p in (SEED, SEED / "astra", DS / "fill") for c in read(p / "cards.json")}
+    cards, nds, notes, tried, samplers, sc_use, seen_specs = sample_topup(T, scs, sc_use, seen_specs)
+    tech, more_s = sample_tech(scs, sc_use, seen_specs, {sp: len(cards[sp]) for sp in SPLITS})
+    technical = frozenset(c["axis_card_id"] for sp in SPLITS for c, *_ in tech[sp])
+    for sp in SPLITS:
+        cards[sp] += tech[sp]
+    samplers += more_s
+
+    bank = assets.read_bank()
+    picker = assets.PersonaPicker(bank, random.Random("topup-personas"))
+    used = {"dev": set(), "held": set()}
+    for u in us:
+        if u["persona"]:
+            picker.use[u["persona"]] += 1
+            used["dev" if u["split"] == "dev" else "held"].add(u["persona"])
+    taken, prng = bank_values(bank) | pack_values(DS / "fill" / "packs.json"), random.Random("topup-packs")
+    picker.by_split = {"dev": [p for p in bank if p["persona_id"] not in used["held"]]}
+    rows, duals = assemble_fill(cards["dev"], picker, "dev", prng, taken, technical)
+    used["dev"] |= {r["persona"]["persona_id"] for r in rows if r["persona"]}
+    picker.by_split["held"] = [p for p in bank if p["persona_id"] not in used["dev"]]
+    more, d2 = assemble_fill(cards["test"] + cards["test_ood"], picker, "held", prng, taken, technical)
+    rows, duals = rows + more, duals + d2
+
+    brng, batches = random.Random("topup-batches"), []
+    for sp in SPLITS:
+        for batch in assets.make_batches([r for r in rows if r["pool"] == sp], brng, capacity=CAPACITY[TOPUP_MODEL]):
+            name = f"{TOPUP_MODEL}_topup_{len(batches) + 1:03d}"
+            for r in batch:
+                r["batch"] = name
+            batches.append((name, batch))
+
+    S_all = assets.Sampler(random.Random(0), [], None, len(rows))
+    for r in rows:
+        S_all.commit(r["card"], r["scenario"])
+    S_all.fmt_fallback = sum(S.fmt_fallback for S in samplers)
+    report, low = topup_report(T, rows, nds, tried, sc_use, notes, duals, batches, scen, us, margin, technical)
+    generic = assets.coverage_report(rows, S_all, [], "Axis coverage of the top-up cards")
+    write_plan(TOPUP, batches, brng, report, generic)
+    print(f"wrote {len(rows)} cards in {len(batches)} batches to {TOPUP.relative_to(WS)}")
+    print("below target: " + (", ".join(low) if low else "nothing"))
+    return 1 if low else 0
 
 
 def main(argv):
@@ -1050,6 +1547,10 @@ def main(argv):
         sys.exit(cmd_partition())
     if cmd == "plan" and len(argv) == 3:
         sys.exit(cmd_plan(argv[2]))
+    opts = argv[2:]
+    if cmd == "topup" and all(a == "--write" or a.startswith("--margin=") for a in opts):
+        margin = next((float(a.split("=", 1)[1]) for a in opts if a.startswith("--margin=")), MARGIN)
+        sys.exit(cmd_topup(margin, "--write" in opts))
     sys.exit(__doc__)
 
 

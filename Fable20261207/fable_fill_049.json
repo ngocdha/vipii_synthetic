@@ -1,0 +1,61 @@
+{"records": [
+{
+"axis_card_id": "ac-fill-testood-000108",
+"persona_id": "p-01435",
+"tagged_text": "Here is a formal draft of the petition, based on the details you provided. You can submit it together with a certified Vietnamese version.\n\nPetition for Expungement of Criminal Record\n\nTo: The People's Court in ⟦NEG:place_name|Ha Noi⟧\n\nFull name: ⟦PERSON|Vu Van Loi⟧\nAge: ⟦AGE|49⟧\nAddress: ⟦ADDRESS|so 153 ngach 11/27 pho Hai Ba Trung, phuong Hoan Kiem, Ha Noi⟧\n\nMr. ⟦PERSON|Loi⟧ has fully served his ⟦CRIMINAL_RECORD|18-month suspended sentence⟧, completed the probation period and paid all court fees (receipt no. ⟦NEG:ref_id|HD2026797262⟧). Since then he has committed no further offence, holds a steady job and is the sole carer for his elderly mother. He respectfully requests that the Court issue a certificate of expungement.\n\nThe supporting documents were sent by registered post, waybill no. ⟦NEG:ref_id|9704652816419165⟧.\n\nContact phone (mother): ⟦PHONE#a|o9682l4735⟧\n\nNote: I copied the phone number exactly as you typed it. It appears to contain the letters \"o\" and \"l\" in place of the digits 0 and 1, so please correct it before signing.",
+"attrs": [{"ref": "a", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "+84968214735"}],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-testood-000111",
+"persona_id": "p-00395",
+"tagged_text": "Khách: Cháu ơi, chú đang tham gia ⟦NEG:name_as_word|bảo hiểm⟧ nhân thọ bên mình được mấy năm rồi, giờ muốn hỏi lại quyền lợi nằm viện với quyền lợi đáo hạn thế nào.\nĐại lý: Dạ cháu chào chú ạ. Chú cho cháu xin họ tên đầy đủ để cháu tra hợp đồng nhé.\nKhách: Họ tên chú là ⟦PERSON|Lê Văn Bảo⟧ nhé. Số hợp đồng thì quyển chú để ở nhà, tối chú chụp gửi sau.\nĐại lý: Dạ vâng, cháu tra thấy rồi, hợp đồng vẫn còn hiệu lực chú ạ. Quyền lợi nằm viện được chi trả theo ngày, tối đa 60 ngày một năm. Còn đáo hạn thì để cháu gửi bảng minh họa cho chú xem cho dễ nhé.\nKhách: Ừ thế tốt quá. Thế lúc cần yêu cầu bồi thường thì chú gọi cho ai?\nĐại lý: Dạ chú cứ nhắn cháu, hoặc gọi tổng đài ⟦NEG:hotline|19000805⟧, bên đó trực cả cuối tuần ạ.\nKhách: Ừ, cảm ơn cháu nhé.",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-testood-000114",
+"persona_id": "p-01226",
+"tagged_text": "# trả kq xét nghiệm về cổng bệnh nhân\n# vd mã bn: ⟦OTHER_ID#x|bn12345678⟧\nket_qua = {\n    \"ma_bn\": \"⟦OTHER_ID|bn17199058⟧\",\n    \"ho_ten\": \"⟦PERSON|tạ như nguyệt⟧\",\n    \"gt\": \"⟦GENDER|nữ⟧\",\n    \"email\": \"⟦EMAIL|nnguyet.ta@yahoo.com.vn⟧\",\n    \"ngay_tra\": \"⟦NEG:non_dob_date|26/05/2026⟧\",\n    \"hba1c\": \"⟦HEALTH|7.4%⟧\",\n    \"mo_mau\": \"chờ kq\",\n}\ngui_cong_bn(ket_qua)",
+"attrs": [{"ref": "x", "form": "complete", "disclosed": false, "owner": "person", "normalized": null}],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-testood-000117",
+"persona_id": "p-01721",
+"tagged_text": "Văn phòng công chứng\nPhiếu đối chiếu hồ sơ thừa kế\nLập ngày ⟦NEG:non_dob_date|10/12/2026⟧\n1. Người để lại di sản: bà ⟦PERSON|Vũ Bích Đào⟧, ⟦DATE_OF_BIRTH|25/11/1946⟧, chết ngày ⟦NEG:non_dob_date|02/08/2026⟧ theo trích lục khai tử.\n2. So tiet kiem co ky han mo ngay ⟦NEG:non_dob_date|17/03/2010⟧, in tren so: ⟦PERSON|Vu Bich Dao⟧ - ⟦OLD_NATIONAL_ID|048.979.780⟧. So du goc ⟦FINANCIAL_INFO|420.000.000 dong⟧, chua tat toan.\n3. Đối chiếu: số ⟦OLD_NATIONAL_ID|048.979.780⟧ trên sổ trùng với số cũ ghi tại thẻ ⟦NATIONAL_ID|001.146.133.811⟧ cấp cho bà ⟦PERSON|Đào⟧. Kêt luận: cùng một nguời.\n4. Người thừa kế xuất trình: ⟦PERSON|Nguyễn Thị Dung⟧, ⟦DATE_OF_BIRTH|08/11/1975⟧, ⟦NATIONAL_ID|001.175.174.169⟧ (trước đây ⟦OLD_NATIONAL_ID|323.970.734⟧), là con đẻ.\n5. Phí công chứng tạm thu: ⟦NEG:amount|715.000đ⟧.\nCong chung vien (ky, dong dau)",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-testood-000120",
+"persona_id": "p-00163",
+"tagged_text": "-- seed du lieu mau cho bang cong_dan, run on UAT only, khong chay tren production\n-- ho ten va so dinh danh se duoc generate o buoc sau, this row chi can ma so thue\nINSERT INTO cong_dan_seed (ma_so_thue, ma_giao_dich, so_bien_lai)\nVALUES ('⟦TAX_CODE|8710 630 917⟧', '⟦NEG:ref_id|033317746374⟧', '⟦NEG:ref_id|HD2026729821⟧');",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-testood-000123",
+"persona_id": "p-01582",
+"tagged_text": "chị ơi e báo vụ va quẹt xe máy hôm ⟦NEG:non_dob_date|09/02/2026⟧ nha. e là ⟦PERSON|lê xuân yến⟧, bữa đó e đang chạy đoạn gần ⟦NEG:place_name|chợ gò vấp⟧ thì bị xe chị kia tạt đầu, 2 xe ngã luôn. chị đó tên ⟦PERSON|ngô kiều khuê⟧, quê ⟦NEG:place_name|cao bằng⟧ mới vô đây làm. 2 bên có viết biên bản tay rồi cùng ký hết rồi, e chụp gửi chị sau nha. xe e bể dàn áo với cong vành, người thì khoong sao. số e nè ⟦PHONE|078-124-2544⟧, còn muốn alo chị ⟦PERSON|khuê⟧ thì số này ⟦PHONE|086-882-5817⟧. giám định viên qua nhà e coi xe dduowcj ko chị, e ở ⟦ADDRESS|109 nguyễn oanh, phường 10, quận gò vấp, tp. hồ chí minh⟧. biển số với bằng lái e gửi hình sau nha",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-testood-000126",
+"persona_id": null,
+"tagged_text": "# Nhật ký máy chấm công ⟦NEG:product_code|MX664-A⟧, ngày ⟦NEG:non_dob_date|18/08/2026⟧\nlog.warning(\"Máy chủ khởi động lại, đồng bộ trễ 10 phút, mã yêu cầu ⟦NEG:ref_id|0930682401⟧\")\nlog.info(\"Bảo trì theo số HĐ ⟦NEG:ref_id|095041988683⟧, phiếu ⟦NEG:ref_id|GD2026466645⟧\")\n# Không ghi mã NV hay vân tay. Mẫu SĐT để thử bộ lọc: ⟦PHONE#a|0912.345.678⟧, ⟦PHONE#b|+84 912 345 678⟧",
+"attrs": [
+{"ref": "a", "form": "complete", "disclosed": false, "owner": "person", "normalized": null},
+{"ref": "b", "form": "complete", "disclosed": false, "owner": "person", "normalized": null}
+],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-testood-000129",
+"persona_id": null,
+"tagged_text": "# Cấu hình lịch hẹn phòng khám - các giá trị dưới đây là giá trị mẫu\nlich_hen:\n  thoi_luong_kham_phut: 20\n  nhac_truoc_gio: 24          # gửi reminder trước giờ hẹn\n  so_lan_nhac_toi_da: 2\nthong_bao:\n  # số điện thoại và email nhận thông báo: thay chuỗi giữ chỗ khi deploy\n  so_dien_thoai: \"⟦NEG:placeholder|09xxxxxxxx⟧\"\n  email: \"⟦NEG:placeholder|{{email_thong_bao}}⟧\"\n  template_sms: \"Quý khách có lịch hẹn lúc ⟦NEG:placeholder|{{gio_hen}}⟧, mã xác thực ⟦NEG:placeholder|{{otp}}⟧\"\nxac_thuc:\n  otp_thu_nghiem: \"⟦SECRET:otp|044440⟧\"    # mã OTP cố định cho môi trường staging\n  otp_het_han_giay: 120\ndu_lieu_mau:\n  ma_hoa_don: \"⟦NEG:ref_id|HD2026521526⟧\"\n  ma_tra_cuu_hoa_don: \"⟦NEG:ref_id|9270037228073623⟧\"\n  ma_giao_dich: \"⟦NEG:ref_id|019155897779⟧\"",
+"attrs": [],
+"persona": null
+}
+]}

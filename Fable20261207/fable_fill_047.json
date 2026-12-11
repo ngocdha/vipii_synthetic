@@ -1,0 +1,70 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-testood-000057",
+    "persona_id": null,
+    "tagged_text": "HỢP ĐÔNG THUÊ NHÀ (MẪU)\nSố HĐ: ⟦NEG:ref_id|0708220317⟧\nCăn cứ biên bản xem nhà ngày ⟦NEG:non_dob_date|15/10/2022⟧; áp dụng từ ⟦NEG:non_dob_date|15/04/2026⟧\nBEN CHO THUE (BEN A): ⟦NEG:placeholder|[HỌ TÊN]⟧ Đ/c: ⟦NEG:placeholder|[ĐỊA CHỈ]⟧\nBEN THUE (BEN B): ⟦NEG:placeholder|[HỌ TÊN]⟧ Ngày ký: ⟦NEG:placeholder|..../..../......⟧\nĐiều l. Bên B đặt cọc ⟦NEG:amount|778.000đ⟧, khong hoan lai neu huy.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000060",
+    "persona_id": "p-00067",
+    "tagged_text": "ad oi giai thik giup e cai thong bao phat nguoi nay vs, e doc hok hiu j het tron. e quet anh ra chu r dan len day nen co cho bi loi ki tu nha\nten chu xe ghi ⟦PERSON|Pham Thu Nhu⟧ la e lun do, e ⟦AGE|29⟧t r ma lan dau bi dinh phat nguoi. xe e bien ⟦LICENSE_PLATE|63A-389.52⟧. bang lai e so ⟦DRIVER_LICENSE#a|8212O8355709⟧. bi chup ngay ⟦NEG:non_dob_date|04/01/2026⟧ o ⟦NEG:place_name|Sai Gon⟧, ghi loi khong chap hanh hieu lenh den tin hieu\nz la e vuot den do ha ad, phat nhiu tien hok, co bi tru diem bang lai k z? e lam ⟦JOB_TITLE|ke toan⟧ thui chu co chay dich vu j dau ma s xui wa\ngiay con ghi lien he cb ⟦PERSON|Tran Quoc Huy⟧, alo so nay ⟦PHONE|0886.472.915⟧. gio e goi a ⟦PERSON|Huy⟧ truoc hay phai chay len ⟦NEG:place_name|Sai Gon⟧ nop lun z, e o tan ⟦NEG:place_name|Tien Giang⟧ xa lam",
+    "attrs": [
+      {"ref": "a", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "821208355709"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000063",
+    "persona_id": null,
+    "tagged_text": "# fixture tái hiện lỗi timeout khi gọi dịch vụ ngân hàng\nlog_mau = {\n    \"thời điểm\": \"⟦NEG:non_dob_date|2026-12-03 09:14:52⟧\",\n    \"mã đơn\": \"⟦NEG:ref_id|dh2026198953⟧\",\n    \"mã sản phẩm\": \"⟦NEG:product_code|KH6163404⟧\",\n    \"mã giao dịch\": \"⟦NEG:ref_id|068226933675⟧\",\n    \"otp\": \"⟦SECRET:otp|124874⟧\",\n    \"số điện thoại\": \"⟦PHONE#a|0901234567⟧\",  # dữ liệu mẫu\n    \"họ tên\": \"⟦NEG:placeholder|<họ tên>⟧\",\n    \"lỗi\": \"bank_timeout sau 30s\",\n}",
+    "attrs": [
+      {"ref": "a", "form": "complete", "disclosed": false, "owner": "person", "normalized": null}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000066",
+    "persona_id": "p-01995",
+    "tagged_text": "tiêu đề: báo tin bố em mất, xin hướng dẫn nhận quyền lợi tử vong\n\nem chào anh chị ạ,\nem là ⟦PERSON|nông thị tâm⟧, con gái ông ⟦PERSON|nông văn quốc⟧ đang tham gia bảo hiểm bên mình. bố em vừa mất hôm thứ ba tuần trước do ⟦HEALTH|nhồi máu cơ tim⟧, nhà mới lo xong hậu sự nên giờ em mới viết thư được ạ.\nem gui kem ban chup giay chung tu va giay to cu cua bo em, ⟦OLD_NATIONAL_ID|152 772 909⟧ a. bien lai dong phi ky gan nhat so ⟦NEG:ref_id|037100180⟧, dong ⟦NEG:amount|530.000d⟧, em kem luon nha.\nem là người thụ hưởng, hồ sơ bên mình chắc lưu em theo giấy cũ đuôi ⟦OLD_NATIONAL_ID#a|489⟧. em có tạo yêu cầu trên web rồi, mã ⟦NEG:ref_id|tk2026510405⟧ mà chưa thấy ai gọi lại. anh chị chỉ giúp em cần thêm giấy gì nhé, số tài khoản nhận tiền em gửi sau ạ.\nem cảm ơn anh chị nhiều,\n⟦PERSON|tâm⟧",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "340986489"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000068",
+    "persona_id": "p-01940",
+    "tagged_text": "User: Chào bạn, em tên ⟦PERSON|Oanh⟧, ⟦AGE|16⟧ tuổi, học lớp 11A6 trường ⟦ORGANIZATION|THPT Linh Trung⟧ bên ⟦NEG:place_name|Thủ Đức⟧. Em là ⟦SEXUAL_ORIENTATION|les⟧, mấy bạn trong lớp biết nên hay trêu em lắm, em khoong biết nói với thầy cô sao hết\n\nAI: Chào ⟦PERSON|Oanh⟧, chuyện em là ⟦SEXUAL_ORIENTATION|đồng tính nữ⟧ không có gì sai, bị trêu vì vậy thì em có quyền nhờ thầy cô can thiệp. Các bạn trêu ở lớp hay trên mạng em?\n\nUser: Cả 2 ạ. TK tiktok em là ⟦USERNAME|beoanh10⟧, tụi nó vô bình luận chọc hoài, chặn ko dduowcj. Trong nhóm lớp thì ghi tên em thành ⟦PERSON#a|0anh⟧ để cô tìm ko ra. Em có gửi phản ánh lên cổng góp ý của sở hôm ⟦NEG:non_dob_date|10/10/2026⟧, mã hồ sơ ⟦NEG:ref_id|040304117281⟧ mà chưa ai trả lời\n\nAI: Em chụp màn hình các bình luận dưới TK ⟦USERNAME|beoanh10⟧ và tin nhắn có chữ \"⟦PERSON#a|0anh⟧\" trong nhóm lớp, rồi xin gặp riêng cô chủ nhiệm, đưa cô xem kèm mã hồ sơ ⟦NEG:ref_id|040304117281⟧. ⟦PERSON|Oanh⟧ muốn mình viết sẵn tin nhắn hẹn gặp cô không?",
+    "attrs": [
+      {"ref": "a", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": null}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000071",
+    "persona_id": null,
+    "tagged_text": "Va chạm ở ⟦NEG:place_name|Cần Thơ⟧ ko dời xe nha, chụp hình r gọi ⟦NEG:provider_org|PVI⟧ ⟦NEG:hotline|1800463210⟧, đọc số HĐ ⟦NEG:ref_id|094199034464⟧ vs số phiếu ⟦NEG:ref_id|236429761⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000074",
+    "persona_id": "p-01202",
+    "tagged_text": "import csv\n# xuất đơn trong ngày từ trang quản trị ra CSV để in phiếu giao\nrows = [\n    (\"order_id\", \"recipient\", \"phone\"),\n    (\"⟦NEG:ref_id|GD2026266830⟧\", \"⟦PERSON|Nguyễn Thị Vy⟧\", \"⟦PHONE|+84874844936⟧\"),\n    (\"⟦NEG:ref_id|GD2026266831⟧\", \"⟦PERSON|Đỗ Văn Dũng⟧\", \"⟦PHONE|+84929957086⟧\"),\n]\n# phone theo format ⟦PHONE#a|+84901234567⟧ (số mẫu)\ncsv.writer(open(\"don_hom_nay.csv\", \"w\")).writerows(rows)",
+    "attrs": [
+      {"ref": "a", "form": "complete", "disclosed": false, "owner": "person", "normalized": null}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000077",
+    "persona_id": "p-00057",
+    "tagged_text": "{\n \"so_phieu\": \"⟦NEG:ref_id|dh2026425309⟧\",\n \"loai\": \"ban ke khai tai san chung vu ly hon\",\n \"ben_1\": {\"f1\": \"⟦PERSON|cao thi truc⟧\", \"f2\": \"⟦MARITAL_STATUS|da ket hon⟧\", \"f3\": \"⟦EMAIL#a|truc.cao96[at]yahoo[dot]com⟧\", \"f4\": \"⟦USERNAME|truccao_90⟧\"},\n \"ben_2\": {\"f1\": \"⟦PERSON|pham van vy⟧\", \"f2\": \"⟦MARITAL_STATUS|da ket hon⟧\", \"f3\": \"⟦EMAIL|pham.vy.90@proton.me⟧\", \"f4\": \"⟦USERNAME|vy_hn90⟧\"},\n \"ds\": [\n  {\"v\": \"⟦BANK_ACCOUNT|7906.1864.0413⟧\", \"chu\": \"ben_1\", \"gia_tri\": \"⟦FINANCIAL_INFO|184 trieu⟧\", \"nh\": \"mb\", \"muc\": \"thanh toan\"},\n  {\"v\": \"⟦CARD_NUMBER|2490.2824.7962.1572⟧\", \"chu\": \"ben_1\", \"gia_tri\": \"du no ⟦FINANCIAL_INFO|23 trieu⟧\", \"nh\": \"mb\", \"muc\": \"tin dung\"},\n  {\"v\": \"⟦BANK_ACCOUNT|2796.465.142.402⟧\", \"chu\": \"ben_2\", \"gia_tri\": \"⟦FINANCIAL_INFO|450 trieu⟧\", \"nh\": \"vietcombank\", \"muc\": \"tiet kiem\"},\n  {\"v\": \"⟦CARD_NUMBER|4982.6196.5301.3616⟧\", \"chu\": \"ben_2\", \"gia_tri\": \"han muc ⟦FINANCIAL_INFO|60 trieu⟧\", \"nh\": \"vietcombank\", \"muc\": \"tin dung\"}\n ],\n \"ghi_chu\": \"phi cong chung ban ke ⟦NEG:amount|897k⟧, moi ben chiu mot nua\"\n}",
+    "attrs": [
+      {"ref": "a", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "truc.cao96@yahoo.com"}
+    ],
+    "persona": null
+  }
+]}

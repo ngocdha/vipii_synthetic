@@ -1,0 +1,62 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-test-000403",
+    "persona_id": "p-01008",
+    "tagged_text": "phiếu chuyển đổi dữ liệu khách hàng cũ - hồ sơ mở thẻ\nngày lập phiếu: ⟦NEG:non_dob_date|27/09/2026⟧\nnguồn dữ liệu: bản scan hồ sơ giấy, gói thẻ ⟦NEG:product_code|goi196⟧\nhọ và tên khách hàng: ⟦PERSON|đinh văn quân⟧\nngày tháng năm sinh: ⟦DATE_OF_BIRTH|12/04/1993⟧\nsố chứng minh nhân dân (theo bản scan): ⟦OLD_NATIONAL_ID|183-762-637⟧\nsố căn cước công dân (mapping mới): ⟦NATIONAL_ID|001-093-003-494⟧\nđịa chỉ thường trú: ⟦ADDRESS|thôn đoài, xã thiên lộc, hà nội⟧\nđịa chỉ email: ⟦EMAIL|dinh.quan.93@gmail.com⟧\nsố thẻ - 6 số đầu: ⟦CARD_NUMBER#a|970423⟧\nsố thẻ - 10 số cuối: ⟦CARD_NUMBER#a|26-4359-1067⟧\nghi chú: số chứng minh nhân dân ⟦OLD_NATIONAL_ID|183-762-637⟧ đã hết hiệu lực, đề nghị update lên core theo số căn cước công dân ⟦NATIONAL_ID|001-093-003-494⟧ sau khi khách hàng ⟦PERSON|đinh văn quân⟧ xác nhận tại quầy.",
+    "attrs": [
+      {"ref": "a", "form": "split", "disclosed": true, "owner": "person", "normalized": "9704232643591067"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000406",
+    "persona_id": "p-00226",
+    "tagged_text": "Subject: Re: guest lecture contract - missing info\n\nHi, sorry for the late reply! For the contract form, tax code: ⟦TAX_CODE|8830153374⟧. Bank account for the fee I'll send tomorrow. Btw can the ⟦NEG:amount|26k⟧ parking ticket from last session be claimed too? Thanks a lot\n\nSent from my iPhone",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000409",
+    "persona_id": "p-01358",
+    "tagged_text": "{\n  \"mã đơn hàng\": \"⟦NEG:ref_id|064320363340⟧\",\n  \"tài khoản đặt hàng\": \"⟦USERNAME|baopro288⟧\",\n  \"người đặt hàng\": {\n    \"họ và tên\": \"⟦PERSON|Đỗ Thanh Bảo⟧\",\n    \"chức vụ\": \"⟦JOB_TITLE|Kế toán viên⟧\",\n    \"đơn vị công tác\": \"⟦ORGANIZATION|Bệnh viện Đa khoa tỉnh Phú Thọ⟧\",\n    \"mã số thuế cá nhân\": \"⟦TAX_CODE|8906 059 134⟧\",\n    \"thư điện tử\": \"⟦EMAIL|baodo80@gmail.com⟧\",\n    \"địa chỉ nhận hàng\": \"⟦ADDRESS|169 Hòa Phong, phường Việt Trì, tỉnh Phú Thọ⟧\"\n  },\n  \"thông tin xuất hóa đơn giá trị gia tăng\": {\n    \"tên đơn vị\": \"⟦ORGANIZATION|Bệnh viện Đa khoa tỉnh Phú Thọ⟧\",\n    \"mã số thuế\": \"⟦TAX_CODE#a|0502 682 934⟧\",\n    \"thư điện tử nhận hóa đơn\": \"⟦EMAIL|baodo80@gmail.com⟧\",\n    \"số hóa đơn\": \"⟦NEG:ref_id|HD2026064618⟧\"\n  },\n  \"hàng hóa\": [\n    {\"tên\": \"Máy hủy tài liệu\", \"số lượng\": 2},\n    {\"tên\": \"Ghế xoay văn phòng\", \"số lượng\": 6}\n  ],\n  \"phí vận chuyển\": \"⟦NEG:amount|155k⟧\",\n  \"tổng thanh toán\": \"⟦NEG:amount|21.340.000đ⟧\",\n  \"nhân viên xử lý\": \"⟦PERSON|Nguyễn Văn Tài⟧\",\n  \"ghi chú\": \"Xuất hóa đơn theo tên pháp nhân, gửi bản điện tử cho kế toán.\"\n}",
+    "attrs": [
+      {"ref": "a", "form": "complete", "disclosed": true, "owner": "org", "normalized": null}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000412",
+    "persona_id": "p-01476",
+    "tagged_text": "tieu de: tra gop bi tu choi\nkh: ⟦PERSON|vien bao hieu⟧\nnd: e mua dt tra gop qua ⟦NEG:provider_org|fe credit⟧ bi reject, bao cmnd cu ⟦OLD_NATIONAL_ID|310445400⟧ ko khop cccd. shop keu bo sung gplx, so gplx ⟦DRIVER_LICENSE|310209840974⟧ nha, check giup e voi",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000418",
+    "persona_id": "p-00208",
+    "tagged_text": "A/c ơi cho mk hỏi vs, mk là ⟦PERSON|Ngô Mỹ Mai⟧, số mk nè ⟦PHONE|0783165086⟧, thuê bao trả sau á. Nãy mk đky trả cước tự động trên ứng dụng ⟦NEG:provider_org|MobiFone⟧ = thẻ tín dụng, nhập ⟦CARD_NUMBER|4776229184758513⟧, hết hạn ⟦SECRET:card_expiry|03/27⟧, 3 số sau lưng ⟦SECRET:cvv|637⟧ r, nó gửi mã ⟦SECRET:otp|435456⟧ về mk cũng nhập đúng lun mà cứ báo lỗi hoài hok bít sao lun. Mà bên ⟦NEG:provider_org|Vietcombank⟧ lại nhắn trừ ⟦NEG:amount|893.000đ⟧ r nè, mã gd ⟦NEG:ref_id|058197455324⟧. Z là đky dduowcj chưa hay bị trừ oan z a/c, coi giùm mk vs chứ ⟦NEG:name_as_word|ngày mai⟧ mk đi học r khoong lên mạng dc đâu. ⟦PERSON|Mai⟧ cảm ơn a/c nhìu nha",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000427",
+    "persona_id": "p-00277",
+    "tagged_text": "{\n  \"ts\": \"⟦NEG:non_dob_date|17/07/2026⟧ 08:42:15\",\n  \"level\": \"error\",\n  \"service\": \"his-sync-worker\",\n  \"event\": \"claim_sync_failed\",\n  \"batch\": \"⟦NEG:ref_id|hd2026184257⟧\",\n  \"payload\": {\"f1\": \"ngoại trú\", \"f2\": \"⟦HEALTH_INSURANCE|ht3010158967968⟧\", \"f3\": 3},\n  \"message\": \"đồng bộ dữ liệu giám định lên cổng tiếp nhận thất bại, gateway returned http 422 after 3 retries. lượt khám bị từ chối do thông tin không khớp với dữ liệu tra cứu, please verify the record before resubmitting.\",\n  \"action\": \"hồ sơ được chuyển vào hàng chờ xử lý thủ công, no automatic retry will be scheduled. đề nghị bộ phận tiếp đón kiểm tra và gửi lại trước kỳ quyết toán, otherwise the claim will be excluded from this settlement period.\",\n  \"retry\": false\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000430",
+    "persona_id": "p-00235",
+    "tagged_text": "ĐƠN ĐỀ NGHỊ SAO LỤC HỒ SƠ BỆNH ÁN\n\nKính gửi: Phòng Kế hoạch tổng hợp, ⟦NEG:provider_org|Bệnh viện Chợ Rẫy⟧\n\nNGƯỜI ĐỀ NGHỊ: ⟦PERSON|NGUYỄN THỊ TIÊN⟧\nCCCD: ⟦NATIONAL_ID|052 193 610 106⟧\nBHYT: ⟦HEALTH_INSURANCE|DN 4 52 5242739843⟧\nQuan hệ với người bệnh: con gái\n\nNGƯỜI BỆNH: ⟦PERSON|NGUYỄN THỊ NGÂN⟧ (đã mất)\nCCCD: ⟦NATIONAL_ID|052 168 471 739⟧\n\nMẹ tôi là bà ⟦PERSON|NGUYỄN THỊ NGÂN⟧ đã điều trị và mất tại bệnh viện trong đợt nằm viện vừa qua. Nay tôi làm đơn này xin bệnh viện sao lục toàn bộ hồ sơ bệnh án của mẹ tôi để gia đình nộp cho ⟦NEG:provider_org|Bảo Việt Nhân thọ⟧ làm thủ tục giải quyết quyền lợi bảo hiểm. Tôi gửi kèm bản sao CCCD của hai mẹ con, giấy khai sinh và trích lục khai tử. Tôi xin cam đoan chỉ dùng bản sao lục vào đúng mục đích nêu trên.\n\nNgày làm đơn: ⟦NEG:non_dob_date|19/06/2026⟧\nNgười làm đơn\n⟦PERSON|NGUYỄN THỊ TIÊN⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000433",
+    "persona_id": null,
+    "tagged_text": "Căn ⟦NEG:product_code|MX719-A⟧ bên ⟦NEG:provider_org|Vinhomes⟧ ⟦NEG:place_name|Gia Lâm⟧ phí quản lý ⟦NEG:amount|790.000đ⟧/tháng ạ.\nma tra cuu hoa don ⟦NEG:ref_id|9704606509429763⟧, so phieu ⟦NEG:ref_id|338192363⟧ nha",
+    "attrs": [],
+    "persona": null
+  }
+]}

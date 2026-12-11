@@ -1,0 +1,25 @@
+{"records": [
+  {
+    "axis_card_id": "ac-topup-testood-000013",
+    "persona_id": "p-01602",
+    "tagged_text": "chị ơi e gửi thông tin lm trợ cấp thai sản nè. e tên ⟦PERSON|phạm hoài diệu⟧, sinh ⟦DATE_OF_BIRTH|2/6/2002⟧, mã bh của e là ⟦NATIONAL_ID+SOCIAL_INSURANCE|040 302 318 803⟧ nha. e lm ở ⟦ORGANIZATION|cty may hoàng thịnh⟧. tiền chị ck qua ⟦NEG:provider_org|mb⟧ nha, số tk e gửi sau. thiếu j chị nhắn e vs ạ",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-testood-000024",
+    "persona_id": null,
+    "tagged_text": "{\n  \"request_id\": \"⟦NEG:ref_id|3e9cc6ce-26ef-4afa-87bd-727258d149aa⟧\",\n  \"version\": \"⟦NEG:product_code|2.13.14.69⟧\",\n  \"created_at\": ⟦NEG:non_dob_date|1748316768⟧,\n  \"ts_ms\": ⟦NEG:non_dob_date|1783522349273⟧,\n  \"don_vi\": \"⟦NEG:provider_org|tổng công ty bảo hiểm pvi⟧\",\n  \"tieu_de\": \"biểu phí bảo hiểm trách nhiệm dân sự bắt buộc của chủ xe cơ giới\",\n  \"hieu_luc_tu\": \"⟦NEG:non_dob_date|05/01/2026⟧\",\n  \"bieu_phi\": [\n    {\"ma_sp\": \"⟦NEG:product_code|sp061k⟧\", \"loai_xe\": \"xe máy từ 50cc trở xuống, xe máy điện\", \"so_cho\": \"2 chỗ\", \"phi_gom_vat\": \"⟦NEG:amount|61k⟧\"},\n    {\"ma_sp\": \"⟦NEG:product_code|sp066k⟧\", \"loai_xe\": \"xe máy trên 50cc\", \"so_cho\": \"2 chỗ\", \"phi_gom_vat\": \"⟦NEG:amount|66k⟧\"},\n    {\"ma_sp\": \"⟦NEG:product_code|sp126k⟧\", \"loai_xe\": \"xe máy trên 50cc, thời hạn 2 năm\", \"so_cho\": \"2 chỗ\", \"phi_gom_vat\": \"⟦NEG:amount|126k⟧\"},\n    {\"ma_sp\": \"⟦NEG:product_code|sp280k⟧\", \"loai_xe\": \"mô tô ba bánh\", \"so_cho\": \"3 chỗ\", \"phi_gom_vat\": \"⟦NEG:amount|280k⟧\"},\n    {\"ma_sp\": \"⟦NEG:product_code|sp481k⟧\", \"loai_xe\": \"ô tô không kinh doanh vận tải\", \"so_cho\": \"dưới 6 chỗ\", \"phi_gom_vat\": \"⟦NEG:amount|481k⟧\"},\n    {\"ma_sp\": \"⟦NEG:product_code|sp874k⟧\", \"loai_xe\": \"ô tô không kinh doanh vận tải\", \"so_cho\": \"từ 6 đến 11 chỗ\", \"phi_gom_vat\": \"⟦NEG:amount|874k⟧\"}\n  ],\n  \"ghi_chu\": \"phí đã gồm thuế gtgt. biểu phí được gửi kèm thư báo phí cho khách hàng và đăng trên trang web công ty.\"\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-testood-000025",
+    "persona_id": null,
+    "tagged_text": "# repro_stock_dup.py - inventory-service build ⟦NEG:product_code|15.17.5.132⟧, staging only\n# Sau đợt khuyến mãi ⟦NEG:non_dob_date|19/09/2026⟧, job cập nhật tồn kho fail liên tục with a duplicate key error.\n# Log paste ⟦NEG:name_as_word|nguyen van⟧ ben duoi, the staging API key got printed nen da che lai truoc khi gui.\n#\n# ⟦NEG:non_dob_date|2026-09-20T00:03:41+07:00⟧ ERROR stock_sync job_id=⟦NEG:ref_id|095223267868⟧ trace_id=⟦NEG:ref_id|98ad3571-5a4a-4152-8045-e6fd1ed0260d⟧\n#   duplicate key value violates unique constraint \"stock_sku_wh_uq\" (sku=⟦NEG:product_code|AT-0417⟧, warehouse=HN02)\n#   existing row: qty=40 ts_ms=⟦NEG:non_dob_date|1738361981024⟧ header X-Api-Key=⟦NEG:placeholder|********⟧\n\nSAMPLE_ORDER = {\n    \"sku\": \"⟦NEG:product_code|AT-0417⟧\",\n    \"qty\": 3,\n    \"unit_price\": ⟦NEG:amount|874000⟧,  # ⟦NEG:amount|874k⟧ sau khuyến mãi\n    \"so_dien_thoai\": \"⟦PHONE#a|090-555-0199⟧\",  # số điện thoại mẫu trong fixture, not a real customer\n}\n\n\ndef update_stock(conn, sku, warehouse, delta):\n    # TODO: doi INSERT thanh upsert, because two workers race on the same row\n    conn.execute(\n        \"INSERT INTO stock (sku, warehouse, qty) VALUES (%s, %s, %s)\",\n        (sku, warehouse, delta),\n    )",
+    "attrs": [
+      {"ref": "a", "form": "complete", "disclosed": false, "owner": "person", "normalized": null}
+    ],
+    "persona": null
+  }
+]}

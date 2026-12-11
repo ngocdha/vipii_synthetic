@@ -1,0 +1,5 @@
+ac-seed-000030: num_fmt dashed applied to the citizen ID as well as the phones (012-091-856-808), digits unchanged from the pack; could have been left plain since dashes are unusual on a CCCD.
+ac-seed-000030: invented the persona's date of birth (17/03/1991, agrees with the ID), job title and employer (ky su giam sat cong trinh, Cong ty Co phan Xay dung Hoang Lien), a counter clerk (Dinh Thi Ngoc Tram), and a wife (Lo Thi Kim Yen) with her own Vinaphone number 083-527-4916 as temporary contact, to reach dense; the wife implies the persona is married, which the pack does not state.
+ac-seed-000030: mixed casing is done as lowercase names in the assistant's recap of the user's input and capitalized names in the drafted email.
+ac-seed-000030: the pasted SMS shows the subscriber number in dashed form to keep num_fmt uniform, though a real carrier SMS would print it plain.
+ac-seed-000030: request code YC-1811-306472 and all event dates are invented and tagged as NEG:ref_id / NEG:non_dob_date; no provider e-mail address is given, the draft is addressed to the customer care department only.

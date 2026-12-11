@@ -1,0 +1,60 @@
+{"records": [
+  {
+    "axis_card_id": "ac-topup-dev-000033",
+    "persona_id": "p-00904",
+    "tagged_text": "a ⟦PERSON|Hiển⟧ ơi e ⟦PERSON|Công⟧ bán xe nè, just sent u ảnh cà vẹt r đó, pls check giúp e nha\nxe ⟦LICENSE_PLATE|16F-239.69⟧, giấy cấp từ 2014 nên it still shows ⟦OLD_NATIONAL_ID|146 431 069⟧ á, cái thẻ cũ 9 số của e, h hok xài dc nữa r\nh e đổi qua ⟦NATIONAL_ID|031 094 241 795⟧ r, but the name is the same, ⟦PERSON|Trần Văn Công⟧, so sang tên hok có vấn đề j đâu a\ngiá chốt ⟦NEG:amount|33.900.000 VND⟧ như mình deal r nha, a ck or cash đều dc\n⟦NEG:non_dob_date|13/08/2026⟧ ra ⟦NEG:name_as_word|công an⟧ xã làm thủ tục lun dc hok a, i'm free all morning. có j a cứ alo e ⟦PHONE|0915 628 084⟧\nok e, a là ⟦PERSON|Lê Mạnh Hiển⟧, ⟦NATIONAL_ID|022 085 256 884⟧, e ghi vô giấy mua bán trc đi. hôm đó tới nơi thì ping a ⟦PHONE|0764 950 395⟧, see u then",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000034",
+    "persona_id": "p-00336",
+    "tagged_text": "ad ơi tính giùm e thuế tncn, e tên ⟦PERSON|nguyễn chí tài⟧, mst e nè ⟦NATIONAL_ID+TAX_CODE|0112-0498-7739⟧, app etax hiện mỗi đuôi ⟦NATIONAL_ID+TAX_CODE#a|7739⟧ à. thu nhập cả năm ⟦FINANCIAL_INFO|312 triệu⟧, cty khấu trừ r ⟦FINANCIAL_INFO|14tr2⟧, có 1 ng phụ thuộc là mẹ. deadline quyết toán ⟦NEG:non_dob_date|27/11/2026⟧, e dc hoàn hem z, stk nhận hoàn e gửi sau nha",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "011204987739"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000035",
+    "persona_id": "p-01242",
+    "tagged_text": "INSURANCE ELIGIBILITY VERIFICATION RECORD\nRequest no.: ⟦NEG:ref_id|DH2026513976⟧\nDate of verification: ⟦NEG:non_dob_date|21/02/2026⟧\n\nPatient name: ⟦PERSON|Vo Van Son⟧\nDOB: ⟦DATE_OF_BIRTH|19/07/1958⟧\nGender: ⟦GENDER|Male⟧\nHealth insurance card no.: ⟦HEALTH_INSURANCE|GD4424242430575⟧\nSocial insurance no.: ⟦SOCIAL_INSURANCE|4242430575⟧\n\nThe ⟦JOB_TITLE|billing officer⟧, Ms. ⟦PERSON|Dang Thi Ngoc Tram⟧, checked the patient's card against the national insurance assessment portal. The portal returned a matching record for Mr. ⟦PERSON|Son⟧: the card is valid from ⟦NEG:non_dob_date|01/01/2026⟧ to ⟦NEG:non_dob_date|31/12/2026⟧, the benefit level is 80 percent, and the participant code on the portal matches social insurance no. ⟦SOCIAL_INSURANCE|4242430575⟧. The patient was admitted for ⟦HEALTH|chronic obstructive pulmonary disease⟧ at the correct referral level.\n\nThe remaining 20 percent co-payment is payable by the patient. Mr. ⟦PERSON|Son⟧ has asked to pay it in two instalments and declared a monthly pension of ⟦FINANCIAL_INFO|4,150,000 VND⟧ as his only income.\n\nVerified by: ⟦PERSON|Dang Thi Ngoc Tram⟧, ⟦JOB_TITLE|Billing Officer⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000036",
+    "persona_id": "p-00266",
+    "tagged_text": "{\n  \"ts\": \"⟦NEG:non_dob_date|2026-12-03T09:14:52+07:00⟧\",\n  \"event\": \"video_call_dropped\",\n  \"tk\": \"⟦USERNAME|lecuc.1966⟧\",\n  \"ip\": \"⟦IP_ADDRESS|123.85.178.75⟧\",\n  \"imei\": \"⟦DEVICE_ID|351619588301822⟧\",\n  \"otp\": \"⟦SECRET:otp|579965⟧\",\n  \"face_verify\": \"⟦BIOMETRIC|face match 0.93⟧\",\n  \"api_key\": \"⟦SECRET:api_key|zlx_juIy9NiTqiauySPn370mEQawvUaPRwXql0eCUx03⟧\",\n  \"ma_tra_cuu_hd\": \"⟦NEG:ref_id|1685520986237001⟧\",\n  \"msg\": \"Cuộc gọi video bị ngắt after 12 phut, benh nhan da reconnect but face verify phải chạy lại, please check network phia benh nhan\"\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000037",
+    "persona_id": "p-01557",
+    "tagged_text": "Soạn giúp mình đơn khiếu nại acc game bị khóa oan với. Mã ticket bên support là ⟦NEG:ref_id|HD2026623466⟧, ip nhà mình hay log vô nè ⟦IP_ADDRESS|115.75.75.12⟧, mình chưa bao giờ xài hack hay tool gì hết. Tên với email mình tự điền sau nha, viết lịch sự xíu giúp mình.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000038",
+    "persona_id": "p-01618",
+    "tagged_text": "truong thong tin,gia tri,ghi chu\nma lenh chuyen tien,⟦NEG:ref_id|TK2026146646⟧,lenh bi he thong chong gian lan chan\nthoi gian ghi nhan,⟦NEG:non_dob_date|2026-11-19 22:41:07⟧,gio he thong\nten dang nhap,⟦NEG:placeholder|***⟧,da an theo quy dinh bao mat\ndia chi ip,⟦IP_ADDRESS|123.88.31.226⟧,khong trung voi dia chi thuong dung\nma thiet bi,⟦NEG:placeholder|[da an]⟧,thiet bi moi chua dang ky\nvi tri dang nhap,⟦NEG:placeholder|[da an]⟧,cach vi tri thuong dung hon 300 km\nso tai khoan nhan,⟦NEG:placeholder|**********⟧,tai khoan nam trong danh sach canh bao\nso tien,⟦NEG:amount|45.000.000 vnd⟧,vuot han muc giao dich ban dem\nkhoa api kenh giao dich,⟦SECRET:api_key|vtk_live_FuLYysQ2oNOa3KlI11SgKEOp⟧,can thu hoi va cap lai\nket qua xu ly,tu choi,cho nhan vien ra soat lien he khach hang",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000039",
+    "persona_id": "p-00689",
+    "tagged_text": "PHIẾU ỨNG TUYỂN VỊ TRÍ LÁI XE TẢI\nNgày nộp: ⟦NEG:non_dob_date|05/10/2026⟧\nỨng viên: ⟦PERSON|TRƯƠNG VĂN CHIẾN⟧\nKinh nghiệm: 9 năm chạy xe tải tuyến Bắc – Nam, chưa để xảy ra tai nạn\nHạng C, cấp lần đầu năm 2013, còn hiệu lực: ⟦DRIVER_LICENSE|4501.9736.9490⟧\nMã sổ ở công ty cũ, đề nghị nối tiếp quá trình đóng: ⟦SOCIAL_INSURANCE|4525.231.651⟧\nLiên hệ: ⟦EMAIL|vchien.truong@gmail.com⟧\nHồ sơ giấy (bản sao công chứng, giấy khám sức khỏe): đã gửi qua ⟦NEG:provider_org|Viettel Post⟧\nMã đơn hàng: ⟦NEG:ref_id|0981799724⟧\nCó thể nhận việc: sau 15 ngày kể từ khi có kết quả\nGhi chú: sẵn sàng chạy tuyến dài và đi ca đêm\nNgười khai: ⟦PERSON|TRƯƠNG VĂN CHIẾN⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000040",
+    "persona_id": "p-01846",
+    "tagged_text": "Cửa hàng: Anh ⟦PERSON|Khôi⟧ ơi, mã đơn thuê xe ⟦NEG:ref_id|0582849571⟧ nhận ngày ⟦NEG:non_dob_date|18/11/2026⟧, anh gửi em số giấy phép lái xe nhé.\nKhách: Số giấy phép lái xe của anh ⟦DRIVER_LICENSE|9102 3003 6261⟧ nha em.\nCửa hàng: Dạ em nhận rồi ạ. Xe giao anh mang biển số xe ⟦LICENSE_PLATE|68C-288.44⟧ ạ.",
+    "attrs": [],
+    "persona": null
+  }
+]}

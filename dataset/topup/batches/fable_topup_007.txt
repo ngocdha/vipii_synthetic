@@ -1,0 +1,235 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8651980402, 8584030699. TAX_CODE, company: 3749175749, 0131749875. CARD_NUMBER: 9704038746108794 (domestic), 4032066906568188 (Visa).
+
+### Item ac-topup-dev-000049
+Card:
+{
+ "axis_card_id": "ac-topup-dev-000049",
+ "fmt": "json",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "provider_org",
+  "hotline",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "IP_ADDRESS",
+  "CARD_NUMBER",
+  "SOCIAL_INSURANCE"
+ ],
+ "scenario": "Ngân hàng công bố biểu phí chuyển khoản liên ngân hàng theo từng mức giá trị và kênh giao dịch, không có thông tin khách hàng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "8.700.000 VND", "product_code": "GOI476N", "hotline": "19001995", "ref_id": "885c4b86-ecb9-4a8a-8c99-1012ba45f403", "CONFUSABLES": [{"shape": "IP_ADDRESS", "kind": "product_code", "value": "4.38.11.211", "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "non_dob_date", "value": "1775159628441", "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"}, {"shape": "SOCIAL_INSURANCE", "kind": "non_dob_date", "value": "1727036970", "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"}], "notes": ["Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-topup-dev-000050
+Card:
+{
+ "axis_card_id": "ac-topup-dev-000050",
+ "fmt": "table_csv",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date",
+  "placeholder",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "CARD_NUMBER",
+  "IP_ADDRESS"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI cách lập công thức bảng tính lãi suất tiết kiệm kỳ hạn, chỉ dùng số liệu giả định"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "770.000đ", "non_dob_date": "27/07/2026", "ref_id": "req_4d6b124a855dd01b", "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "083224931440", "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "non_dob_date", "value": "1721726803331", "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"}, {"shape": "IP_ADDRESS", "kind": "product_code", "value": "3.22.7.206", "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"}], "notes": ["Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-topup-dev-000051
+Card:
+{
+ "axis_card_id": "ac-topup-dev-000051",
+ "fmt": "log",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date",
+  "hotline",
+  "provider_org",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "SOCIAL_INSURANCE",
+  "CARD_NUMBER",
+  "NATIONAL_ID"
+ ],
+ "scenario": "Thông báo của công ty điện lực về lịch cắt điện luân phiên để sửa chữa lưới điện trong khu vực, gửi qua tin nhắn, email và đăng trên trang tin"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "10/04/2026", "hotline": "19004383", "ref_id": "1dda3935-4963-4448-af8f-7da055669934", "CONFUSABLES": [{"shape": "SOCIAL_INSURANCE", "kind": "non_dob_date", "value": "1776840677", "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "non_dob_date", "value": "1741995331327", "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "002171827107", "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"}], "notes": ["Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-topup-dev-000052
+Card:
+{
+ "axis_card_id": "ac-topup-dev-000052",
+ "fmt": "json",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "ref_id"
+ ],
+ "secrets_required": [
+  "otp"
+ ],
+ "confusables_required": [
+  "IP_ADDRESS",
+  "CARD_NUMBER",
+  "SOCIAL_INSURANCE"
+ ],
+ "scenario": "File cấu hình hệ thống payroll chứa chuỗi giữ chỗ cho tài khoản ngân hàng và email thông báo, dùng giá trị mẫu để kiểm thử"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "28b0f53d-80ea-4097-970b-521f248d1225", "SECRETS": {"otp": "203808"}, "CONFUSABLES": [{"shape": "IP_ADDRESS", "kind": "product_code", "value": "23.16.9.99", "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "non_dob_date", "value": "1753335093756", "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"}, {"shape": "SOCIAL_INSURANCE", "kind": "non_dob_date", "value": "1722209002", "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"}], "notes": ["Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-topup-dev-000053
+Card:
+{
+ "axis_card_id": "ac-topup-dev-000053",
+ "fmt": "table_csv",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "ref_id",
+  "provider_org",
+  "amount"
+ ],
+ "confusables_required": [
+  "SOCIAL_INSURANCE",
+  "CARD_NUMBER",
+  "NATIONAL_ID"
+ ],
+ "scenario": "Mẫu phiếu đổi trả hàng còn trống các ô họ tên, địa chỉ lấy hàng và số tài khoản hoàn tiền, in sẵn hướng dẫn đóng gói"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "a527db900baa6b69c2bc9ee700b833b3", "amount": "323k", "CONFUSABLES": [{"shape": "SOCIAL_INSURANCE", "kind": "non_dob_date", "value": "1775643597", "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "non_dob_date", "value": "1745456551133", "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "094070477807", "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"}], "notes": ["Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-topup-dev-000054
+Card:
+{
+ "axis_card_id": "ac-topup-dev-000054",
+ "fmt": "log",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "placeholder",
+  "product_code"
+ ],
+ "confusables_required": [
+  "IP_ADDRESS",
+  "SOCIAL_INSURANCE",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Dòng log lỗi của dịch vụ cấp phát băng thông báo timeout khi gọi hệ thống tính cước, không chứa thông tin người dùng nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "ac7e855a-c5d3-4cd7-ad8f-9c02362b3352", "product_code": "SP684", "CONFUSABLES": [{"shape": "IP_ADDRESS", "kind": "product_code", "value": "9.5.13.19", "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"}, {"shape": "SOCIAL_INSURANCE", "kind": "non_dob_date", "value": "1731183574", "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "non_dob_date", "value": "1756604609111", "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"}], "notes": ["Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-topup-dev-000055
+Card:
+{
+ "axis_card_id": "ac-topup-dev-000055",
+ "fmt": "json",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date",
+  "placeholder"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "CARD_NUMBER",
+  "SOCIAL_INSURANCE"
+ ],
+ "scenario": "Log LMS ghi lỗi quá tải máy chủ trong giờ mở đăng ký môn học, chỉ có mã lỗi và thời gian, không có tài khoản người dùng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "42c461a7841ed96b2511dca438b28b7fcd4a674a", "non_dob_date": "05/06/2026", "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "087203989960", "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "non_dob_date", "value": "1712410648181", "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"}, {"shape": "SOCIAL_INSURANCE", "kind": "non_dob_date", "value": "1750871231", "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"}], "notes": ["Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

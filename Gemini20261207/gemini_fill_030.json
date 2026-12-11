@@ -1,0 +1,76 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000361",
+      "persona_id": "p-01056",
+      "tagged_text": "[⟦NEG:non_dob_date|2026-05-14 09:12:04⟧] thong bao: khoi tao du lieu mau bang cong dan, ma goi ⟦NEG:product_code|st220n⟧\n[2026-05-14 09:12:04] them: ho va ten ⟦PERSON|nguyen hong tin⟧, ma so thue ⟦NATIONAL_ID+TAX_CODE|079 077 670 756⟧\n[2026-05-14 09:12:05] them: ho va ten ⟦PERSON|nguyen thanh vy⟧, so dinh danh ca nhan ⟦NATIONAL_ID|040 096 336 049⟧, ma so thue ⟦TAX_CODE|8976 595 643⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000367",
+      "persona_id": "p-00232",
+      "tagged_text": "Dựa trên dữ liệu quý khách gửi, tôi xin giải thích mức hưởng bảo hiểm y tế như sau:\n\n1. Thông tin ghi nhận:\n- Hồ sơ chính: ⟦PERSON|Nguyễn Thị Ngân⟧; ⟦DATE_OF_BIRTH|03/03/1968⟧; giới tính ⟦GENDER|nữ⟧; ⟦JOB_TITLE|nhân viên kế toán⟧ tại ⟦ORGANIZATION|Công ty TNHH Thủy sản Quy Nhơn⟧; ⟦HEALTH_INSURANCE|DN4525203342206⟧.\n- Hồ sơ đối chiếu của con gái: ⟦PERSON|Nguyễn Thị Tiên⟧; ⟦DATE_OF_BIRTH|22/12/1993⟧; ⟦HEALTH_INSURANCE|DN4525242739843⟧.\n\n2. Giải thích quyền lợi:\n- Hai ký tự đầu thuộc nhóm người lao động doanh nghiệp, chữ số 4 tương ứng mức hưởng 80% chi phí khi khám chữa bệnh đúng tuyến tại bệnh viện đa khoa tuyến tỉnh.\n- Hai chữ số tiếp theo cho biết nơi phát hành thuộc tỉnh ⟦NEG:place_name|Bình Định⟧.\n- Năm chữ số cuối ⟦HEALTH_INSURANCE#a|42206⟧ giúp phân biệt hồ sơ của bà ⟦PERSON|Ngân⟧ khi tra cứu quá trình tham gia.\n\n3. Minh họa chi phí:\nNếu một đợt điều trị đúng tuyến có tổng chi phí ⟦NEG:amount|26.100.000 VND⟧, quỹ bảo hiểm y tế sẽ thanh toán 80% và người bệnh đồng chi trả phần còn lại.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "DN4525203342206"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000369",
+      "persona_id": null,
+      "tagged_text": "Nguoi dung: Cho minh hoi thu tuc ly hon thuan tinh noi chung gom may buoc va mat bao lau a? Hom truoc thay tren cong tu van co ma dat cho ⟦NEG:product_code|TB39646617⟧ han den ⟦NEG:non_dob_date|15/09/2026⟧, phi tai bo mau het ⟦NEG:amount|118k⟧ phai khong nhi?\nTrợ lý: Chào bạn nha, theo Điều 55 Luật Hôn nhân và Gia đình năm 2014 và Bộ luật Tố tụng dân sự năm 2015, thủ tục chung gồm ba bước: nộp hồ sơ tại tòa án nơi một trong hai bên cư trú, tham gia phiên hòa giải, rồi chờ tòa ra quyết định công nhận. Tổng thời gian giải quyết thường khoảng hai đến ba tháng ạ. Khoản ⟦NEG:amount|118k⟧ kia là phí tải mẫu dịch vụ thôi, không phải lệ phí nộp tại tòa nhé.\nNguoi dung: U cam on ban nha, vay neu da tao ma don ⟦NEG:ref_id|079219450970⟧ tren cong ho tro thi hoi tien do o dau a?\nTrợ lý: Bạn cứ gọi thẳng tổng đài ⟦NEG:hotline|1800069321⟧ rồi đọc mã đơn để bộ phận tiếp nhận kiểm tra giúp nhé.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000372",
+      "persona_id": null,
+      "tagged_text": "mn oi new year holiday schedule & make-up work rule updated r nha, check truoc ⟦NEG:non_dob_date|05/10/2026⟧ de hok miss ne\nalso lich sinh hoat chi bo ⟦NEG:non_dob_date|19/10/2025⟧ van dc giu, pls join on time\ninvoice lookup on ⟦NEG:provider_org|misa⟧ dung ma tra cuu hoa don ⟦NEG:ref_id|7834548560242147⟧ co j call ⟦NEG:hotline|1900996992⟧ nha",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000375",
+      "persona_id": "p-00053",
+      "tagged_text": "ad ơi check file trợ cấp thất nghiệp giúp mik nha ⟦PERSON|đàm Gia nhi⟧, ⟦PHONE|0874286148⟧, với ⟦SOCIAL_INSURANCE|7979335770⟧ mik up lên r mà ko bít đc duyệt chưa nè, số hợp đồng cũ ⟦NEG:ref_id|0969028054⟧ nữa, giấy hẹn Trung tâm ghi ngày ⟦NEG:non_dob_date|23/06/2026⟧ hok bít có j trục trặc ko ạ",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000381",
+      "persona_id": "p-00467",
+      "tagged_text": "Ê chị ơi, em mới nhận thông báo phạt nguội trên VNeID với giấy bưu điện gửi về nhà e ở ⟦ADDRESS|tổ 10, 180 Lê Thánh Tông, phường Hồng Hải, thành phố Hạ Long, tỉnh Quảng Ninh⟧ luôn á.\nWait, seriously? Camera caught you speeding or what thế, lỗi phạt bao nhiêu tiền rồi?\nHôm ⟦NEG:non_dob_date|08/05/2026⟧ camera giao thông trên tuyến trung tâm quay lại á, total fine is ⟦NEG:amount|400.000đ⟧, mã xử lý trên thông báo là ⟦NEG:ref_id|YC2026427434⟧ đó chị.\nTrong giấy ghi tên ⟦PERSON|Nguyễn Hồng Khánh Tươi⟧, xe e mang biển ⟦LICENSE_PLATE|14-M1 553.54⟧, họ hẹn mang bằng e đuôi ⟦DRIVER_LICENSE#a|1791⟧ lên đối chiếu nè.\nOkay then you should settle it early on the portal, làm xong nhớ lưu lại chứng từ cẩn thận nha.\nDạ em vừa khai xong, họ cấp số phiếu ⟦NEG:ref_id|386494561⟧ rồi ạ, em mới đổi máy nên chị lưu lại zalo e nè ⟦PHONE|+84 557 496 490⟧ nhé, thanks a lot chị!",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "223253941791"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000384",
+      "persona_id": "p-00171",
+      "tagged_text": "Subject: International Driving Permit verification\nCategory: Public Services\n\nHello, I applied online for an International Driving Permit in ⟦NEG:place_name|Ho Chi Minh City⟧ before traveling abroad. My domestic driving license and personal details are already uploaded, but the portal rejects my Passport No.: ⟦PASSPORT|E27584229⟧. Could you please check and advise next steps?",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000387",
+      "persona_id": null,
+      "tagged_text": "File Điều 624, 650 BLDS về thừa kế đã tải từ ⟦NEG:provider_org|LuatVietnam⟧ ngày ⟦NEG:non_dob_date|28/01/2026⟧; mã đơn ⟦NEG:ref_id|DH2026032592⟧, mã voucher ⟦NEG:product_code|LH0190525⟧, mã giao dịch ⟦NEG:ref_id|6017553623489971⟧.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

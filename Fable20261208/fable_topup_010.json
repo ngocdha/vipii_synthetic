@@ -1,0 +1,62 @@
+{"records": [
+  {
+    "axis_card_id": "ac-topup-test-000009",
+    "persona_id": "p-00618",
+    "tagged_text": "Shop oi app cu bao loi luc thanh toan, yeu cau ⟦NEG:ref_id|YC2026201197⟧ cua chi do. Chi gui luon de ben em xac minh va giu coc nha: ⟦PERSON|Tran Thi Hang⟧ ⟦DATE_OF_BIRTH|19/07/1976⟧, ⟦DRIVER_LICENSE|011167017494⟧/⟦CARD_NUMBER|4356759575787158⟧, 3 so mat sau ⟦SECRET:cvv|381⟧. Tru coc vao cai duoi ⟦CARD_NUMBER#a|7158⟧ giup chi, xong bao chi nha.",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "4356759575787158"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000010",
+    "persona_id": "p-00116",
+    "tagged_text": "Phiếu đăng ký người phụ thuộc\nNơi nhận: Phòng Kế toán\nMã số thuế cá nhân (số định danh 12 số): ⟦NATIONAL_ID+TAX_CODE|001188533894⟧\nĐối tượng đăng ký: 01 con ruột (file scan giấy khai sinh đính kèm)\nMã vận đơn hồ sơ gốc: ⟦NEG:ref_id|9704814097892625⟧\nHạn mức bảo hiểm người phụ thuộc theo policy chung: ⟦NEG:amount|26.100.000 VND⟧/năm",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000011",
+    "persona_id": "p-00627",
+    "tagged_text": "⟦PERSON|Lý⟧ ơi, bố soạn xong giấy ủy quyền nhận BHXH một lần rồi nha, mai con ghé in rồi ra phường chứng thực giúp bố\nBên ủy quyền: ⟦PERSON|Lại Viết Tùng⟧, mã BHXH ⟦SOCIAL_INSURANCE|8293.334.861⟧. Bên được ủy quyền: ⟦PERSON|Lại Hồng Lý⟧, sn ⟦DATE_OF_BIRTH|15/03/2007⟧\nCCCD hai bố con với STK nhận tiền bố còn để trống, con cầm thẻ ra điền tay cho chắc khỏi sai số\nCơ quan BHXH hẹn nộp hồ sơ trước ⟦NEG:non_dob_date|21/12/2026⟧, họ chuyển khoản một lần ⟦NEG:amount|45.200.000 VND⟧ chứ khoong phát tiền mặt đâu, nên số tài khoản phải ghi cho đúng mới dduowcj\nNhớ mang bản gốc sổ BHXH của bố theo nha con",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000013",
+    "persona_id": "p-01195",
+    "tagged_text": "Chị ơi e là ⟦PERSON|Tăng Tươi⟧ nè, e nộp hs lái xe tải bên cty mình á. E gửi thông tin trc cho c đối chiếu nha: bằng C của e nè ⟦DRIVER_LICENSE|523264361043⟧, e sinh ⟦DATE_OF_BIRTH|14/09/2002⟧. Còn bhxh thì h xài chung số cc lun r á ⟦NATIONAL_ID+SOCIAL_INSURANCE|052302946348⟧, c tra cái đuôi ⟦NATIONAL_ID+SOCIAL_INSURANCE#a|6348⟧ là ra quá trình đóng ở cty cũ, e đóng dc hơn 2 năm r. Sđt thì c cứ gọi zalo này của e nha. Bản cứng hs e gửi ⟦NEG:provider_org|Viettel Post⟧ hôm ⟦NEG:non_dob_date|25/05/2026⟧ r mà hok bít bên c nhận dc chưa, có j thiếu c nhắn e bổ sung liền nha. E cảm ơn c nhìu ạ",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "052302946348"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000014",
+    "persona_id": "p-01943",
+    "tagged_text": "Ticket: ⟦NEG:ref_id|YC2026757412⟧\nCustomer: ⟦PERSON|Nguyễn Hồng Hòa⟧\nCustomer ID: ⟦OTHER_ID|KH867172761⟧\nEmail: ⟦EMAIL|nguyen.hoa.64@gmail.com⟧\nPackage: ⟦NEG:product_code|KM824-A⟧\nPPPoE username: ⟦USERNAME|hoa6448⟧\nAssigned IP: ⟦IP_ADDRESS|171.157.94.88⟧\nModem device ID: ⟦DEVICE_ID|354733685384362⟧\nNote: Chú ⟦PERSON|Hòa⟧ báo mất mạng từ tối ⟦NEG:non_dob_date|11/10/2026⟧ nha mọi người. Em check log PPPoE thấy session của ⟦USERNAME|hoa6448⟧ rớt liên tục, lần cuối lên được thì nhận IP ⟦IP_ADDRESS|171.157.94.88⟧ xong tầm 5 phút lại disconnect. Modem vẫn sáng đèn PON nên em nghi lỗi port trên OLT chứ không phải do thiết bị ạ. Em reset port rồi, mai anh ⟦PERSON|Quân⟧ ghé nhà chú đo lại suy hao giúp em nhé, có kết quả em báo lại cho chú sau.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000015",
+    "persona_id": "p-01375",
+    "tagged_text": "{\n  \"ma_tham_chieu\": \"⟦NEG:ref_id|tk2026855469⟧\",\n  \"ghi_chu\": \"dữ liệu mẫu cho phần mềm quản lý thân chủ\",\n  \"than_chu\": [\n    {\"ho_ten\": \"⟦PERSON|vũ thị tuyết⟧\", \"mst\": \"⟦TAX_CODE|8449 089 671⟧\", \"email\": \"⟦EMAIL|tuyetvu63@outlook.com⟧\"},\n    {\"ho_ten\": \"⟦PERSON|thach minh giang⟧\", \"mst\": \"⟦TAX_CODE|8120 289 003⟧\", \"email\": null}\n  ]\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000017",
+    "persona_id": "p-00856",
+    "tagged_text": "Viet giup mk unit test ham tinh phi vc vs. don that ne {\"total\":\"⟦NEG:amount|31.100.000 VND⟧\",\"IP\":\"⟦IP_ADDRESS|14.214.236.149⟧\"} ma phi ra 0 hoai z",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000018",
+    "persona_id": "p-00949",
+    "tagged_text": "tiêu đề: đề nghị miễn mua bảo hiểm y tế tại trường năm 2026\n\nkính gửi phòng công tác sinh viên,\n\nem là sinh viên năm hai của trường. theo thông báo ngày ⟦NEG:non_dob_date|26/01/2026⟧ của phòng, sinh viên đã có thẻ bảo hiểm y tế còn hạn sử dụng thì không phải đóng khoản ⟦NEG:amount|908.000đ⟧ của đợt thu năm nay. em xin gửi thông tin để phòng đối chiếu:\n\nmã số thẻ bảo hiểm y tế: ⟦HEALTH_INSURANCE|sv4797989454914⟧\n\nem đã điền đầy đủ form đăng ký trên cổng sinh viên và đính kèm file scan hai mặt thẻ trong email này. nếu hồ sơ còn thiếu giấy tờ gì, kính mong phòng phản hồi để em bổ sung trước deadline.\n\nem xin trân trọng cảm ơn.",
+    "attrs": [],
+    "persona": null
+  }
+]}

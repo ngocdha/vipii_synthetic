@@ -1,0 +1,69 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-testood-000001",
+    "persona_id": "p-01021",
+    "tagged_text": "BỆNH VIỆN PHỤ SẢN - KH0A SẢN\nPHIẾU HẸN NHẬN GIẤY CHỨNG SINH\nHọ và tên mẹ: ⟦PERSON|TRẦN THỊ THU⟧\nHộ sinh đã nhập form, gia đình check lại thông tin trước khi ký.\nNgày hẹn trả: ⟦NEG:non_dob_date|28/06/2026⟧ tại quầy số 3 .\nMã tra cứu hóa đơn viện phí : ⟦NEG:ref_id|5513060654148547⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000008",
+    "persona_id": "p-00300",
+    "tagged_text": "Danh sach nguoi lao dong dong BHXH bat buoc truoc khi xuat canh (dot Nhat Ban thang 01/2027)\n\nCan cu hop dong dua nguoi lao dong di lam viec tai Nhat Ban, Phong Hanh chinh - Nhan su lap danh sach duoi day. Please review all entries carefully before submission to the social insurance office.\n\n1. Ho ten: ⟦PERSON|Pham Chi Bao Phong⟧ - NS: ⟦DATE_OF_BIRTH|01/04/2005⟧ - So HC: ⟦PASSPORT|P2079113⟧ - Ma so BHXH: ⟦NATIONAL_ID+SOCIAL_INSURANCE|092.205.845.033⟧\n2. Ho ten: ⟦PERSON|Huynh Trong Quang Dat⟧ - NS: ⟦DATE_OF_BIRTH|08/12/2003⟧ - So HC: ⟦PASSPORT#a|E562378O3⟧ - Ma so BHXH: ⟦SOCIAL_INSURANCE|4075.384.916⟧\n\nMuc dong: ⟦NEG:amount|961.000d⟧/nguoi/thang, chuyen khoan qua ⟦NEG:provider_org|Vietcombank⟧ truoc ngay xuat canh. Note: the passport number of worker no. 2 was keyed in from a scanned copy, de nghi doi chieu lai voi ban goc. Any discrepancy must be reported to HR within 03 working days, neu khong danh sach se bi tra lai.\n\nNguoi lap bieu / Prepared by: Phong Hanh chinh - Nhan su",
+    "attrs": [
+      {"ref": "a", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "E56237803"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000011",
+    "persona_id": "p-01693",
+    "tagged_text": "dạ chị ơi em báo tin bố em là ông ⟦PERSON|kim văn thịnh⟧ mới mất tuần trước do ⟦HEALTH|đột quỵ⟧ ạ. em gọi ⟦NEG:hotline|18004916⟧ mấy lần toàn máy bận nên nhắn qua đây, hôm trước tổng đài có báo số hồ sơ ⟦NEG:ref_id|130429805⟧ rồi kêu chờ. chị hướng dẫn giúp em thủ tục nhận quyền lợi tử vong với nha. em gửi kèm ảnh giấy chứng tử rồi đó, cm cũ 9 số của bố nè ⟦OLD_NATIONAL_ID|200-022-642⟧. hồi giờ bố đóng phí từ tk ⟦NEG:provider_org|msb⟧ của bố đuôi ⟦BANK_ACCOUNT#a|9099⟧, giờ tiền bồi thường chị chuyển về số ⟦NEG:provider_org|hdbank⟧ của em nha ⟦BANK_ACCOUNT|6558-4093-6807-793⟧. à em đi sao y công chứng giấy tờ hết ⟦NEG:amount|442k⟧, khoản này có được hoàn lại không chị",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "36959065489099"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000014",
+    "persona_id": "p-01248",
+    "tagged_text": "-- migrate khách cũ: hồ sơ mở thẻ scan ghi cmnd 9 số, cần map sang cccd mới\n-- cmnd mẫu để test: ⟦OLD_NATIONAL_ID#x|012345678⟧\nupdate kh_legacy\nset cccd_moi = null, ngay_quet = '⟦NEG:non_dob_date|16/09/2026⟧', ma_ho_so = '⟦NEG:ref_id|046146715019⟧'\nwhere ten = '⟦PERSON|ngô bảo đại⟧' and cmnd = '⟦OLD_NATIONAL_ID|035793040⟧' and so_the = '⟦CARD_NUMBER|9704414473352824⟧';",
+    "attrs": [
+      {"ref": "x", "form": "complete", "disclosed": false, "owner": "person", "normalized": null}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000017",
+    "persona_id": "p-01212",
+    "tagged_text": "⟦ORGANIZATION|Công ty TNHH Thực phẩm Hưng Thịnh Phú⟧\nSố điện thoại: ⟦PHONE#a|0236.3240.928⟧\nSố: 14/QĐ-HTP\n\nQUYẾT ĐỊNH\nVề việc cho thôi việc\n\nĐiều 1. Cho ông ⟦PERSON|Võ Văn Hào⟧, mã số thuế cá nhân ⟦NATIONAL_ID+TAX_CODE|066200241892⟧, thôi việc kể từ ngày ⟦NEG:non_dob_date|26/01/2026⟧.\nĐiều 2. Ông ⟦PERSON|Hào⟧ có trách nhiệm bàn giao công việc, tài sản theo biên bản kèm theo, trong đó có 0l máy tính xách tay theo hóa đơn trị giá ⟦NEG:amount|17.800.000 VND⟧, mã tra cứu hóa đơn ⟦NEG:ref_id|3990324314790079⟧.\nĐiêu 3. Phòng Hành chính - Nhân sự chốt và trả lại sổ bảo hiểm xã hội, mã số bảo hiểm xã hội ⟦NATIONAL_ID+SOCIAL_INSURANCE|0662 0024 1892⟧; chốt lương tháng cuối, chi trả cùng kỳ lương gần nhất.\nĐiều 4. Ông ⟦PERSON|Hào⟧ là ⟦POLITICAL_VIEW|đảng viên⟧, Chi bộ Công ty làm thủ tục chuyển sinh hoạt Đảng theo quy định .\n\nGIÁM ĐỐC\n(Đã ký, đóng dấu)",
+    "attrs": [
+      {"ref": "a", "form": "complete", "disclosed": true, "owner": "org", "normalized": null}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000020",
+    "persona_id": "p-01490",
+    "tagged_text": "2026-12-04 08:41:17 INFO quet_kien yc=⟦NEG:ref_id|YC2026373296⟧ gps=⟦LOCATION|21.03418,105.81262⟧ trang_thai=dang_giao\n2026-12-04 08:41:18 INFO nguoi_nhan=⟦PERSON|Nguyen Van Sy Tu⟧ tk=⟦USERNAME|sytu.nguyen92⟧ sdt_dau=⟦PHONE#b|0921⟧ sdt_cuoi=⟦PHONE#b|481546⟧\n2026-12-04 09:02:55 WARN tra_cuu_nhieu_lan tk=⟦USERNAME|sytu.nguyen92⟧ ip=⟦IP_ADDRESS#a|123[.]131[.]250[.]233⟧ yc=⟦NEG:ref_id|YC2026373296⟧",
+    "attrs": [
+      {"ref": "a", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "123.131.250.233"},
+      {"ref": "b", "form": "split", "disclosed": true, "owner": "person", "normalized": "+84921481546"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000023",
+    "persona_id": "p-01749",
+    "tagged_text": "Bạn ơi dịch giúp mình giấy ra viện này sang tiếng Anh với nhé, mình cần nộp cho hãng ⟦NEG:provider_org|Allianz⟧ để bổ sung hồ sơ bồi thường số ⟦NEG:ref_id|GD2026828872⟧, dịch sát nghĩa giúp mình chứ đừng lược bớt nha. Giấy của ⟦NEG:provider_org|Bệnh viện Đa khoa Long An⟧ ghi vầy nè:\nHọ và tên người bệnh: ⟦PERSON|Nguyễn Thị Lam⟧, giới tính: ⟦GENDER|Nữ⟧\nNgày sinh: ⟦DATE_OF_BIRTH|03/12/1969⟧, quốc tịch: ⟦NATIONALITY|Việt Nam⟧\nMã bệnh nhân: ⟦OTHER_ID|BN32830210⟧\nMã thẻ bảo hiểm y tế: ⟦HEALTH_INSURANCE|GD4808055806869⟧\nChẩn đoán: ⟦HEALTH|viêm túi mật cấp do sỏi⟧, đã ⟦HEALTH|phẫu thuật nội soi cắt túi mật⟧\nVào viện ngày ⟦NEG:non_dob_date|18/11/2026⟧, ra viện ngày ⟦NEG:non_dob_date|24/11/2026⟧\nMã tham chiếu thanh toán viện phí: ⟦NEG:ref_id|5743299131780148⟧\nBác sĩ điều trị là bác sĩ ⟦PERSON|Khoa⟧ bên ⟦NEG:name_as_word|khoa Ngoại tổng hợp⟧, phần lời dặn viết tay của bác sĩ thì mình chụp gửi sau nha, chữ khó đọc quá.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000025",
+    "persona_id": null,
+    "tagged_text": "⟦NEG:provider_org|Viettel Post⟧ - ⟦NEG:place_name|Đà Nẵng⟧ branch\nHoliday Notice (file no. ⟦NEG:ref_id|021222244⟧)\nIssued ⟦NEG:non_dob_date|23/08/2026⟧, replaces notice dated ⟦NEG:non_dob_date|20/02/2021⟧.\nClosed on National Day. Parce1 pick-up: 07:30 - 17:00, Mon - Sat .\nParcels unclaimed after 7 days will be returned to sender.\nHotline: ⟦NEG:hotline|1900 5085⟧",
+    "attrs": [],
+    "persona": null
+  }
+]}

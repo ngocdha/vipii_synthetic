@@ -1,0 +1,4924 @@
+{
+ "ac-topup-dev-000001": {
+  "value_pack_id": "vp-topup-dev-000001",
+  "SOCIAL_INSURANCE": "092181124398",
+  "EMAIL": "hoangaquyen06@gmail.com",
+  "ORG": {
+   "name": "Công ty TNHH Nhựa Tân Tiến Phát",
+   "TAX_CODE": "3188989387",
+   "PHONE": "+842434027180",
+   "ADDRESS": "140 Vườn Cam, phường Tân Giang, tỉnh Cao Bằng"
+  },
+  "LOOKALIKES": {
+   "non_dob_date": "15/02/2026"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "DATE_OF_BIRTH",
+    "kind": "non_dob_date",
+    "value": "04/10/2026",
+    "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: dismissed union member.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+   "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true.",
+   "The social insurance number is the citizen ID number, as it has been since 1 August 2025: tag it NATIONAL_ID+SOCIAL_INSURANCE."
+  ]
+ },
+ "ac-topup-dev-000002": {
+  "value_pack_id": "vp-topup-dev-000002",
+  "HEALTH_INSURANCE": "HS4121297225868",
+  "SOCIAL_INSURANCE": "1297225868",
+  "LOOKALIKES": {
+   "non_dob_date": "11/09/2026"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "parent",
+    "name": "Nguyễn Thị Hoài",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1986-04-17",
+    "HEALTH_INSURANCE": "DN4121215842243",
+    "SOCIAL_INSURANCE": "1215842243",
+    "PHONE": "+84586240231"
+   }
+  ],
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "095184158309",
+    "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the pupil whose health insurance card is renewed.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+   "The persona is 7 years old. The parent writes or is the contact; the parent's phone is there if the text needs one."
+  ]
+ },
+ "ac-topup-dev-000003": {
+  "value_pack_id": "vp-topup-dev-000003",
+  "SOCIAL_INSURANCE": "9141989926",
+  "MARITAL_STATUS": "Đã kết hôn",
+  "EMAIL": "uyenn91@gmail.com",
+  "DATE_OF_BIRTH": "1991-02-21",
+  "ORGANIZATION": "Công ty Cổ phần May mặc Hưng Thịnh Phú",
+  "ORG": {
+   "name": "Công ty Cổ phần May mặc Hưng Thịnh Phú",
+   "TAX_CODE": "4063534964",
+   "PHONE": "+842838346635",
+   "ADDRESS": "tổ 29, 271 Phan Ngọc Hiển, phường Hòa Thành, tỉnh Cà Mau"
+  },
+  "LOOKALIKES": {
+   "non_dob_date": "24/03/2026",
+   "ref_id": "HD2026691033"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "PHONE",
+    "kind": "ref_id",
+    "value": "0709551953",
+    "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: female employee on maternity leave.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+  ]
+ },
+ "ac-topup-dev-000004": {
+  "value_pack_id": "vp-topup-dev-000004",
+  "CARD_NUMBER": "4247912088803573",
+  "ADDRESS": "1/28/11 Tô Hiến Thành, phường 10, quận 10, TP. Hồ Chí Minh",
+  "PHONE": "+84988650867",
+  "ORG": {
+   "name": "Công ty Cổ phần Thương mại Vạn Xuân Thịnh",
+   "TAX_CODE": "3765175312",
+   "PHONE": "+842837455033",
+   "ADDRESS": "45/16/18 Trần Hưng Đạo, phường Cái Khế, quận Ninh Kiều, TP. Cần Thơ"
+  },
+  "LOOKALIKES": {
+   "non_dob_date": "28/08/2026",
+   "hotline": "1900960204"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "PHONE",
+    "kind": "ref_id",
+    "value": "0564398538",
+    "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: credit card debtor.",
+   "CARD_NUMBER is an international Visa card.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+   "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true."
+  ]
+ },
+ "ac-topup-dev-000005": {
+  "value_pack_id": "vp-topup-dev-000005",
+  "IP_ADDRESS": "116.216.221.232",
+  "LOOKALIKES": {
+   "ref_id": "GD2026196921"
+  },
+  "notes": [
+   "The persona's part in this scene: employee opening sensitive case file."
+  ]
+ },
+ "ac-topup-dev-000007": {
+  "value_pack_id": "vp-topup-dev-000007",
+  "LICENSE_PLATE": "16-E3 528.18",
+  "PHONE": "+84860328650",
+  "LOOKALIKES": {
+   "non_dob_date": "14/10/2026"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Trần Thành Nhân",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1985-01-28",
+    "LICENSE_PLATE": "64-Z8 615.21",
+    "PHONE": "+84835407023"
+   },
+   {
+    "relation": "other",
+    "name": "Phan Thị Mai",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1963-05-26",
+    "LICENSE_PLATE": "60D-506.00",
+    "PHONE": "+84822287487"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: night visitor in guest log.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-dev-000008": {
+  "value_pack_id": "vp-topup-dev-000008",
+  "LICENSE_PLATE": "26F-793.19",
+  "OLD_NATIONAL_ID": "053313551",
+  "NATIONAL_ID": "014179320324",
+  "PHONE": "+84561157735",
+  "EMAIL": "chi.bui01@yahoo.com.vn",
+  "ORG": {
+   "name": "Công ty TNHH MTV Điện tử An Phát",
+   "TAX_CODE": "0532381726",
+   "PHONE": "+842465267645",
+   "ADDRESS": "số 202 ngách 12/35 phố Trương Định, phường Tương Mai, Hà Nội"
+  },
+  "LOOKALIKES": {
+   "amount": "79.000đ"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Trương Lĩnh",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1998-08-07",
+    "LICENSE_PLATE": "25A-332.01",
+    "OLD_NATIONAL_ID": "071564812",
+    "NATIONAL_ID": "012098441923",
+    "PHONE": "+84399194264",
+    "EMAIL": "linh.truong@gmail.com"
+   }
+  ],
+  "CONFUSABLES": [
+   {
+    "shape": "DATE_OF_BIRTH",
+    "kind": "non_dob_date",
+    "value": "18/04/2008",
+    "how": "as the issue date (ngày cấp) of the OLD_NATIONAL_ID document, right after its number"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the seller of the used motorbike.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-dev-000009": {
+  "value_pack_id": "vp-topup-dev-000009",
+  "HEALTH_INSURANCE": "HT3686820919281",
+  "CONFUSABLES": [
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "ref_id",
+    "value": "4561776539053238",
+    "how": "as an invoice lookup code (mã tra cứu hóa đơn), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: elderly woman patient."
+  ]
+ },
+ "ac-topup-dev-000006": {
+  "value_pack_id": "vp-topup-dev-000006",
+  "HEALTH_INSURANCE": "HS4141443029282",
+  "SOCIAL_INSURANCE": "1443029282",
+  "LOOKALIKES": {
+   "amount": "30.100.000 VND"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "parent",
+    "name": "Ngô Văn Định",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1981-08-21",
+    "HEALTH_INSURANCE": "GD4141454849045",
+    "SOCIAL_INSURANCE": "1454849045",
+    "PHONE": "+84862060337"
+   }
+  ],
+  "CONFUSABLES": [
+   {
+    "shape": "PHONE",
+    "kind": "ref_id",
+    "value": "0381438802",
+    "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the pupil whose health insurance card is renewed.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+   "The persona is 11 years old and has no PHONE of their own: use the parent's."
+  ]
+ },
+ "ac-topup-dev-000010": {
+  "value_pack_id": "vp-topup-dev-000010",
+  "USERNAME": "behiep10",
+  "IP_ADDRESS": "116.140.42.219",
+  "LOOKALIKES": {
+   "ref_id": "YC2026490960"
+  },
+  "notes": [
+   "The persona's part in this scene: game account owner."
+  ]
+ },
+ "ac-topup-dev-000011": {
+  "value_pack_id": "vp-topup-dev-000011",
+  "DRIVER_LICENSE": "110184085588",
+  "LICENSE_PLATE": "27B-096.87",
+  "NATIONAL_ID": "011098796972",
+  "LOOKALIKES": {
+   "non_dob_date": "23/01/2026"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "PHONE",
+    "kind": "ref_id",
+    "value": "0398409383",
+    "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the customer renting the car."
+  ]
+ },
+ "ac-topup-dev-000012": {
+  "value_pack_id": "vp-topup-dev-000012",
+  "USERNAME": "hau0281",
+  "IP_ADDRESS": "115.176.241.14",
+  "LOOKALIKES": {
+   "product_code": "KM403K"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Nguyễn Thị Nga",
+    "gender": "female",
+    "DATE_OF_BIRTH": "2002-07-24",
+    "USERNAME": "nguyennga.2002",
+    "IP_ADDRESS": "222.248.92.197"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: employee opening sensitive case file.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-dev-000014": {
+  "value_pack_id": "vp-topup-dev-000014",
+  "PASSPORT": "E58607152",
+  "LOOKALIKES": {
+   "non_dob_date": "17/11/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: woman marrying a foreigner."
+  ]
+ },
+ "ac-topup-dev-000015": {
+  "value_pack_id": "vp-topup-dev-000015",
+  "SOCIAL_INSURANCE": "8252051466",
+  "HEALTH_INSURANCE": "DN4828252051466",
+  "DATE_OF_BIRTH": "1986-06-20",
+  "NATIONAL_ID": "082186256990",
+  "EMAIL": "hue.nguyen@yahoo.com",
+  "USERNAME": "hue.nguyen16",
+  "ORG": {
+   "name": "Công ty CP Hạ tầng Mạng Thiên Long",
+   "TAX_CODE": "0150665483",
+   "PHONE": "+842872155202",
+   "ADDRESS": "13 hẻm 43 Lý Thường Kiệt, phường Diên Hồng, TP. Hồ Chí Minh"
+  },
+  "LOOKALIKES": {
+   "non_dob_date": "13/04/2026"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Tống Thị Oanh",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1984-03-23",
+    "SOCIAL_INSURANCE": "0109386752",
+    "HEALTH_INSURANCE": "DN4010109386752",
+    "NATIONAL_ID": "001184372158",
+    "EMAIL": "oanhh84@gmail.com",
+    "USERNAME": "oanh.tong46"
+   }
+  ],
+  "CONFUSABLES": [
+   {
+    "shape": "DATE_OF_BIRTH",
+    "kind": "non_dob_date",
+    "value": "20/01/2020",
+    "how": "as the issue date (ngày cấp) of the NATIONAL_ID document, right after its number"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the new employee.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-dev-000016": {
+  "value_pack_id": "vp-topup-dev-000016",
+  "SOCIAL_INSURANCE": "7547285391",
+  "JOB_TITLE": "giám đốc",
+  "TAX_CODE": "010186077342",
+  "ORG": {
+   "name": "Công ty TNHH Nhựa Phú Quý Hưng",
+   "TAX_CODE": "0367858755",
+   "PHONE": "+842831453405",
+   "ADDRESS": "265 Đinh Bộ Lĩnh, phường Đạo Thạnh, tỉnh Đồng Tháp"
+  },
+  "LOOKALIKES": {
+   "ref_id": "HD2026068696",
+   "amount": "918.000đ"
+  },
+  "notes": [
+   "The persona's part in this scene: employee in labour contract.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+   "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+  ]
+ },
+ "ac-topup-dev-000017": {
+  "value_pack_id": "vp-topup-dev-000017",
+  "OLD_NATIONAL_ID": "051859826",
+  "TAX_CODE": "8604801575",
+  "CONFUSABLES": [
+   {
+    "shape": "DATE_OF_BIRTH",
+    "kind": "non_dob_date",
+    "value": "07/10/2010",
+    "how": "as the issue date (ngày cấp) of the OLD_NATIONAL_ID document, right after its number"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: household business owner."
+  ]
+ },
+ "ac-topup-dev-000013": {
+  "value_pack_id": "vp-topup-dev-000013",
+  "HEALTH_INSURANCE": "HS4454530812577",
+  "SOCIAL_INSURANCE": "4530812577",
+  "LOOKALIKES": {
+   "non_dob_date": "03/11/2026"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "parent",
+    "name": "Trương Xuân Mạnh",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1982-05-27",
+    "HEALTH_INSURANCE": "DN4454547428989",
+    "SOCIAL_INSURANCE": "4547428989",
+    "PHONE": "+84368866947"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the pupil whose health insurance card is renewed.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+   "The persona is 8 years old and has no PHONE of their own: use the parent's."
+  ]
+ },
+ "ac-topup-dev-000018": {
+  "value_pack_id": "vp-topup-dev-000018",
+  "LICENSE_PLATE": "52-F5 514.81",
+  "DRIVER_LICENSE": "792261257236",
+  "NATIONAL_ID": "079204252249",
+  "LOOKALIKES": {
+   "amount": "704.000đ"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "077302245106",
+    "how": "as an order or contract number (mã đơn, số hợp đồng), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the vehicle owner paying the fine."
+  ]
+ },
+ "ac-topup-dev-000020": {
+  "value_pack_id": "vp-topup-dev-000020",
+  "LICENSE_PLATE": "32-X8 580.16",
+  "OLD_NATIONAL_ID": "011155143",
+  "PHONE": "+84357427662",
+  "NATIONAL_ID": "001171537793",
+  "LOOKALIKES": {
+   "non_dob_date": "13/08/2026",
+   "amount": "158.000đ"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Nguyễn Chí Hải",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1978-04-27",
+    "LICENSE_PLATE": "69-D5 400.64",
+    "OLD_NATIONAL_ID": "379745787",
+    "PHONE": "+84980794005",
+    "NATIONAL_ID": "096078464177"
+   }
+  ],
+  "CONFUSABLES": [
+   {
+    "shape": "PASSPORT",
+    "kind": "product_code",
+    "value": "LH5923110",
+    "how": "as a booking or voucher code (mã đặt chỗ, mã voucher), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the seller of the used motorbike.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-dev-000021": {
+  "value_pack_id": "vp-topup-dev-000021",
+  "DRIVER_LICENSE": "220137466484",
+  "LICENSE_PLATE": "14-K8 967.83",
+  "PHONE": "+84399283612",
+  "LOOKALIKES": {
+   "non_dob_date": "27/03/2026"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "PHONE",
+    "kind": "ref_id",
+    "value": "0768012024",
+    "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the customer renting the car."
+  ]
+ },
+ "ac-topup-dev-000022": {
+  "value_pack_id": "vp-topup-dev-000022",
+  "CARD_NUMBER": "2385953959377657",
+  "EMAIL": "taii08@gmail.com",
+  "LOOKALIKES": {
+   "product_code": "ST782N"
+  },
+  "SECRETS": {
+   "cvv": "175",
+   "card_expiry": "09/31"
+  },
+  "notes": [
+   "The persona's part in this scene: the user subscribing to the service.",
+   "CARD_NUMBER is an international Mastercard card."
+  ]
+ },
+ "ac-topup-dev-000023": {
+  "value_pack_id": "vp-topup-dev-000023",
+  "TAX_CODE": "074168978356",
+  "EMAIL": "trangxnguyen1968@gmail.com",
+  "PHONE": "+84771414678",
+  "USERNAME": "betrang68",
+  "SECRETS": {
+   "otp": "307521"
+  },
+  "notes": [
+   "The persona's part in this scene: Chi Trang tax filer.",
+   "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+  ]
+ },
+ "ac-topup-dev-000024": {
+  "value_pack_id": "vp-topup-dev-000024",
+  "IP_ADDRESS": "123.86.58.162",
+  "LOOKALIKES": {
+   "ref_id": "GD2026169945"
+  },
+  "notes": [
+   "The persona's part in this scene: employee opening sensitive case file."
+  ]
+ },
+ "ac-topup-dev-000025": {
+  "value_pack_id": "vp-topup-dev-000025",
+  "LICENSE_PLATE": "65M-211.67",
+  "PHONE": "+84863526917",
+  "LOOKALIKES": {
+   "non_dob_date": "03/01/2026"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Thái Ngọc Hồng",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1995-09-24",
+    "LICENSE_PLATE": "65-Y9 903.38",
+    "PHONE": "+84783534739"
+   },
+   {
+    "relation": "other",
+    "name": "Vũ Gia Lụa",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1987-05-27",
+    "LICENSE_PLATE": "17-Z4 885.18",
+    "PHONE": "+84371428260"
+   }
+  ],
+  "CONFUSABLES": [
+   {
+    "shape": "PHONE",
+    "kind": "ref_id",
+    "value": "0708217925",
+    "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: night visitor in guest log.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-dev-000019": {
+  "value_pack_id": "vp-topup-dev-000019",
+  "LICENSE_PLATE": "49H-730.60",
+  "NATIONAL_ID": "020078881924",
+  "DRIVER_LICENSE": "680185019653",
+  "LOOKALIKES": {
+   "amount": "670k",
+   "ref_id": "DH2026599304"
+  },
+  "notes": [
+   "The persona's part in this scene: the vehicle owner paying the fine."
+  ]
+ },
+ "ac-topup-dev-000026": {
+  "value_pack_id": "vp-topup-dev-000026",
+  "USERNAME": "thi_sg10",
+  "IP_ADDRESS": "123.134.29.101",
+  "LOOKALIKES": {
+   "ref_id": "DH2026669448"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "ref_id",
+    "value": "5414777555983955",
+    "how": "as a waybill number (mã vận đơn), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: game account owner."
+  ]
+ },
+ "ac-topup-dev-000027": {
+  "value_pack_id": "vp-topup-dev-000027",
+  "IP_ADDRESS": "113.135.220.49",
+  "PHONE": "+84361297802",
+  "CARD_NUMBER": "2399174925178210",
+  "LOOKALIKES": {
+   "product_code": "GOI764",
+   "ref_id": "HD2026598512"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Hoàng Hữu Mạnh",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1990-06-26",
+    "IP_ADDRESS": "42.253.160.187",
+    "PHONE": "+84831231482",
+    "CARD_NUMBER": "9704032402350600",
+    "bank": "Sacombank"
+   }
+  ],
+  "SECRETS": {
+   "cvv": "746"
+  },
+  "notes": [
+   "The persona's part in this scene: customer row in test data.",
+   "CARD_NUMBER is an international Mastercard card.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-dev-000028": {
+  "value_pack_id": "vp-topup-dev-000028",
+  "IP_ADDRESS": "113.87.195.47",
+  "DATE_OF_BIRTH": "1978-02-01",
+  "NATIONAL_ID": "031178130364",
+  "EMAIL": "tminh.nguyen@yahoo.com",
+  "LOOKALIKES": {
+   "product_code": "GOI162K"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "PHONE",
+    "kind": "ref_id",
+    "value": "0965569162",
+    "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: sample customer in SQL table."
+  ]
+ },
+ "ac-topup-dev-000029": {
+  "value_pack_id": "vp-topup-dev-000029",
+  "SOCIAL_INSURANCE": "8618570208",
+  "TAX_CODE": "8222979849",
+  "LOOKALIKES": {
+   "non_dob_date": "05/12/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: employee in labour contract."
+  ]
+ },
+ "ac-topup-dev-000030": {
+  "value_pack_id": "vp-topup-dev-000030",
+  "PASSPORT": "P0876836",
+  "DATE_OF_BIRTH": "1997-01-12",
+  "NATIONAL_ID": "033197347152",
+  "PHONE": "+84973270274",
+  "notes": [
+   "The persona's part in this scene: Co Ha rushing passport."
+  ]
+ },
+ "ac-topup-dev-000031": {
+  "value_pack_id": "vp-topup-dev-000031",
+  "PASSPORT": "C7724498",
+  "CONFUSABLES": [
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "ref_id",
+    "value": "6554575597199501",
+    "how": "as an invoice lookup code (mã tra cứu hóa đơn), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: Ha, woman living abroad granting authorization."
+  ]
+ },
+ "ac-topup-dev-000032": {
+  "value_pack_id": "vp-topup-dev-000032",
+  "USERNAME": "tung6694",
+  "IP_ADDRESS": "42.171.177.107",
+  "OTHER_ID": {
+   "kind": "mã khách hàng",
+   "value": "KH-615649"
+  },
+  "LOOKALIKES": {
+   "non_dob_date": "07/11/2026",
+   "product_code": "MX796K"
+  },
+  "notes": [
+   "The persona's part in this scene: employee opening sensitive case file."
+  ]
+ },
+ "ac-topup-dev-000033": {
+  "value_pack_id": "vp-topup-dev-000033",
+  "LICENSE_PLATE": "16F-239.69",
+  "OLD_NATIONAL_ID": "146431069",
+  "PHONE": "+84915628084",
+  "NATIONAL_ID": "031094241795",
+  "LOOKALIKES": {
+   "amount": "33.900.000 VND",
+   "non_dob_date": "13/08/2026"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Lê Mạnh Hiển",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1985-04-05",
+    "LICENSE_PLATE": "40L-097.25",
+    "OLD_NATIONAL_ID": "045377645",
+    "PHONE": "+84764950395",
+    "NATIONAL_ID": "022085256884"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the seller of the used motorbike.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-dev-000034": {
+  "value_pack_id": "vp-topup-dev-000034",
+  "TAX_CODE": "011204987739",
+  "LOOKALIKES": {
+   "non_dob_date": "27/11/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: office employee doing tax settlement.",
+   "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+   "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+  ]
+ },
+ "ac-topup-dev-000035": {
+  "value_pack_id": "vp-topup-dev-000035",
+  "HEALTH_INSURANCE": "GD4424242430575",
+  "SOCIAL_INSURANCE": "4242430575",
+  "DATE_OF_BIRTH": "1958-07-19",
+  "LOOKALIKES": {
+   "non_dob_date": "21/02/2026",
+   "ref_id": "DH2026513976"
+  },
+  "notes": [
+   "The persona's part in this scene: insured patient.",
+   "Write these yourself, fitting the scenario: FINANCIAL_INFO."
+  ]
+ },
+ "ac-topup-dev-000036": {
+  "value_pack_id": "vp-topup-dev-000036",
+  "USERNAME": "lecuc.1966",
+  "IP_ADDRESS": "123.85.178.75",
+  "DEVICE_ID": "351619588301822",
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Vũ Tường Diệu",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1970-06-08",
+    "USERNAME": "bedieu70",
+    "IP_ADDRESS": "123.146.154.125",
+    "DEVICE_ID": "358692382334433"
+   }
+  ],
+  "SECRETS": {
+   "otp": "579965",
+   "api_key": "zlx_juIy9NiTqiauySPn370mEQawvUaPRwXql0eCUx03"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "ref_id",
+    "value": "1685520986237001",
+    "how": "as an invoice lookup code (mã tra cứu hóa đơn), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: telehealth patient.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-dev-000037": {
+  "value_pack_id": "vp-topup-dev-000037",
+  "IP_ADDRESS": "115.75.75.12",
+  "LOOKALIKES": {
+   "ref_id": "HD2026623466"
+  },
+  "notes": [
+   "The persona's part in this scene: game account owner."
+  ]
+ },
+ "ac-topup-dev-000038": {
+  "value_pack_id": "vp-topup-dev-000038",
+  "IP_ADDRESS": "123.88.31.226",
+  "ORG": {
+   "name": "Công ty TNHH MTV Thực phẩm Đông Á Phát",
+   "TAX_CODE": "3659877133",
+   "PHONE": "+842865381106",
+   "ADDRESS": "số 117 đường Yersin, phường Thủ Dầu Một, TP. Hồ Chí Minh"
+  },
+  "LOOKALIKES": {
+   "ref_id": "TK2026146646"
+  },
+  "SECRETS": {
+   "api_key": "vtk_live_FuLYysQ2oNOa3KlI11SgKEOp"
+  },
+  "notes": [
+   "The persona's part in this scene: online banking user.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+  ]
+ },
+ "ac-topup-dev-000039": {
+  "value_pack_id": "vp-topup-dev-000039",
+  "DRIVER_LICENSE": "450197369490",
+  "SOCIAL_INSURANCE": "4525231651",
+  "EMAIL": "vchien.truong@gmail.com",
+  "LOOKALIKES": {
+   "non_dob_date": "05/10/2026"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "PHONE",
+    "kind": "ref_id",
+    "value": "0981799724",
+    "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the truck driver applying for the job."
+  ]
+ },
+ "ac-topup-dev-000040": {
+  "value_pack_id": "vp-topup-dev-000040",
+  "DRIVER_LICENSE": "910230036261",
+  "LICENSE_PLATE": "68C-288.44",
+  "LOOKALIKES": {
+   "non_dob_date": "18/11/2026"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "PHONE",
+    "kind": "ref_id",
+    "value": "0582849571",
+    "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the customer renting the car."
+  ]
+ },
+ "ac-topup-dev-000041": {
+  "value_pack_id": "vp-topup-dev-000041",
+  "USERNAME": "ngotam.1990",
+  "IP_ADDRESS": "222.135.245.90",
+  "SECRETS": {
+   "otp": "649022"
+  },
+  "notes": [
+   "The persona's part in this scene: game account owner."
+  ]
+ },
+ "ac-topup-dev-000042": {
+  "value_pack_id": "vp-topup-dev-000042",
+  "LICENSE_PLATE": "59C-131.60",
+  "LOOKALIKES": {
+   "amount": "44.900.000 VND"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "LICENSE_PLATE",
+    "kind": "product_code",
+    "value": "75N3264",
+    "how": "as a product SKU (mã hàng), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: car seller."
+  ]
+ },
+ "ac-topup-dev-000043": {
+  "value_pack_id": "vp-topup-dev-000043",
+  "OLD_NATIONAL_ID": "017832503",
+  "NATIONAL_ID": "027196835175",
+  "DATE_OF_BIRTH": "1996-06-24",
+  "CONFUSABLES": [
+   {
+    "shape": "DATE_OF_BIRTH",
+    "kind": "non_dob_date",
+    "value": "09/03/2008",
+    "how": "as the issue date (ngày cấp) of the OLD_NATIONAL_ID document, right after its number"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the citizen applying for the land certificate.",
+   "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+  ]
+ },
+ "ac-topup-dev-000044": {
+  "value_pack_id": "vp-topup-dev-000044",
+  "PASSPORT": "E72988628",
+  "ADDRESS": "số 32 ngõ 37 Tô Hiệu, phường An Biên, TP. Hải Phòng",
+  "DATE_OF_BIRTH": "1984-05-20",
+  "NATIONALITY": "Việt Nam",
+  "MARITAL_STATUS": "Đã kết hôn",
+  "LOOKALIKES": {
+   "ref_id": "DH2026605783"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "spouse",
+    "name": "Callum Mitchell",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1989-07-17",
+    "nationality": "Úc",
+    "PASSPORT": "PA2452946"
+   }
+  ],
+  "CONFUSABLES": [
+   {
+    "shape": "OLD_NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "237480739",
+    "how": "as a customer or member number (mã khách hàng, mã hội viên), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: woman marrying a foreigner.",
+   "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-dev-000045": {
+  "product_code": "SP169N",
+  "ref_id": "req_c72ab6f70e7a5d97",
+  "CONFUSABLES": [
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1777799902",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "004162239081",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1770618554742",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-dev-000046": {
+  "ref_id": "1be246cb770d9ceee8dc54c0462ae7aeea07bc8b",
+  "SECRETS": {
+   "otp": "655259"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1774232637",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "080150052784",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1708686958569",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-dev-000047": {
+  "ref_id": "488521eecae653480be10c6d8b14ac77",
+  "amount": "19.700.000 VND",
+  "CONFUSABLES": [
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1721239191",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1744941506406",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "058306525666",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-dev-000048": {
+  "non_dob_date": "16/12/2026",
+  "hotline": "1900003178",
+  "ref_id": "09d0a037-5fac-434a-a8c7-fc4fd897e21d",
+  "CONFUSABLES": [
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1711428165",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1700249490529",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "086317392209",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-dev-000049": {
+  "amount": "8.700.000 VND",
+  "product_code": "GOI476N",
+  "hotline": "19001995",
+  "ref_id": "885c4b86-ecb9-4a8a-8c99-1012ba45f403",
+  "CONFUSABLES": [
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "4.38.11.211",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1775159628441",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1727036970",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-dev-000050": {
+  "amount": "770.000đ",
+  "non_dob_date": "27/07/2026",
+  "ref_id": "req_4d6b124a855dd01b",
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "083224931440",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1721726803331",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "3.22.7.206",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-dev-000051": {
+  "non_dob_date": "10/04/2026",
+  "hotline": "19004383",
+  "ref_id": "1dda3935-4963-4448-af8f-7da055669934",
+  "CONFUSABLES": [
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1776840677",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1741995331327",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "002171827107",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-dev-000052": {
+  "ref_id": "28b0f53d-80ea-4097-970b-521f248d1225",
+  "SECRETS": {
+   "otp": "203808"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "23.16.9.99",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1753335093756",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1722209002",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-dev-000053": {
+  "ref_id": "a527db900baa6b69c2bc9ee700b833b3",
+  "amount": "323k",
+  "CONFUSABLES": [
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1775643597",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1745456551133",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "094070477807",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-dev-000054": {
+  "ref_id": "ac7e855a-c5d3-4cd7-ad8f-9c02362b3352",
+  "product_code": "SP684",
+  "CONFUSABLES": [
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "9.5.13.19",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1731183574",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1756604609111",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-dev-000055": {
+  "ref_id": "42c461a7841ed96b2511dca438b28b7fcd4a674a",
+  "non_dob_date": "05/06/2026",
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "087203989960",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1712410648181",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1750871231",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-dev-000056": {
+  "amount": "320k",
+  "product_code": "KM577",
+  "hotline": "19005391",
+  "ref_id": "7e667a2d3ef1eebc6c77a709e92ccb35",
+  "CONFUSABLES": [
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "1.27.9.249",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "012164897802",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1710508503",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000001": {
+  "value_pack_id": "vp-topup-test-000001",
+  "LICENSE_PLATE": "55H-393.84",
+  "ADDRESS": "133 hẻm 225 Nguyễn Thị Thập, phường Tân Hưng, TP. Hồ Chí Minh",
+  "LOOKALIKES": {
+   "amount": "236k",
+   "product_code": "GOI273"
+  },
+  "notes": [
+   "The persona's part in this scene: resident registering parking card."
+  ]
+ },
+ "ac-topup-test-000002": {
+  "value_pack_id": "vp-topup-test-000002",
+  "CARD_NUMBER": "4465042775111851",
+  "DRIVER_LICENSE": "220233522643",
+  "PHONE": "+84974441086",
+  "LOOKALIKES": {
+   "non_dob_date": "13/05/2026"
+  },
+  "SECRETS": {
+   "card_expiry": "05/29"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "PHONE",
+    "kind": "ref_id",
+    "value": "0373310046",
+    "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the customer renting the car.",
+   "CARD_NUMBER is an international Visa card."
+  ]
+ },
+ "ac-topup-test-000003": {
+  "value_pack_id": "vp-topup-test-000003",
+  "PASSPORT": "C8119165",
+  "SOCIAL_INSURANCE": "079087566610",
+  "EMAIL": "hung.nguyen72@gmail.com",
+  "DATE_OF_BIRTH": "1987-06-26",
+  "ORG": {
+   "name": "Công ty TNHH MTV Bao bì Đông Á Phát",
+   "TAX_CODE": "3780792359",
+   "PHONE": "+842874414197",
+   "ADDRESS": "số 260 đường Phan Ngọc Hiển, phường Lý Văn Lâm, tỉnh Cà Mau"
+  },
+  "LOOKALIKES": {
+   "non_dob_date": "23/09/2026",
+   "amount": "747k"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Nguyễn Anh Quý",
+    "gender": "male",
+    "DATE_OF_BIRTH": "2006-09-23",
+    "PASSPORT": "P1321400",
+    "SOCIAL_INSURANCE": "8070625767",
+    "EMAIL": "nguyen.quy.06@gmail.com"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: one of the workers on the list.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+   "The social insurance number is the citizen ID number, as it has been since 1 August 2025: tag it NATIONAL_ID+SOCIAL_INSURANCE."
+  ]
+ },
+ "ac-topup-test-000004": {
+  "value_pack_id": "vp-topup-test-000004",
+  "CARD_NUMBER": "9704034235988598",
+  "LOOKALIKES": {
+   "ref_id": "YC2026350293"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "ref_id",
+    "value": "3530051768587462",
+    "how": "as a waybill number (mã vận đơn), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the customer getting the refund."
+  ]
+ },
+ "ac-topup-test-000005": {
+  "value_pack_id": "vp-topup-test-000005",
+  "NATIONAL_ID": "079301800227",
+  "IP_ADDRESS": "118.23.44.69",
+  "USERNAME": "giaoxinh449",
+  "LOOKALIKES": {
+   "non_dob_date": "22/06/2026",
+   "ref_id": "HD2026944614"
+  },
+  "SECRETS": {
+   "api_key": "zlx_nMXA6AGZmYAuFQvm40XmmsiMGAimNnPr"
+  },
+  "notes": [
+   "The persona's part in this scene: citizen looked up in residence API."
+  ]
+ },
+ "ac-topup-test-000006": {
+  "value_pack_id": "vp-topup-test-000006",
+  "IP_ADDRESS": "113.234.102.209",
+  "PHONE": "+84938388325",
+  "ADDRESS": "số 273 đường Cách Mạng Tháng Tám, phường Phú An, TP. Hồ Chí Minh",
+  "LOOKALIKES": {
+   "amount": "447k",
+   "ref_id": "DH2026945519"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "PHONE",
+    "kind": "ref_id",
+    "value": "0367605635",
+    "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: customer in order JSON."
+  ]
+ },
+ "ac-topup-test-000007": {
+  "value_pack_id": "vp-topup-test-000007",
+  "IP_ADDRESS": "222.214.91.196",
+  "PHONE": "+84320608537",
+  "BANK_ACCOUNT": "90030129442",
+  "USERNAME": "bely64",
+  "LOOKALIKES": {
+   "amount": "23.400.000 VND",
+   "ref_id": "HD2026685339"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Thái Thị Lài",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1967-10-09",
+    "IP_ADDRESS": "123.82.222.77",
+    "PHONE": "+84883255923",
+    "BANK_ACCOUNT": "629100270186",
+    "USERNAME": "lai6795",
+    "bank": "VietinBank"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: online investment fraud victim.",
+   "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000008": {
+  "value_pack_id": "vp-topup-test-000008",
+  "IP_ADDRESS": "113.4.190.22",
+  "TAX_CODE": "8943425935",
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Nguyễn Thị Xuân",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1970-09-28",
+    "IP_ADDRESS": "27.220.214.204",
+    "TAX_CODE": "8822363755"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: sample law firm client.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000009": {
+  "value_pack_id": "vp-topup-test-000009",
+  "CARD_NUMBER": "4356759575787158",
+  "DRIVER_LICENSE": "011167017494",
+  "DATE_OF_BIRTH": "1976-07-19",
+  "LOOKALIKES": {
+   "ref_id": "YC2026201197"
+  },
+  "SECRETS": {
+   "cvv": "381"
+  },
+  "notes": [
+   "The persona's part in this scene: the customer renting the car.",
+   "CARD_NUMBER is an international Visa card."
+  ]
+ },
+ "ac-topup-test-000010": {
+  "value_pack_id": "vp-topup-test-000010",
+  "TAX_CODE": "001188533894",
+  "ORG": {
+   "name": "Tổng đại lý Bảo hiểm Tâm An",
+   "TAX_CODE": "4028071978",
+   "PHONE": "+842438215527",
+   "ADDRESS": "số 202 đường Trần Hưng Đạo, phường Kinh Bắc, tỉnh Bắc Ninh"
+  },
+  "LOOKALIKES": {
+   "amount": "26.100.000 VND"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "ref_id",
+    "value": "9704814097892625",
+    "how": "as a waybill number (mã vận đơn), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the employee registering a dependant.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+   "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+  ]
+ },
+ "ac-topup-test-000011": {
+  "value_pack_id": "vp-topup-test-000011",
+  "SOCIAL_INSURANCE": "8293334861",
+  "LOOKALIKES": {
+   "amount": "45.200.000 VND",
+   "non_dob_date": "21/12/2026"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "child",
+    "name": "Lại Hồng Lý",
+    "gender": "female",
+    "DATE_OF_BIRTH": "2007-03-15",
+    "SOCIAL_INSURANCE": "8237496286"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: father authorizing child to collect social insurance.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000013": {
+  "value_pack_id": "vp-topup-test-000013",
+  "DRIVER_LICENSE": "523264361043",
+  "SOCIAL_INSURANCE": "052302946348",
+  "LOOKALIKES": {
+   "non_dob_date": "25/05/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: the truck driver applying for the job.",
+   "The social insurance number is the citizen ID number, as it has been since 1 August 2025: tag it NATIONAL_ID+SOCIAL_INSURANCE."
+  ]
+ },
+ "ac-topup-test-000014": {
+  "value_pack_id": "vp-topup-test-000014",
+  "USERNAME": "hoa6448",
+  "IP_ADDRESS": "171.157.94.88",
+  "EMAIL": "nguyen.hoa.64@gmail.com",
+  "OTHER_ID": {
+   "kind": "mã khách hàng",
+   "value": "KH867172761"
+  },
+  "DEVICE_ID": "354733685384362",
+  "LOOKALIKES": {
+   "product_code": "KM824-A",
+   "ref_id": "YC2026757412"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "DATE_OF_BIRTH",
+    "kind": "non_dob_date",
+    "value": "11/10/2026",
+    "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: broadband customer."
+  ]
+ },
+ "ac-topup-test-000015": {
+  "value_pack_id": "vp-topup-test-000015",
+  "TAX_CODE": "8449089671",
+  "EMAIL": "tuyetvu63@outlook.com",
+  "LOOKALIKES": {
+   "ref_id": "TK2026855469"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Thạch Minh Giang",
+    "gender": "female",
+    "DATE_OF_BIRTH": "2001-08-12",
+    "TAX_CODE": "8120289003",
+    "EMAIL": "thachmgiang79@gmail.com"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: sample law firm client.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000017": {
+  "value_pack_id": "vp-topup-test-000017",
+  "IP_ADDRESS": "14.214.236.149",
+  "LOOKALIKES": {
+   "amount": "31.100.000 VND"
+  },
+  "notes": [
+   "The persona's part in this scene: customer in order JSON.",
+   "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+  ]
+ },
+ "ac-topup-test-000018": {
+  "value_pack_id": "vp-topup-test-000018",
+  "HEALTH_INSURANCE": "SV4797989454914",
+  "LOOKALIKES": {
+   "non_dob_date": "26/01/2026",
+   "amount": "908.000đ"
+  },
+  "notes": [
+   "The persona's part in this scene: the university student."
+  ]
+ },
+ "ac-topup-test-000012": {
+  "value_pack_id": "vp-topup-test-000012",
+  "TAX_CODE": "031081911962",
+  "NATIONAL_ID": "031081911962",
+  "EMAIL": "nguyen.thach.81@gmail.com",
+  "ORG": {
+   "name": "Công ty Cổ phần Cơ khí Bảo Tín Minh",
+   "TAX_CODE": "0364806004",
+   "PHONE": "+842438583017",
+   "ADDRESS": "182 Điện Biên Phủ, phường Đoàn Kết, tỉnh Lai Châu"
+  },
+  "LOOKALIKES": {
+   "non_dob_date": "06/05/2026"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "child",
+    "name": "Nguyễn Hồng Hoàn",
+    "gender": "male",
+    "DATE_OF_BIRTH": "2011-07-12",
+    "NATIONAL_ID": "031211297309",
+    "EMAIL": "hhoan.nguyen@outlook.com"
+   },
+   {
+    "relation": "other",
+    "name": "Nguyễn Hoài Huệ",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1989-06-26",
+    "TAX_CODE": "8209986847",
+    "NATIONAL_ID": "001189769160",
+    "EMAIL": "huenguyen89@vnn.vn"
+   },
+   {
+    "relation": "other",
+    "name": "Trần Ngọc Thủy",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1965-04-24",
+    "TAX_CODE": "8108772912",
+    "NATIONAL_ID": "079165471365",
+    "EMAIL": "thuyy65@gmail.com"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the employee registering a dependant.",
+   "The personal tax code is the citizen ID number: tag it NATIONAL_ID+TAX_CODE.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000016": {
+  "value_pack_id": "vp-topup-test-000016",
+  "DRIVER_LICENSE": "790239531859",
+  "SOCIAL_INSURANCE": "7974626501",
+  "LOOKALIKES": {
+   "non_dob_date": "19/08/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: the truck driver applying for the job.",
+   "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+  ]
+ },
+ "ac-topup-test-000019": {
+  "value_pack_id": "vp-topup-test-000019",
+  "IP_ADDRESS": "116.5.73.249",
+  "PHONE": "+84360145820",
+  "LOOKALIKES": {
+   "product_code": "ST789K",
+   "amount": "47k"
+  },
+  "notes": [
+   "The persona's part in this scene: customer in order JSON.",
+   "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true."
+  ]
+ },
+ "ac-topup-test-000020": {
+  "value_pack_id": "vp-topup-test-000020",
+  "PASSPORT": "25JH23603",
+  "EMAIL": "sophie.lambert71@gmail.com",
+  "DATE_OF_BIRTH": "1971-12-24",
+  "NATIONALITY": "Pháp",
+  "ORG": {
+   "name": "Công ty Cổ phần Dệt Phong Nam",
+   "TAX_CODE": "3516375294",
+   "PHONE": "+842383316484",
+   "ADDRESS": "tổ 15, 180 Bà Triệu, phường Thủy Xuân, TP. Huế"
+  },
+  "LOOKALIKES": {
+   "non_dob_date": "21/03/2026",
+   "product_code": "SP673-A"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Callum Mitchell",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1989-07-17",
+    "nationality": "Úc",
+    "PASSPORT": "PA2452946",
+    "EMAIL": "callum_mitchell76@gmail.com"
+   }
+  ],
+  "CONFUSABLES": [
+   {
+    "shape": "DATE_OF_BIRTH",
+    "kind": "non_dob_date",
+    "value": "28/11/2022",
+    "how": "as the issue date (ngày cấp) of the PASSPORT document, right after its number"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: a foreign guest on the list.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000021": {
+  "value_pack_id": "vp-topup-test-000021",
+  "SOCIAL_INSURANCE": "0180297069",
+  "NATIONAL_ID": "001057161789",
+  "LOOKALIKES": {
+   "ref_id": "GD2026274048"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "child",
+    "name": "Nguyễn Văn Phú",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1990-09-06",
+    "SOCIAL_INSURANCE": "0147510690",
+    "NATIONAL_ID": "001090718541"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: father authorizing child to collect social insurance.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000022": {
+  "value_pack_id": "vp-topup-test-000022",
+  "LICENSE_PLATE": "62-C4 523.26",
+  "PHONE": "+84343626810",
+  "LOOKALIKES": {
+   "ref_id": "HD2026025508"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Trần Kiều Mai",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1994-08-08",
+    "LICENSE_PLATE": "83C-713.90",
+    "PHONE": "+84370829848"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: tenant of a boarding house.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000024": {
+  "value_pack_id": "vp-topup-test-000024",
+  "IP_ADDRESS": "113.5.21.54",
+  "BANK_ACCOUNT": "8153785388031",
+  "LOOKALIKES": {
+   "ref_id": "DH2026526631"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Bùi Ngọc Mạnh",
+    "gender": "male",
+    "DATE_OF_BIRTH": "2000-07-22",
+    "IP_ADDRESS": "118.175.147.106",
+    "BANK_ACCOUNT": "486909968668",
+    "bank": "VietinBank"
+   }
+  ],
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "064220016432",
+    "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: online investment fraud victim.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000025": {
+  "value_pack_id": "vp-topup-test-000025",
+  "HEALTH_INSURANCE": "HS4484872375264",
+  "LOOKALIKES": {
+   "non_dob_date": "04/09/2026"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "parent",
+    "name": "Trịnh Thị Lan",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1990-01-04",
+    "HEALTH_INSURANCE": "GD4484857272454",
+    "PHONE": "+84353961762"
+   },
+   {
+    "relation": "other",
+    "name": "Ngô Mạnh An",
+    "gender": "male",
+    "DATE_OF_BIRTH": "2014-07-09",
+    "HEALTH_INSURANCE": "HS4313135405870"
+   },
+   {
+    "relation": "other",
+    "name": "Trần Gia Thúy Giang",
+    "gender": "female",
+    "DATE_OF_BIRTH": "2015-01-16",
+    "HEALTH_INSURANCE": "HS4868606381523"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: pupil in school health record.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+   "The persona is 10 years old. The parent writes or is the contact; the parent's phone is there if the text needs one."
+  ]
+ },
+ "ac-topup-test-000023": {
+  "value_pack_id": "vp-topup-test-000023",
+  "LICENSE_PLATE": "14-V8 167.62",
+  "NATIONAL_ID": "049083734409",
+  "ADDRESS": "số 20 đường Cao Thắng, phường Hà Khẩu, thành phố Hạ Long, tỉnh Quảng Ninh",
+  "PHONE": "+84885663879",
+  "LOOKALIKES": {
+   "amount": "14.500.000 VND"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Mai Thành Bình",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1961-10-21",
+    "LICENSE_PLATE": "99-E4 609.85",
+    "NATIONAL_ID": "067061281193",
+    "PHONE": "+84899362850",
+    "ADDRESS": "số 29 đường Lý Thái Tổ, phường Vũ Ninh, thành phố Bắc Ninh, tỉnh Bắc Ninh"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: tenant of a boarding house.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000026": {
+  "value_pack_id": "vp-topup-test-000026",
+  "HEALTH_INSURANCE": "HS4313141497786",
+  "DATE_OF_BIRTH": "2016-10-03",
+  "GENDER": "Nữ",
+  "LOOKALIKES": {
+   "non_dob_date": "24/06/2026",
+   "ref_id": "GD2026686520"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "parent",
+    "name": "Nguyễn Như Minh",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1979-08-13",
+    "HEALTH_INSURANCE": "DN4313137993954",
+    "PHONE": "+84392464563"
+   }
+  ],
+  "CONFUSABLES": [
+   {
+    "shape": "DATE_OF_BIRTH",
+    "kind": "non_dob_date",
+    "value": "08/07/2021",
+    "how": "as a date beside the word 'sinh viên' that is not a birth date (enrolment, graduation, a deadline)"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: pupil in school health record.",
+   "Write these yourself, fitting the scenario: HEALTH.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+   "The persona is 10 years old. The parent writes or is the contact; the parent's phone is there if the text needs one."
+  ]
+ },
+ "ac-topup-test-000027": {
+  "value_pack_id": "vp-topup-test-000027",
+  "SOCIAL_INSURANCE": "9422462999",
+  "CONFUSABLES": [
+   {
+    "shape": "DATE_OF_BIRTH",
+    "kind": "non_dob_date",
+    "value": "19/01/2025",
+    "how": "as the date of a meeting or activity beside the word 'sinh hoạt' (sinh hoạt chi bộ, sinh hoạt tổ dân phố)"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the truck driver applying for the job."
+  ]
+ },
+ "ac-topup-test-000029": {
+  "value_pack_id": "vp-topup-test-000029",
+  "ORGANIZATION": "Công ty CP May mặc Kim Ngân Hà",
+  "TAX_CODE": "8692858715",
+  "ORG": {
+   "name": "Công ty CP May mặc Kim Ngân Hà",
+   "TAX_CODE": "0332159516",
+   "PHONE": "+842432537802",
+   "ADDRESS": "P.705 tòa A4, số 54 Chợ Hàng, phường An Biên, TP. Hải Phòng"
+  },
+  "LOOKALIKES": {
+   "ref_id": "GD2026916361"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Nguyễn Quang Quý",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1991-11-21",
+    "TAX_CODE": "8518093569"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: company legal representative.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000030": {
+  "value_pack_id": "vp-topup-test-000030",
+  "SOCIAL_INSURANCE": "095189909064",
+  "ORG": {
+   "name": "Công ty Cổ phần Dịch vụ Kim Ngân Hà",
+   "TAX_CODE": "3678266362",
+   "PHONE": "+842863340964",
+   "ADDRESS": "304/52 Đặng Văn Ngữ, phường Đức Nhuận, TP. Hồ Chí Minh"
+  },
+  "LOOKALIKES": {
+   "non_dob_date": "18/01/2026",
+   "amount": "957.000đ"
+  },
+  "notes": [
+   "The persona's part in this scene: one of the workers on the list.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+   "The social insurance number is the citizen ID number, as it has been since 1 August 2025: tag it NATIONAL_ID+SOCIAL_INSURANCE."
+  ]
+ },
+ "ac-topup-test-000031": {
+  "value_pack_id": "vp-topup-test-000031",
+  "SOCIAL_INSURANCE": "4640942300",
+  "LOOKALIKES": {
+   "amount": "13.700.000 VND"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "PASSPORT",
+    "kind": "product_code",
+    "value": "SP08272049",
+    "how": "as a product, model or batch code (mã sản phẩm, mã lô), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: father authorizing child to collect social insurance."
+  ]
+ },
+ "ac-topup-test-000032": {
+  "value_pack_id": "vp-topup-test-000032",
+  "CARD_NUMBER": "4677423177725577",
+  "PASSPORT": "B6982715",
+  "LOOKALIKES": {
+   "ref_id": "GD2026164854",
+   "amount": "900k"
+  },
+  "notes": [
+   "The persona's part in this scene: the traveller booking the tour.",
+   "CARD_NUMBER is an international Visa card."
+  ]
+ },
+ "ac-topup-test-000033": {
+  "value_pack_id": "vp-topup-test-000033",
+  "HEALTH_INSURANCE": "GD4797948264295",
+  "OTHER_ID": {
+   "kind": "mã bệnh nhân",
+   "value": "BN82889084"
+  },
+  "IP_ADDRESS": "27.220.214.204",
+  "LOOKALIKES": {
+   "non_dob_date": "05/06/2026",
+   "product_code": "GOI283N"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Trần Sỹ Hòa",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1990-04-02",
+    "HEALTH_INSURANCE": "DN4010167794844",
+    "IP_ADDRESS": "42.154.213.116"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the patient whose results are entered.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000028": {
+  "value_pack_id": "vp-topup-test-000028",
+  "DRIVER_LICENSE": "140183695014",
+  "SOCIAL_INSURANCE": "1456470077",
+  "LOOKALIKES": {
+   "non_dob_date": "25/02/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: the truck driver applying for the job."
+  ]
+ },
+ "ac-topup-test-000034": {
+  "value_pack_id": "vp-topup-test-000034",
+  "HEALTH_INSURANCE": "HT3010191043666",
+  "OTHER_ID": {
+   "kind": "mã bệnh nhân",
+   "value": "BN94680772"
+  },
+  "EMAIL": "trii67@icloud.com",
+  "USERNAME": "letri.1967",
+  "LOOKALIKES": {
+   "non_dob_date": "16/11/2026"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Trần Thị Thu",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1987-06-22",
+    "HEALTH_INSURANCE": "GD4010194389348",
+    "EMAIL": "thuu87@outlook.com",
+    "USERNAME": "thu8791"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: patient in HIS log.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000036": {
+  "value_pack_id": "vp-topup-test-000036",
+  "LICENSE_PLATE": "77-H1 796.03",
+  "LOOKALIKES": {
+   "amount": "138.000đ"
+  },
+  "notes": [
+   "The persona's part in this scene: resident registering parking card."
+  ]
+ },
+ "ac-topup-test-000038": {
+  "value_pack_id": "vp-topup-test-000038",
+  "TAX_CODE": "8249819176",
+  "NATIONAL_ID": "012059635355",
+  "LOOKALIKES": {
+   "non_dob_date": "21/05/2026",
+   "amount": "372k"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Châu Lan Huế",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1988-01-19",
+    "TAX_CODE": "8315128801",
+    "NATIONAL_ID": "001188533894"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: apartment tenant.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000039": {
+  "value_pack_id": "vp-topup-test-000039",
+  "SOCIAL_INSURANCE": "8011918081",
+  "LOOKALIKES": {
+   "amount": "781k"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "child",
+    "name": "Phạm Nhật Xuân Thịnh",
+    "gender": "male",
+    "DATE_OF_BIRTH": "2003-02-03",
+    "SOCIAL_INSURANCE": "8016467241"
+   }
+  ],
+  "CONFUSABLES": [
+   {
+    "shape": "OLD_NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "121738390",
+    "how": "as a customer or member number (mã khách hàng, mã hội viên), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: father authorizing child to collect social insurance.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000040": {
+  "value_pack_id": "vp-topup-test-000040",
+  "CARD_NUMBER": "4336656341072953",
+  "DRIVER_LICENSE": "383224105085",
+  "LOOKALIKES": {
+   "ref_id": "YC2026639253"
+  },
+  "SECRETS": {
+   "card_expiry": "03/31"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "OLD_NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "243807434",
+    "how": "as a customer or member number (mã khách hàng, mã hội viên), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the customer renting the car.",
+   "CARD_NUMBER is an international Visa card."
+  ]
+ },
+ "ac-topup-test-000041": {
+  "value_pack_id": "vp-topup-test-000041",
+  "PHONE": "+84835893278",
+  "IP_ADDRESS": "27.102.195.125",
+  "EMAIL": "dongphan05@gmail.com",
+  "SECRETS": {
+   "otp": "238919"
+  },
+  "notes": [
+   "The persona's part in this scene: e-wallet user in payload."
+  ]
+ },
+ "ac-topup-test-000043": {
+  "value_pack_id": "vp-topup-test-000043",
+  "HEALTH_INSURANCE": "SV4010193102284",
+  "EMAIL": "nguyen.diep.02@gmail.com",
+  "LOOKALIKES": {
+   "amount": "580.000đ"
+  },
+  "notes": [
+   "The persona's part in this scene: the university student."
+  ]
+ },
+ "ac-topup-test-000035": {
+  "value_pack_id": "vp-topup-test-000035",
+  "SOCIAL_INSURANCE": "048183503148",
+  "notes": [
+   "The persona's part in this scene: the truck driver applying for the job.",
+   "The social insurance number is the citizen ID number, as it has been since 1 August 2025: tag it NATIONAL_ID+SOCIAL_INSURANCE."
+  ]
+ },
+ "ac-topup-test-000042": {
+  "value_pack_id": "vp-topup-test-000042",
+  "CARD_NUMBER": "2331804232698739",
+  "DRIVER_LICENSE": "791191478671",
+  "PHONE": "+84966430826",
+  "LOOKALIKES": {
+   "ref_id": "YC2026274748"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "DATE_OF_BIRTH",
+    "kind": "non_dob_date",
+    "value": "11/06/2017",
+    "how": "as the issue date (ngày cấp) of the DRIVER_LICENSE document, right after its number"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the customer renting the car.",
+   "CARD_NUMBER is an international Mastercard card."
+  ]
+ },
+ "ac-topup-test-000045": {
+  "value_pack_id": "vp-topup-test-000045",
+  "LICENSE_PLATE": "12C-940.21",
+  "NATIONAL_ID": "020160077925",
+  "LOOKALIKES": {
+   "amount": "9.900.000 VND"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Nguyễn Văn Phú",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1987-10-15",
+    "LICENSE_PLATE": "51L-808.83",
+    "NATIONAL_ID": "026087952659"
+   },
+   {
+    "relation": "other",
+    "name": "Viên Viết Tâm",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1986-03-10",
+    "LICENSE_PLATE": "40-V5 412.12",
+    "NATIONAL_ID": "001086458613"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: new motorbike owner.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000046": {
+  "value_pack_id": "vp-topup-test-000046",
+  "IP_ADDRESS": "42.119.18.66",
+  "PHONE": "+84337834522",
+  "ADDRESS": "số 81 đường Nam Kỳ Khởi Nghĩa, phường 10, thành phố Mỹ Tho, tỉnh Tiền Giang",
+  "EMAIL": "lylai07@gmail.com",
+  "USERNAME": "lyxinh301",
+  "LOOKALIKES": {
+   "amount": "37.200.000 VND",
+   "ref_id": "YC2026598408"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "OLD_NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "104012173",
+    "how": "as a customer or member number (mã khách hàng, mã hội viên), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: customer in order JSON."
+  ]
+ },
+ "ac-topup-test-000047": {
+  "value_pack_id": "vp-topup-test-000047",
+  "DRIVER_LICENSE": "790227018993",
+  "LICENSE_PLATE": "41-D4 273.82",
+  "PHONE": "+84788265349",
+  "DATE_OF_BIRTH": "1987-02-27",
+  "LOOKALIKES": {
+   "non_dob_date": "06/10/2026"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "PHONE",
+    "kind": "ref_id",
+    "value": "0905672822",
+    "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the bus driver applying."
+  ]
+ },
+ "ac-topup-test-000048": {
+  "value_pack_id": "vp-topup-test-000048",
+  "SOCIAL_INSURANCE": "7919306407",
+  "ADDRESS": "90/54 Nguyễn Văn Trỗi, phường Đức Nhuận, TP. Hồ Chí Minh",
+  "NATIONAL_ID": "079072287415",
+  "PHONE": "+84908782756",
+  "LOOKALIKES": {
+   "non_dob_date": "26/10/2026"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "ref_id",
+    "value": "5231491368534228",
+    "how": "as an invoice lookup code (mã tra cứu hóa đơn), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the worker applying for unemployment benefit."
+  ]
+ },
+ "ac-topup-test-000049": {
+  "value_pack_id": "vp-topup-test-000049",
+  "CARD_NUMBER": "4991736424447466",
+  "LOOKALIKES": {
+   "ref_id": "TK2026878609"
+  },
+  "SECRETS": {
+   "card_expiry": "06/29"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "LICENSE_PLATE",
+    "kind": "product_code",
+    "value": "40N7767",
+    "how": "as a warehouse, shelf or part code (mã kho, mã linh kiện), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the traveller booking the tour.",
+   "CARD_NUMBER is an international Visa card.",
+   "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+  ]
+ },
+ "ac-topup-test-000050": {
+  "value_pack_id": "vp-topup-test-000050",
+  "IP_ADDRESS": "27.119.139.50",
+  "LOOKALIKES": {
+   "non_dob_date": "20/07/2026"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "LICENSE_PLATE",
+    "kind": "product_code",
+    "value": "89N45600",
+    "how": "as a product SKU (mã hàng), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: online investment fraud victim."
+  ]
+ },
+ "ac-topup-test-000037": {
+  "value_pack_id": "vp-topup-test-000037",
+  "DRIVER_LICENSE": "110219054553",
+  "SOCIAL_INSURANCE": "011083409914",
+  "DATE_OF_BIRTH": "1983-01-06",
+  "PHONE": "+84992999836",
+  "LOOKALIKES": {
+   "non_dob_date": "27/05/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: the truck driver applying for the job.",
+   "The social insurance number is the citizen ID number, as it has been since 1 August 2025: tag it NATIONAL_ID+SOCIAL_INSURANCE."
+  ]
+ },
+ "ac-topup-test-000044": {
+  "value_pack_id": "vp-topup-test-000044",
+  "CARD_NUMBER": "5149009660845852",
+  "DRIVER_LICENSE": "481202548792",
+  "PHONE": "+84841536689",
+  "EMAIL": "trinh.nguyen71@gmail.com",
+  "DATE_OF_BIRTH": "1975-03-08",
+  "LOOKALIKES": {
+   "ref_id": "TK2026809001",
+   "amount": "845k"
+  },
+  "SECRETS": {
+   "cvv": "450",
+   "card_expiry": "11/27"
+  },
+  "notes": [
+   "The persona's part in this scene: the customer renting the car.",
+   "CARD_NUMBER is an international Mastercard card."
+  ]
+ },
+ "ac-topup-test-000051": {
+  "value_pack_id": "vp-topup-test-000051",
+  "DATE_OF_BIRTH": "2012-04-01",
+  "OTHER_PEOPLE": [
+   {
+    "relation": "parent",
+    "name": "Lê Như Uyên",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1991-02-21",
+    "OLD_NATIONAL_ID": "059308476",
+    "PHONE": "+84336983185"
+   }
+  ],
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "017304121458",
+    "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: resident applying for chip ID card.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+   "The persona is 14 years old and has no OLD_NATIONAL_ID of their own: use the parent's."
+  ]
+ },
+ "ac-topup-test-000052": {
+  "value_pack_id": "vp-topup-test-000052",
+  "PHONE": "+84321442790",
+  "IP_ADDRESS": "116.83.163.48",
+  "EMAIL": "mvy.pham@fpt.vn",
+  "DEVICE_ID": "868225917923124",
+  "OTHER_ID": {
+   "kind": "mã thuê bao",
+   "value": "HPG919541655"
+  },
+  "USERNAME": "vy.pham72",
+  "LOOKALIKES": {
+   "ref_id": "TK2026038520"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Huỳnh Văn Duy",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1969-01-09",
+    "PHONE": "+84326806503",
+    "IP_ADDRESS": "118.253.57.15",
+    "EMAIL": "duyvhuynh1969@gmail.com",
+    "DEVICE_ID": "861977642262148",
+    "USERNAME": "duyhuynh_69"
+   }
+  ],
+  "SECRETS": {
+   "otp": "010215"
+  },
+  "notes": [
+   "The persona's part in this scene: SIM owner.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000053": {
+  "value_pack_id": "vp-topup-test-000053",
+  "IP_ADDRESS": "171.217.109.92",
+  "EMAIL": "lethien56@yahoo.com.vn",
+  "PHONE": "+84328361860",
+  "LOOKALIKES": {
+   "ref_id": "HD2026126293"
+  },
+  "notes": [
+   "The persona's part in this scene: customer row in test data."
+  ]
+ },
+ "ac-topup-test-000054": {
+  "value_pack_id": "vp-topup-test-000054",
+  "ORGANIZATION": "Công ty TNHH MTV Điện tử Gia Hòa Phát",
+  "TAX_CODE": "049177920953",
+  "ADDRESS": "317 hẻm 194 Nguyễn Thị Thập, phường Tân Quy, quận 7, TP. Hồ Chí Minh",
+  "EMAIL": "thaomtran1977@gmail.com",
+  "ORG": {
+   "name": "Công ty TNHH MTV Điện tử Gia Hòa Phát",
+   "TAX_CODE": "0443952897",
+   "PHONE": "+842837727829",
+   "ADDRESS": "236/39 Phạm Văn Hai, phường 2, quận Tân Bình, TP. Hồ Chí Minh"
+  },
+  "LOOKALIKES": {
+   "product_code": "ST844K",
+   "amount": "147k"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "PHONE",
+    "kind": "ref_id",
+    "value": "0349377544",
+    "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: company accountant ordering equipment.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+   "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+  ]
+ },
+ "ac-topup-test-000055": {
+  "value_pack_id": "vp-topup-test-000055",
+  "TAX_CODE": "079086634636",
+  "NATIONAL_ID": "079086634636",
+  "EMAIL": "tu.tc@dulichbinhminhxanh.com.vn",
+  "ORG": {
+   "name": "Công ty Cổ phần Du lịch Bình Minh Xanh",
+   "TAX_CODE": "3576531526",
+   "PHONE": "+842832717025",
+   "ADDRESS": "106 Trần Hưng Đạo, phường Mỹ Thới, tỉnh An Giang"
+  },
+  "LOOKALIKES": {
+   "amount": "38.400.000 VND"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "child",
+    "name": "Trần Hoài Thúy",
+    "gender": "female",
+    "DATE_OF_BIRTH": "2023-03-14",
+    "NATIONAL_ID": "079323332310"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the employee registering a dependant.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+   "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+  ]
+ },
+ "ac-topup-test-000057": {
+  "value_pack_id": "vp-topup-test-000057",
+  "IP_ADDRESS": "116.42.96.167",
+  "PHONE": "+84907205651",
+  "ADDRESS": "171 Trường Chinh, phường Chiềng Sinh, tỉnh Sơn La",
+  "EMAIL": "an.nguyen@outlook.com",
+  "USERNAME": "anpro999",
+  "LOOKALIKES": {
+   "amount": "15.800.000 VND",
+   "product_code": "SP373K"
+  },
+  "notes": [
+   "The persona's part in this scene: customer in order JSON."
+  ]
+ },
+ "ac-topup-test-000056": {
+  "value_pack_id": "vp-topup-test-000056",
+  "CARD_NUMBER": "4344735389152115",
+  "DRIVER_LICENSE": "661235944211",
+  "PHONE": "+84377835633",
+  "LOOKALIKES": {
+   "ref_id": "DH2026647835"
+  },
+  "SECRETS": {
+   "card_expiry": "09/27"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "PHONE",
+    "kind": "ref_id",
+    "value": "0367926240",
+    "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the customer renting the car.",
+   "CARD_NUMBER is an international Visa card."
+  ]
+ },
+ "ac-topup-test-000058": {
+  "value_pack_id": "vp-topup-test-000058",
+  "DRIVER_LICENSE": "010170616938",
+  "SOCIAL_INSURANCE": "0198697942",
+  "PHONE": "+84382371299",
+  "DATE_OF_BIRTH": "1991-01-20",
+  "LOOKALIKES": {
+   "non_dob_date": "05/12/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: the truck driver applying for the job."
+  ]
+ },
+ "ac-topup-test-000059": {
+  "value_pack_id": "vp-topup-test-000059",
+  "IP_ADDRESS": "118.118.188.125",
+  "LOOKALIKES": {
+   "ref_id": "DH2026223272"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Nguyễn Văn Thuận",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1976-12-26",
+    "IP_ADDRESS": "116.13.100.192"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: employee checking in by face.",
+   "Write these yourself, fitting the scenario: BIOMETRIC.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000060": {
+  "value_pack_id": "vp-topup-test-000060",
+  "SOCIAL_INSURANCE": "5688412908",
+  "LOOKALIKES": {
+   "non_dob_date": "18/02/2026"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "child",
+    "name": "Trần Hữu Tú",
+    "gender": "male",
+    "DATE_OF_BIRTH": "2025-12-13",
+    "SOCIAL_INSURANCE": "5630302292"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: woman claiming maternity benefit.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000061": {
+  "value_pack_id": "vp-topup-test-000061",
+  "TAX_CODE": "001096189177",
+  "NATIONAL_ID": "001096189177",
+  "DATE_OF_BIRTH": "1996-02-10",
+  "LOOKALIKES": {
+   "non_dob_date": "11/04/2026"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "child",
+    "name": "Nguyễn Mai Hạnh",
+    "gender": "female",
+    "DATE_OF_BIRTH": "2020-10-28",
+    "NATIONAL_ID": "012320603089"
+   }
+  ],
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "049310792191",
+    "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the employee registering a dependant.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+   "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+  ]
+ },
+ "ac-topup-test-000062": {
+  "value_pack_id": "vp-topup-test-000062",
+  "LICENSE_PLATE": "53H-552.25",
+  "ADDRESS": "181/47 Nguyễn Hữu Thọ, phường Tân Thuận Tây, quận 7, TP. Hồ Chí Minh",
+  "PHONE": "+84947966733",
+  "OTHER_ID": {
+   "kind": "mã danh bộ nước",
+   "value": "68533548653"
+  },
+  "EMAIL": "linhh92@gmail.com",
+  "ORG": {
+   "name": "Công ty TNHH Bao bì Nam Hà",
+   "TAX_CODE": "0568690968",
+   "PHONE": "+842830420651",
+   "ADDRESS": "259 Lê Hồng Phong, phường Hiệp Thành, thành phố Thủ Dầu Một, tỉnh Bình Dương"
+  },
+  "LOOKALIKES": {
+   "product_code": "GOI023K",
+   "ref_id": "HD2026687834"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Đặng Văn Công",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1992-12-06",
+    "LICENSE_PLATE": "39-M7 000.75",
+    "PHONE": "+84985107273",
+    "EMAIL": "congvdang1992@gmail.com",
+    "ADDRESS": "181 Nguyễn Ái Quốc, phường Long Bình, thành phố Biên Hòa, tỉnh Đồng Nai"
+   },
+   {
+    "relation": "other",
+    "name": "Kiều Thu Hoài",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1970-08-16",
+    "LICENSE_PLATE": "55-D4 739.11",
+    "PHONE": "+84941655180",
+    "EMAIL": "hoaii70@gmail.com",
+    "ADDRESS": "90/54 Nguyễn Văn Trỗi, phường 4, quận Phú Nhuận, TP. Hồ Chí Minh"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: resident registering parking card.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000063": {
+  "value_pack_id": "vp-topup-test-000063",
+  "IP_ADDRESS": "42.253.160.187",
+  "LOOKALIKES": {
+   "non_dob_date": "20/04/2026"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "PHONE",
+    "kind": "ref_id",
+    "value": "0343155957",
+    "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: online investment fraud victim."
+  ]
+ },
+ "ac-topup-test-000065": {
+  "value_pack_id": "vp-topup-test-000065",
+  "LICENSE_PLATE": "69-E3 637.28",
+  "NATIONAL_ID": "096173280642",
+  "LOOKALIKES": {
+   "ref_id": "YC2026052711"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Phạm Văn Vinh",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1958-05-15",
+    "LICENSE_PLATE": "19-G2 979.67",
+    "NATIONAL_ID": "025058841531"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: tenant of a boarding house.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000064": {
+  "value_pack_id": "vp-topup-test-000064",
+  "IP_ADDRESS": "123.250.18.3",
+  "BANK_ACCOUNT": "5249201036784",
+  "LOOKALIKES": {
+   "ref_id": "HD2026039571",
+   "non_dob_date": "09/01/2026"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Vũ Xuân Long",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1998-06-23",
+    "IP_ADDRESS": "14.161.211.57",
+    "BANK_ACCOUNT": "1632711871",
+    "bank": "SHB"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: online investment fraud victim.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000066": {
+  "value_pack_id": "vp-topup-test-000066",
+  "LICENSE_PLATE": "55-K9 243.71",
+  "PHONE": "+84397312571",
+  "LOOKALIKES": {
+   "ref_id": "TK2026933454"
+  },
+  "notes": [
+   "The persona's part in this scene: the car owner."
+  ]
+ },
+ "ac-topup-test-000067": {
+  "value_pack_id": "vp-topup-test-000067",
+  "USERNAME": "dung.ngo49",
+  "IP_ADDRESS": "171.16.236.14",
+  "OTHER_ID": {
+   "kind": "mã sinh viên",
+   "value": "20727177"
+  },
+  "EMAIL": "dungmngo2003@gmail.com",
+  "DEVICE_ID": "861882658701981",
+  "LOOKALIKES": {
+   "ref_id": "YC2026248472"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Khương Thúy Hải Đan",
+    "gender": "female",
+    "DATE_OF_BIRTH": "2005-04-19",
+    "USERNAME": "danxinh686",
+    "IP_ADDRESS": "113.30.115.6",
+    "EMAIL": "thdan.khuong@yahoo.com.vn",
+    "DEVICE_ID": "353955468549181"
+   }
+  ],
+  "SECRETS": {
+   "otp": "133079",
+   "password": "Hoamai!7821"
+  },
+  "notes": [
+   "The persona's part in this scene: student LMS account holder.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000068": {
+  "value_pack_id": "vp-topup-test-000068",
+  "SOCIAL_INSURANCE": "089175551527",
+  "PHONE": "+84357945544",
+  "NATIONAL_ID": "089175551527",
+  "CONFUSABLES": [
+   {
+    "shape": "LICENSE_PLATE",
+    "kind": "product_code",
+    "value": "66B7122",
+    "how": "as a warehouse, shelf or part code (mã kho, mã linh kiện), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the worker applying for unemployment benefit.",
+   "The social insurance number is the citizen ID number, as it has been since 1 August 2025: tag it NATIONAL_ID+SOCIAL_INSURANCE."
+  ]
+ },
+ "ac-topup-test-000069": {
+  "value_pack_id": "vp-topup-test-000069",
+  "TAX_CODE": "8470316292",
+  "BANK_ACCOUNT": "25428241",
+  "ORG": {
+   "name": "Công ty Cổ phần May mặc Gia Hòa Phát",
+   "TAX_CODE": "0490320101",
+   "PHONE": "+842438771394",
+   "ADDRESS": "P.2305 tòa A4, số 16 Khuất Duy Tiến, phường Phương Liệt, Hà Nội"
+  },
+  "LOOKALIKES": {
+   "non_dob_date": "08/12/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: Trang, freelance designer.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+  ]
+ },
+ "ac-topup-test-000070": {
+  "value_pack_id": "vp-topup-test-000070",
+  "USERNAME": "maian.1970",
+  "IP_ADDRESS": "123.128.121.92",
+  "BANK_ACCOUNT": "373671718244",
+  "ORG": {
+   "name": "Công ty Cổ phần Đầu tư Hải Đăng Xanh",
+   "TAX_CODE": "3131650913",
+   "PHONE": "+842865069464",
+   "ADDRESS": "291/35/13 Nguyễn Thông, phường Bàn Cờ, TP. Hồ Chí Minh"
+  },
+  "LOOKALIKES": {
+   "ref_id": "HD2026521363"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Trần Thị Nhàn",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1986-12-07",
+    "USERNAME": "nhanxinh246",
+    "IP_ADDRESS": "123.68.120.173",
+    "BANK_ACCOUNT": "9957531960721",
+    "bank": "Agribank"
+   }
+  ],
+  "CONFUSABLES": [
+   {
+    "shape": "LICENSE_PLATE",
+    "kind": "product_code",
+    "value": "74B83393",
+    "how": "as a product SKU (mã hàng), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: customer whose balance was looked up.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000071": {
+  "value_pack_id": "vp-topup-test-000071",
+  "TAX_CODE": "8577819299",
+  "NATIONAL_ID": "027168757628",
+  "ORG": {
+   "name": "Công ty TNHH MTV Xây dựng Quang Minh Trí",
+   "TAX_CODE": "3690644684",
+   "PHONE": "+842436699140",
+   "ADDRESS": "216 Bế Văn Đàn, phường Mường Thanh, tỉnh Điện Biên"
+  },
+  "SECRETS": {
+   "otp": "751563"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "077305056450",
+    "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: new marketplace seller.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+   "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true."
+  ]
+ },
+ "ac-topup-test-000073": {
+  "value_pack_id": "vp-topup-test-000073",
+  "LICENSE_PLATE": "43H-649.78",
+  "DRIVER_LICENSE": "480146994632",
+  "LOOKALIKES": {
+   "amount": "898.000đ"
+  },
+  "notes": [
+   "The persona's part in this scene: the driver who got the fine."
+  ]
+ },
+ "ac-topup-test-000072": {
+  "value_pack_id": "vp-topup-test-000072",
+  "SOCIAL_INSURANCE": "1001431206",
+  "NATIONAL_ID": "093073622070",
+  "ADDRESS": "273 Hoàng Liên, phường Cam Đường, tỉnh Lào Cai",
+  "PHONE": "+84776622744",
+  "LOOKALIKES": {
+   "non_dob_date": "16/01/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: the worker applying for unemployment benefit."
+  ]
+ },
+ "ac-topup-test-000074": {
+  "value_pack_id": "vp-topup-test-000074",
+  "ORGANIZATION": "Công ty CP Truyền thông Phúc Khang Gia",
+  "TAX_CODE": "082169154855",
+  "ADDRESS": "số 215 đường Bế Văn Đàn, phường Sông Hiến, thành phố Cao Bằng, tỉnh Cao Bằng",
+  "JOB_TITLE": "giám đốc",
+  "NATIONAL_ID": "082169154855",
+  "USERNAME": "bemy69",
+  "EMAIL": "my.pt@truyenthongphuckha.com.vn",
+  "ORG": {
+   "name": "Công ty CP Truyền thông Phúc Khang Gia",
+   "TAX_CODE": "4092568171",
+   "PHONE": "+842434995604",
+   "ADDRESS": "số 28 ngõ 183 Nguyễn Phong Sắc, phường Trung Hòa, quận Cầu Giấy, Hà Nội"
+  },
+  "LOOKALIKES": {
+   "ref_id": "HD2026855059",
+   "non_dob_date": "02/11/2026"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Vũ Thị Kiều",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1971-03-01",
+    "TAX_CODE": "8127804542",
+    "NATIONAL_ID": "014171933496",
+    "USERNAME": "kieu7178",
+    "EMAIL": "vutkieu29@proton.me",
+    "ADDRESS": "số 45 đường Điện Biên, phường Tô Hiệu, thành phố Sơn La, tỉnh Sơn La"
+   }
+  ],
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "089301653783",
+    "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: company legal representative.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+   "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+  ]
+ },
+ "ac-topup-test-000075": {
+  "value_pack_id": "vp-topup-test-000075",
+  "CARD_NUMBER": "2557268781589821",
+  "PHONE": "+84337343626",
+  "PASSPORT": "B9800157",
+  "notes": [
+   "The persona's part in this scene: the traveller booking the tour.",
+   "CARD_NUMBER is an international Mastercard card.",
+   "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+  ]
+ },
+ "ac-topup-test-000076": {
+  "value_pack_id": "vp-topup-test-000076",
+  "LICENSE_PLATE": "36-V6 990.18",
+  "PHONE": "+84356834783",
+  "ADDRESS": "thôn Trung, thị trấn Bút Sơn, huyện Hoằng Hóa, tỉnh Thanh Hóa",
+  "LOOKALIKES": {
+   "non_dob_date": "15/10/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: the car owner."
+  ]
+ },
+ "ac-topup-test-000077": {
+  "value_pack_id": "vp-topup-test-000077",
+  "CARD_NUMBER": "4520939426793180",
+  "DATE_OF_BIRTH": "1994-02-08",
+  "PHONE": "+84945289611",
+  "LOOKALIKES": {
+   "non_dob_date": "02/06/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: the customer renting the car.",
+   "CARD_NUMBER is an international Visa card."
+  ]
+ },
+ "ac-topup-test-000079": {
+  "value_pack_id": "vp-topup-test-000079",
+  "SOCIAL_INSURANCE": "001078291283",
+  "NATIONAL_ID": "001078291283",
+  "LOOKALIKES": {
+   "amount": "518k"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Vũ Phúc Đông",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1995-03-08",
+    "SOCIAL_INSURANCE": "3873503877",
+    "NATIONAL_ID": "010095860018"
+   },
+   {
+    "relation": "other",
+    "name": "Nguyễn Thị Hoài",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1986-04-17",
+    "SOCIAL_INSURANCE": "1215842243",
+    "NATIONAL_ID": "095186269907"
+   }
+  ],
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "056184782035",
+    "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: one of the workers whose number was wrong.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+   "The social insurance number is the citizen ID number, as it has been since 1 August 2025: tag it NATIONAL_ID+SOCIAL_INSURANCE."
+  ]
+ },
+ "ac-topup-test-000080": {
+  "value_pack_id": "vp-topup-test-000080",
+  "PHONE": "+84566979030",
+  "IP_ADDRESS": "116.188.3.22",
+  "NATIONAL_ID": "079177850163",
+  "LOOKALIKES": {
+   "ref_id": "HD2026145506"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Ngô Văn Kiên",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1972-08-20",
+    "PHONE": "+84996498401",
+    "IP_ADDRESS": "115.159.87.179",
+    "NATIONAL_ID": "080072472745"
+   }
+  ],
+  "SECRETS": {
+   "otp": "810849",
+   "pin": "568620"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "OLD_NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "065135295",
+    "how": "as a receipt or form number (số phiếu, số biên lai), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: the new customer.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000081": {
+  "value_pack_id": "vp-topup-test-000081",
+  "PASSPORT": "B4177214",
+  "SOCIAL_INSURANCE": "2239984933",
+  "LOOKALIKES": {
+   "amount": "765k"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Nguyễn Khánh Dương",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1990-09-23",
+    "PASSPORT": "B7671670",
+    "SOCIAL_INSURANCE": "7973448683"
+   }
+  ],
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "093133979480",
+    "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: one of the workers on the list.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-test-000078": {
+  "value_pack_id": "vp-topup-test-000078",
+  "CARD_NUMBER": "4297705943914034",
+  "PHONE": "+84366721247",
+  "PASSPORT": "B5509989",
+  "EMAIL": "nam.phan97@gmail.com",
+  "LOOKALIKES": {
+   "amount": "3.300.000 VND"
+  },
+  "SECRETS": {
+   "card_expiry": "09/29"
+  },
+  "notes": [
+   "The persona's part in this scene: the traveller booking the tour.",
+   "CARD_NUMBER is an international Visa card."
+  ]
+ },
+ "ac-topup-test-000082": {
+  "value_pack_id": "vp-topup-test-000082",
+  "CARD_NUMBER": "2452871289935648",
+  "LOOKALIKES": {
+   "non_dob_date": "20/09/2026"
+  },
+  "SECRETS": {
+   "cvv": "142",
+   "card_expiry": "11/27"
+  },
+  "notes": [
+   "The persona's part in this scene: the customer renting the car.",
+   "CARD_NUMBER is an international Mastercard card."
+  ]
+ },
+ "ac-topup-test-000083": {
+  "value_pack_id": "vp-topup-test-000083",
+  "SOCIAL_INSURANCE": "056302381105",
+  "LOOKALIKES": {
+   "non_dob_date": "11/08/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: the worker applying for unemployment benefit.",
+   "The social insurance number is the citizen ID number, as it has been since 1 August 2025: tag it NATIONAL_ID+SOCIAL_INSURANCE."
+  ]
+ },
+ "ac-topup-test-000084": {
+  "value_pack_id": "vp-topup-test-000084",
+  "USERNAME": "dai8287",
+  "IP_ADDRESS": "222.58.221.201",
+  "LOOKALIKES": {
+   "product_code": "KM930K"
+  },
+  "notes": [
+   "The persona's part in this scene: broadband customer."
+  ]
+ },
+ "ac-topup-test-000086": {
+  "value_pack_id": "vp-topup-test-000086",
+  "LICENSE_PLATE": "20M-067.43",
+  "NATIONAL_ID": "019075379649",
+  "ORG": {
+   "name": "Công ty Cổ phần Công nghệ Thiên An Lộc",
+   "TAX_CODE": "3629153937",
+   "PHONE": "+842460662244",
+   "ADDRESS": "số 232 ngõ 34 Hồ Sen, phường Lê Chân, TP. Hải Phòng"
+  },
+  "LOOKALIKES": {
+   "product_code": "KM000N"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "066166244655",
+    "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: new motorbike owner.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+  ]
+ },
+ "ac-topup-test-000087": {
+  "value_pack_id": "vp-topup-test-000087",
+  "NATIONAL_ID": "096177594562",
+  "IP_ADDRESS": "171.211.108.202",
+  "EMAIL": "huyentpham1977@gmail.com",
+  "LOOKALIKES": {
+   "ref_id": "HD2026498385",
+   "product_code": "KM604"
+  },
+  "SECRETS": {
+   "api_key": "sgw_gXKxTaTxOVOAGn5dgNJ8OQbL"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "058311956350",
+    "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: citizen looked up in residence API."
+  ]
+ },
+ "ac-topup-test-000088": {
+  "ref_id": "f7f9de717a726d8ce9e93b5d7c8ea12cf8a261e5",
+  "non_dob_date": "16/05/2026",
+  "amount": "73k",
+  "SECRETS": {
+   "api_key": "zlx_pDlypHrsdJ8MCWP7qkYqMIQx5R7DgJ9I"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "049224953165",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "21.6.3.24",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1714925179421",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000089": {
+  "amount": "71.000đ",
+  "non_dob_date": "09/12/2026",
+  "ref_id": "d96f4a63c1b87cf95813393dfd9b2ce4",
+  "CONFUSABLES": [
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1747141739",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "045324898018",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "7.3.0.213",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000085": {
+  "value_pack_id": "vp-topup-test-000085",
+  "CARD_NUMBER": "5233040190450878",
+  "PASSPORT": "C2926642",
+  "LOOKALIKES": {
+   "ref_id": "GD2026725283",
+   "non_dob_date": "21/10/2026"
+  },
+  "SECRETS": {
+   "card_expiry": "11/27"
+  },
+  "notes": [
+   "The persona's part in this scene: the traveller booking the tour.",
+   "CARD_NUMBER is an international Mastercard card."
+  ]
+ },
+ "ac-topup-test-000090": {
+  "ref_id": "5eedf87ece084105dab2c5a5da0bc9a6e3357385",
+  "non_dob_date": "16/02/2026",
+  "product_code": "GOI908N",
+  "CONFUSABLES": [
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "2.2.15.153",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1731448368",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1773847081560",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000092": {
+  "amount": "22.200.000 VND",
+  "non_dob_date": "02/09/2026",
+  "ref_id": "c9197dc5-5210-472e-8537-3453f4a0303b",
+  "CONFUSABLES": [
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1780594018",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "17.3.12.168",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1780079177677",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000093": {
+  "amount": "550k",
+  "product_code": "GOI008-A",
+  "ref_id": "req_48f87ca576155793",
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "072207213513",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1702240295519",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "19.17.9.48",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000095": {
+  "ref_id": "f04eeb06-d6e6-4f83-a538-930f5e7c7aa2",
+  "non_dob_date": "19/07/2026",
+  "product_code": "GOI447N",
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "034304260644",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1782818523",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1728363861241",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000096": {
+  "amount": "928.000đ",
+  "product_code": "GOI391",
+  "hotline": "18003981",
+  "ref_id": "90bf974922f310278bfbd587341eb8fd4b67427d",
+  "CONFUSABLES": [
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1718277531",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "19.29.14.37",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "084203703598",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000097": {
+  "ref_id": "5928d062f296573f515ea3c4bcc16bdc11e161db",
+  "non_dob_date": "23/07/2026",
+  "amount": "408k",
+  "SECRETS": {
+   "api_key": "sgw_kCcW3qKygQX1WhW041ZTmqax"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "20.19.15.179",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1754537789",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "087150468532",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000101": {
+  "amount": "497.000đ",
+  "product_code": "KM471N",
+  "ref_id": "1dac9f98873a91f2e730d4489160bbd2",
+  "CONFUSABLES": [
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "9.7.3.207",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1727003380",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1786842575048",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000091": {
+  "ref_id": "33a6db271278a9000004f181870cd8aa",
+  "non_dob_date": "01/12/2026",
+  "product_code": "MX095-A",
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "089051314867",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1742972740",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1762002812109",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000098": {
+  "ref_id": "req_4ed202838a6f3cb1",
+  "non_dob_date": "27/04/2026",
+  "amount": "242.000đ",
+  "CONFUSABLES": [
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1753897516",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "5.25.1.111",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "030167697766",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000099": {
+  "amount": "51k",
+  "product_code": "MX166",
+  "hotline": "1900181834",
+  "ref_id": "238cb3db-bbb9-4bc9-a3aa-f60efa436855",
+  "CONFUSABLES": [
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1733385036",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "026326558138",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "22.19.19.72",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000103": {
+  "ref_id": "ef71f4c1f8f99f240a33e36c15320a1a",
+  "non_dob_date": "17/07/2026",
+  "product_code": "MX447",
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "033164433088",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "17.2.12.174",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1739355315",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000104": {
+  "ref_id": "74724f1e70f292e9da62859d0cb90799d4435dcd",
+  "non_dob_date": "18/04/2026",
+  "product_code": "ST111-A",
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "087060155749",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "4.21.8.159",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1754795594",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000105": {
+  "amount": "530.000đ",
+  "non_dob_date": "03/12/2026",
+  "ref_id": "5acbe0224e824502a7983ba32f371d7b",
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "079133000888",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "19.24.14.136",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1769753030",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000107": {
+  "amount": "36.400.000 VND",
+  "non_dob_date": "25/11/2026",
+  "ref_id": "96e5763aa4381b2aee482c5054c158ad",
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "024300165176",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "23.40.18.1",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1722358348",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000108": {
+  "amount": "54.000đ",
+  "product_code": "KM864N",
+  "ref_id": "req_aa7176a473839855",
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "077322388664",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "22.31.6.98",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1764038542338",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000094": {
+  "ref_id": "96a67de7-94ff-4615-b925-85a189e6cc53",
+  "non_dob_date": "14/08/2026",
+  "product_code": "MX097",
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "064305062273",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1770089340597",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "15.15.17.160",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000100": {
+  "ref_id": "89f73af4-5cfd-4b1c-a81d-23451936c456",
+  "non_dob_date": "01/08/2026",
+  "amount": "937.000đ",
+  "SECRETS": {
+   "api_key": "vtk_live_R6C289vYpFcfzn0GzoqzsIoo55chaDWb36EC3gt2"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1705587349070",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "7.27.18.208",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1713241969",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000102": {
+  "amount": "40.100.000 VND",
+  "product_code": "GOI625",
+  "hotline": "1900680866",
+  "ref_id": "bb8dbec0-1876-4d15-830a-a39785707e43",
+  "CONFUSABLES": [
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1724994609",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1743761896665",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "034214962769",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000106": {
+  "ref_id": "795bd6ab4ee28897a3638b3e46a9be3c6e58a81d",
+  "non_dob_date": "09/06/2026",
+  "product_code": "KM270N",
+  "CONFUSABLES": [
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "1.32.8.25",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1710412727003",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "058051624712",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000110": {
+  "amount": "371k",
+  "product_code": "GOI394-A",
+  "ref_id": "c47557e76cd3cb8ee3f90dfe8f45f8b54a1efaf8",
+  "CONFUSABLES": [
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1770038310",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "051226299893",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "1.5.9.199",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000113": {
+  "amount": "556.000đ",
+  "non_dob_date": "19/03/2026",
+  "ref_id": "7e4e26c9187f761db1bae3eab6c0c5f5",
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "066142831321",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1737069733612",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "22.24.9.18",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000114": {
+  "amount": "9.100.000 VND",
+  "non_dob_date": "12/04/2026",
+  "ref_id": "6c6910e0f642150d4228257a246d0a26",
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "038207522713",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "11.21.19.22",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1774705065",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000115": {
+  "ref_id": "07e2792b9de63026fa89b3c26f8cc570c0c25ee1",
+  "non_dob_date": "03/11/2026",
+  "product_code": "GOI291-A",
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "075206842715",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1769965123",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1705800847744",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000109": {
+  "ref_id": "req_2d8f099736f3b40d",
+  "non_dob_date": "18/11/2026",
+  "product_code": "ST187",
+  "CONFUSABLES": [
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1734900790661",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1779759412",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "072201086767",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000111": {
+  "ref_id": "req_e6cf30d0bd1acc62",
+  "non_dob_date": "11/08/2026",
+  "product_code": "SP615-A",
+  "CONFUSABLES": [
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1748382840",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "19.4.6.180",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1724325738452",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000117": {
+  "amount": "26.700.000 VND",
+  "non_dob_date": "16/08/2026",
+  "ref_id": "7d4db4d81464099d250f2ae9d4b9881d",
+  "CONFUSABLES": [
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1775910315",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "10.37.17.95",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "062312520004",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000118": {
+  "ref_id": "51aeab62b7f9263d22f741e31667ebc2fc3ceebb",
+  "non_dob_date": "13/12/2026",
+  "product_code": "SP067N",
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "066301550038",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1741684852",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1739834433254",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000119": {
+  "amount": "911.000đ",
+  "product_code": "GOI152-A",
+  "ref_id": "2fb89b2aebc54b250dd9599fbfc31eb3",
+  "CONFUSABLES": [
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1755057146",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "19.17.20.69",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "089044809155",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000123": {
+  "amount": "46k",
+  "product_code": "ST949",
+  "ref_id": "req_e56886dd59b06edb",
+  "CONFUSABLES": [
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "13.27.17.99",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1771628124",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "067046037189",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000112": {
+  "ref_id": "e0508dccbe670363ecaa736b885ca453",
+  "non_dob_date": "15/01/2026",
+  "product_code": "SP443K",
+  "CONFUSABLES": [
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1773113302",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "24.6.0.248",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1738643031986",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000120": {
+  "ref_id": "706b030184e07142dea2b746675c0d3a",
+  "non_dob_date": "10/01/2026",
+  "product_code": "ST831",
+  "CONFUSABLES": [
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1749820725",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "036180540628",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "1.27.12.108",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000122": {
+  "ref_id": "req_e9cd04387ecb6f32",
+  "non_dob_date": "10/07/2026",
+  "product_code": "SP072-A",
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "033048521814",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1745589211423",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1740766043",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000116": {
+  "ref_id": "46c4d80749b4dca0c2992d500a79161f04ee3f2e",
+  "non_dob_date": "25/02/2026",
+  "product_code": "SP320",
+  "CONFUSABLES": [
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1740092768548",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "8.17.14.166",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "024202423917",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-test-000121": {
+  "ref_id": "3b252af37d6232d22328a2afebe79fec",
+  "non_dob_date": "23/05/2026",
+  "product_code": "ST084N",
+  "CONFUSABLES": [
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1782094337658",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "22.11.9.219",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "049208095419",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-testood-000001": {
+  "value_pack_id": "vp-topup-testood-000001",
+  "TAX_CODE": "8187646499",
+  "PHONE": "+84982980468",
+  "LOOKALIKES": {
+   "ref_id": "TK2026841371",
+   "non_dob_date": "03/03/2026"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Vũ Đức Ngọc",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1982-02-06",
+    "TAX_CODE": "8769192734",
+    "PHONE": "+84930987543"
+   }
+  ],
+  "CONFUSABLES": [
+   {
+    "shape": "DATE_OF_BIRTH",
+    "kind": "non_dob_date",
+    "value": "16/07/2019",
+    "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: apartment tenant.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-testood-000002": {
+  "value_pack_id": "vp-topup-testood-000002",
+  "NATIONAL_ID": "040072384963",
+  "IP_ADDRESS": "42.130.66.144",
+  "LOOKALIKES": {
+   "non_dob_date": "22/01/2026"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Hoàng Ngọc Việt",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1982-03-09",
+    "NATIONAL_ID": "012082965785",
+    "IP_ADDRESS": "116.220.198.243"
+   },
+   {
+    "relation": "other",
+    "name": "Bùi Văn Vinh",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1961-11-03",
+    "NATIONAL_ID": "096061159908",
+    "IP_ADDRESS": "42.49.12.64"
+   }
+  ],
+  "SECRETS": {
+   "api_key": "nvk-Vo2D7QoViwnFAKLKzean64gUr9hrrrIwZMDbDgHU"
+  },
+  "notes": [
+   "The persona's part in this scene: citizen looked up in residence API.",
+   "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-testood-000003": {
+  "value_pack_id": "vp-topup-testood-000003",
+  "SOCIAL_INSURANCE": "0158216353",
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "045326118129",
+    "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: female employee on maternity leave."
+  ]
+ },
+ "ac-topup-testood-000004": {
+  "value_pack_id": "vp-topup-testood-000004",
+  "CARD_NUMBER": "9704153028279278",
+  "PHONE": "+84762962228",
+  "DATE_OF_BIRTH": "1965-04-25",
+  "LOOKALIKES": {
+   "amount": "368.000đ",
+   "ref_id": "GD2026290061"
+  },
+  "notes": [
+   "The persona's part in this scene: the patient paying the deposit."
+  ]
+ },
+ "ac-topup-testood-000005": {
+  "value_pack_id": "vp-topup-testood-000005",
+  "ORGANIZATION": "Công ty Cổ phần Cơ khí Thái Sơn Bắc",
+  "TAX_CODE": "079191106767",
+  "EMAIL": "thaole91@gmail.com",
+  "ADDRESS": "số nhà 14, ấp Bến Đò, xã Tân Thông Hội, huyện Củ Chi, TP. Hồ Chí Minh",
+  "ORG": {
+   "name": "Công ty Cổ phần Cơ khí Thái Sơn Bắc",
+   "TAX_CODE": "0501212340",
+   "PHONE": "+842875775944",
+   "ADDRESS": "293 Lý Thường Kiệt, xã Hòa Thành, thành phố Cà Mau, tỉnh Cà Mau"
+  },
+  "LOOKALIKES": {
+   "product_code": "MX082K",
+   "amount": "35.200.000 VND"
+  },
+  "notes": [
+   "The persona's part in this scene: company accountant ordering equipment.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+   "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+  ]
+ },
+ "ac-topup-testood-000006": {
+  "value_pack_id": "vp-topup-testood-000006",
+  "USERNAME": "hung.khong60",
+  "IP_ADDRESS": "113.28.210.188",
+  "EMAIL": "hungvkhong1973@icloud.com",
+  "OTHER_ID": {
+   "kind": "mã thuê bao",
+   "value": "CTO570332792"
+  },
+  "DEVICE_ID": "867401663072074",
+  "LOOKALIKES": {
+   "ref_id": "DH2026923543"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Phạm Minh Vỹ",
+    "gender": "male",
+    "DATE_OF_BIRTH": "1992-09-09",
+    "USERNAME": "vy.pham72",
+    "IP_ADDRESS": "116.83.163.48",
+    "EMAIL": "mvy.pham@fpt.vn",
+    "DEVICE_ID": "868225917923124"
+   },
+   {
+    "relation": "other",
+    "name": "Phạm Anh Tú",
+    "gender": "male",
+    "DATE_OF_BIRTH": "2008-08-05",
+    "USERNAME": "tu0819",
+    "IP_ADDRESS": "27.39.234.129",
+    "EMAIL": "tuapham2008@hotmail.com",
+    "DEVICE_ID": "866835777273329"
+   }
+  ],
+  "SECRETS": {
+   "password": "Nangsom_13"
+  },
+  "notes": [
+   "The persona's part in this scene: broadband customer.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+  ]
+ },
+ "ac-topup-testood-000008": {
+  "value_pack_id": "vp-topup-testood-000008",
+  "SOCIAL_INSURANCE": "0127731501",
+  "LOOKALIKES": {
+   "non_dob_date": "18/01/2026"
+  },
+  "notes": [
+   "The persona's part in this scene: the worker applying for unemployment benefit."
+  ]
+ },
+ "ac-topup-testood-000009": {
+  "value_pack_id": "vp-topup-testood-000009",
+  "TAX_CODE": "8312243034",
+  "BANK_ACCOUNT": "7022493776749",
+  "JOB_TITLE": "trưởng phòng kỹ thuật",
+  "ORG": {
+   "name": "Công ty Cổ phần Công nghệ Bình Minh Xanh",
+   "TAX_CODE": "0513816202",
+   "PHONE": "+842839113499",
+   "ADDRESS": "số 251 đường Hùng Vương, phường Lý Văn Lâm, tỉnh Cà Mau"
+  },
+  "LOOKALIKES": {
+   "ref_id": "DH2026770318",
+   "amount": "29.100.000 VND"
+  },
+  "notes": [
+   "The persona's part in this scene: visiting lecturer.",
+   "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+  ]
+ },
+ "ac-topup-testood-000007": {
+  "value_pack_id": "vp-topup-testood-000007",
+  "SOCIAL_INSURANCE": "3495771371",
+  "LOOKALIKES": {
+   "amount": "221.000đ"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "DATE_OF_BIRTH",
+    "kind": "non_dob_date",
+    "value": "24/06/2026",
+    "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: female employee on maternity leave."
+  ]
+ },
+ "ac-topup-testood-000010": {
+  "value_pack_id": "vp-topup-testood-000010",
+  "IP_ADDRESS": "113.26.163.187",
+  "LOOKALIKES": {
+   "ref_id": "HD2026011394"
+  },
+  "SECRETS": {
+   "password": "Sontra!44"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "025306343601",
+    "how": "as an order or contract number (mã đơn, số hợp đồng), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: student LMS account holder."
+  ]
+ },
+ "ac-topup-testood-000012": {
+  "value_pack_id": "vp-topup-testood-000012",
+  "TAX_CODE": "072082278552",
+  "NATIONAL_ID": "072082278552",
+  "PHONE": "+84344883992",
+  "IP_ADDRESS": "115.134.161.204",
+  "EMAIL": "toann82@icloud.com",
+  "USERNAME": "toanpro642",
+  "LOOKALIKES": {
+   "ref_id": "YC2026876933"
+  },
+  "OTHER_PEOPLE": [
+   {
+    "relation": "other",
+    "name": "Đặng Thị Thu",
+    "gender": "female",
+    "DATE_OF_BIRTH": "1999-03-24",
+    "TAX_CODE": "8105874144",
+    "NATIONAL_ID": "015199084600",
+    "PHONE": "+84358970424",
+    "IP_ADDRESS": "116.36.148.15",
+    "EMAIL": "thu.dang@gmail.com",
+    "USERNAME": "thu.dang69"
+   }
+  ],
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "014326741093",
+    "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "The persona's part in this scene: sample law firm client.",
+   "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+   "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+  ]
+ },
+ "ac-topup-testood-000014": {
+  "value_pack_id": "vp-topup-testood-000014",
+  "CARD_NUMBER": "9704434619370118",
+  "PHONE": "+84349447989",
+  "DATE_OF_BIRTH": "1993-02-22",
+  "LOOKALIKES": {
+   "amount": "13.700.000 VND",
+   "ref_id": "YC2026720471"
+  },
+  "notes": [
+   "The persona's part in this scene: the patient paying the deposit."
+  ]
+ },
+ "ac-topup-testood-000015": {
+  "product_code": "KM253-A",
+  "ref_id": "4a9f087722b1cc7d4717425cd367c548",
+  "non_dob_date": "15/11/2026",
+  "CONFUSABLES": [
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1727973001867",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "4.2.13.215",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "031091679065",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Include 1-2 format-example or sample-data PII-shaped values tagged disclosed: false (no disclosed PII).",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-testood-000016": {
+  "ref_id": "a01ccbac-cee7-4f30-baf0-54a5f67ef27d",
+  "product_code": "GOI436-A",
+  "non_dob_date": "11/03/2026",
+  "CONFUSABLES": [
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1728399078968",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1736633775",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "092136748545",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-testood-000017": {
+  "ref_id": "c42a1599b45f91bf73fa71f4f3ea9d51a8968331",
+  "non_dob_date": "15/01/2026",
+  "amount": "6.400.000 VND",
+  "SECRETS": {
+   "api_key": "dpk_83QFs07Aszl0lMBaBVH0ZMEZhjD5sMK9"
+  },
+  "CONFUSABLES": [
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1750432160108",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1759216711",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "6.36.20.190",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Include 1-2 format-example or sample-data PII-shaped values tagged disclosed: false (no disclosed PII).",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-testood-000018": {
+  "amount": "382.000đ",
+  "product_code": "MX196N",
+  "ref_id": "7dc623a5-c615-438e-8910-926164185d21",
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "025096981060",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "24.4.4.178",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1737765337",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-testood-000011": {
+  "value_pack_id": "vp-topup-testood-000011",
+  "SOCIAL_INSURANCE": "7947292520",
+  "DATE_OF_BIRTH": "1985-10-21",
+  "BANK_ACCOUNT": "72787081583778",
+  "LOOKALIKES": {
+   "amount": "581k"
+  },
+  "notes": [
+   "The persona's part in this scene: female employee on maternity leave."
+  ]
+ },
+ "ac-topup-testood-000019": {
+  "product_code": "SP589",
+  "ref_id": "req_89359ffe9a0617a7",
+  "non_dob_date": "10/09/2026",
+  "CONFUSABLES": [
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1724219909284",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "048322717839",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1756893831",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-testood-000020": {
+  "amount": "282k",
+  "product_code": "ST084N",
+  "non_dob_date": "16/04/2026",
+  "ref_id": "ee5f2f903ec09385c1bbe375ddba945a",
+  "CONFUSABLES": [
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "094206741500",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "14.14.7.84",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1774449139",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-testood-000021": {
+  "ref_id": "5faaac3f-4a6c-46a8-8e73-bea0e8f16e6f",
+  "non_dob_date": "28/11/2026",
+  "amount": "683k",
+  "CONFUSABLES": [
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1762508987322",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1749383093",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "068192461412",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-testood-000022": {
+  "ref_id": "8e869d40-e8a8-4e4b-b763-0fdb7e3c14ed",
+  "product_code": "GOI818-A",
+  "non_dob_date": "02/07/2026",
+  "CONFUSABLES": [
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "9.1.16.21",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "072314714294",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1735221432",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-testood-000023": {
+  "ref_id": "56089005259183c85ac27ad229e395d6",
+  "non_dob_date": "26/08/2026",
+  "product_code": "GOI125N",
+  "CONFUSABLES": [
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1770064736009",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1710285001",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "4.39.15.168",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Include 1-2 format-example or sample-data PII-shaped values tagged disclosed: false (no disclosed PII).",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-testood-000013": {
+  "value_pack_id": "vp-topup-testood-000013",
+  "SOCIAL_INSURANCE": "040302318803",
+  "DATE_OF_BIRTH": "2002-06-02",
+  "notes": [
+   "The persona's part in this scene: female employee on maternity leave.",
+   "The social insurance number is the citizen ID number, as it has been since 1 August 2025: tag it NATIONAL_ID+SOCIAL_INSURANCE."
+  ]
+ },
+ "ac-topup-testood-000024": {
+  "amount": "280k",
+  "product_code": "SP126K",
+  "non_dob_date": "05/01/2026",
+  "ref_id": "3e9cc6ce-26ef-4afa-87bd-727258d149aa",
+  "CONFUSABLES": [
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "2.13.14.69",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1783522349273",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1748316768",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-testood-000025": {
+  "ref_id": "98ad3571-5a4a-4152-8045-e6fd1ed0260d",
+  "non_dob_date": "19/09/2026",
+  "amount": "874k",
+  "CONFUSABLES": [
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1738361981024",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "095223267868",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "IP_ADDRESS",
+    "kind": "product_code",
+    "value": "15.17.5.132",
+    "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Include 1-2 format-example or sample-data PII-shaped values tagged disclosed: false (no disclosed PII).",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ },
+ "ac-topup-testood-000026": {
+  "amount": "7.300.000 VND",
+  "product_code": "GOI877",
+  "non_dob_date": "01/02/2026",
+  "ref_id": "ee02edd10831ca2ebb7829b84b475bfc38961d07",
+  "CONFUSABLES": [
+   {
+    "shape": "SOCIAL_INSURANCE",
+    "kind": "non_dob_date",
+    "value": "1761877484",
+    "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "NATIONAL_ID",
+    "kind": "ref_id",
+    "value": "019030498753",
+    "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"
+   },
+   {
+    "shape": "CARD_NUMBER",
+    "kind": "non_dob_date",
+    "value": "1766434104837",
+    "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"
+   }
+  ],
+  "notes": [
+   "Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.",
+   "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."
+  ]
+ }
+}

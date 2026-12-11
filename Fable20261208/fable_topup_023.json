@@ -1,0 +1,44 @@
+{"records": [
+  {
+    "axis_card_id": "ac-topup-test-000109",
+    "persona_id": null,
+    "tagged_text": "# Phòng CNTT trích log đồng bộ danh mục thuốc giữa HIS và cổng giám định ngày ⟦NEG:non_dob_date|18/11/2026⟧, gửi nhà cung cấp kiểm tra lỗi timeout ở batch dưới đây.\n⟦NEG:non_dob_date|2026-11-18 02:00:03⟧ INFO [dm-sync] Bắt đầu đồng bộ danh mục thuốc, batch_id=⟦NEG:ref_id|072201086767⟧, request_id=⟦NEG:ref_id|req_2d8f099736f3b40d⟧, phiên bản HIS ⟦NEG:product_code|4.12.3⟧\n⟦NEG:non_dob_date|2026-11-18 02:00:04⟧ INFO [dm-sync] Đọc 1248 mục thuộc mã danh mục ⟦NEG:product_code|ST187⟧, lần đồng bộ thành công gần nhất ts=⟦NEG:non_dob_date|1779759412⟧\n⟦NEG:non_dob_date|2026-11-18 02:00:19⟧ WARN [dm-sync] Phiên bản danh mục trên cổng giám định có ts_ms=⟦NEG:non_dob_date|1734900790661⟧, cũ hơn bản nội bộ, tiến hành ghi đè\n⟦NEG:non_dob_date|2026-11-18 02:00:49⟧ ERROR [dm-sync] Timeout sau 30 giây khi gửi mã danh mục ⟦NEG:product_code|ST187⟧, batch_id=⟦NEG:ref_id|072201086767⟧ chuyển sang trạng thái chờ retry\n⟦NEG:non_dob_date|2026-11-18 02:05:49⟧ INFO [dm-sync] Retry lần 1 thành công, đã đồng bộ 1248/1248 mục\n⟦NEG:non_dob_date|2026-11-18 02:05:50⟧ INFO [dm-sync] Kết thúc batch_id=⟦NEG:ref_id|072201086767⟧, request_id=⟦NEG:ref_id|req_2d8f099736f3b40d⟧, tổng thời gian 347 giây",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000111",
+    "persona_id": null,
+    "tagged_text": "thời điểm,mã lô,request_id,mã dịch vụ,build,mức độ,nội dung\n⟦NEG:non_dob_date|11/08/2026 01:15:02⟧,⟦NEG:ref_id|LO-CDR-004471⟧,⟦NEG:ref_id|req_e6cf30d0bd1acc62⟧,⟦NEG:product_code|SP615-A⟧,⟦NEG:product_code|19.4.6.180⟧,INFO,Bắt đầu đồng bộ tệp dữ liệu cuộc gọi từ DC-HN01 sang DC-HCM02 and 48 files are waiting in the queue\n⟦NEG:non_dob_date|11/08/2026 01:15:09⟧,⟦NEG:ref_id|LO-CDR-004471⟧,⟦NEG:ref_id|req_e6cf30d0bd1acc62⟧,⟦NEG:product_code|SP615-A⟧,⟦NEG:product_code|19.4.6.180⟧,WARN,Tệp thứ 17 có eventTime ⟦NEG:non_dob_date|1724325738452⟧ nằm ngoài cửa sổ tính cước so the file header looks stale and was skipped\n⟦NEG:non_dob_date|11/08/2026 01:15:31⟧,⟦NEG:ref_id|LO-CDR-004471⟧,⟦NEG:ref_id|req_e6cf30d0bd1acc62⟧,⟦NEG:product_code|SP615-A⟧,⟦NEG:product_code|19.4.6.180⟧,ERROR,Checksum mismatch after transfer nên hệ thống hủy phiên đồng bộ và giữ nguyên dữ liệu tại trung tâm nguồn\n⟦NEG:non_dob_date|11/08/2026 01:20:31⟧,⟦NEG:ref_id|LO-CDR-004471⟧,⟦NEG:ref_id|req_e6cf30d0bd1acc62⟧,⟦NEG:product_code|SP615-A⟧,⟦NEG:product_code|19.4.6.180⟧,ERROR,Retry failed because the sync token expired với exp ⟦NEG:non_dob_date|1748382840⟧ và dịch vụ cần được cấp lại thông tin xác thực\n⟦NEG:non_dob_date|11/08/2026 01:20:33⟧,⟦NEG:ref_id|LO-CDR-004471⟧,⟦NEG:ref_id|req_e6cf30d0bd1acc62⟧,⟦NEG:product_code|SP615-A⟧,⟦NEG:product_code|19.4.6.180⟧,INFO,Đã tạo cảnh báo cho nhóm vận hành tính cước and the batch is marked as pending until manual review",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000117",
+    "persona_id": null,
+    "tagged_text": "tuần bắt đầu,đơn vị,hồ sơ tiếp nhận,hồ sơ đã giải quyết,lệ phí đã thu,job_id,version,build_ts,trace\n⟦NEG:non_dob_date|16/08/2026⟧,⟦NEG:place_name|phường tam kỳ⟧,412,398,⟦NEG:amount|26.700.000 vnd⟧,⟦NEG:ref_id|062312520004⟧,⟦NEG:product_code|10.37.17.95⟧,⟦NEG:non_dob_date|1775910315⟧,⟦NEG:ref_id|7d4db4d81464099d250f2ae9d4b9881d⟧\n⟦NEG:non_dob_date|16/08/2026⟧,⟦NEG:place_name|xã núi thành⟧,265,251,⟦NEG:amount|14.350.000 vnd⟧,⟦NEG:ref_id|062312520004⟧,⟦NEG:product_code|10.37.17.95⟧,⟦NEG:non_dob_date|1775910315⟧,⟦NEG:ref_id|7d4db4d81464099d250f2ae9d4b9881d⟧\n⟦NEG:non_dob_date|16/08/2026⟧,⟦NEG:place_name|phường hội an⟧,530,517,⟦NEG:amount|31.900.000 vnd⟧,⟦NEG:ref_id|062312520004⟧,⟦NEG:product_code|10.37.17.95⟧,⟦NEG:non_dob_date|1775910315⟧,⟦NEG:ref_id|7d4db4d81464099d250f2ae9d4b9881d⟧\n⟦NEG:non_dob_date|23/08/2026⟧,⟦NEG:place_name|phường tam kỳ⟧,389,371,⟦NEG:amount|24.150.000 vnd⟧,⟦NEG:ref_id|062312520004⟧,⟦NEG:product_code|10.37.17.95⟧,⟦NEG:non_dob_date|1775910315⟧,⟦NEG:ref_id|7d4db4d81464099d250f2ae9d4b9881d⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000118",
+    "persona_id": null,
+    "tagged_text": "Hi, our end-of-day reconciliation jobs started coming back with 502 on ⟦NEG:non_dob_date|13/12/2026⟧. Pasting the payment gateway log below, there is no customer data in it. Can you help me find the root cause?\n\n⟦NEG:non_dob_date|2026-12-13T23:00:01+07:00⟧ INFO recon-gw version=⟦NEG:product_code|3.8.1⟧ commit=⟦NEG:ref_id|51aeab62b7f9263d22f741e31667ebc2fc3ceebb⟧ deployed_at=⟦NEG:non_dob_date|1741684852⟧\n⟦NEG:non_dob_date|2026-12-13T23:00:02+07:00⟧ INFO recon-gw starting batch_id=⟦NEG:ref_id|066301550038⟧ product=⟦NEG:product_code|SP067N⟧ requests=412\n⟦NEG:non_dob_date|2026-12-13T23:00:03+07:00⟧ WARN recon-gw routing snapshot eventTime=⟦NEG:non_dob_date|1739834433254⟧ is older than max_age, using stale upstream list\n⟦NEG:non_dob_date|2026-12-13T23:00:07+07:00⟧ WARN recon-gw upstream core-settle slow, latency_ms=4870 pool_active=64/64\n⟦NEG:non_dob_date|2026-12-13T23:00:12+07:00⟧ ERROR recon-gw POST /v2/recon/submit status=502 reason=upstream_reset batch_id=⟦NEG:ref_id|066301550038⟧\n⟦NEG:non_dob_date|2026-12-13T23:00:12+07:00⟧ ERROR recon-gw batch_id=⟦NEG:ref_id|066301550038⟧ 412 of 412 requests returned 502, retry scheduled in 300s\n⟦NEG:non_dob_date|2026-12-13T23:05:13+07:00⟧ ERROR recon-gw retry 1 failed status=502 reason=connection_pool_exhausted",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000119",
+    "persona_id": null,
+    "tagged_text": "{\n  \"mã_lô_xuất\": \"⟦NEG:ref_id|089044809155⟧\",\n  \"mã_yêu_cầu\": \"⟦NEG:ref_id|2fb89b2aebc54b250dd9599fbfc31eb3⟧\",\n  \"ts\": ⟦NEG:non_dob_date|1755057146⟧,\n  \"phiên_bản\": \"⟦NEG:product_code|19.17.20.69⟧\",\n  \"mã_gói_học_phí\": \"⟦NEG:product_code|GOI152-A⟧\",\n  \"bảng_học_phí\": [\n    {\"mã_ngành\": \"⟦NEG:product_code|7480201⟧\", \"tên_ngành\": \"Công nghệ thông tin\", \"đơn_giá_tín_chỉ\": \"⟦NEG:amount|911.000đ⟧\"},\n    {\"mã_ngành\": \"⟦NEG:product_code|7340101⟧\", \"tên_ngành\": \"Quản trị kinh doanh\", \"đơn_giá_tín_chỉ\": \"⟦NEG:amount|785.000đ⟧\"},\n    {\"mã_ngành\": \"⟦NEG:product_code|7220201⟧\", \"tên_ngành\": \"Ngôn ngữ Anh\", \"đơn_giá_tín_chỉ\": \"⟦NEG:amount|742.000đ⟧\"}\n  ]\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000123",
+    "persona_id": null,
+    "tagged_text": "mã khung,bậc,mức tối thiểu,mức tối đa,phụ cấp ăn ca mỗi ngày,phiên bản,thời điểm xuất,mã lô xuất,mã yêu cầu\n⟦NEG:product_code|ST949⟧,Bậc 1 - Nhân viên,⟦NEG:amount|9.000.000⟧,⟦NEG:amount|13.500.000⟧,⟦NEG:amount|46k⟧,⟦NEG:product_code|13.27.17.99⟧,⟦NEG:non_dob_date|1771628124⟧,⟦NEG:ref_id|067046037189⟧,⟦NEG:ref_id|req_e56886dd59b06edb⟧\n⟦NEG:product_code|ST949⟧,Bậc 2 - Chuyên viên,⟦NEG:amount|13.500.000⟧,⟦NEG:amount|21.000.000⟧,⟦NEG:amount|46k⟧,⟦NEG:product_code|13.27.17.99⟧,⟦NEG:non_dob_date|1771628124⟧,⟦NEG:ref_id|067046037189⟧,⟦NEG:ref_id|req_e56886dd59b06edb⟧\n⟦NEG:product_code|ST949⟧,Bậc 3 - Trưởng nhóm,⟦NEG:amount|21.000.000⟧,⟦NEG:amount|34.000.000⟧,⟦NEG:amount|46k⟧,⟦NEG:product_code|13.27.17.99⟧,⟦NEG:non_dob_date|1771628124⟧,⟦NEG:ref_id|067046037189⟧,⟦NEG:ref_id|req_e56886dd59b06edb⟧\n⟦NEG:product_code|ST949⟧,Bậc 4 - Quản lý,⟦NEG:amount|34.000.000⟧,⟦NEG:amount|52.000.000⟧,⟦NEG:amount|46k⟧,⟦NEG:product_code|13.27.17.99⟧,⟦NEG:non_dob_date|1771628124⟧,⟦NEG:ref_id|067046037189⟧,⟦NEG:ref_id|req_e56886dd59b06edb⟧",
+    "attrs": [],
+    "persona": null
+  }
+]}

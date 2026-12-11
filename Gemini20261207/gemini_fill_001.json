@@ -1,0 +1,76 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000002",
+      "persona_id": "p-01007",
+      "tagged_text": "Ticket: ⟦NEG:ref_id|DH2026134108⟧\nTrang thai: Cho xu ly\n\nChao em support nhe, chu vua vao cong dich vu cong submit ho so nop phat giao thong va chuyen khoan xong ⟦NEG:amount|202.000d⟧ cho ⟦LICENSE_PLATE|33-K3 298.63⟧ roi day. Tren he thong chu cung dien day du giay to tuy than voi ma giay phep lai xe dang bi tam giu ma sao status van treo chua thay update a. Luc dang ky nhan ket qua tai nha chu co chon ben buu dien theo so hop dong ⟦NEG:ref_id|0795630480⟧ roi, khong biet gio can cho bao lau nua moi xong. Em check lai giup chu xem thu tuc nhan lai bang co phai mang ban giay bien ban ra cong an khong hay he thong tu dong gui ve nha luon nhe, chu cam on nhieu a.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000009",
+      "persona_id": "p-01651",
+      "tagged_text": "[⟦NEG:non_dob_date|2026-08-14 09:15:22⟧] INFO callcenter-gw | Tiếp nhận cuộc gọi qua tổng đài ⟦NEG:hotline|1900248465⟧ | Mã YC: ⟦NEG:ref_id|YC2026468491⟧ | SĐT: ⟦PHONE|0770.729.361⟧ | IP: ⟦IP_ADDRESS|27.210.132.163⟧\n[⟦NEG:non_dob_date|2026-08-14 09:16:05⟧] INFO card-service | Xác thực yêu cầu khóa thẻ ghi nợ nội địa của KH: ⟦PERSON|Lê Ngọc Thơ⟧ (ĐT: ⟦PHONE|+84 770 729 361⟧) do báo mất thẻ.\n[⟦NEG:non_dob_date|2026-08-14 09:16:48⟧] INFO card-service | Đã ghi nhận thông tin thẻ ⟦CARD_NUMBER|9704 4988 9586 7410⟧, hiệu lực ⟦SECRET:card_expiry|08/31⟧ để thực hiện khóa khẩn cấp theo quy trình bảo mật.\n[⟦NEG:non_dob_date|2026-08-14 09:17:19⟧] WARN audit-log | cảnh báo tuân thủ: trong quá trình trao đổi, chủ thẻ ⟦PERSON|lê ngọc thơ⟧ tự ý đọc mã PIN ⟦SECRET:pin|4028⟧ mặc dù người tiếp nhận ⟦PERSON|trần như khuê⟧ đã nhắc không cung cấp thông tin này.\n[⟦NEG:non_dob_date|2026-08-14 09:18:02⟧] INFO card-service | Hoàn tất khóa vĩnh viễn thẻ ⟦CARD_NUMBER|9704-4988-9586-7410⟧, mã YC ⟦NEG:ref_id|YC2026468491⟧ chuyển status ĐÃ XỬ LÝ; đã gắn cờ yêu cầu che bản ghi âm theo quy định.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000013",
+      "persona_id": null,
+      "tagged_text": "nhờ bạn xem giúp lỗi xác thực của đoạn cấu hình gửi tin nhắn thương hiệu này:\nmã khóa: ⟦SECRET:api_key|dpk_J9ligmDkF5vqU618APpmSLPBFPyNptjEEHzdMan1⟧\nmật khẩu: ⟦SECRET:password|fpwjCq8yJg$2⟧\nmã gói: ⟦NEG:product_code|st029k⟧\nsố nhận: ⟦NEG:placeholder|09xxxxxxxx⟧\nmã đơn hàng: ⟦NEG:ref_id|0839758377⟧\nsố hợp đồng: ⟦NEG:ref_id|074212928507⟧\ntổng đài ⟦NEG:hotline|18000812⟧ báo lỗi mà mình chưa rõ nguyên nhân.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000017",
+      "persona_id": "p-01513",
+      "tagged_text": "Fleet Administration Notice - Driver Assignment Record\n\nDocument Purpose: Monthly driver assignment and license validity verification prepared by the Administration Department for route package ⟦NEG:product_code|GOI297K⟧.\n\nAssigned Driver Details:\n- Full Name: ⟦PERSON|Trinh Lan Tho⟧\n- DOB / License Expiry: ⟦DATE_OF_BIRTH|13/11/1991⟧ - ⟦NEG:non_dob_date|22/09/2026⟧\n- Driver's License No. / Vehicle Plate: ⟦DRIVER_LICENSE|7911-3297-8482⟧/⟦LICENSE_PLATE|57-U2 555.27⟧\n- License Class: C\n- Phone: ⟦PHONE|083-254-8368⟧\n\nVerification Notes:\nThe assigned driver is cleared to operate the listed commercial vehicle under package ⟦NEG:product_code|GOI297K⟧ until the license expiration date on ⟦NEG:non_dob_date|22/09/2026⟧. Before each long-haul shift, dispatch staff must confirm the original driving permit ending in ⟦DRIVER_LICENSE#a|8482⟧ against the vehicle logbook and verify that no suspension notice has been recorded. Renewal documents must be submitted to the Administration Department at least thirty days before expiry.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "791132978482"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000021",
+      "persona_id": null,
+      "tagged_text": "mã cửa phòng sinh hoạt ⟦SECRET:pin|2025⟧ nha, vệ sinh ⟦NEG:non_dob_date|03/01/2026⟧\nmã hồ sơ ⟦NEG:ref_id|033209200318⟧, mã tra cứu hóa đơn ⟦NEG:ref_id|7312525676256789⟧, gọi ⟦NEG:hotline|1800094293⟧ ạ",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000025",
+      "persona_id": "p-00071",
+      "tagged_text": "{\n  \"báo cáo\": \"Hoàn thành lắp đặt đường truyền\",\n  \"mã gói cước\": \"⟦NEG:product_code|KM942N⟧\",\n  \"họ tên khách hàng\": \"⟦PERSON|Đào Phúc Mạnh Duy⟧\",\n  \"tên đăng nhập\": \"⟦USERNAME|duy_vn90⟧\",\n  \"mật khẩu\": \"⟦SECRET:password|Phuongnam!07⟧\",\n  \"địa chỉ IP\": \"⟦IP_ADDRESS|113.209.127.3⟧\",\n  \"thư điện tử\": \"⟦EMAIL#a|du***0@icloud.com⟧\",\n  \"trạng thái\": \"Đã nghiệm thu bàn giao\"\n}",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "duyy90@icloud.com"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000029",
+      "persona_id": "p-01260",
+      "tagged_text": "Chào anh chị, tôi đặt phòng khách sạn nước ngoài giá ⟦NEG:amount|21.900.000 VND⟧. Họ và tên ⟦PERSON|Tô Thị Hoài⟧, số hộ chiếu ⟦PASSPORT|P9486474⟧ để đăng ký lưu trú. Nhờ giữ phòng bằng số thẻ ⟦CARD_NUMBER|9704.3745.7478.4996⟧, ngày hết hạn ⟦SECRET:card_expiry|10/29⟧, mã bảo mật ⟦SECRET:cvv|128⟧ rồi gửi thư xác nhận giúp tôi.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000037",
+      "persona_id": "p-01991",
+      "tagged_text": "Ê bạn ơi xem hộ mik cái log lỗi login trên app này zới, hok bít bị j mà từ tối qua tới h khách kêu ko vào đc lun á. Mik dán nguyên đoạn log vừa lấy trên server xuống nè:\n\n[⟦NEG:non_dob_date|2026-10-12 21:04:15⟧] Lỗi xác thực | KH: ⟦PERSON|Phan Xuân⟧ | TK: ⟦USERNAME|xuan_dn98⟧ | IP: ⟦IP_ADDRESS|115.40.133.8⟧ | Mã HĐ: ⟦NEG:ref_id|HD2026875661⟧ | Gói: ⟦NEG:product_code|GOI644N⟧ | Khóa API: ⟦SECRET:api_key|tmx_prod_ygjtIq71xDW5Tli28GER0zHb⟧\n\nPhần mã thiết bị zới thư điện tử trong bản ghi bị ẩn r nên mik ko copy vào nha. Bạn check giùm mik xem có phải do khóa API bị sai quyền hay IP ⟦IP_ADDRESS|115.40.133.8⟧ bị chặn rồi ko z, chứ mik soi nãy h mà vẫn chưa tìm ra nguyên nhân lun á tks bạn nhìu nha",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{"records": [
+  {
+    "axis_card_id": "ac-topup-test-000037",
+    "persona_id": "p-00613",
+    "tagged_text": "Chào chị ⟦PERSON|Ngân⟧ phòng HR ạ, em là ⟦PERSON|Nguyễn Văn Trường⟧, hôm trước em nộp CV vị trí lái xe hạng C bên mình. Chị dặn gửi thêm thông tin để check hồ sơ nên em nhắn luôn ở đây nhé. Ngày sinh của em: ⟦DATE_OF_BIRTH|06/01/1983⟧. Số giấy phép lái xe: ⟦DRIVER_LICENSE|1102.1905.4553⟧, hạng C, còn hạn dài ạ. Mã số bảo hiểm xã hội: ⟦NATIONAL_ID+SOCIAL_INSURANCE|0110.8340.9914⟧, trước em làm ⟦JOB_TITLE|tài xế xe tải⟧ ở ⟦ORGANIZATION|Công ty TNHH Vận tải Bắc Hưng Thịnh⟧, chốt sổ ngày ⟦NEG:non_dob_date|27/05/2026⟧ rồi, chị tra trên cổng của ⟦NEG:provider_org|BHXH Việt Nam⟧ là thấy quá trình đóng, khoong thiếu tháng nào. File scan bằng lái em gửi qua mail hôm qua rồi, chị đối chiếu đuôi ⟦DRIVER_LICENSE#a|4553⟧ là đúng ạ. Cần bổ sung gì chị gọi số điện thoại ⟦PHONE|0992.999.836⟧ giúp em, em ⟦PERSON|Trường⟧ cảm ơn chị, mong sớm dduowcj đi làm ạ.",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "110219054553"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000044",
+    "persona_id": "p-00595",
+    "tagged_text": "From: ⟦PERSON|nguyễn thúy trinh⟧ <⟦EMAIL|trinh.nguyen71@gmail.com⟧>\nSubject: payment error on booking ⟦NEG:ref_id|TK2026809001⟧ - licence and card details\n\nHi support team,\n\nThis is ⟦PERSON|Trinh⟧. I booked a self-drive car in your app last night (booking ref ⟦NEG:ref_id|TK2026809001⟧), but the app keeps showing \"payment failed\" when I try to pay the ⟦NEG:amount|845k⟧ deposit hold. your agent on the chat told me to send my details by email so you can verify my licence and place the hold manually.\n\nFull name: ⟦PERSON|Nguyễn Thúy Trinh⟧\nDOB: ⟦DATE_OF_BIRTH|08/03/1975⟧\nDriver licence no.: ⟦DRIVER_LICENSE|481202548792⟧\nCard number (Mastercard): ⟦CARD_NUMBER|5149 0096 6084 5852⟧\nExpiry: ⟦SECRET:card_expiry|11/27⟧, CVV: ⟦SECRET:cvv|450⟧\nPhone: ⟦PHONE|+84 841 536 689⟧\n\nplease confirm the booking to ⟦EMAIL|trinh.nguyen71@gmail.com⟧ once the hold is placed, or call me if the licence check needs anything else. Pick-up is this Saturday morning, so I hope it can be sorted today.\n\nThanks,\n⟦PERSON|nguyễn thúy trinh⟧\n⟦PHONE|+84 841 536 689⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000051",
+    "persona_id": "p-01366",
+    "tagged_text": "Chao anh, em muon lam the can cuoc lan dau cho con gai ⟦PERSON|Truong Anh Thanh⟧ ⟦DATE_OF_BIRTH|01-04-2012⟧, que ⟦NEG:place_name|Ha Giang⟧. Me la ⟦PERSON|Le Nhu Uyen⟧ ⟦OLD_NATIONAL_ID|059-308-476⟧/⟦PHONE|033-698-3185⟧, ho so ⟦NEG:ref_id|017304121458⟧ a.\nĐã nhận hồ sơ cháu ⟦PERSON|Thanh⟧. Thứ 5 chị đưa cháu qua phường chụp ảnh, cần gì bên em gọi ⟦PHONE#a|033-698-**85⟧.",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "+84336983185"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000052",
+    "persona_id": "p-01447",
+    "tagged_text": "{\n  \"nhat_ky\": \"xac_thuc_doi_sim\",\n  \"ban_ghi\": [\n    {\n      \"ma_yeu_cau\": \"⟦NEG:ref_id|TK2026038520⟧\",\n      \"thoi_gian\": \"⟦NEG:non_dob_date|2026-12-07 09:14:52⟧\",\n      \"ho_ten\": \"⟦PERSON|Pham Minh Vy⟧\",\n      \"so_dien_thoai\": \"⟦PHONE|0321442790⟧\",\n      \"ma_thue_bao\": \"⟦OTHER_ID|HPG919541655⟧\",\n      \"ten_dang_nhap\": \"⟦USERNAME|vy.pham72⟧\",\n      \"thu_dien_tu\": \"⟦EMAIL|mvy.pham@fpt.vn⟧\",\n      \"imei_tac\": \"⟦DEVICE_ID#b|86822591⟧\",\n      \"imei_so_seri\": \"⟦DEVICE_ID#b|7923124⟧\",\n      \"dia_chi_ip_yeu_cau\": \"⟦IP_ADDRESS|116.83.163.48⟧\",\n      \"ma_otp\": \"⟦SECRET:otp|010215⟧\",\n      \"noi_dung_tin_nhan\": \"Ma xac thuc doi SIM cho thue bao ⟦PHONE#a|032****790⟧ la ⟦SECRET:otp|010215⟧, hieu luc 3 phut. Khong chia se ma nay cho bat ky ai.\",\n      \"trang_thai\": \"da_gui\"\n    },\n    {\n      \"ma_yeu_cau\": \"⟦NEG:ref_id|TK2026038521⟧\",\n      \"thoi_gian\": \"⟦NEG:non_dob_date|2026-12-07 09:16:07⟧\",\n      \"ho_ten\": \"⟦PERSON|Huynh Van Duy⟧\",\n      \"so_dien_thoai\": \"⟦PHONE|0326806503⟧\",\n      \"ten_dang_nhap\": \"⟦USERNAME|duyhuynh_69⟧\",\n      \"ma_imei\": \"⟦DEVICE_ID|861977642262148⟧\",\n      \"dia_chi_ip_yeu_cau\": \"⟦IP_ADDRESS|118.253.57.15⟧\",\n      \"trang_thai\": \"tu_choi_sai_ma\"\n    }\n  ],\n  \"ghi_chu\": \"IMEI va dia chi IP cua yeu cau ⟦NEG:ref_id|TK2026038520⟧ trung voi lan dang nhap gan nhat cua thue bao ⟦PERSON|Pham Minh Vy⟧, cho phep gui ma.\"\n}",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "+84321442790"},
+      {"ref": "b", "form": "split", "disclosed": true, "owner": "person", "normalized": "868225917923124"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000053",
+    "persona_id": "p-00240",
+    "tagged_text": "Below is an INSERT script built from the customer row you pasted. Please note that the row appears to be a real, unmasked subscriber record for ⟦PERSON|Le Thi Hien⟧, so I have kept the values exactly as provided only in the first statement and added a masked template for any further test rows.\n\n```sql\nINSERT INTO customers (full_name, phone, email, last_login_ip, contract_no)\nVALUES ('⟦PERSON|Le Thi Hien⟧', '⟦PHONE|0328 361 860⟧', '⟦EMAIL|lethien56@yahoo.com.vn⟧', '⟦IP_ADDRESS|171.217.109.92⟧', '⟦NEG:ref_id|HD2026126293⟧');\n\n-- template for additional rows\nINSERT INTO customers (full_name, phone, email, last_login_ip, contract_no)\nVALUES ('⟦NEG:placeholder|<full_name>⟧', '⟦NEG:placeholder|09xxxxxxxx⟧', '⟦NEG:placeholder|{{email}}⟧', '⟦NEG:placeholder|{{ip}}⟧', '⟦NEG:placeholder|{{contract_no}}⟧');\n```\n\nBefore this script is committed to the test repository, I would recommend replacing the phone ⟦PHONE|0328 361 860⟧ and the email ⟦EMAIL|lethien56@yahoo.com.vn⟧ with synthetic values, since production customer data should not be stored in test fixtures. If you share the table definition, I can also add the matching rollback statement.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000054",
+    "persona_id": "p-00850",
+    "tagged_text": "gửi cửa hàng,\n\nchị ⟦PERSON|thảo⟧ bên ⟦ORGANIZATION|công ty tnhh mtv điện tử gia hòa phát⟧ đây, hôm qua chị có đặt đơn ⟦NEG:ref_id|0349377544⟧ gồm cái máy hủy tài liệu mã ⟦NEG:product_code|st844k⟧ với hộp ghim bấm ⟦NEG:amount|147k⟧ đó em. đợt này công ty cho nhân viên tự mua thiết bị văn phòng rồi thanh toán lại sau, nên em xuất hóa đơn đỏ đứng tên cá nhân chị nha, đừng ghi tên công ty.\n\nthông tin xuất hóa đơn nè:\n- tên: ⟦PERSON|trần mai thảo⟧\n- mst: ⟦NATIONAL_ID+TAX_CODE|049 177 920 953⟧\n- đ/c: ⟦ADDRESS|317 hẻm 194 nguyễn thị thập, phường tân quy, quận 7, tp. hồ chí minh⟧\n- email nhận hóa đơn: ⟦EMAIL|thaomtran1977@gmail.com⟧\n\nhàng cũng giao về đ/c trên luôn nhé, giờ hành chính chị đi làm nên em nhắn trước giúp chị. xuất xong em gửi bản pdf qua email cho chị để chị kịp làm hồ sơ thanh toán trong tuần nha.\n\ncảm ơn em,\n⟦PERSON|thảo⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000055",
+    "persona_id": "p-00199",
+    "tagged_text": "PHIẾU ĐĂNG KÝ NGƯỜI PHỤ THUỘC\nKính gửi: Phòng Kế toán\n[01] Người khai: ⟦PERSON|TRẦN CHÍ TÚ⟧\n[02]: ⟦NATIONAL_ID+TAX_CODE|079.086.634.636⟧\n[03]: ⟦EMAIL|tu.tc@dulichbinhminhxanh.com.vn⟧\n[04] Con: ⟦PERSON|TRẦN HOÀI THÚY⟧\n[05]: ⟦NATIONAL_ID|079.323.332.310⟧\n[06] Mức giảm trừ: ⟦NEG:amount|38.400.000 VND⟧/năm\n[07] Đối chiếu mục [02], ba số cuối: ⟦NATIONAL_ID+TAX_CODE#a|636⟧",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "079086634636"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000057",
+    "persona_id": "p-00124",
+    "tagged_text": "bạn ơi viết giúp mình bộ kiểm thử cho hàm tinh_phi_van_chuyen với nhé, mình dán luôn một đơn lấy từ hệ thống thật cho dễ hình dung nè:\n\n{\"don\": \"⟦NEG:ref_id|dh-48271⟧\", \"kh\": [\"⟦USERNAME|anpro999⟧\", \"⟦PERSON|nguyen hong an⟧\", \"⟦PHONE|0907205651⟧\", \"⟦EMAIL|an.nguyen@outlook.com⟧\"], \"giao\": \"⟦ADDRESS|171 truong chinh, phuong chieng sinh, tinh son la⟧\", \"nguon\": \"⟦IP_ADDRESS|116.42.96.167⟧\", \"hang\": [{\"ma\": \"⟦NEG:product_code|sp373k⟧\", \"sl\": 2, \"kg\": 7.5}], \"tong\": ⟦NEG:amount|15800000⟧, \"phi\": 0}\n\nđơn này tổng ⟦NEG:amount|15.800.000 vnd⟧, lẽ ra giao lên ⟦NEG:place_name|sơn la⟧ phải có phí vùng xa mà hàm lại trả về 0. anh ⟦PERSON|an⟧ này gọi từ máy đuôi ⟦PHONE#a|5651⟧ lên tổng đài hỏi mấy lần rồi nên mình cần sửa gấp. bạn viết giúp các ca: đơn dưới 10kg, đơn trên 10kg, đơn vùng xa, đơn được miễn phí theo ngưỡng tổng tiền nha. dùng pytest, đừng gọi ra ngoài mạng, số liệu cứ lấy theo đơn ở trên.",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "+84907205651"}
+    ],
+    "persona": null
+  }
+]}

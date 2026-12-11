@@ -1,0 +1,62 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-dev-000001",
+    "persona_id": "p-01674",
+    "tagged_text": "Chào anh ⟦PERSON|Khoa⟧, em là ⟦PERSON|Diệp⟧ bên bộ phận thu hồi nợ ⟦NEG:provider_org|VPBank⟧. Hồ sơ bên em đang ghi: ⟦PERSON|Vũ Văn Khoa⟧ - ⟦PHONE|0911 115 686⟧/⟦CARD_NUMBER#a|5410 74** **** 8971⟧.\nTính đến ⟦NEG:non_dob_date|08/01/2026⟧ anh còn dư nợ quá hạn ⟦FINANCIAL_INFO|18.450.000đ⟧, đã trễ deadline 37 ngày, phí chậm trả kỳ này là ⟦NEG:amount|441k⟧ ạ.\nBên em đã gửi thư nhắc về ⟦ADDRESS|số 278 phố Tố Hữu, phường Hà Đông, Hà Nội⟧, anh check giúp em xem nhận dduowcj chưa nhé.\nAnh thu xếp thanh toán trong tuần này để khoong bị chuyển nhóm nợ xấu. Em đã ghi lần nhắc này vào nhật ký xử lý, cần hỗ trợ anh cứ nhắn lại em ạ.",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "5410740260158971"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000007",
+    "persona_id": null,
+    "tagged_text": "Bot ơi tối ưu giùm mik đoạn này vs, gửi thư chậm wá:\nAPI_KEY = \"⟦SECRET:api_key|dpk_3e2sScnghboa7qVpNO1YsCOi⟧\"\nSMTP_MK = \"⟦SECRET:password|cunyeu!48⟧\"\ngui_thu(den=\"⟦NEG:placeholder|<email_khach>⟧\", ma_don=\"⟦NEG:ref_id|052318322612⟧\", ma_gd=\"⟦NEG:ref_id|9698036287047126⟧\", sp=\"⟦NEG:product_code|MX806N⟧\")\nmik chạy thử r mà hok bít chậm chỗ nào, chỉ mik nha",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000011",
+    "persona_id": null,
+    "tagged_text": "[⟦NEG:non_dob_date|21/04/2026⟧ 17:30:02] INFO Thông báo bảo trì cổng tự phục vụ nhân sự cuối tuần, mã hóa đơn ⟦NEG:ref_id|0914870743⟧.\n[⟦NEG:non_dob_date|21/04/2026⟧ 17:30:05] INFO ma OTP xac nhan ⟦SECRET:otp|870073⟧; nhan vien doi ma xac thuc sau khi portal mo lai.\n[⟦NEG:non_dob_date|21/04/2026⟧ 17:30:09] INFO Sinh hoạt công đoàn ⟦NEG:non_dob_date|09/05/2026⟧ giữ nguyên, tổng đài ⟦NEG:hotline|1900209673⟧.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000019",
+    "persona_id": "p-00696",
+    "tagged_text": "{\"row\": 12, \"f1\": \"⟦PERSON|chu văn hùng⟧\", \"f2\": \"⟦DRIVER_LICENSE|360149573143⟧\", \"f3\": \"c\", \"f4\": \"⟦LICENSE_PLATE|18-g3 516.20⟧\", \"f5\": \"⟦EMAIL|hung.cv@vantaihaidangxanh.vn⟧\", \"note\": \"hồ sơ đã đối chiếu bản gốc, verified by admin team. xe đang theo gói bảo dưỡng ⟦NEG:product_code|km772⟧, please update before next review.\"}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000023",
+    "persona_id": "p-00228",
+    "tagged_text": "hey can u help me write an appeal to the game support team? my account got locked last night for 'unusual login' but it was just me playing at home like always. here's my info: account owner ⟦PERSON|hoang van luc⟧, username ⟦USERNAME|luc.hoang43⟧, email ⟦EMAIL|luc.hv@anbinhphat.vn⟧, login ip ⟦IP_ADDRESS|115.33.252.131⟧. my last top-up invoice is ⟦NEG:ref_id|hd2026256600⟧ so they can see i'm a real paying player. also when i tried to unlock they sent otp ⟦SECRET:otp|470771⟧ to my mail but the page keeps saying invalid code. device id i'll add later myself. keep it polite but firm pls, around 150 words",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000027",
+    "persona_id": "p-00184",
+    "tagged_text": "Tờ khai đăng ký xe và đề nghị đổi giấy phép lái xe\nNơi tiếp nhận: Công an phường nơi cư trú\nNgày nộp: ⟦NEG:non_dob_date|12/11/2024⟧\nHọ tên chủ xe: ⟦PERSON|Võ Tiến Long⟧\nNS: ⟦DATE_OF_BIRTH|19/02/2004⟧\nGiới tính: ⟦GENDER|Nam⟧\nCCCD: ⟦NATIONAL_ID|051 204 355 051⟧\nĐ/c thường trú: ⟦ADDRESS|280 Ấp Bắc, phường 5, thành phố Mỹ Tho, tỉnh Tiền Giang⟧\nEmail: ⟦EMAIL|tlong.vo@yahoo.com⟧\nLoại xe: mô tô hai bánh, màu đen\nNguồn gốc xe: mua lại tại ⟦NEG:place_name|Long An⟧, giá trên hóa đơn ⟦NEG:amount|44.300.000 VND⟧\nBKS cấp mới: ⟦LICENSE_PLATE|63-T8 331.84⟧\nGPLX số: ⟦DRIVER_LICENSE|8222 5557 9262⟧, hạng A1, đề nghị đổi do thẻ bị hỏng\nGhi chú: anh ⟦PERSON|Long⟧ hẹn nhận kết quả sau 7 ngày làm việc\nCán bộ tiếp nhận: ⟦PERSON|Phạm Thị Ngân⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000031",
+    "persona_id": "p-01835",
+    "tagged_text": "2026-03-14 10:22:07 [LOI] Thanh toan that bai, khach hang ⟦PERSON|Le Thi Tham⟧, so dien thoai ⟦PHONE|0988.018.111⟧, dia chi IP ⟦IP_ADDRESS|116.205.220.172⟧\n2026-03-14 10:22:07 [LOI] so the dau=⟦CARD_NUMBER#a|41435819⟧ so the cuoi=⟦CARD_NUMBER#a|94050531⟧ het han ⟦SECRET:card_expiry|09/29⟧ ma CVV ⟦SECRET:cvv|792⟧ so tien ⟦NEG:amount|956.000d⟧ ma loi 51",
+    "attrs": [
+      {"ref": "a", "form": "split", "disclosed": true, "owner": "person", "normalized": "4143581994050531"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-dev-000035",
+    "persona_id": "p-01038",
+    "tagged_text": "STT,Hạng mục,Giá trị,Ghi chú\n1,Ngày ký HĐ,⟦NEG:non_dob_date|16/06/2024⟧,Hop dong goc ky tai quay giao dich\n2,Gói cước,⟦NEG:product_code|GOI169⟧,Nâng cấp theo yêu cầu của khách hàng\n3,Ngày lắp đặt,⟦NEG:non_dob_date|02/10/2026⟧,KTV hoan thanh thay thiet bi ONT va keo lai day thue bao\n4,IP cấp phát,⟦IP_ADDRESS|115.143.183.13⟧,IP tinh da kiem tra thong tuyen\n5,MK PPPoE,⟦SECRET:password|phuongnam#0073⟧,Đã cấu hình trên modem và bàn giao cho khách\n6,Tốc độ đo,148 Mbps,Dat yeu cau so voi goi dang ky\n7,Trạng thái,Hoàn thành,Khách hàng đã ký biên bản nghiệm thu\n8,Thiết bị,ONT 4 cổng wifi băng tần kép,Serial va MAC ghi trong bien ban ban giao kem theo",
+    "attrs": [],
+    "persona": null
+  }
+]}

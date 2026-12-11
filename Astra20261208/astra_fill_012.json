@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000056",
+      "persona_id": "p-00298",
+      "tagged_text": "{\n  \"thu_tuc\": \"đăng ký nhận chuyến giao hàng\",\n  \"yeu_cau\": \"⟦NEG:ref_id|yc2026785330⟧\",\n  \"ho_so\": {\n    \"f1\": \"⟦PERSON|nguyen van thai⟧\",\n    \"f2\": \"⟦DRIVER_LICENSE|270-241-243-021⟧\",\n    \"f3\": \"⟦LICENSE_PLATE|99a-778.04⟧\"\n  },\n  \"trang_thai\": \"đã tiếp nhận hồ sơ qua ứng dụng, chờ đối chiếu\"\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000058",
+      "persona_id": "p-00492",
+      "tagged_text": "Ma phieu: ⟦NEG:ref_id|YC2026637089⟧\nTieu de: Ra quay doi giay to roi ma app van hien so cu\nNoi dung: Em dung ngan hang minh lau roi a. Hom ⟦NEG:non_dob_date|12/05/2026⟧ em co mang can cuoc moi ra quay, chi o quay da doi chieu voi ho so cu cua em roi. So tren giay cu cua e ne: ⟦OLD_NATIONAL_ID|388216977⟧, e sinh ⟦DATE_OF_BIRTH|08/09/1995⟧. Nay mo app van thay so cu, anh chi check gium e coi da cap nhat chua nha. Neu con thieu gi thi nhan e de e mang ra mot lan luon a.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000060",
+      "persona_id": null,
+      "tagged_text": "THÔNG BÁO NỘI BỘ\nV/v chốt doanh thu ca tối ngày ⟦NEG:non_dob_date|19/09/2026⟧\n\nMã PIN két tiền của ca tối là ⟦SECRET:pin|304400⟧; mật khẩu đăng nhập máy tính tiền là ⟦SECRET:password|Muaxuan.65⟧. Khi hết ca, đề nghị in báo cáo bán hàng và kiểm lại tiền mặt trong ngăn kéo sau khi trừ tiền lẻ đầu ca. Đối chiếu riêng các khoản thanh toán chuyển khoản trước khi xác nhận tổng doanh thu ⟦NEG:amount|27.200.000 VND⟧.\n\nĐơn hàng ⟦NEG:ref_id|015165076001⟧ đã được ghi nhận trên máy. Khi bàn giao chứng từ, kẹp phiếu có mã vận đơn ⟦NEG:ref_id|0879248712⟧ cùng hóa đơn của đơn này, không cộng tiền lần thứ hai. Sau khi cất tiền vào két, kiểm tra lại khóa và ký sổ bàn giao.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

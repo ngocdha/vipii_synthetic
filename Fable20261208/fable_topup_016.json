@@ -1,0 +1,60 @@
+{"records": [
+  {
+    "axis_card_id": "ac-topup-test-000056",
+    "persona_id": "p-01372",
+    "tagged_text": "Khách: E đặt xe đơn ⟦NEG:ref_id|DH2026647835⟧ mà ứng dụng cứ báo lỗi thanh toán z\nCSKH: Dạ mã khách ⟦NEG:ref_id|0367926240⟧ đúng ko ạ, chị nhắn e bằng lái vs thẻ giữ cọc nha\nKhách: Đúng r. Bằng lái e ⟦DRIVER_LICENSE|661235944211⟧, thẻ e ⟦CARD_NUMBER|4344735389152115⟧ hết hạn ⟦SECRET:card_expiry|09/27⟧, có j alo e ⟦PHONE|+84 377 835 633⟧ nha",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000058",
+    "persona_id": "p-01161",
+    "tagged_text": "Chao chi ⟦PERSON|Thao⟧ phong nhan su, em la ⟦PERSON|Nguyen Sy Loc⟧, hom ⟦NEG:non_dob_date|05/12/2026⟧ em co nop CV ung tuyen vi tri ⟦JOB_TITLE|tai xe xe tai⟧ ben cong ty minh a. Chi bao bo sung thong tin nen em gui lai o day nha. Ngay sinh: ⟦DATE_OF_BIRTH|20/01/1991⟧, nam nay em ⟦AGE|35⟧ tuoi. So giay phep lai xe hang C: ⟦DRIVER_LICENSE|010170616938⟧. Ma so BHXH: ⟦SOCIAL_INSURANCE|0198697942⟧, em dong o cong ty cu la ⟦ORGANIZATION|Cong ty TNHH Van tai Duc Thinh⟧, chi check giup em qua trinh dong bao hiem voi a. So dien thoai cua em: ⟦PHONE|+84 382 371 299⟧, chi goi hoac nhan Zalo so nay deu duoc. Ban cung ho so em gui qua ⟦NEG:provider_org|Viettel Post⟧ roi, chac vai hom nua toi noi. Em cam on chi nhieu a, ⟦PERSON|Loc⟧.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000059",
+    "persona_id": "p-01697",
+    "tagged_text": "⟦NEG:non_dob_date|2026-12-08 07:52:14⟧ INFO [chamcong-face] Yêu cầu ⟦NEG:ref_id|DH2026223272⟧: check-in đầu giờ, mã nhân viên ⟦OTHER_ID|NV-06284⟧, họ tên ⟦PERSON|Nguyễn Thị Quyên⟧, địa chỉ IP ⟦IP_ADDRESS|118.118.188.125⟧\n2026-12-08 07:52:15 INFO [chamcong-face] So khớp ⟦BIOMETRIC|mẫu khuôn mặt FT-8841-QY⟧: ⟦BIOMETRIC|điểm tương đồng khuôn mặt 0.9731⟧ (ngưỡng 0.9000), kết quả hợp lệ",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000060",
+    "persona_id": "p-00887",
+    "tagged_text": "Tiêu đề: hồ sơ hưởng chế độ thai sản\nKính gửi cơ quan bảo hiểm xã hội,\nTôi nghỉ việc trước khi sinh con. Bé ⟦PERSON|Trần Hữu Tú⟧ (⟦DATE_OF_BIRTH|13/12/2025⟧) có giấy chứng sinh gửi kèm; ngày ⟦NEG:non_dob_date|18/02/2026⟧ tôi nộp hồ sơ, số tài khoản nhận tiền ghi trong đơn.\nTrân trọng,\n⟦PERSON|nguyễn lan quỳnh⟧ - ⟦SOCIAL_INSURANCE|5688412908⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000061",
+    "persona_id": "p-00523",
+    "tagged_text": "chi ke toan oi e gui dk ng phu thuoc nha. mst e: ⟦NATIONAL_ID+TAX_CODE|001.096.189.177⟧. con e ⟦PERSON|nguyen mai hanh⟧, sn ⟦DATE_OF_BIRTH|28/10/2020⟧, cccd be ⟦NATIONAL_ID|012.320.603.089⟧. e nop tren cong thue hom ⟦NEG:non_dob_date|11/04/2026⟧ r, ma hs ⟦NEG:ref_id|049310792191⟧, ma no hien mst e co ⟦NATIONAL_ID+TAX_CODE#a|001.096.***.177⟧ thui, chi check giup e dc ko a",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "001096189177"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000062",
+    "persona_id": "p-00103",
+    "tagged_text": "no,full_name,plate,resident_code,phone,email,registered_address,plan,contract_no,note\n1,⟦PERSON|Lê Văn Đình Lĩnh⟧,⟦LICENSE_PLATE|53H-552.25⟧,⟦OTHER_ID|68533548653⟧,⟦PHONE|0947 966 733⟧,⟦EMAIL|linhh92@gmail.com⟧,\"⟦ADDRESS|181/47 Nguyễn Hữu Thọ, phường Tân Thuận Tây, quận 7, TP. Hồ Chí Minh⟧\",⟦NEG:product_code|GOI023K⟧,⟦NEG:ref_id|HD2026687834⟧,Bảo vệ đã chụp giấy đăng ký xe\n2,⟦PERSON|Đặng Văn Công⟧,⟦LICENSE_PLATE|39-M7 000.75⟧,⟦OTHER_ID|68533907214⟧,⟦PHONE|0985 107 273⟧,⟦EMAIL|congvdang1992@gmail.com⟧,\"⟦ADDRESS|181 Nguyễn Ái Quốc, phường Long Bình, thành phố Biên Hòa, tỉnh Đồng Nai⟧\",⟦NEG:product_code|GOI023K⟧,⟦NEG:ref_id|HD2026687841⟧,Đã chụp giấy đăng ký xe\n3,⟦PERSON|Kiều Thu Hoài⟧,⟦LICENSE_PLATE|55-D4 739.11⟧,⟦OTHER_ID|68534126058⟧,⟦PHONE|0941 655 180⟧,⟦EMAIL|hoaii70@gmail.com⟧,\"⟦ADDRESS|90/54 Nguyễn Văn Trỗi, phường 4, quận Phú Nhuận, TP. Hồ Chí Minh⟧\",⟦NEG:product_code|GOI023K⟧,⟦NEG:ref_id|HD2026687859⟧,Chờ bổ sung ảnh giấy đăng ký xe",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000063",
+    "persona_id": "p-01833",
+    "tagged_text": "Mã yêu cầu: ⟦NEG:ref_id|0343155957⟧\nChủ đề: Tố giác lừa đảo đầu tư\nNội dung: Anh chị ơi, hôm ⟦NEG:non_dob_date|20/04/2026⟧ em bị dụ nạp tiền vào sàn đầu tư ảo rồi bị chặn luôn ạ. Nhật ký đăng nhập có địa chỉ IP lạ ⟦IP_ADDRESS|42.253.160.187⟧, anh chị hướng dẫn em làm đơn tố giác với nha.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000065",
+    "persona_id": "p-01035",
+    "tagged_text": "khách thuê: anh ⟦PERSON|vinh⟧ ơi em ⟦PERSON|yên⟧ phòng 3 nè, em gửi ảnh làm hợp đồng rồi nha, cccd ⟦NATIONAL_ID|096173280642⟧\nchủ trọ: ok em. bks xe máy số mấy để anh đăng ký chỗ gửi xe\nkhách thuê: bks ⟦LICENSE_PLATE|69-e3 637.28⟧ anh ạ, mã yêu cầu trên app là ⟦NEG:ref_id|yc2026052711⟧ nha",
+    "attrs": [],
+    "persona": null
+  }
+]}

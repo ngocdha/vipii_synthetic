@@ -1,0 +1,98 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000234",
+      "persona_id": "p-00770",
+      "tagged_text": "Khách: Chị ơi khám ngoài giờ dùng bảo hiểm được không ạ, phí tận ⟦NEG:amount|11.300.000 VND⟧.\nLễ tân: Có nha em, gửi chị thông tin thẻ nhé.\nKhách: Em ⟦PERSON|Nguyễn Thu Huế⟧, đăng ký ở ⟦NEG:provider_org|Bệnh viện Việt Tiệp⟧, thẻ e nè ⟦HEALTH_INSURANCE|GD4313112723670⟧, alo số này ⟦PHONE|+84 372 105 910⟧ nha.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000237",
+      "persona_id": "p-00938",
+      "tagged_text": "Chi oi coi dum mik cai duoi ⟦NATIONAL_ID+TAX_CODE#a|9682⟧ dc chua z hok bit truoc ⟦NEG:non_dob_date|14/09/2026⟧ co kip ko. Mik gui lai ne ⟦PERSON|Tran Ngoc Hoan⟧ ⟦NATIONAL_ID+TAX_CODE|075200269682⟧/⟦DATE_OF_BIRTH|22/10/2000⟧ con be ⟦PERSON|Tran Kieu Thuy⟧ toi mik gui them de lam nguoi phu thuoc nha",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "075200269682"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000243",
+      "persona_id": null,
+      "tagged_text": "⟦NEG:provider_org|VĂN PHÒNG LUẬT SƯ ĐẠI VIỆT⟧\nTÀI LIỆU HƯỚNG DẪN NỘI BỘ VỀ PHÁP LUẬT THỪA KẾ\nSố: ⟦NEG:ref_id|TK2026352718⟧ | Ngày ban hành: ⟦NEG:non_dob_date|12/09/2026⟧\n\nI. THỪA KẾ THEO DI CHÚC\nTheo Điều 624 Bộ luật Dân sự, di chúc là sự thể hiện ý chí của cá nhân nhằm chuyển tài sản của mình cho người khác sau khi chết. Điều 630 quy định di chúc hợp pháp khi người lập minh mẫn, sáng suốt, không bị lừa dối, đe dọa hay cưỡng ép.\n\nII. THỪA KẾ THEO PHÁP LUẬT\nTheo Điều 650, thừa kế theo pháp luật áp dụng khi không có di chúc hoặc di chúc không hợp pháp. Điều 651 xác định hàng thừa kế thứ nhất gồm vợ, chồng, cha mẹ đẻ, cha mẹ nuôi, con đẻ và con nuôi.\n\nIII. LƯU Ý ÁP DỤNG\nTài liệu thay thế bản tổng hợp ngày ⟦NEG:non_dob_date|24/05/2021⟧. Khi kiểm tra thủ tục trên cổng dịch vụ công, chuyên viên đối chiếu mã hồ sơ ⟦NEG:ref_id|058210614588⟧.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000246",
+      "persona_id": "p-01175",
+      "tagged_text": "Hey, review giup minh typos voi layout cho draft don khoi kien nay nha. Please keep the filing date ⟦NEG:non_dob_date|20/09/2026⟧ and portal receipt ⟦NEG:ref_id|033319429989⟧ intact. Minh an ten cong ty voi dia chi roi, phan ben dai dien chi de moi ⟦NATIONAL_ID+TAX_CODE|020090358313⟧, just fix the formatting and spelling for me nhe.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000247",
+      "persona_id": "p-00025",
+      "tagged_text": "{\n  \"Mã HS\": \"⟦NEG:ref_id|038218217993⟧\",\n  \"Ngày mở\": \"⟦NEG:non_dob_date|04/09/2026⟧\",\n  \"Họ tên\": \"⟦PERSON|Megan Hartley⟧\",\n  \"HC đầu\": \"⟦PASSPORT#a|A834⟧\",\n  \"HC sau\": \"⟦PASSPORT#a|70630⟧\",\n  \"Đ/c\": \"⟦ADDRESS|302 Phan Thiết, phường Mỹ Lâm, tỉnh Tuyên Quang⟧\",\n  \"SĐT\": \"⟦PHONE|0969.284.195⟧\",\n  \"NV lập\": \"⟦PERSON|trần thị tươi⟧\",\n  \"Ghi chú\": \"Mở TK thẻ, đã kiểm tra thị thực, HĐLĐ, đuôi SĐT ⟦PHONE#b|4195⟧\"\n}",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "A83470630"
+        },
+        {
+          "ref": "b",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84969284195"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000250",
+      "persona_id": "p-00510",
+      "tagged_text": "legal intake sheet for corporate registration amendment\nfiling status: pending review\nservice package: ⟦NEG:product_code|sp803-a⟧\nsubmission date: ⟦NEG:non_dob_date|20/07/2026⟧\nbank receipt transaction number: ⟦NEG:ref_id|031136267114⟧\n\nrecorded entries:\nf1: ⟦PERSON|kim quoc dai⟧/⟦ORGANIZATION|truong thpt tran phu⟧\nf2: ⟦TAX_CODE#a|0295499342⟧\nf3a: ⟦NATIONAL_ID+TAX_CODE#b|052 092⟧\nf3b: ⟦NATIONAL_ID+TAX_CODE#b|607 291⟧\nf4: ⟦ADDRESS|so 100 ngach 60/40 pho hoang van thai, phuong ha dinh, quan thanh xuan, ha noi⟧\n\nverification notes:\nall supporting resolutions, charter amendments, and authorization letters have been archived in the compliance folder for final partner sign-off prior to portal submission. counsel shall confirm consistency across fields f1 through f4 and verify that the bank payment receipt matches the scheduled filing fee before transmitting the amendment dossier to the business registration authority.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        },
+        {
+          "ref": "b",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "052092607291"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000253",
+      "persona_id": "p-00074",
+      "tagged_text": "Dưới đây là bản draft tóm tắt thông tin chính cho hợp đồng thuê căn hộ mã ⟦NEG:ref_id|TK2026503789⟧, ngày hiệu lực dự kiến ⟦NEG:non_dob_date|08/02/2026⟧, dựa trên dữ liệu bạn vừa cung cấp:\n\n1. Bên cho thuê (Chủ nhà):\n- Họ tên: ⟦PERSON|Kiều Văn An⟧\n- CCCD/MST: ⟦NATIONAL_ID|068070698034⟧/⟦TAX_CODE|8281047365⟧\n\n2. Bên thuê:\n- Họ tên: ⟦PERSON|Phạm Văn Bảo⟧\n- CCCD kiêm MST: ⟦NATIONAL_ID+TAX_CODE|079077405156⟧\n\n3. Các mục cần bổ sung trước khi xuất file:\n- Địa chỉ cụ thể của căn hộ, diện tích và danh mục nội thất bàn giao.\n- Số tiền đặt cọc, giá thuê hằng tháng, kỳ thanh toán và STK nhận tiền của chủ nhà.\n\nBạn hãy check lại toàn bộ thông tin trên nhé. Nếu cần mình chỉnh lại format hoặc thêm điều khoản chấm dứt hợp đồng sớm và quyền gia hạn, cứ nhắn để mình cập nhật bản draft hoàn chỉnh hơn.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000256",
+      "persona_id": null,
+      "tagged_text": "Subject: Report quý ⟦NEG:ref_id|YC2026584685⟧\nDate: ⟦NEG:non_dob_date|10/11/2026⟧\n\nMọi người ơi, report quý xong rồi nha: 18 vụ dân sự, 9 vụ thương mại, thắng kiện dduowcj 82%, khoong nêu tên đương sự đâu. Phí in hết ⟦NEG:amount|658.000đ⟧, mã giao dịch ⟦NEG:ref_id|010196884680⟧, hồ sơ giấy cất mã kho ⟦NEG:product_code|56B36979⟧. Cả nhà check giúp nhé!",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

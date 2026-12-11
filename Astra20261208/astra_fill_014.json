@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000068",
+      "persona_id": "p-01675",
+      "tagged_text": "Khách: Cho toi dat phong o ⟦NEG:place_name|Osaka⟧ dem ⟦NEG:non_dob_date|02/10/2026⟧.\nKhách sạn: Chị đọc giúp em số thẻ, số HC, hạn thẻ và CVV để giữ phòng, đăng ký lưu trú ạ.\nKhách: ⟦CARD_NUMBER|9704 1833 4706 8490⟧/⟦PASSPORT|E06403343⟧, hạn ⟦SECRET:card_expiry|02/28⟧, CVV ⟦SECRET:cvv|245⟧. SĐT ⟦PHONE|+84 890 254 954⟧.\nKhách sạn: Em gửi xác nhận qua thư điện tử ngay ạ.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000070",
+      "persona_id": "p-01471",
+      "tagged_text": "Mik đi công tác rớt hộ chiếu ở sân bay hôm ⟦NEG:non_dob_date|11/11/2026⟧ á, soạn thư báo lãnh sự quán giùm mik đc hông? ⟦PASSPORT|B0165828⟧ nè",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000072",
+      "persona_id": "p-01030",
+      "tagged_text": "[INFO] tong_dai.tiep_nhan | Cuoc goi den tong dai ⟦NEG:hotline|19003814⟧, mo ticket ⟦NEG:ref_id|HD2026376389⟧. Khach bao mat the ghi no, yeu cau khoa ngay.\n[INFO] ho_so.doi_chieu | Ho va ten: ⟦PERSON|Tran Trong Chien⟧; ngay sinh: ⟦DATE_OF_BIRTH|26/06/1992⟧; so dien thoai: ⟦PHONE|0358.230.004⟧; dia chi thu dien tu: ⟦EMAIL|chien.tran03@gmail.com⟧.\n[INFO] ho_so.tra_cuu | Phien gan nhat: ten dang nhap ⟦USERNAME|chien9280⟧, dia chi IP ⟦IP_ADDRESS|113.29.66.16⟧. Ma hoa don cua lan thanh toan khach xac nhan: ⟦NEG:ref_id|0552115744⟧.\n[INFO] cuoc_goi.doi_chieu | Khach doc so the: tam so dau ⟦CARD_NUMBER#a|9704.3718⟧, tam so cuoi ⟦CARD_NUMBER#a|6012.0273⟧; ngay het han ⟦SECRET:card_expiry|12/28⟧.\n[WARN] cuoc_goi.ghi_chu | Da nhac khach khong can cung cap ma PIN nhung khach van doc ⟦SECRET:pin|2607⟧.\n[INFO] the.cap_nhat | Da khoa the va thong bao ket qua cho khach ngay trong cuoc goi.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "9704371860120273"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

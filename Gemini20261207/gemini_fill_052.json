@@ -1,0 +1,47 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-testood-000069",
+      "persona_id": null,
+      "tagged_text": "[Tài liệu quét - Trang 1 / 2]\n| Phòng Nhân sự (HR Operations) | Mã tài liệu : ⟦NEG:ref_id|TK2026973697⟧ |\n| Ngày ban hành : ⟦NEG:non_dob_date|20/10/2026⟧ | Lưu hành nội bộ |\n--------------------------------------------------\n\nHướng dẫn quy trình nộp hồ sơ hưởng chế độ BHXH một lần\n(Standard operating procedure for lump-sum social insurance claims)\n\n1. Mục đích và phạm vi áp dụng\nTài liệu này hướng dẫn các bước chuẩn bị và nộp hồ sơ sau khi chấm dứt HĐLĐ,\nwhile ensuring full compliance with rules issued by ⟦NEG:provider_org|Bảo hiểm xã hội Việt Nam⟧.\nNgười lao động cần kiểm tra kỹ quá trình đóng và tình trạng chốt sổ trước khi\nlập hồ sơ, because incomplete records will be returned without processing.\n\n2. Thành phần hồ sơ cần chuẩn bị\nTrước khi gửi đến cơ quan tiếp nhận, applicants must prepare the following\ndocuments in full:\n* Bản chính sổ BHXH đã chốt quá trình đóng; if the original book remains\n  at the company archive, please contact HR Operations to retrieve it from\n  mã kho ⟦NEG:product_code|63F7843⟧.\n* Đơn đề nghị theo mẫu hiện hành, where applicants must enter accurate CCCD,\n  SĐT liên hệ, and STK ngân hàng chính chủ để nhận chi trả.\n* Bản sao CCCD hoặc hộ chiếu còn hạn để đối chiếu trực tiếp; please note that\n  mismatched details on VssID may cause verification delays.\n\n--- [Hết trang 1 | Bản quét từ bản gốc đóng dấu treo] ---\n\n[Trang 2 / 2 | Mã tài liệu : ⟦NEG:ref_id|TK2026973697⟧]\n\n3. Các bước thực hiện và cơ quan tiếp nhận\n- Bước 1 : Đối chiếu thời gian tham gia trên VssID hoặc sổ giấy. Should any\n  contribution period be missing, employees must request an adjustment before\n  filing the claim.\n- Bước 2 : Nộp hồ sơ đến cơ quan tiếp nhận theo một trong ba hình thức:\n  (a) Nộp trực tiếp tại bộ phận một cửa của cơ quan BHXH nơi cư trú; walk-in\n  applicants receive an appointment slip showing the settlement timeline.\n  (b) Nộp trực tuyến qua ⟦NEG:provider_org|Cổng Dịch vụ công Quốc gia⟧ hoặc hệ thống của\n  ⟦NEG:provider_org|Bảo hiểm xã hội Việt Nam⟧, where digital authentication and scanned files are required.\n  (c) Gửi qua dịch vụ bưu chính công ích của ⟦NEG:provider_org|Bưu điện Việt Nam⟧. Với lô hồ sơ\n  công ty hỗ trợ chuyển phát tập trung, kế toán đối soát phí bưu chính theo\n  mã tham chiếu ⟦NEG:ref_id|9704208216872360⟧ và lưu chứng từ theo kỳ.\n- Bước 3 : Theo dõi tiến độ giải quyết. Statutory processing takes no more\n  than 05 working days from receipt of a valid dossier, và tiền trợ cấp được\n  chuyển vào STK đăng ký hoặc chi trả tiền mặt tại điểm giao dịch.\n\n4. Lưu ý và hỗ trợ\nPhòng Nhân sự chỉ hướng dẫn quy trình và bàn giao sổ đã chốt, and does not\nretain personal CCCD copies or banking details. Nếu cần tra cứu thẩm quyền\ntiếp nhận hoặc tiến độ hồ sơ, vui lòng gọi tổng đài ⟦NEG:provider_org|Bảo hiểm xã hội Việt Nam⟧\nqua số ⟦NEG:hotline|1900 9068⟧ để được giải đáp.\n--------------------------------------------------\n[Dấu kiểm soát tài liệu - Ngày ⟦NEG:non_dob_date|20/10/2026⟧]",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-testood-000099",
+      "persona_id": "p-00015",
+      "tagged_text": "Kính chào bà ⟦PERSON|Phoebe Morrison⟧,\n\nDựa trên các thông tin bà đã cung cấp, tôi đã hỗ trợ dịch sang tiếng Việt và điền sẵn nội dung cho tờ khai đăng ký bảo hiểm sức khỏe dành cho người lao động nước ngoài đang làm việc tại Việt Nam. Bà vui lòng rà soát lại hai phiên bản dưới đây: bản tiếng Việt đầy đủ dấu để lưu hồ sơ giấy và bản không dấu để nhập trực tiếp lên hệ thống trực tuyến của doanh nghiệp bảo hiểm.\n\n1. Nội dung điền sẵn trên tờ khai đăng ký BHSK (bản tiếng Việt đầy đủ)\n- Họ tên người được bảo hiểm: ⟦PERSON|Phoebe Morrison⟧\n- GT: ⟦GENDER|Nữ⟧\n- NS: ⟦DATE_OF_BIRTH|18/12/1972⟧\n- QT: ⟦NATIONALITY|Úc⟧\n- Số HC: ⟦PASSPORT|RZ8297787⟧\n- Nghề nghiệp hiện tại: ⟦JOB_TITLE|kỹ sư⟧\n- Đ/c thư điện tử nhận hợp đồng điện tử: ⟦EMAIL|p.morrison62@gmail.com⟧\n- Đơn vị công tác (Cty bảo lãnh lao động): ⟦ORGANIZATION|Công ty TNHH Viễn thông Sông Hàn⟧\n- MST đơn vị: ⟦TAX_CODE#a|3125293332⟧\n- SĐT liên hệ đơn vị: ⟦PHONE#b|02831160725⟧\n- Mã gói BHSK lựa chọn: ⟦NEG:product_code|KM387N⟧\n- Mức phí tham gia kỳ đầu tạm tính: ⟦NEG:amount|524.000đ⟧\n\n2. Ban nhap he thong khong dau (dung de sao chep vao cong dang ky va in the)\nHo ten: ⟦PERSON|Phoebe Morrison⟧\nGT: ⟦GENDER|Nu⟧\nNS: ⟦DATE_OF_BIRTH|18/12/1972⟧\nQT: ⟦NATIONALITY|Uc⟧\nSo HC: ⟦PASSPORT|RZ8297787⟧\nNghe nghiep: ⟦JOB_TITLE|ky su⟧\nD/c thu dien tu: ⟦EMAIL|p.morrison62@gmail.com⟧\nCty cong tac: ⟦ORGANIZATION|Cong ty TNHH Vien thong Song Han⟧\nMST don vi: ⟦TAX_CODE#c|3125293332⟧\nSDT don vi: ⟦PHONE#d|02831160725⟧\nMa goi BHSK: ⟦NEG:product_code|KM387N⟧\nGhi chu nhap lieu: Ho so dang ky cho nguoi lao dong nuoc ngoai dang lam viec hop phap tai Viet Nam. De nghi kiem tra chinh xac so ho chieu, ngay sinh va quoc tich truoc khi bam xac nhan phat hanh giay chung nhan.\n\n3. Các mục cần bổ sung và lưu ý trước khi nộp hồ sơ\n- Trong tờ khai gốc của nhà bảo hiểm còn có mục SĐT cá nhân tại Việt Nam và số tài khoản ngân hàng nhận chi trả bồi thường. Do bà chưa gửi các thông tin này nên tôi tạm để trống để bà tự điền bổ sung trước khi ký xác nhận.\n- Bà cần đính kèm bản sao trang nhân thân hộ chiếu (số HC: ⟦PASSPORT|RZ8297787⟧) cùng bản sao giấy phép lao động hoặc xác nhận công tác từ ⟦ORGANIZATION|Công ty TNHH Viễn thông Sông Hàn⟧ để bộ phận thẩm định đối chiếu.\n- Sau khi hồ sơ được phê duyệt, thông báo đóng mức phí ⟦NEG:amount|524.000đ⟧ cho chương trình mã ⟦NEG:product_code|KM387N⟧ và giấy chứng nhận điện tử sẽ được gửi trực tiếp về đ/c thư điện tử ⟦EMAIL|p.morrison62@gmail.com⟧.\n\nNếu bà cần điều chỉnh thêm nội dung kê khai tình trạng sức khỏe hoặc dịch bổ sung các điều khoản loại trừ trong quy tắc bảo hiểm, bà cứ phản hồi để tôi hỗ trợ tiếp.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        },
+        {
+          "ref": "b",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        },
+        {
+          "ref": "c",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        },
+        {
+          "ref": "d",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

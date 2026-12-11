@@ -1,0 +1,67 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-testood-000028",
+    "persona_id": "p-01462",
+    "tagged_text": "Phiếu hỗ trợ #⟦NEG:ref_id|HT-482137⟧\nChủ đề: Xác minh người bán mới bị treo\nNgười gửi: ⟦PERSON|Phạm Thị Lài⟧\nKênh: chat Trung tâm người bán ⟦NEG:provider_org|Shopee⟧\n\nNội dung:\nEm ơi cho chị hỏi với, chị là ⟦PERSON|Lài⟧ mới đăng ký bán hàng hôm kia. Chị chụp căn cước hai mặt với quay ⟦BIOMETRIC|video khuôn mặt⟧ xong hết rồi mà hồ sơ cứ báo khoong khớp. Chị xem lại thì thấy hệ thống tự đọc ảnh ra ⟦NATIONAL_ID#a|O42l74702869⟧, sai mấy ký tự, chứ dãy đúng là ⟦NATIONAL_ID+TAX_CODE|042174702869⟧ nha, chị điền y vậy cho cả hai mục, giấy tờ tùy thân lẫn thuế cá nhân, vì giờ dùng chung một số rồi. Tài khoản nhận tiền chị khai ⟦NEG:provider_org|Techcombank⟧ đứng tên chị, cái đó thì qua rồi. Còn mã ⟦SECRET:otp|757048⟧ gửi về máy chị nhập thì báo hết hạn, bấm gửi lại hoài khoong dduowcj. Kho lấy hàng chị chọn kho ⟦NEG:product_code|95T67871⟧ đó em, có cần đổi gì nữa không? Nhờ bên em sửa giúp chị sớm nha, chị cảm ơn.",
+    "attrs": [
+      {"ref": "a", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "042174702869"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000034",
+    "persona_id": null,
+    "tagged_text": "# thời hạn xử lý tối đa, counted in working days\n# updated ⟦NEG:non_dob_date|26/03/2026⟧ theo yêu cầu ⟦NEG:ref_id|yc2026568429⟧\nprocedures:\n  ⟦NEG:product_code|mx197⟧: {name: \"cấp bản sao hộ tịch\", max_days: 3}\n  ⟦NEG:product_code|mx204⟧: {name: \"đăng ký kết hôn\", max_days: 5}\n# for testing only: mã giao dịch và mã tra cứu hóa đơn\ntxn_id: \"⟦NEG:ref_id|064223824458⟧\"\ninvoice_lookup: \"⟦NEG:ref_id|9358637745890750⟧\"",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000037",
+    "persona_id": "p-01670",
+    "tagged_text": "Mình scan cái thông báo phạt nguội mới nhận được, nhờ bạn check giúp lỗi này là lỗi gì và mức phạt khoảng bao nhiêu nhé. Biển số với tên chủ xe mình che đi rồi.\n\nCONG AN TINH ⟦NEG:place_name|LAM DONG⟧ - PHONG CSGT\nTHONG BA0 VI PHAM TRAT TU AN TOAN GIAO THONG\n(phuong tien bi ghi hinh bang camera)\nThoi gian: 14:32 ngay ⟦NEG:non_dob_date|04/09/2026⟧\nDia diern: QL1A, doan qua ⟦NEG:place_name|Phan Thiet⟧\nHanh vi: chay qua toc do quy dinh 68/50 km/h\nDriver License No: ⟦DRIVER_LICENSE|7901 7256 0104⟧   Class: B\nStatus: chua xu ly\nDe nghi nguoi vi pham den tru so trong l0 ngay lam viec de giai quyet.\n\nMấy chỗ mất dấu là do app scan đọc ra vậy đó. Cho mình hỏi thêm lỗi này có bị trừ điểm giấy phép không?",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000040",
+    "persona_id": "p-00108",
+    "tagged_text": "Dưới đây là bản tóm tắt kết quả xác minh nhân thân ứng viên để anh/chị trình Giám đốc:\n\n1. Thông tin ứng viên\n- Họ tên: ⟦PERSON|Tạ Hồng Hoa⟧\n- Email: hồ sơ ghi dạng \"⟦EMAIL#a|hoa.th [a còng] dongduongviet [chấm] com [chấm] vn⟧\", tức ⟦EMAIL|hoa.th@dongduongviet.com.vn⟧\n\n2. Quá trình công tác\n- Đơn vị cũ: ⟦ORGANIZATION|Công ty Luật Hợp danh Đông Dương Việt⟧ (MST: ⟦TAX_CODE#b|3106917338⟧), chức danh ⟦JOB_TITLE|luật sư⟧.\n- Đơn vị cũ xác nhận bà ⟦PERSON|Hoa⟧ nghỉ việc theo nguyện vọng cá nhân, không có vi phạm kỷ luật.\n\n3. Lý lịch tư pháp\n- Phiếu lý lịch tư pháp số 2 do ⟦NEG:provider_org|Sở Tư pháp TP. Đà Nẵng⟧ cấp ngày ⟦NEG:non_dob_date|15/02/2026⟧ ghi nhận bà ⟦PERSON|Hoa⟧ từng ⟦CRIMINAL_RECORD|bị xử phạt 9 tháng cải tạo không giam giữ về tội vi phạm quy định về tham gia giao thông đường bộ⟧, hiện ⟦CRIMINAL_RECORD|đã được xóa án tích⟧.\n\n4. Nhận xét\n- Thông tin khai trong hồ sơ khớp với kết quả xác minh; nội dung tại mục 3 không thuộc trường hợp cấm đảm nhiệm vị trí dự tuyển. Kính đề nghị Giám đốc xem xét, quyết định.",
+    "attrs": [
+      {"ref": "a", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "hoa.th@dongduongviet.com.vn"},
+      {"ref": "b", "form": "complete", "disclosed": true, "owner": "org", "normalized": null}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000043",
+    "persona_id": "p-01691",
+    "tagged_text": "gdv: a ⟦PERSON|hoa⟧ oi xe dang o dau z, bi thuong j ko\nkh: a o ⟦NEG:place_name|khanh hoa⟧ ne, xe nam le duong, ⟦HEALTH|tray tay⟧ thui\ngdv: a nhan ten vs bien xe, so bang lai lun nha\nkh: ⟦PERSON|le van thanh hoa⟧, xe ⟦LICENSE_PLATE|12-s1 752.53⟧, bang a ⟦DRIVER_LICENSE|2001-5742-9979⟧, lop lo ⟦NEG:product_code|KH54975520⟧ be r",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000045",
+    "persona_id": "p-00296",
+    "tagged_text": "From: ⟦PERSON|Thân Thị Thu Lam⟧ <⟦EMAIL|lamttthan2005@gmail.com⟧>\nTo: Bộ phận tiếp nhận hồ sơ chế độ\nSubject: Bổ sung giấy chứng sinh cho hồ sơ thai sản ⟦NEG:ref_id|GD2026499505⟧\n\nDạ em chào anh chị bên bảo hiểm xã hội ạ,\n\nEm là ⟦PERSON|Thu Lam⟧, em nghỉ việc ở công ty từ trước khi sinh nên giờ tự nộp hồ sơ hưởng chế độ thai sản. Em nộp online hôm ⟦NEG:non_dob_date|18/03/2026⟧ rồi mà hệ thống báo thiếu giấy chứng sinh, nên em gửi kèm file scan trong mail này, anh chị check giúp em nha.\n\nBé nhà em chào đời hôm ⟦DATE_OF_BIRTH|17/11/2025⟧ ạ. Sổ của em anh chị tra theo ⟦SOCIAL_INSURANCE|5189281082⟧ là ra. Tiền chế độ anh chị chuyển giúp em về ⟦BANK_ACCOUNT|3618 4571 0956 21⟧ bên ⟦NEG:provider_org|MSB⟧, đứng tên em luôn ạ.\n\nThiếu gì nữa anh chị cứ nhắn, em bổ sung liền. Em cảm ơn anh chị nhiều ạ!\n\n⟦PERSON|Thu Lam⟧\n⟦EMAIL#a|lamttthan2005 (at) gmail (dot) com⟧",
+    "attrs": [
+      {"ref": "a", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "lamttthan2005@gmail.com"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000048",
+    "persona_id": "p-00803",
+    "tagged_text": "# Hồ sơ thay đổi đăng ký doanh nghiệp\ngói dịch vụ: ⟦NEG:product_code|ST850⟧\ndoanh nghiệp:\n  tên: ⟦ORGANIZATION|Công ty Luật Hợp danh Đông Dương Việt⟧\n  mã số thuế: \"⟦TAX_CODE#t|3622.357.699⟧\"\nngười đại diện:\n  họ tên: ⟦PERSON|Nguyễn Văn Bách⟧\n  chức danh: ⟦JOB_TITLE|Giám đốc⟧\n  mã số thuế cá nhân: \"⟦TAX_CODE|8496.189.497⟧\"\n  số căn cước: \"⟦NEG:placeholder|<bổ sung sau>⟧\"",
+    "attrs": [
+      {"ref": "t", "form": "complete", "disclosed": true, "owner": "org", "normalized": null}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000054",
+    "persona_id": null,
+    "tagged_text": "# Cấu hình lịch hẹn phòng khám, toàn bộ là giá trị mẫu\nsố điện thoại thông báo: \"⟦NEG:placeholder|09xxxxxxxx⟧\"\nemail thông báo: \"⟦NEG:placeholder|{{email}}⟧\"\nthời lượng mỗi slot: 20\nmã yêu cầu: \"⟦NEG:ref_id|0877999129⟧\"\nmã hồ sơ: \"⟦NEG:ref_id|079203473916⟧\"\nmã đặt lịch: ⟦NEG:ref_id|DH2026023347⟧\nmã OTP test: \"⟦SECRET:otp|146819⟧\"",
+    "attrs": [],
+    "persona": null
+  }
+]}

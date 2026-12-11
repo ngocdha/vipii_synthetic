@@ -1,0 +1,70 @@
+{"records": [
+  {
+    "axis_card_id": "ac-topup-test-000012",
+    "persona_id": "p-00216",
+    "tagged_text": "f1,f2,f3,f4,f5\nemployee,⟦PERSON|nguyen van thach⟧,⟦NATIONAL_ID+TAX_CODE|031081911962⟧,⟦EMAIL|nguyen.thach.81@gmail.com⟧,em gửi phòng kế toán to register dependent - effective from ⟦NEG:non_dob_date|06/05/2026⟧\ndependent,⟦PERSON|nguyen hong hoan⟧,⟦NATIONAL_ID|031211297309⟧,,con trai em - please confirm khi update xong ạ",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000016",
+    "persona_id": "p-01468",
+    "tagged_text": "Dạ e ⟦PERSON|Hòa⟧ xin lái xe tải, ⟦DRIVER_LICENSE|7902 3953 1859⟧ vs ⟦SOCIAL_INSURANCE|797 462 6501⟧ c đối chiếu dùm, ⟦NEG:non_dob_date|19/08/2026⟧ e đi lm đc nha",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000019",
+    "persona_id": "p-00388",
+    "tagged_text": "Minh da doc order ban gui. Truoc het, JSON nay lay tu production nen dang chua thong tin that cua khach ⟦PERSON|Le Van Trung⟧ (SDT ⟦PHONE|+84 360 145 820⟧, IP ⟦IP_ADDRESS|116.5.73.249⟧). Ban nen thay bang data gia truoc khi commit fixture vao repo, vi du SDT ⟦PHONE#a|+84 900 000 001⟧ va IP ⟦IP_ADDRESS#b|10.0.0.15⟧.\n\nUnit test cho ham tinh phi ship, dua tren item ⟦NEG:product_code|ST789K⟧ va muc phi ⟦NEG:amount|47k⟧ trong order:\n\n```python\ndef test_calc_shipping_fee_noi_thanh():\n    order = {\n        \"customer_phone\": \"⟦PHONE#a|+84 900 000 001⟧\",\n        \"client_ip\": \"⟦IP_ADDRESS#b|10.0.0.15⟧\",\n        \"items\": [{\"sku\": \"⟦NEG:product_code|ST789K⟧\", \"qty\": 2}],\n        \"district\": \"noi_thanh\",\n    }\n    assert calc_shipping_fee(order) == 47000\n```\n\nNeu can them case free ship hoac don ngoai thanh thi ban bao minh nhe.",
+    "attrs": [
+      {"ref": "a", "form": "complete", "disclosed": false, "owner": "person", "normalized": null},
+      {"ref": "b", "form": "complete", "disclosed": false, "owner": "person", "normalized": null}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000020",
+    "persona_id": "p-00013",
+    "tagged_text": "Phiếu khai báo tạm trú cho người nước ngoài\nCơ sở lưu trú: ⟦NEG:provider_org|Khách sạn Sông Hương Xanh⟧\nKính gửi: Công an phường sở tại\nNgày lưu trú: ⟦NEG:non_dob_date|21/03/2026⟧\nGói phòng: ⟦NEG:product_code|SP673-A⟧\n\nKhách thứ nhất\nHọ và tên: ⟦PERSON|Sophie Lambert⟧\nGiới tính: ⟦GENDER|Nữ⟧\nNgày sinh: ⟦DATE_OF_BIRTH|24/12/1971⟧\nQuốc tịch: ⟦NATIONALITY|Pháp⟧\nSố hộ chiếu: ⟦PASSPORT|25JH23603⟧, ngày cấp ⟦NEG:non_dob_date|28/11/2022⟧\nThư điện tử: ⟦EMAIL|sophie.lambert71@gmail.com⟧\nSố phòng: 402\n\nKhách thứ hai\nHọ và tên: ⟦PERSON|Callum Mitchell⟧\nGiới tính: ⟦GENDER|Nam⟧\nNgày sinh: ⟦DATE_OF_BIRTH|17/07/1989⟧\nQuốc tịch: ⟦NATIONALITY|Úc⟧\nSố hộ chiếu: ⟦PASSPORT|PA2452946⟧\nThư điện tử: ⟦EMAIL#a|cal************76@gmail.com⟧\nSố phòng: 405",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "callum_mitchell76@gmail.com"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000021",
+    "persona_id": "p-01374",
+    "tagged_text": "Bố ơi giấy ủy quyền con ghi z nè: ⟦PERSON|Nguyễn Văn Tú⟧ ⟦NATIONAL_ID|0010.5716.1789⟧/⟦SOCIAL_INSURANCE|0180.297.069⟧, đúng hok bố\nCon thì ⟦PERSON|Nguyễn Văn Phú⟧ ⟦NATIONAL_ID#a|001090***541⟧, bên bh báo mã hồ sơ ⟦NEG:ref_id|GD2026274048⟧ r\nLúc nhận ng ta hỏi đuôi ⟦NATIONAL_ID#b|1789⟧ của bố để đối chiếu á, tk nhận tiền bố nhắn con sau nha",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "001090718541"},
+      {"ref": "b", "form": "partial", "disclosed": true, "owner": "person", "normalized": "001057161789"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000022",
+    "persona_id": "p-00503",
+    "tagged_text": "⟦PERSON|quyên⟧: ⟦PERSON|mai⟧ ơi chị gửi ảnh cccd rooif nha, hđ ⟦NEG:ref_id|hd2026025508⟧ em check giúp chị, anything missing?\n⟦PERSON|mai⟧: dạ got it chị ⟦PERSON|quyên⟧. chị cho em sđt với bks xe để register parking nha\n⟦PERSON|quyên⟧: sđt ⟦PHONE|+84 343 626 810⟧, bks ⟦LICENSE_PLATE|62-c4 523.26⟧. any slot is fine, gần cổng thì cangf tốt em",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000024",
+    "persona_id": "p-00827",
+    "tagged_text": "Ticket #⟦NEG:ref_id|DH2026526631⟧\nFrom: ⟦PERSON|Trang Văn Thắng⟧\nSubject: scammed by fake investment group, pls help\n\nHi, I got scammed. Sent money from my ⟦NEG:provider_org|Vietcombank⟧ ending ⟦BANK_ACCOUNT#a|8031⟧ to ⟦BANK_ACCOUNT|4869 0996 8668⟧ at ⟦NEG:provider_org|VietinBank⟧, receiver ⟦PERSON|Bùi Ngọc Mạnh⟧, txn ⟦NEG:ref_id|064220016432⟧. Their site log shows ⟦IP_ADDRESS|118.175.147.106⟧. What do I do next?",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "8153785388031"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000025",
+    "persona_id": "p-00833",
+    "tagged_text": "Họ và tên,Ngày sinh,Giới tính,Chiều cao (cm),Cân nặng (kg),Bệnh mạn tính,Số thẻ bảo hiểm y tế,Ghi chú\n⟦PERSON|Nguyen Tien Phat⟧,⟦DATE_OF_BIRTH|17/03/2016⟧,⟦GENDER|Nam⟧,138,31,⟦HEALTH|Hen phế quản⟧,⟦HEALTH_INSURANCE|HS4484872375264⟧,Đã update theo thẻ đuôi ⟦HEALTH_INSURANCE#a|75264⟧ ngày ⟦NEG:non_dob_date|04/09/2026⟧",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "HS4484872375264"}
+    ],
+    "persona": null
+  }
+]}

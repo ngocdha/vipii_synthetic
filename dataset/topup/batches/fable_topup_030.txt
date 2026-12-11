@@ -1,0 +1,37 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8054274481, 8659501919. TAX_CODE, company: 3720088652, 3549181696. CARD_NUMBER: 9704167344610776 (domestic), 4100291853626477 (Visa).
+
+### Item ac-topup-testood-000026
+Card:
+{
+ "axis_card_id": "ac-topup-testood-000026",
+ "fmt": "table_csv",
+ "domain": "insurance",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "provider_org",
+  "non_dob_date",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "SOCIAL_INSURANCE",
+  "NATIONAL_ID",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Biểu phí bảo hiểm trách nhiệm dân sự bắt buộc cho xe máy và ô tô theo loại xe và số chỗ ngồi, gửi cho khách và đăng trên website công ty"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "7.300.000 VND", "product_code": "GOI877", "non_dob_date": "01/02/2026", "ref_id": "ee02edd10831ca2ebb7829b84b475bfc38961d07", "CONFUSABLES": [{"shape": "SOCIAL_INSURANCE", "kind": "non_dob_date", "value": "1761877484", "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "019030498753", "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "non_dob_date", "value": "1766434104837", "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"}], "notes": ["Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

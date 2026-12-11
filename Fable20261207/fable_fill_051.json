@@ -1,0 +1,34 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-testood-000160",
+    "persona_id": null,
+    "tagged_text": "HOUSE LEASE AGREEMENT (tempIate, approved ⟦NEG:non_dob_date|12/06/2020⟧)\nLessor: ⟦NEG:placeholder|[full name]⟧   Lessee: ⟦NEG:placeholder|[full name]⟧\nProperty address: ⟦NEG:placeholder|[address]⟧\nSigned on: ⟦NEG:placeholder|__/__/____⟧\n1. Term: 12 months, renewabIe in writing.\n2. Deposit: 0ne month's rent.\n3. Agency fee ⟦NEG:amount|299k⟧, waived with voucher ⟦NEG:product_code|LH76455925⟧ until ⟦NEG:non_dob_date|03/05/2026⟧.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000163",
+    "persona_id": "p-01554",
+    "tagged_text": "form dang ky bao hiem du lich quoc te\n(khach dien xong gui lai dai ly qua zalo, deadline truoc 17h hom nay)\n\nho ten nguoi duoc bh: ⟦PERSON|le thi nga⟧\nns: ⟦DATE_OF_BIRTH|14/09/1990⟧\nsdt: ⟦PHONE|+84 869 306 067⟧\nso hc: chua co ban scan, bo sung sau\nemail nhan chung nhan: gui sau\nmuc dich chuyen di: cong tac\ndiem den: nuoc ⟦NEG:place_name|nga⟧ (⟦NEG:place_name|moscow⟧)\nthoi gian: ⟦NEG:non_dob_date|12/01/2027⟧ - ⟦NEG:non_dob_date|26/01/2027⟧\ngoi bh: plan co ban, phi ⟦NEG:amount|668k⟧\nnguoi lien he khan cap: ⟦PERSON|duong duc hai⟧ (dong nghiep)\nsdt nguoi lh: ⟦PHONE|+84 973 965 311⟧\nghi chu cua dai ly: chi ⟦PERSON|nga⟧ bao hc dang gia han, co so moi se nhan qua zalo. truoc khi xuat don nho check lai ten theo hc, khong goi duoc chi ⟦PERSON|nga⟧ thi goi anh ⟦PERSON|hai⟧.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000166",
+    "persona_id": "p-01416",
+    "tagged_text": "# ghi chi so cong to cuoi ky, moi dong mot ho dan\n# vi du ma khach hang: ⟦OTHER_ID#a|KH12345678⟧\nho_dan = [\n    {\"ma_khach_hang\": \"⟦OTHER_ID|KH90405691⟧\", \"so_seri_cong_to\": \"⟦DEVICE_ID|2104718365⟧\",\n     \"dia_chi\": \"⟦ADDRESS|32 Nguyễn Lương Bằng, phường Hải Tân, thành phố Hải Dương, tỉnh Hải Dương⟧\",\n     \"thu_dien_tu\": \"⟦EMAIL|hiepvphan1959@outlook.com⟧\",\n     \"chi_so_cu\": 4127, \"chi_so_moi\": 4486, \"tien_dien\": \"⟦NEG:amount|882.000đ⟧\"},\n]",
+    "attrs": [
+      {"ref": "a", "form": "complete", "disclosed": false, "owner": "person", "normalized": null}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000169",
+    "persona_id": "p-01903",
+    "tagged_text": "PHIẾU ĐỐI CHIỂU THỪA KẾ\nNgàv ⟦NEG:non_dob_date|05/02/2026⟧ - mã đặt chỗ ⟦NEG:product_code|SP21164713⟧\nChủ sổ tiết kiệm (mở 2010): ông ⟦PERSON|CHÂU VĂN KHÔI⟧, NS ⟦DATE_OF_BIRTH|03/11/1963⟧, CMND ⟦OLD_NATIONAL_ID|313 174 153⟧ (đã mất)\nCon: ⟦PERSON|CHÂU SỸ AN⟧, CCCD ⟦NATIONAL_ID|096092705395⟧\nKL: CCCD con đuôi ⟦NATIONAL_ID#a|5395⟧ khớp bản chinh.",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "096092705395"}
+    ],
+    "persona": null
+  }
+]}

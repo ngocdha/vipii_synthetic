@@ -1,0 +1,68 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000004",
+      "persona_id": "p-00130",
+      "tagged_text": "Kính chào quý vị, tôi đã kiểm tra đoạn mã xử lý chuyển tiền trên ví điện tử cùng dữ liệu thật quý vị vừa cung cấp. Quý vị nên thay thông tin thực tế bằng ký hiệu ⟦NEG:placeholder|<dữ_liệu_ẩn>⟧ hoặc ⟦NEG:placeholder|***⟧ khi nhờ hỗ trợ.\n\nLỗi phát sinh do sai lệch định dạng và vị trí tại các thành phần đầu vào sau:\n- mục 1: ⟦PERSON|phạm sỹ hùng⟧ (khác kiểu chữ với bản ghi ⟦PERSON|Phạm Sỹ Hùng⟧ nên đối chiếu bị lỗi).\n- mục 2: ⟦PHONE|0775104137⟧ (hàm đọc dữ liệu đang cắt mất ký tự đầu tiên).\n- mục 3: ⟦BANK_ACCOUNT|542318708911⟧ (vượt quá độ dài tối đa đã khai báo).\n- mục 4: ⟦EMAIL|shung.pham@yahoo.com⟧ (chưa qua bước kiểm tra hợp lệ trước khi lưu).\n- mục 5: ⟦IP_ADDRESS|222.84.34.183⟧ (chưa có trong danh sách cho phép).\n\nNgoài ra, quý vị đang ghi trực tiếp khóa truy cập ⟦SECRET:api_key|dpk_jiuEEp1jaMIEsmfXDn7hhJ3V⟧ và mã xác thực một lần ⟦SECRET:otp|594016⟧ trong tệp cấu hình. Đề nghị quý vị thu hồi khóa ngay và chuyển sang dùng biến môi trường.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000007",
+      "persona_id": "p-01656",
+      "tagged_text": "tiêu đề: gửi phòng quản lý xuất nhập cảnh hỏi thủ tục cấp lại hộ chiếu\nmã yêu cầu: ⟦NEG:ref_id|yc202609142⟧\nnội dung:\ncháu ơi cho cô hỏi chút ạ, cô muốn làm thủ tục cấp lại hộ chiếu mới vì cuốn cũ cấp từ ⟦NEG:non_dob_date|năm 2016⟧ vẫn còn ghi số chứng minh nhân dân cũ. cô đang ở ⟦NEG:place_name|thái nguyên⟧, sắp tới ngày ⟦NEG:non_dob_date|18/10/2026⟧ cô tính đi thăm người nhà nên cần làm gấp, khoong biết nộp hồ sơ trực tuyến có dduowcj không cháu nhỉ?\ncô gửi thông tin để bên mình kiểm tra giúp cô nhé:\n- họ và tên: ⟦PERSON|lê thị hiên⟧ (năm nay cô ⟦AGE|54⟧ tuổi, giới tính ⟦GENDER|nữ⟧)\n- ngày sinh: ⟦DATE_OF_BIRTH|20/01/1972⟧\n- số căn cước công dân: ⟦NATIONAL_ID|019172857184⟧\n- số chứng minh nhân dân: ⟦OLD_NATIONAL_ID|210726398⟧\n- số hộ chiếu: ⟦PASSPORT|p4496311⟧\n- địa chỉ thư điện tử: ⟦EMAIL|le.hien.72@gmail.com⟧\ncó gì cháu hướng dẫn kỹ giùm cô nha, cô cảm ơn nhiều ạ",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000010",
+      "persona_id": null,
+      "tagged_text": "user: bot ơi mk hỏi ly hôn thuận tình mất bao lâu z, what are the steps? biên lai mẫu ⟦NEG:non_dob_date|01/02/2026⟧ phí ⟦NEG:amount|589.000đ⟧ mã giao dịch ⟦NEG:ref_id|011326865387⟧ mã khách hàng ⟦NEG:ref_id|368955340⟧ đc hok?\nbot: đc nha, theo luật hôn nhân, just submit the petition r hòa giải, call ⟦NEG:hotline|1800932653⟧ nếu ko rõ nè",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000013",
+      "persona_id": null,
+      "tagged_text": "New wifi pass for all floors: ⟦SECRET:password|khachquy@5960⟧ nha, mã lô ⟦NEG:product_code|SP1853158⟧.\nPlease pay điện nước ⟦NEG:amount|16.400.000 VND⟧, số hợp đồng ⟦NEG:ref_id|030318098734⟧ trước ⟦NEG:non_dob_date|25/08/2026⟧ nhé!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000016",
+      "persona_id": "p-00934",
+      "tagged_text": "Phiếu chuẩn hóa thông tin thuê bao\nKhu vực: ⟦NEG:place_name|TP. Hồ Chí Minh⟧\nMục 1: ⟦PERSON|Trương Trọng Khải⟧\nMục 2: ⟦OLD_NATIONAL_ID|364412644⟧/⟦NATIONAL_ID|079083972493⟧\nMục 3: Đã lưu file scan ⟦BIOMETRIC|ảnh khuôn mặt⟧ phục vụ đối chiếu sinh trắc học và cập nhật profile SIM chính chủ.\nTrạng thái: Đã xác thực",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000019",
+      "persona_id": null,
+      "tagged_text": "Chào anh chị, hệ thống tổng đài tin nhắn ngày ⟦NEG:non_dob_date|25/04/2026⟧ báo lỗi xác thực cổng đối tác, vui lòng kiểm tra giúp:\nMa loi 401, khoa ⟦SECRET:api_key|nvk-lyECnK5d32YLgx2HOefZCmcRZT05emqx⟧, ma don ⟦NEG:ref_id|DH2026054949⟧, ma giao dich ⟦NEG:ref_id|035319851973⟧, so phieu ⟦NEG:ref_id|125611219⟧. Lien he tong dai ⟦NEG:hotline|1900179060⟧ neu can ho tro.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000022",
+      "persona_id": "p-00295",
+      "tagged_text": "Hello, I am messaging the emergency department regarding my relative who was brought in after a road accident on ⟦NEG:non_dob_date|08/08/2026⟧. Earlier I called ⟦NEG:hotline|18007598⟧ and the desk asked me to send over the five numbered intake entries so admission paperwork can begin while I am on my way. His motorbike is also being held by the traffic police, which is why the final entry is included below.\n\nPatient record:\n- f1: ⟦PERSON|Phạm Văn Đức⟧\n- f2: ⟦DATE_OF_BIRTH|23/07/2001⟧\n- f3: ⟦HEALTH_INSURANCE|DN4515118334135⟧\n- f4: ⟦PHONE|+84 977 846 611⟧\n- f5: ⟦LICENSE_PLATE|76-M9 497.94⟧\n\nFamily representative:\n- f1: ⟦PERSON|Phạm Thùy Thanh⟧\n- f2: ⟦DATE_OF_BIRTH|24/06/1990⟧\n- f3: ⟦PHONE|+84 393 993 306⟧\n\nPlease confirm once you have received these details and let me know which counter I should report to when I arrive. Thank you very much.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000024",
+      "persona_id": "p-00209",
+      "tagged_text": "{\n  \"ngan_hang\": \"⟦NEG:provider_org|SHB⟧\",\n  \"loai_su_kien\": \"Tam khoa the TD quoc te do GD nuoc ngoai bat thuong\",\n  \"thoi_gian\": \"⟦NEG:non_dob_date|14/09/2026 22:18:45⟧\",\n  \"thong_tin_kh\": {\n    \"ten_kh\": \"⟦PERSON|Nguyen Khang⟧\",\n    \"so_the\": \"⟦CARD_NUMBER|5204.1008.9623.8012⟧\",\n    \"han_the\": \"⟦SECRET:card_expiry|06/27⟧\"\n  },\n  \"nhat_ky_gd\": {\n    \"ma_dh\": \"⟦NEG:ref_id|0960947394⟧\",\n    \"so_tien\": \"⟦NEG:amount|27.400.000 VND⟧\",\n    \"dc_ip\": \"⟦IP_ADDRESS|113.98.120.187⟧\",\n    \"ma_otp\": \"⟦SECRET:otp|423588⟧\",\n    \"trang_thai\": \"Da tam khoa the va gui thong bao xac minh\"\n  },\n  \"noi_dung_tb\": \"Kinh chao Quy KH ⟦PERSON|Nguyen Khang⟧, the TD quoc te duoi ⟦CARD_NUMBER#a|8012⟧ (han the ⟦SECRET:card_expiry|06/27⟧) vua phat sinh GD nuoc ngoai bat thuong tri gia ⟦NEG:amount|27.400.000 VND⟧ cho ma don hang ⟦NEG:ref_id|0960947394⟧ tu DC IP ⟦IP_ADDRESS|113.98.120.187⟧. Ngan hang ⟦NEG:provider_org|SHB⟧ da tam khoa the de bao ve tai khoan. Quy KH vui long xac nhan bang ma OTP ⟦SECRET:otp|423588⟧ hoac lien he tong dai CSKH ⟦NEG:hotline|1900949144⟧ de duoc ho tro kip thoi.\"\n}",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "5204100896238012"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

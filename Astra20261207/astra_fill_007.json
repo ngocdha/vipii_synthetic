@@ -1,0 +1,41 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000026",
+      "persona_id": "p-00600",
+      "tagged_text": "{\n  \"description\": \"Bo du lieu kiem thu thu tuc nap ho so khach hang tu tep nguon vao co so du lieu thu nghiem.\",\n  \"rows\": [\n    {\n      \"full_name\": \"⟦PERSON|Tran Thi Thu⟧\",\n      \"account_prefix\": \"⟦BANK_ACCOUNT#a|214192⟧\",\n      \"account_suffix\": \"⟦BANK_ACCOUNT#a|5271455⟧\",\n      \"card_number\": \"⟦CARD_NUMBER|9704481149746051⟧\",\n      \"cvv\": \"⟦SECRET:cvv|215⟧\",\n      \"card_expiry\": \"⟦SECRET:card_expiry|02/30⟧\",\n      \"email\": \"⟦NEG:placeholder|{{email}}⟧\",\n      \"national_id\": \"⟦NEG:placeholder|{{national_id}}⟧\",\n      \"product_code\": \"⟦NEG:product_code|KM812K⟧\"\n    }\n  ],\n  \"validation_note\": \"Ghep phan dau va phan cuoi cua so tai khoan theo thu tu trong tep nguon. Neu truong thu dien tu hoac truong can cuoc chua duoc dien, de trong cot tuong ung thay vi ghi chuoi giu cho vao bang dich.\"\n}",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "2141925271455"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000028",
+      "persona_id": "p-00227",
+      "tagged_text": "⟦PERSON|huyen⟧: c gui e anh ca vet cap nam ⟦NEG:non_dob_date|2014⟧ ne, cmnd ⟦OLD_NATIONAL_ID|017832503⟧, bks ⟦LICENSE_PLATE|99f-054.61⟧\n⟦PERSON|cong⟧: e check r, chot ⟦NEG:amount|8.800.000 vnd⟧ hen di sang ten dc k c\n⟦PERSON|huyen⟧: oke e, bua do c cam cccd moi theo nha. sdt c ⟦PHONE|0552898021⟧ co j alo",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000030",
+      "persona_id": "p-00311",
+      "tagged_text": "yêu cầu: quên mật khẩu vào ⟦NEG:name_as_word|trang web⟧ thuế điện tử\n⟦PERSON|lý thị trang⟧ / ⟦NATIONAL_ID+TAX_CODE#a|048-188-***-595⟧\nnội dung: em điền ⟦USERNAME|trangly.kt88⟧ ở ô trên rồi thử ⟦SECRET:password|Cunyeu@4181⟧ ở ô dưới mà vẫn không vào nộp tờ khai được. gửi giúp em hướng dẫn qua hộp thư đã đăng ký nhé.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "048188691595"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

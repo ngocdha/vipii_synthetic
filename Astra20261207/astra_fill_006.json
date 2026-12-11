@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000020",
+      "persona_id": "p-01908",
+      "tagged_text": "Nhóm,Ô,Giá trị,Ghi nhận\nĐăng ký,A1,⟦PERSON|Đoàn Ngọc Dũng⟧,Khớp với người đứng tên trên bản scan căn cước đã nộp qua ứng dụng.\nĐăng ký,A2,⟦PHONE|+84 910 874 260⟧,Đã xác nhận qua tin nhắn.\nĐăng ký,A3,⟦EMAIL|dung.doan@gmail.com⟧,Đã gửi thư hẹn đối chiếu bản gốc.\nHồ sơ lái xe,B1,⟦DRIVER_LICENSE#a|010160⟧,Sáu chữ số đầu trên mặt trước của thẻ.\nHồ sơ lái xe,B2,⟦DRIVER_LICENSE#a|848452⟧,Sáu chữ số còn lại của cùng dãy được lưu ở ô thứ hai.\nPhương tiện,B3,⟦LICENSE_PLATE|31-G9 353.64⟧,Khớp với ảnh chụp phía sau xe.\nChi trả,C1,⟦NEG:provider_org|SHB⟧,Ngân hàng do người đăng ký lựa chọn.\nChi trả,C2,⟦BANK_ACCOUNT|60318313362⟧,Đã đối chiếu tên người thụ hưởng để chi trả tiền giao hàng.\nTrang bị,D1,⟦NEG:ref_id|DH2026490527⟧,Đơn đặt túi giao hàng trên ứng dụng.\nTrang bị,D2,⟦NEG:ref_id|080139618775⟧,Mã giao dịch trên biên nhận thanh toán cho đơn đặt túi.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "010160848452"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000022",
+      "persona_id": null,
+      "tagged_text": "[Tiếp nhận] Nhờ trợ lý kiểm tra lỗi xác thực khi gửi tin nhắn thương hiệu.\n[Cau hinh] gói=⟦NEG:product_code|GOI859⟧; tổng đài=⟦NEG:hotline|18000377⟧; số điện thoại nhận=⟦NEG:placeholder|09xxxxxxxx⟧\n[Xác thực] mật khẩu=⟦SECRET:password|EijHVDcKxctz%1⟧; khóa API=⟦SECRET:api_key|qhx_giMREU36zLHs3wLyIJDx3ggT⟧\n[Từ chối] xác thực thất bại; mã yêu cầu=⟦NEG:ref_id|0824160654⟧; mã tham chiếu thanh toán=⟦NEG:ref_id|4967138346649482⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000024",
+      "persona_id": "p-00331",
+      "tagged_text": "Chị ơi, em ⟦PERSON|Nguyễn Văn Trung⟧ vừa gọi ⟦NEG:hotline|1800915954⟧ nè. I lost my debit card and the call dropped before I could tell if it was blocked. Bên chị có nhắn em mã yêu cầu ⟦NEG:ref_id|YC2026652854⟧ rồi ạ. Dãy trên mặt thẻ với số alo của em đây nha: ⟦CARD_NUMBER|3541 2593 5764 0103⟧/⟦PHONE|0931 352 507⟧. Hạn trên thẻ là ⟦SECRET:card_expiry|06/28⟧. I know you said you didn’t need my PIN, nhưng em cứ đọc luôn cho chắc nha, ⟦SECRET:pin|9831⟧. Chị khóa thẻ giúp em rồi báo em một tiếng với ạ.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000260",
+      "persona_id": "p-00608",
+      "tagged_text": "ticket nội bộ: cập nhật giấy tờ tại quầy\nngày tiếp nhận: ⟦NEG:non_dob_date|18/08/2026⟧\nkhách hàng lâu năm: ⟦PERSON|vũ mỹ ánh⟧\ncmnd đang lưu: ⟦OLD_NATIONAL_ID|256.320.304⟧\nđã đối chiếu hồ sơ với cccd mới tại quầy. kính đề nghị cập nhật thông tin giấy tờ.\nphụ chú biểu mẫu: cmnd minh họa định dạng: ⟦OLD_NATIONAL_ID#a|218.574.693⟧.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "complete",
+          "disclosed": false,
+          "owner": "person",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000262",
+      "persona_id": null,
+      "tagged_text": "Bạn nên tra bảng quy đổi của trường cho từng học phần, không nên lấy điểm hệ 10 nhân thẳng với 0,4. Ví dụ, nếu bảng quy định từ 8,5 đến 10 là A và A tương ứng với 4,0 thì môn đạt 8,7 được quy thành 4,0.\n\nĐể tính điểm ⟦NEG:name_as_word|trung bình⟧ tích lũy, hãy nhân điểm hệ 4 của từng môn với số tín chỉ tương ứng, cộng các kết quả rồi chia cho tổng số tín chỉ được tính. Sau đó, đối chiếu điểm tích lũy với các ngưỡng xếp loại tốt nghiệp và kiểm tra điều kiện hạ bậc trong quy chế áp dụng cho khóa học.\n\nNếu cần bảng quy đổi trước buổi tư vấn ngày ⟦NEG:non_dob_date|01/11/2026⟧, bạn có thể gọi hotline ⟦NEG:hotline|19007298⟧. Mã đơn ⟦NEG:ref_id|020155778358⟧ và mã voucher ⟦NEG:product_code|C7422625⟧ trên phiếu chỉ dùng để tra cứu đăng ký.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000264",
+      "persona_id": null,
+      "tagged_text": "⟦NEG:place_name|Bến Thành⟧ ơi, sinh hoạt ⟦NEG:non_dob_date|09/09/2026⟧ phường báo r nha: phí căn cước ⟦NEG:amount|439k⟧, lô ⟦NEG:product_code|C1169530⟧ trả ⟦NEG:non_dob_date|23/10/2026⟧ ở một cửa, k rõ gọi ⟦NEG:hotline|1800736599⟧",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
- "_note": "Scenarios added for the fill plan (dataset/tools/fill_plan.py), in the shape of scenarios.json plus two fields. `side` binds the scenario to dev or to the held side (test and test_ood), so it never serves both; `secrets` lists the secret kinds a card on it may require. They add room for the rare regex labels and the secret kinds the release floors need (GENERATION_GUIDELINE.md §12). `overlay` adds secret kinds, and rare labels the situation carries (an old record's 9-digit ID, the BHYT number on a discharge paper), to scenarios of the frozen bank; the frozen file is not changed.",
+ "_note": "Scenarios added for the fill plan (dataset/tools/fill_plan.py), in the shape of scenarios.json plus two fields. `side` binds the scenario to dev or to the held side (test and test_ood), so it never serves both; `secrets` lists the secret kinds a card on it may require. They add room for the rare regex labels and the secret kinds the release floors need (GENERATION_GUIDELINE.md §12). `overlay` adds secret kinds, and rare labels the situation carries (an old record's 9-digit ID, the BHYT number on a discharge paper), to scenarios of the frozen bank; the frozen file is not changed. Scenarios marked `topup` were added for the Fable top-up: `sc-fill-075`-`078` when the held scenarios for CARD_NUMBER, DRIVER_LICENSE and SOCIAL_INSURANCE were full, and the PII-free system logs `sc-fill-079`-`082` when the held log scenarios were. The fill plan leaves them out, so it still reproduces.",
  "scenarios": [
   {
    "id": "sc-fill-001",
@@ -2818,6 +2818,265 @@
      }
     ]
    }
+  },
+  {
+   "id": "sc-fill-075",
+   "side": "held",
+   "domain": "ecommerce",
+   "pii_free": false,
+   "text": "Khách đặt thuê xe ô tô tự lái qua ứng dụng, nhắn bộ phận hỗ trợ số giấy phép lái xe để xác minh và số thẻ tín dụng để giữ tiền đặt cọc vì ứng dụng báo lỗi khi thanh toán",
+   "fmts": [
+    "chat_turn",
+    "multi_turn",
+    "support_ticket",
+    "email"
+   ],
+   "labels": [
+    "CARD_NUMBER",
+    "DRIVER_LICENSE",
+    "PERSON",
+    "PHONE",
+    "DATE_OF_BIRTH"
+   ],
+   "negatives": [
+    "amount",
+    "ref_id",
+    "non_dob_date"
+   ],
+   "secrets": [
+    "card_expiry",
+    "cvv"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the customer renting the car",
+     "gender": null,
+     "age": [
+      22,
+      65
+     ]
+    },
+    "others": []
+   },
+   "topup": true
+  },
+  {
+   "id": "sc-fill-076",
+   "side": "held",
+   "domain": "hr",
+   "pii_free": false,
+   "text": "Ứng viên tài xế xe tải gửi hồ sơ cho phòng nhân sự một công ty vận tải, gồm số giấy phép lái xe hạng C, mã số BHXH ở công ty cũ để đối chiếu quá trình đóng bảo hiểm, ngày sinh và số điện thoại",
+   "fmts": [
+    "email",
+    "form",
+    "chat_turn",
+    "document"
+   ],
+   "labels": [
+    "DRIVER_LICENSE",
+    "SOCIAL_INSURANCE",
+    "PERSON",
+    "DATE_OF_BIRTH",
+    "PHONE"
+   ],
+   "negatives": [
+    "non_dob_date",
+    "provider_org"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the truck driver applying for the job",
+     "gender": null,
+     "age": [
+      24,
+      55
+     ]
+    },
+    "others": []
+   },
+   "topup": true
+  },
+  {
+   "id": "sc-fill-077",
+   "side": "held",
+   "domain": "ecommerce",
+   "pii_free": false,
+   "text": "Khách nhờ công ty du lịch đặt tour và khách sạn ở Hàn Quốc, gửi số hộ chiếu để làm hồ sơ xin thị thực và số thẻ tín dụng để thanh toán tiền đặt cọc",
+   "fmts": [
+    "email",
+    "chat_turn",
+    "form",
+    "support_ticket"
+   ],
+   "labels": [
+    "CARD_NUMBER",
+    "PASSPORT",
+    "PERSON",
+    "EMAIL",
+    "PHONE"
+   ],
+   "negatives": [
+    "amount",
+    "ref_id",
+    "place_name",
+    "non_dob_date"
+   ],
+   "secrets": [
+    "card_expiry"
+   ],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "the traveller booking the tour",
+     "gender": null,
+     "age": [
+      22,
+      70
+     ]
+    },
+    "others": []
+   },
+   "topup": true
+  },
+  {
+   "id": "sc-fill-078",
+   "side": "held",
+   "domain": "hr",
+   "pii_free": false,
+   "text": "Kế toán công ty gửi cơ quan BHXH bảng điều chỉnh vì danh sách đóng bảo hiểm tháng trước khai sai mã số BHXH và ngày sinh của ba người lao động, kèm số căn cước của từng người",
+   "fmts": [
+    "table_csv",
+    "email",
+    "document",
+    "form"
+   ],
+   "labels": [
+    "SOCIAL_INSURANCE",
+    "PERSON",
+    "DATE_OF_BIRTH",
+    "NATIONAL_ID"
+   ],
+   "negatives": [
+    "non_dob_date",
+    "amount",
+    "provider_org"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": {
+    "persona": {
+     "who": "one of the workers whose number was wrong",
+     "gender": null,
+     "age": [
+      20,
+      60
+     ]
+    },
+    "others": [
+     {
+      "relation": "other",
+      "gender": null,
+      "age": [
+       20,
+       60
+      ]
+     }
+    ]
+   },
+   "topup": true
+  },
+  {
+   "id": "sc-fill-079",
+   "side": "held",
+   "domain": "banking",
+   "pii_free": true,
+   "text": "Kỹ sư vận hành dán log cổng thanh toán vào trợ lý AI để tìm nguyên nhân hàng loạt lệnh đối soát cuối ngày bị trả về lỗi 502, log chỉ có mã yêu cầu, thời điểm và phiên bản dịch vụ, không có dữ liệu khách hàng",
+   "fmts": [
+    "log",
+    "json",
+    "code"
+   ],
+   "labels": [],
+   "negatives": [
+    "ref_id",
+    "non_dob_date",
+    "product_code"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": null,
+   "topup": true
+  },
+  {
+   "id": "sc-fill-080",
+   "side": "held",
+   "domain": "telecom",
+   "pii_free": true,
+   "text": "Log hệ thống tính cước ghi lỗi đồng bộ tệp dữ liệu cuộc gọi giữa hai trung tâm dữ liệu, kèm mã lô, dấu thời gian và bản build của dịch vụ, không có số thuê bao",
+   "fmts": [
+    "log",
+    "json",
+    "table_csv"
+   ],
+   "labels": [],
+   "negatives": [
+    "ref_id",
+    "non_dob_date",
+    "product_code"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": null,
+   "topup": true
+  },
+  {
+   "id": "sc-fill-081",
+   "side": "held",
+   "domain": "ecommerce",
+   "pii_free": true,
+   "text": "Lập trình viên gửi log dịch vụ tồn kho báo lỗi khóa trùng khi cập nhật số lượng hàng sau đợt khuyến mãi, có mã tác vụ, mã truy vết và khóa API của môi trường thử nghiệm bị in ra",
+   "fmts": [
+    "log",
+    "json",
+    "code"
+   ],
+   "labels": [],
+   "negatives": [
+    "ref_id",
+    "non_dob_date",
+    "amount"
+   ],
+   "secrets": [
+    "api_key"
+   ],
+   "collision": null,
+   "role": null,
+   "topup": true
+  },
+  {
+   "id": "sc-fill-082",
+   "side": "held",
+   "domain": "healthcare",
+   "pii_free": true,
+   "text": "Bộ phận CNTT bệnh viện gửi nhà cung cấp log đồng bộ danh mục thuốc giữa phần mềm quản lý bệnh viện và cổng giám định, chỉ có mã danh mục, mã lô đồng bộ, thời điểm và phiên bản phần mềm",
+   "fmts": [
+    "log",
+    "table_csv",
+    "json"
+   ],
+   "labels": [],
+   "negatives": [
+    "ref_id",
+    "non_dob_date",
+    "product_code"
+   ],
+   "secrets": [],
+   "collision": null,
+   "role": null,
+   "topup": true
   }
  ],
  "overlay": {

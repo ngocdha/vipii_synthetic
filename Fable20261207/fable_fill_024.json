@@ -1,0 +1,58 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-test-000216",
+    "persona_id": null,
+    "tagged_text": "stt,Loại án,số vụ thụ lý,Số vụ kết thúc,thắng kiện,Tỷ lệ thắng,ghi chú\n1,Dân sự,38,29,21,72%,số liệu chốt ngày ⟦NEG:non_dob_date|19/06/2026⟧\n2,hôn nhân gia đình,24,20,17,85%,đa số hòa giải thành trước phiên tòa\n3,Kinh doanh thương mại,15,9,6,67%,02 case chuyển sang quý sau theo hợp đồng dịch vụ ⟦NEG:ref_id|HD2026058647⟧\n4,LAO ĐỘNG,11,8,7,88%,không có vụ nào bị kháng cáo\n5,hành chính,6,4,1,25%,tỷ lệ thấp do deadline nộp chứng cứ ngắn\n6,Hình sự (bào chữa),9,7,3,43%,tính theo số vụ được giảm khung hình phạt\n7,chi phí hành chính,,,,,phí sao chụp hồ sơ ⟦NEG:amount|304.000đ⟧ theo số biên lai ⟦NEG:ref_id|334520515⟧; mã hàng ⟦NEG:product_code|28D1710⟧ (hộp lưu file)\n8,TỔNG CỘNG,103,77,55,71%,report gửi ban điều hành trước ngày ⟦NEG:non_dob_date|30/06/2026⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000219",
+    "persona_id": "p-00117",
+    "tagged_text": "Tôi là ⟦PERSON|Trương Duy Phát⟧, vừa nghỉ việc ở ⟦NEG:place_name|Bắc Ninh⟧, muốn nộp hồ sơ hưởng trợ cấp thất nghiệp tại trung tâm dịch vụ việc làm. Mã số bảo hiểm xã hội là ⟦SOCIAL_INSURANCE|0135943430⟧, số căn cước công dân ⟦NATIONAL_ID|001 082 342 288⟧. Địa chỉ, số điện thoại tôi khai sau ạ.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000221",
+    "persona_id": null,
+    "tagged_text": "Ticket ID: ⟦NEG:ref_id|INC-2026-04417⟧\nSubject: Webhook thanh toan bi tu choi do sai chu ky (invalid signature)\nPriority: High\nStatus: Open\nCreated: ⟦NEG:non_dob_date|06/01/2026 14:32⟧\n\nMô tả sự cố:\nTừ 14:05 ngày ⟦NEG:non_dob_date|06/01/2026⟧, các webhook thông báo kết quả thanh toán gửi sang hệ thống merchant đều bị từ chối với lỗi 401 invalid signature. Giao dịch đầu tiên ghi nhận lỗi có transaction ID ⟦NEG:ref_id|GD2026037024⟧, amount ⟦NEG:amount|44.800.000 VND⟧, order ID ⟦NEG:ref_id|0783445226⟧, invoice lookup code ⟦NEG:ref_id|8523291645889559⟧.\n\nSecret key dang cau hinh tren production: ⟦SECRET:api_key|sgw_JPXzdJhgUuqV2pIR7ewrctAhrLfyDmCr⟧\n\nNguyen nhan du kien: merchant da rotate key nhung cau hinh phia gateway chua duoc cap nhat nen chu ky HMAC khong khop.\n\nĐề nghị bộ phận vận hành kiểm tra lại secret key, gửi lại các webhook bị lỗi và xác nhận trạng thái giao dịch trước khi đóng ticket.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000230",
+    "persona_id": "p-00752",
+    "tagged_text": "a ⟦PERSON|khoa⟧ oi e gui thong tin de a soan don khieu nai vu giu bang nha. ten e ⟦PERSON|thach minh giang⟧, ⟦AGE|25⟧t, lam ⟦JOB_TITLE|ke toan⟧, e o ⟦ADDRESS|k87/38 le do, phuong thanh khe, tp da nang⟧. hom ⟦NEG:non_dob_date|19/07/2026⟧ e chay con ⟦LICENSE_PLATE|43-v4 036.87⟧ thi bi thoi lai, lap bien ban ⟦NEG:ref_id|gd2026425843⟧ r giu lun ⟦DRIVER_LICENSE|4831-9347-2273⟧ cua e 2 thang. ma e thay k dung j het a, luc do den vang e moi qua chu co vuot den do dau, xin coi lai camera cung k dc. a viet sao cho on giup e nha, can them giay to j thi nt e, e cam on a nhiu",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000233",
+    "persona_id": "p-01663",
+    "tagged_text": "Em ơi anh bị phạt nguội, VNeID báo mã ⟦NEG:ref_id|YC2026515281⟧, xe ⟦LICENSE_PLATE|74L544521⟧ vượt đèn đỏ sáng ⟦NEG:non_dob_date|12/11⟧.\nGiấy báo gửi bưu điện về ⟦ADDRESS|số 28 đường Hàm Nghi, phường Đông Hà, tỉnh Quảng Trị⟧, em nhận giúp nhé.\nHọ cần đối chiếu ⟦DRIVER_LICENSE|450255985889⟧, em tìm cái thẻ giúp anh.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000239",
+    "persona_id": "p-00177",
+    "tagged_text": "⟦NEG:non_dob_date|2026-03-14 08:42:17⟧ ERROR [his-sync] push giam dinh len cong ⟦NEG:provider_org|BHXH Viet Nam⟧ failed, ma the BHYT/ma benh nhan ⟦HEALTH_INSURANCE|DN4010172800666⟧/⟦OTHER_ID|BN82796176⟧ rejected, tu dia chi IP ⟦IP_ADDRESS|42.243.32.133⟧\n⟦NEG:non_dob_date|2026-03-14 08:42:19⟧ WARN [his-sync] retry 2/3, ma the BHYT ⟦HEALTH_INSURANCE|GD4797947001954⟧ het han, from IP ⟦IP_ADDRESS|42.2.105.77⟧\n⟦NEG:non_dob_date|2026-03-14 08:42:21⟧ INFO [kho-duoc] skip ma van don ⟦NEG:ref_id|5905967037387945⟧, not a claim record",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000242",
+    "persona_id": "p-01773",
+    "tagged_text": "Khách hàng: Em ơi chị là ⟦PERSON|Vũ Thị Kiều⟧, khóa thẻ giúp chị gấp với. Nãy có người gọi xưng là nhân viên ngân hàng bảo nâng hạn mức, chị lỡ đọc hết số thẻ ⟦CARD_NUMBER|9704 0767 6029 5253⟧, ngày hết hạn ⟦SECRET:card_expiry|02/30⟧, mã CVV ⟦SECRET:cvv|854⟧, cả mã OTP nữa.\nTổng đài: Dạ em là ⟦PERSON|Ngân⟧, em đã khóa tạm thẻ cho chị ⟦PERSON|Kiều⟧ rồi ạ. Chị cho em xin số điện thoại đăng ký và giao dịch chị thấy lạ nhé.\nKhách hàng: Số điện thoại của chị là ⟦PHONE|+84 960 787 714⟧. Tin nhắn báo trừ ⟦NEG:amount|26.800.000 VND⟧, mã giao dịch ⟦NEG:ref_id|049081282591⟧, chị có mua gì đâu em.\nTổng đài: Dạ em đã lập yêu cầu tra soát số ⟦NEG:ref_id|YC2026997952⟧ cho chị, trong 5-7 ngày làm việc bên em sẽ báo kết quả. Chị tuyệt đối không đọc mã OTP cho ai nữa nha chị.\nKhách hàng: Ừ chị nhớ rồi, cảm ơn em nhé.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000245",
+    "persona_id": "p-00566",
+    "tagged_text": "Anh ơi, em vừa nhận hồ sơ của ⟦JOB_TITLE|tài xế⟧ ⟦PERSON|Nguyễn Văn Nam⟧, looks solid so far. Bằng D của ảnh nè ⟦DRIVER_LICENSE|7901.7613.0342⟧, still valid, xe ảnh chạy trước giờ là con ⟦LICENSE_PLATE|54-S3 256.31⟧. He can start from ⟦NEG:non_dob_date|19/04/2026⟧, mã đơn ứng tuyển ⟦NEG:ref_id|084142123442⟧, anh review rồi confirm giúp em nha.",
+    "attrs": [],
+    "persona": null
+  }
+]}

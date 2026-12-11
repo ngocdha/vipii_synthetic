@@ -1,0 +1,84 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000276",
+      "persona_id": null,
+      "tagged_text": "Ma phieu: ⟦NEG:ref_id|YC-2026-0419⟧\nDon vi: ⟦NEG:provider_org|Van phong Luat su Phap Ly Viet⟧\nNgay gui: ⟦NEG:non_dob_date|23/04/2026⟧\nTieu de: Thong bao lich nghi le va bao tri cong tra cuu ho so\n\nKinh gui Quy than chu,\n\n⟦NEG:provider_org|Van phong Luat su Phap Ly Viet⟧ tran trong thong bao lich nghi le sap toi. Don vi se tam ngung tiep nhan ho so truc tiep va truc tuyen tu ngay ⟦NEG:non_dob_date|29/04/2026⟧ den het ngay ⟦NEG:non_dob_date|03/05/2026⟧ de bao tri, nang cap cong tra cuu.\n\nCac bo tai lieu da ban giao chuyen phat truoc ky nghi theo ma van don ⟦NEG:ref_id|1819270524914152⟧ van duoc giao nhan theo lich trinh binh thuong. Tu ngay ⟦NEG:non_dob_date|04/05/2026⟧, quy than chu co the nhap ma dat cho ⟦NEG:product_code|HH9345256⟧ khi dang ky lich tu van de duoc uu tien xu ly.\n\nMoi yeu cau khan cap xin lien he tong dai ⟦NEG:hotline|1800784488⟧.\n\nTran trong thong bao.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000287",
+      "persona_id": "p-01390",
+      "tagged_text": "{\n  \"yêu cầu\": \"Trích file scan danh sách tour thành bảng\",\n  \"mã đoàn\": \"⟦NEG:ref_id|HD2026573167⟧\",\n  \"số hợp đồng\": \"⟦NEG:ref_id|084077168215⟧\",\n  \"khách\": [\n    {\"họ và tên\": \"⟦PERSON|Nguyễn Phượng⟧\", \"giới tính\": \"⟦GENDER|Nữ⟧\", \"số hộ chiếu\": \"⟦PASSPORT|C4704285⟧\"},\n    {\"họ và tên\": \"⟦PERSON|Doãn Phúc Vũ⟧\", \"số hộ chiếu\": \"mờ, chỉ thấy 4 số cuối ⟦PASSPORT#a|5510⟧\"}\n  ]\n}",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "P7015510"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000290",
+      "persona_id": null,
+      "tagged_text": "chào cả nhà ạ, phòng khám gửi lại lịch làm việc áp dụng từ ngày ⟦NEG:non_dob_date|20/04/2026⟧ để mọi người tiện theo dõi nha\nbên em mở cửa từ thứ hai đến chủ nhật, sáng từ 7 giờ 30 đến 12 giờ, chiều từ 13 giờ 30 đến 17 giờ 30 tại cả hai cơ sở ở ⟦NEG:place_name|đà nẵng⟧ luôn ạ\nbảng giá khám nội tổng quát hiện tại là ⟦NEG:amount|288.000đ⟧ một lượt, còn các gói xét nghiệm cơ bản từ ⟦NEG:amount|450.000đ⟧ trở lên nhé\nmọi người hỏi nhiều về đặt lịch khám đoàn thì chỉ cần báo số hợp đồng ⟦NEG:ref_id|087032543647⟧ tại quầy lễ tân là được tiếp đón ngay nha\nvới chương trình khám cộng đồng đợt này, khách tham gia đọc mã hội viên ⟦NEG:ref_id|211832314⟧ để được giảm phí trực tiếp ạ\nbên em nhận thanh toán tiền mặt và chuyển khoản ngân hàng đầy đủ, có xuất hóa đơn trong ngày luôn ạ\ncần tư vấn thêm hay đặt hẹn trước cứ gọi tổng đài ⟦NEG:hotline|1900916944⟧ nha cả nhà",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000293",
+      "persona_id": "p-01789",
+      "tagged_text": "So thu tu,Ngay kham suc khoe hoc duong,Cap hoc,Chieu cao (cm),Can nang (kg),Benh man tinh,So the bao hiem y te,Ghi chu\n1,⟦NEG:non_dob_date|06/10/2026⟧,Tieu hoc,126,25,Khong co,⟦HEALTH_INSURANCE|HS4191980046907⟧,Theo doi dinh ky tai truong",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000296",
+      "persona_id": "p-00062",
+      "tagged_text": "người gửi: ⟦PERSON|vũ tú thanh⟧\nngười nhận: ⟦NEG:provider_org|trung tâm hỗ trợ định danh điện tử quốc gia⟧\ntiêu đề: phản ánh lỗi ứng dụng định danh điện tử không hiển thị thẻ bảo hiểm y tế\n\nkính gửi ⟦NEG:provider_org|trung tâm hỗ trợ định danh điện tử quốc gia⟧,\n\ntôi là ⟦PERSON|vũ tú thanh⟧, số điện thoại ⟦PHONE|0911.274.758⟧. sáng nay đi khám bệnh, tôi mở app định danh nhưng không hiển thị thẻ bảo hiểm y tế. tôi đã nộp phản ánh theo mã đơn ⟦NEG:ref_id|025323214585⟧ và gọi tổng đài ⟦NEG:hotline|18002478⟧ nhưng chưa kết nối được.\n\nxin gửi mã số bảo hiểm xã hội ⟦SOCIAL_INSURANCE|0103.529.329⟧ để quý cơ quan đối chiếu với ⟦NEG:provider_org|bảo hiểm xã hội việt nam⟧. trên hệ thống chỉ báo lỗi với mã thẻ bảo hiểm y tế có 5 số cuối ⟦HEALTH_INSURANCE#a|29329⟧. tôi đính kèm file screenshot màn hình lỗi, còn số định danh cá nhân sẽ bổ sung khi cần xác minh.\n\nkính mong sớm được hỗ trợ.\n\ntrân trọng,\n⟦PERSON|vũ tú thanh⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "GD4010103529329"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000302",
+      "persona_id": null,
+      "tagged_text": "Ca nha oi, mat khau wifi tang 2 la ⟦SECRET:password|khachquy.9448⟧, ma linh kien ⟦NEG:product_code|51A9615⟧ nha, ⟦NEG:non_dob_date|01/05/2026⟧ thu dien nuoc ⟦NEG:amount|566k⟧, ma hoa don ⟦NEG:ref_id|0949648448⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000305",
+      "persona_id": null,
+      "tagged_text": "Ma phieu ho tro: ⟦NEG:ref_id|HD2026042097⟧\nPhan he: Cong thanh toan ngan hang\nMuc do uu tien: Cao\nNgay ghi nhan: ⟦NEG:non_dob_date|20/06/2026⟧\nTieu de: Loi tu choi thong bao thanh toan do sai chu ky xac thuc\n\nMô tả sự cố:\nVào lúc 14:25 ngày ⟦NEG:non_dob_date|20/06/2026⟧, hệ thống nhận thông báo thanh toán tự động liên tục bị từ chối với lý do sai chữ ký xác thực. Giao dịch bị ảnh hưởng có giá trị ⟦NEG:amount|135.000đ⟧, ghi nhận theo mã tham chiếu ⟦NEG:ref_id|7727593962892457⟧ trên kênh kết nối của đơn vị đối tác mang mã khách hàng doanh nghiệp ⟦NEG:ref_id|316770204⟧.\n\nKhóa bí mật đang cấu hình trên môi trường vận hành là ⟦SECRET:api_key|zlx_8jyQe5DmyES8Xpy7oPHiDIENgr0khaav11lTzMtG⟧. Đề nghị bộ phận kỹ thuật kiểm tra lại đồng bộ khóa ký giữa hai đầu hệ thống và xác nhận lại thời điểm chuyển khóa gần nhất.\n\nGhi chu bo sung: Can xu ly gap trong ngay de tranh gian doan doi soat giao dich.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000310",
+      "persona_id": "p-01349",
+      "tagged_text": "{\n  \"document_type\": \"laboratory_result_record\",\n  \"report_date\": \"⟦NEG:non_dob_date|01/11/2026⟧\",\n  \"patient_name\": \"⟦PERSON|đặng văn bảo⟧\",\n  \"date_of_birth\": \"⟦DATE_OF_BIRTH|14/08/1957⟧\",\n  \"health_insurance_prefix\": \"⟦HEALTH_INSURANCE#a|gd411⟧\",\n  \"health_insurance_number\": \"⟦HEALTH_INSURANCE#a|1143531766⟧\",\n  \"clinical_remark\": \"abnormal laboratory finding: ⟦HEALTH|elevated fasting blood glucose 8.4 mmol/l⟧; follow-up clinical review is formally recommended.\"\n}",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "GD4111143531766"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

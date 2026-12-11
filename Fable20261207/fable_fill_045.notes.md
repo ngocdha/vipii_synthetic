@@ -1,0 +1,6 @@
+ac-fill-test-000479: Only one customer row (Hoa) in the pasted table, framed as a trial row, so the density stays medium (4 pieces: name, phone, address, Facebook nick); a multi-row table would have pushed it to dense.
+ac-fill-test-000479: Look-alike amount written "840.000d" instead of the pack's "840.000đ" because diacritics=none requires đ written as d.
+ac-fill-test-000479: The "raw" row shows the pack phone regrouped as "055 8563 900" (same digits, still spaced) and the pack address abbreviated as "to 18 164 Dong Da, P Thuan Hoa, Hue" (missing comma, "P" for phuong, no "TP."); both tagged complete. The canonical pack forms appear in the normalized row and in the explanation.
+ac-fill-test-000479: Masked form is the persona's own phone "0558 *** 900" in the assistant's advice on hiding numbers; tagged disclosed=true with the pack value as normalized, though it could be read as a format example.
+ac-fill-test-000479: Invented the Facebook nick "hoatruong.hue65" (USERNAME, contains the name) and the commission amount "67.200d" (8% of 840.000d, tagged NEG:amount, not FINANCIAL_INFO since the collaborator is unnamed).
+ac-fill-test-000479: "Hoa hong"/"hoa hong" tagged NEG:name_as_word at every mention including the two table headers; bare "Hue" in the explanation tagged NEG:place_name; "8%" left untagged.

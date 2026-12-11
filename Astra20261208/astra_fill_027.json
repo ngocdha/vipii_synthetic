@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000146",
+      "persona_id": null,
+      "tagged_text": "Thông báo về việc đổi mã cửa và lịch vệ sinh phòng sinh hoạt chung\n\nKính gửi quý cư dân,\n\nKể từ ngày ⟦NEG:non_dob_date|17/05/2026⟧, mã PIN mới để mở cửa phòng sinh hoạt chung là ⟦SECRET:pin|409564⟧. Vui lòng không ghi mã lên cửa hoặc bảng tin bên ngoài phòng.\n\nTrong tuần tới, tổ vệ sinh sẽ lau sàn và vệ sinh bàn ghế từ 7 giờ đến 8 giờ sáng thứ Hai, thứ Tư và thứ Sáu. Kính đề nghị cư dân chọn khung giờ khác khi đăng ký sử dụng phòng.\n\nBan quản lý gửi kèm thông tin trên biên nhận thanh toán chi phí vệ sinh để cư dân đối chiếu:\nMa giao dich: ⟦NEG:ref_id|080319966421⟧\nMa tham chieu thanh toan: ⟦NEG:ref_id|2081665149315826⟧\n\nNếu cửa không mở sau khi nhập mã mới, xin liên hệ tổng đài ⟦NEG:hotline|1800 042 881⟧ để được hỗ trợ.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000148",
+      "persona_id": "p-01635",
+      "tagged_text": "ticket: ⟦NEG:ref_id|YC2026073832⟧\nsubject: video visit dropped\nhey, my call cut out right after i joined. can you get me back into the same visit? here's the log:\npatient username: ⟦USERNAME|yenxinh370⟧\nip: ⟦IP_ADDRESS|123.144.86.197⟧\ndevice serial: ⟦DEVICE_ID|v7m2k9q4c6⟧\nauth result: ⟦BIOMETRIC|face match passed⟧\napi key: ⟦SECRET:api_key|zlx_3gZr6bS6WrAR3L6V2KJ8IkVN⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000150",
+      "persona_id": "p-00169",
+      "tagged_text": "Em: Cho e hỏi vụ quyết toán thuế năm nay xíu ạ. E là ⟦PERSON|Huỳnh Thị Thu Hằng⟧, làm ⟦JOB_TITLE|trưởng phòng kinh doanh⟧ bên ⟦ORGANIZATION|Công ty CP Truyền thông Đại Nam Sơn⟧, mã nv của e nè ⟦OTHER_ID|KD-6718⟧. Ma thue cu cua e day ⟦TAX_CODE|8414070133⟧. Bảng cty gửi ghi thu nhập chịu thuế của e là ⟦FINANCIAL_INFO|327.640.000đ⟧ mà e chưa dám bấm xác nhận á\nTrợ lý nhân sự: Chị thấy lệch ở khoản nào z ạ?\nEm: Bữa ⟦NEG:non_dob_date|01/05/2026⟧ e trả hộ cty ⟦NEG:amount|48.500.000 VND⟧ tiền thuê hội trường, đc hoàn chung đợt lương nên sợ cộng nhầm. E gui yeu cau r ma hok bit bo sung bien nhan o dau\nTrợ lý nhân sự: Chị vô mục Quyết toán, mở lại yêu cầu ⟦NEG:ref_id|0708245269⟧ rồi bấm Gửi thêm giấy tờ nha. Chụp giúp e cả biên nhận lẫn bảng lương tháng đó để kế toán dò cho khớp nhé\nEm: Dạ để e gửi lun",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+ "records": [
+  {
+   "axis_card_id": "ac-fill-dev-000242",
+   "persona_id": "p-01728",
+   "tagged_text": "ngân hàng: ⟦NEG:provider_org|bidv⟧\nhọ và tên: ⟦PERSON|nguyễn phương dương⟧\nvị trí dự tuyển: ⟦JOB_TITLE|giao dịch viên⟧\nsố chứng minh nhân dân trên bản lưu: ⟦OLD_NATIONAL_ID#a|384 *** 158⟧\nba số cuối đối chiếu với bản gốc: ⟦OLD_NATIONAL_ID#b|158⟧\nchecklist: đủ sơ yếu lý lịch và phiếu lý lịch tư pháp\nmã tra cứu hóa đơn: ⟦NEG:ref_id|8174291241826557⟧",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "masked",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "384312158"
+    },
+    {
+     "ref": "b",
+     "form": "partial",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "384312158"
+    }
+   ],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-fill-dev-000244",
+   "persona_id": "p-00218",
+   "tagged_text": "chi oi mk dat ve di nuoc ngoai tren trang ben chi ma doi mai van chua thay ve dau a. ho ten mk dien la ⟦PERSON|nguyen kim tham⟧, so hc ⟦PASSPORT|e74386579⟧, hsd hc ⟦NEG:non_dob_date|18/04/2026⟧, ns ⟦DATE_OF_BIRTH|26/09/2007⟧. email nhan ve mk de ⟦EMAIL|tham.nguyen20@yahoo.com⟧ nha. mk nhap cvv ⟦SECRET:cvv|985⟧ r, ngan hang bao tru ⟦NEG:amount|660.000d⟧, ma gd ⟦NEG:ref_id|022096843252⟧ ne. chi coi giup mk ve xuat dc chua voi chu mk hok dam bam tra tien lan nua",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-fill-dev-000246",
+   "persona_id": "p-00804",
+   "tagged_text": "Ticket: ⟦NEG:ref_id|TK2026045199⟧\nSubject: Help filing my sick leave claim\nEmployee name: ⟦PERSON|Tống Thị Hương⟧\nSocial insurance number: ⟦SOCIAL_INSURANCE|528.237.0797⟧\nHealth insurance card number: ⟦HEALTH_INSURANCE|HC4.12.528.237.0797⟧\n\nHi HR, I had ⟦HEALTH|knee surgery⟧ on ⟦NEG:non_dob_date|18/05/2026⟧ and my doctor wants me off work for six weeks. I've attached my discharge letter. When I preview the claim, the social insurance field still shows the example from the help text (⟦SOCIAL_INSURANCE#a|846.519.3628⟧) instead of my number. I haven't hit submit. Could you file it for me using my details above? Thanks!",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "complete",
+     "disclosed": false,
+     "owner": "person",
+     "normalized": null
+    }
+   ],
+   "persona": null
+  }
+ ]
+}

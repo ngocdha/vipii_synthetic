@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000003",
+      "persona_id": "p-00383",
+      "tagged_text": "⟦NEG:non_dob_date|08:41:02⟧ | Tiếp nhận | Tin nhắn gửi tổng đài ⟦NEG:hotline|1900245410⟧ được ghi vào phiếu ⟦NEG:ref_id|GD2026213929⟧.\n⟦NEG:non_dob_date|08:41:03⟧ | Thông tin khách gửi | Họ và tên: ⟦PERSON|Đinh Đình Mạnh⟧; số điện thoại: ⟦PHONE|081-538-5879⟧; số căn cước công dân: ⟦NATIONAL_ID|040-068-506-048⟧.\n⟦NEG:non_dob_date|08:41:03⟧ | Dữ liệu phiên | Tên đăng nhập: ⟦USERNAME|manh_dn68⟧; địa chỉ thư điện tử: ⟦EMAIL|manhddinh1968@gmail.com⟧; địa chỉ IP: ⟦IP_ADDRESS|171.159.79.115⟧.\n⟦NEG:non_dob_date|08:41:04⟧ | Nội dung tin nhắn | Tôi vừa mở tài khoản trên ứng dụng. Tôi đã nhập mã xác thực ⟦SECRET:otp|579186⟧ rồi đặt mã PIN Smart OTP là ⟦SECRET:pin|458525⟧, nhưng quay lại màn hình chính thì vẫn thấy báo chưa kích hoạt. Nhờ ngân hàng kiểm tra giúp tôi.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000006",
+      "persona_id": "p-00986",
+      "tagged_text": "YEU CAU XUAT,KY PAYROLL,F01,F02,F03,F04_DAU,F05,THUC NHAN,F04_CUOI\n⟦NEG:ref_id|YC2026674245⟧,⟦NEG:non_dob_date|11/2024⟧,⟦PERSON|NGUYEN THANH VY⟧,⟦OTHER_ID|EMP-77034⟧,⟦TAX_CODE|897 659 5643⟧,⟦SOCIAL_INSURANCE#a|40425⟧,,⟦FINANCIAL_INFO|18.745.260 VND⟧,⟦SOCIAL_INSURANCE#a|04759⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "4042504759"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000009",
+      "persona_id": "p-01335",
+      "tagged_text": "{\n  \"bang\": \"CONG_DAN\",\n  \"cheDo\": \"khoi_tao_mau\",\n  \"cacDong\": [\n    {\"hoTen\": \"⟦NEG:placeholder|<ho ten>⟧\", \"CCCD\": \"⟦NEG:placeholder|{{cccd}}⟧\", \"ngay_sinh\": \"⟦NEG:placeholder|[ngay sinh]⟧\", \"MST\": \"⟦TAX_CODE|8905390470⟧\"}\n  ]\n}",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

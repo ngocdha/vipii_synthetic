@@ -1,0 +1,68 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000104",
+      "persona_id": "p-00870",
+      "tagged_text": "Mọi người ơi cho mk hỏi xíu nha, mk làm GPLX quốc tế online để sang ⟦NEG:place_name|Nhật Bản⟧ nè. Số GPLX là ⟦DRIVER_LICENSE|401.225.431.339⟧, hộ chiếu mk gửi file r mà ko bít check mã giao dịch ⟦NEG:ref_id|095224951972⟧ trên biên lai đóng phí ở đâu á, hok bít đc chưa z",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000109",
+      "persona_id": null,
+      "tagged_text": "ma phieu: ⟦NEG:ref_id|tk2026196385⟧\nngay gui: ⟦NEG:non_dob_date|21/08/2026⟧\nchuyen muc: ho tro ky thuat tong dai sms\n\nchao ben ky thuat nha, tu sang ⟦NEG:non_dob_date|21/08/2026⟧ he thong tong dai sms ben minh cu bao loi xac thuc lien tuc khi goi api cua doi tac. ben minh da goi tong dai ⟦NEG:hotline|1800081151⟧ nhung ban qua nen tao phieu nho kiem tra gap giup voi a.\n\nthong tin dich vu ket noi theo so hop dong ⟦NEG:ref_id|0359580147⟧ va ma khach hang ⟦NEG:ref_id|135941224⟧. minh trich hai dong ghi nhan loi moi nhat de ben ban doi chieu nha:\n- 08:14:22 | goi api gui tin | khoa api=⟦SECRET:api_key|vtk_live_HvtQJyUqmXpF1inQjs83oKbo⟧ | ma loi 401 xac thuc that bai\n- 08:15:09 | goi api gui tin | khoa api=⟦SECRET:api_key|vtk_live_HvtQJyUqmXpF1inQjs83oKbo⟧ | ma loi 401 khoa bi tu choi\n\nnho ben ban kiem tra xem khoa nay co bi khoa tam thoi hay doi quyen truy cap khong giup minh voi nhe, cam on nhieu a.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000112",
+      "persona_id": "p-00533",
+      "tagged_text": "từ: ⟦PERSON|trần thị lệ⟧ <⟦EMAIL|trantle24@gmail.com⟧>\nđến: trung tâm hỗ trợ khách hàng ⟦NEG:provider_org|vietcombank⟧\ntiêu đề: đề nghị khóa thẻ khẩn cấp và tra soát giao dịch nghi vấn lừa đảo\n\nkính gửi ngân hàng ⟦NEG:provider_org|vietcombank⟧,\n\ntôi viết thư này kính đề nghị quý ngân hàng hỗ trợ khóa thẻ khẩn cấp và thực hiện tra soát giao dịch phát sinh ngoài ý muốn. vào sáng nay, có đối tượng giả danh nhân viên ngân hàng gọi điện báo tôi có phát sinh thanh toán cho mã đơn ⟦NEG:ref_id|015039616281⟧ theo mã hóa đơn ⟦NEG:ref_id|hd2026448996⟧. do mất cảnh giác, tôi đã đọc cho đối tượng toàn bộ thông tin thẻ kèm mã otp vừa nhận được, sau đó thẻ lập tức bị trừ số tiền ⟦NEG:amount|33.700.000 vnd⟧.\n\nthông tin chi tiết như sau:\n- kh: ⟦PERSON|trần thị lệ⟧\n- đ/c email: ⟦EMAIL|trantle24@gmail.com⟧\n- số thẻ atm: ⟦CARD_NUMBER|9704369395852527⟧\n- hsd: ⟦SECRET:card_expiry|08/29⟧\n- mã cvv: ⟦SECRET:cvv|730⟧\n\nkính mong quý ngân hàng sớm khóa thẻ, phong tỏa và hỗ trợ tra soát hoàn tiền cho tôi.\n\ntrân trọng,\n⟦PERSON|trần thị lệ⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000121",
+      "persona_id": null,
+      "tagged_text": "Tủ hóa chất PTN mã ⟦NEG:product_code|ST822⟧ dùng pin ⟦SECRET:pin|710113⟧ từ ⟦NEG:non_dob_date|15/01/2026⟧ nha, nhớ khóa tủ\nma hoa don ⟦NEG:ref_id|0391352687⟧, ma giao dich ⟦NEG:ref_id|1627366631376695⟧ a",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000124",
+      "persona_id": "p-01763",
+      "tagged_text": "Dựa trên thông tin thẻ bảo hiểm y tế của mẹ bạn vừa gửi, mình xin giải thích mức hưởng như sau:\n\nThông tin thẻ:\n- Họ và tên: ⟦PERSON|Nguyễn Thị Út⟧\n- Ngày sinh: ⟦DATE_OF_BIRTH|12/01/1976⟧\n- Mã số thẻ bảo hiểm y tế: ⟦HEALTH_INSURANCE|DN4757547764795⟧\n- Nơi đăng ký khám ban đầu: ⟦NEG:provider_org|Bệnh viện Đa khoa Thống Nhất⟧ (tỉnh ⟦NEG:place_name|Đồng Nai⟧)\n\nÝ nghĩa mã thẻ của cô ⟦PERSON|Nguyễn Thị Út⟧:\n1. Hai chữ cái đầu cho biết đây là nhóm đối tượng doanh nghiệp.\n2. Ký tự thứ ba là mức hưởng số 4: quỹ bảo hiểm y tế thanh toán 80% chi phí khám chữa bệnh đúng tuyến trong phạm vi được hưởng.\n3. Hai chữ số kế tiếp là mã tỉnh ⟦NEG:place_name|Đồng Nai⟧; mười chữ số cuối là mã số bảo hiểm xã hội.\n\nVí dụ, với một lần khám đúng tuyến chi phí ⟦NEG:amount|228.000đ⟧, mức thanh toán còn tùy danh mục dịch vụ. Bạn cần hỏi thêm cứ nhắn mình nhé.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000126",
+      "persona_id": "p-01963",
+      "tagged_text": "Alo ben ho tro ⟦NEG:provider_org|Shopee⟧ oi cuu mk voi, mk la ⟦PERSON|Tran Anh Loi⟧ ne, vua nay thang ban ⟦PERSON|Le Quang Huy⟧ nhan bao thay ben mk bi nguoi la login vao pha qua troi lun huhu. Ben ⟦NEG:provider_org|Shopee⟧ moi bao ve ⟦EMAIL#a|loi***99@proton.me⟧ xong mk hoang qua copy nguyen may cai nay dang hien tren man hinh gui qua cho ben ban check lien nha: ⟦USERNAME|loipro622⟧, ⟦IP_ADDRESS|118.32.34.117⟧, ⟦DEVICE_ID|864750953066722⟧. Mk hok co vao luc do dau ma tu nhien thay bao doi pass thanh ⟦SECRET:password|Hoasen.90⟧ r gui luon ma otp ⟦SECRET:otp|877389⟧ nua chu. Co j ben minh lien he gap voi mk qua ⟦PHONE|0988706772⟧ de khoa lai dc ko, chu mk so mat het tien trong vi qua troi r a",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "loitran99@proton.me"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000129",
+      "persona_id": "p-01071",
+      "tagged_text": "HUMAN RESOURCES COMPLIANCE NOTICE\n\nDate: ⟦NEG:non_dob_date|24/03/2026⟧\nPortal Application Reference: ⟦NEG:ref_id|040130613271⟧\nBenefit Plan Code: ⟦NEG:product_code|ST192N⟧\n\nSUBJECT: ANNUAL PERSONNEL FILE MIGRATION AND STATUTORY RECONCILIATION\n\nDuring the scheduled review of long-serving staff archives, the compliance team identified legacy employee files requiring transition to the updated national format and cross-verification against statutory contribution ledgers. Affected personnel are requested to submit the updated twelve-digit documentation through the internal portal under the reference listed above within ten business days.\n\nEXTRACTED RECORD VALUES\n\n- Subject: ⟦PERSON|NGUYỄN LÀI⟧\n- Field A: ⟦OLD_NATIONAL_ID|334-054-810⟧\n- Field B: ⟦SOCIAL_INSURANCE|335-318-7294⟧\n\nPlease confirm whether the figures stored under Field A and Field B remain consistent with your current supporting documents before the reconciliation batch under code ⟦NEG:product_code|ST192N⟧ closes. Any discrepancies must be reported in writing to the compliance desk prior to final submission.\n\nPREPARED BY\n⟦PERSON|NGUYỄN THỊ HOÀI LIÊN⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000132",
+      "persona_id": "p-01121",
+      "tagged_text": "{\n  \"ngay\": \"⟦NEG:non_dob_date|20/01/2026⟧\",\n  \"so_hop_dong\": \"⟦NEG:ref_id|001182344356⟧\",\n  \"trang_thai\": \"Canh bao tra cuu ngoai pham vi\",\n  \"c1\": \"⟦PERSON|Pham Thi My⟧\",\n  \"c2\": \"⟦USERNAME|myxinh800⟧/⟦IP_ADDRESS|113.71.241.240⟧\",\n  \"c3\": \"⟦OTHER_ID|337 633 065⟧/⟦BANK_ACCOUNT|9495 4671 2225⟧\",\n  \"ghi_chu\": \"Kiểm toán nội bộ xuất danh sách truy cập số dư trái phân quyền của khách hàng.\"\n}",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

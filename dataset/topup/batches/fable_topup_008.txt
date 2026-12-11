@@ -1,0 +1,37 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8161197305, 8933619434. TAX_CODE, company: 3751003514, 0535180016. CARD_NUMBER: 9704155423830258 (domestic), 4079945153689686 (Visa).
+
+### Item ac-topup-dev-000056
+Card:
+{
+ "axis_card_id": "ac-topup-dev-000056",
+ "fmt": "table_csv",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "provider_org",
+  "hotline",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "IP_ADDRESS",
+  "NATIONAL_ID",
+  "SOCIAL_INSURANCE"
+ ],
+ "scenario": "Ngân hàng công bố biểu phí chuyển khoản liên ngân hàng theo từng mức giá trị và kênh giao dịch, không có thông tin khách hàng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "320k", "product_code": "KM577", "hotline": "19005391", "ref_id": "7e667a2d3ef1eebc6c77a709e92ccb35", "CONFUSABLES": [{"shape": "IP_ADDRESS", "kind": "product_code", "value": "1.27.9.249", "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "012164897802", "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"}, {"shape": "SOCIAL_INSURANCE", "kind": "non_dob_date", "value": "1710508503", "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"}], "notes": ["Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

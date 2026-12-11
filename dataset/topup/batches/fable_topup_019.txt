@@ -1,0 +1,386 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8271402187, 8851983633. TAX_CODE, company: 3195194141, 0448768588. CARD_NUMBER: 9704269894964494 (domestic), 4969981260159274 (Visa).
+
+### Item ac-topup-test-000078
+Card:
+{
+ "axis_card_id": "ac-topup-test-000078",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PERSON",
+  "PHONE",
+  "PASSPORT",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "place_name",
+  "amount"
+ ],
+ "secrets_required": [
+  "card_expiry"
+ ],
+ "scenario": "Khách nhờ công ty du lịch đặt tour và khách sạn ở Hàn Quốc, gửi số hộ chiếu để làm hồ sơ xin thị thực và số thẻ tín dụng để thanh toán tiền đặt cọc"
+}
+Persona (use it exactly):
+{"persona_id": "p-01211", "name": "Phan Công Tiến Nam", "gender": "male", "birth_year": 2004, "birth_province_code": "008", "carrier": "viettel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-topup-test-000078",
+ "CARD_NUMBER": "4297705943914034",
+ "PHONE": "+84366721247",
+ "PASSPORT": "B5509989",
+ "EMAIL": "nam.phan97@gmail.com",
+ "LOOKALIKES": {
+  "amount": "3.300.000 VND"
+ },
+ "SECRETS": {
+  "card_expiry": "09/29"
+ },
+ "notes": [
+  "The persona's part in this scene: the traveller booking the tour.",
+  "CARD_NUMBER is an international Visa card."
+ ]
+}
+
+### Item ac-topup-test-000082
+Card:
+{
+ "axis_card_id": "ac-topup-test-000082",
+ "fmt": "multi_turn",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "secrets_required": [
+  "cvv",
+  "card_expiry"
+ ],
+ "scenario": "Khách đặt thuê xe ô tô tự lái qua ứng dụng, nhắn bộ phận hỗ trợ số giấy phép lái xe để xác minh và số thẻ tín dụng để giữ tiền đặt cọc vì ứng dụng báo lỗi khi thanh toán"
+}
+Persona (use it exactly):
+{"persona_id": "p-00751", "name": "Doãn Hà Hạnh", "gender": "female", "birth_year": 1988, "birth_province_code": "011", "carrier": "mobifone", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-topup-test-000082",
+ "CARD_NUMBER": "2452871289935648",
+ "LOOKALIKES": {
+  "non_dob_date": "20/09/2026"
+ },
+ "SECRETS": {
+  "cvv": "142",
+  "card_expiry": "11/27"
+ },
+ "notes": [
+  "The persona's part in this scene: the customer renting the car.",
+  "CARD_NUMBER is an international Mastercard card."
+ ]
+}
+
+### Item ac-topup-test-000083
+Card:
+{
+ "axis_card_id": "ac-topup-test-000083",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "SOCIAL_INSURANCE"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "scenario": "Người lao động nộp hồ sơ hưởng trợ cấp thất nghiệp tại trung tâm dịch vụ việc làm, khai mã số BHXH, số căn cước, địa chỉ và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-00763", "name": "Nguyễn Thanh Hoa", "gender": "female", "birth_year": 2002, "birth_province_code": "056", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-topup-test-000083",
+ "SOCIAL_INSURANCE": "056302381105",
+ "LOOKALIKES": {
+  "non_dob_date": "11/08/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: the worker applying for unemployment benefit.",
+  "The social insurance number is the citizen ID number, as it has been since 1 August 2025: tag it NATIONAL_ID+SOCIAL_INSURANCE."
+ ]
+}
+
+### Item ac-topup-test-000084
+Card:
+{
+ "axis_card_id": "ac-topup-test-000084",
+ "fmt": "support_ticket",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "USERNAME",
+  "IP_ADDRESS"
+ ],
+ "negatives_required": [
+  "product_code"
+ ],
+ "scenario": "Kỹ thuật viên gỡ lỗi mất mạng của khách, kiểm tra log kết nối PPPoE gồm tên đăng nhập, địa chỉ IP cấp phát và MAC của modem"
+}
+Persona (use it exactly):
+{"persona_id": "p-01896", "name": "Lê Văn Đại", "gender": "male", "birth_year": 1982, "birth_province_code": "079", "carrier": "vinaphone", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-topup-test-000084",
+ "USERNAME": "dai8287",
+ "IP_ADDRESS": "222.58.221.201",
+ "LOOKALIKES": {
+  "product_code": "KM930K"
+ },
+ "notes": [
+  "The persona's part in this scene: broadband customer."
+ ]
+}
+
+### Item ac-topup-test-000086
+Card:
+{
+ "axis_card_id": "ac-topup-test-000086",
+ "fmt": "form",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "spaced",
+ "ctx_kw": "english",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "split"
+ ],
+ "labels_required": [
+  "PERSON",
+  "LICENSE_PLATE",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "product_code"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Người mua xe máy mới nộp hồ sơ đăng ký xe lần đầu, khai họ tên chủ xe, số căn cước, địa chỉ, số khung, số máy; cán bộ cấp biển số sau khi kiểm tra"
+}
+Persona (use it exactly):
+{"persona_id": "p-01759", "name": "Đặng Trọng Giáp", "gender": "male", "birth_year": 1975, "birth_province_code": "019", "carrier": "viettel", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-topup-test-000086",
+ "LICENSE_PLATE": "20M-067.43",
+ "NATIONAL_ID": "019075379649",
+ "ORG": {
+  "name": "Công ty Cổ phần Công nghệ Thiên An Lộc",
+  "TAX_CODE": "3629153937",
+  "PHONE": "+842460662244",
+  "ADDRESS": "số 232 ngõ 34 Hồ Sen, phường Lê Chân, TP. Hải Phòng"
+ },
+ "LOOKALIKES": {
+  "product_code": "KM000N"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "066166244655",
+   "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: new motorbike owner.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-topup-test-000087
+Card:
+{
+ "axis_card_id": "ac-topup-test-000087",
+ "fmt": "support_ticket",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "NATIONAL_ID",
+  "IP_ADDRESS",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "product_code"
+ ],
+ "secrets_required": [
+  "api_key"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Kỹ sư vận hành xem log API tra cứu thông tin cư trú báo lỗi 500, log chứa số định danh công dân được tra, tài khoản cán bộ và địa chỉ IP nội bộ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01100", "name": "Phạm Thị Huyền", "gender": "female", "birth_year": 1977, "birth_province_code": "096", "carrier": "mobifone", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-topup-test-000087",
+ "NATIONAL_ID": "096177594562",
+ "IP_ADDRESS": "171.211.108.202",
+ "EMAIL": "huyentpham1977@gmail.com",
+ "LOOKALIKES": {
+  "ref_id": "HD2026498385",
+  "product_code": "KM604"
+ },
+ "SECRETS": {
+  "api_key": "sgw_gXKxTaTxOVOAGn5dgNJ8OQbL"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "058311956350",
+   "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: citizen looked up in residence API."
+ ]
+}
+
+### Item ac-topup-test-000088
+Card:
+{
+ "axis_card_id": "ac-topup-test-000088",
+ "fmt": "log",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date",
+  "amount"
+ ],
+ "secrets_required": [
+  "api_key"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "IP_ADDRESS",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Lập trình viên gửi log dịch vụ tồn kho báo lỗi khóa trùng khi cập nhật số lượng hàng sau đợt khuyến mãi, có mã tác vụ, mã truy vết và khóa API của môi trường thử nghiệm bị in ra"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "f7f9de717a726d8ce9e93b5d7c8ea12cf8a261e5", "non_dob_date": "16/05/2026", "amount": "73k", "SECRETS": {"api_key": "zlx_pDlypHrsdJ8MCWP7qkYqMIQx5R7DgJ9I"}, "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "049224953165", "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"}, {"shape": "IP_ADDRESS", "kind": "product_code", "value": "21.6.3.24", "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "non_dob_date", "value": "1714925179421", "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"}], "notes": ["Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-topup-test-000089
+Card:
+{
+ "axis_card_id": "ac-topup-test-000089",
+ "fmt": "json",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "place_name",
+  "amount",
+  "non_dob_date",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "SOCIAL_INSURANCE",
+  "NATIONAL_ID",
+  "IP_ADDRESS"
+ ],
+ "scenario": "Bảng thống kê tổng số hồ sơ đã tiếp nhận và đã giải quyết theo từng tuần của các phường, xã trong tỉnh, xuất từ hệ thống một cửa dạng bảng tổng hợp"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "71.000đ", "non_dob_date": "09/12/2026", "ref_id": "d96f4a63c1b87cf95813393dfd9b2ce4", "CONFUSABLES": [{"shape": "SOCIAL_INSURANCE", "kind": "non_dob_date", "value": "1747141739", "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "045324898018", "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"}, {"shape": "IP_ADDRESS", "kind": "product_code", "value": "7.3.0.213", "how": "as a four-part software, firmware or app version or build number (version, build, fw, appVersion), written bare, never as anyone's own identifier"}], "notes": ["Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

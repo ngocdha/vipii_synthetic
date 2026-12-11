@@ -1,0 +1,75 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000410",
+      "persona_id": null,
+      "tagged_text": "Check bill ⟦NEG:provider_org|EVN⟧ ⟦NEG:non_dob_date|12/11/2026⟧, mã hóa đơn ⟦NEG:ref_id|0846368840⟧, mã giao dịch ⟦NEG:ref_id|9704736633308304⟧, ⟦NEG:amount|497k⟧. chỉ ddocj bậc thang sao cùng kWh tiền khoong giống ạ",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000417",
+      "persona_id": null,
+      "tagged_text": "Tiêu đề: Phiếu hỗ trợ niêm yết phí công chứng ⟦NEG:provider_org|Văn phòng Công chứng Việt Tín⟧\nMã đơn: ⟦NEG:ref_id|038201727316⟧, số hợp đồng: ⟦NEG:ref_id|0901293660⟧, mã dịch vụ: ⟦NEG:product_code|MX499N⟧.\nNội dung: Công chứng theo giá trị tài sản có mức phí và thù lao ⟦NEG:amount|827.000đ⟧. Mẫu điền CCCD (ví dụ ⟦NATIONAL_ID#a|001095482913⟧), SĐT (ví dụ ⟦PHONE#b|0914826359⟧).",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "complete",
+          "disclosed": false,
+          "owner": "person",
+          "normalized": null
+        },
+        {
+          "ref": "b",
+          "form": "complete",
+          "disclosed": false,
+          "owner": "person",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000420",
+      "persona_id": "p-00088",
+      "tagged_text": "BIÊN BẢN ĐỐI CHIẾU VÀ CẬP NHẬT THÔNG TIN THUÊ BAO\n\nSố hồ sơ: ⟦NEG:ref_id|203062110⟧\nNgày lập: ⟦NEG:non_dob_date|06/05/2026⟧\n\nI. THÔNG TIN CHỦ THUÊ BAO\nHọ và tên: Bà ⟦PERSON|HỨA THỊ DIỆU⟧\nSố điện thoại: ⟦PHONE|0341 418 016⟧\nGói cước: ⟦NEG:product_code|ST984K⟧\nSố chứng minh nhân dân: ⟦OLD_NATIONAL_ID|202 405 650⟧\nĐịa chỉ thường trú: ⟦ADDRESS|tổ 23, 177 Lê Lợi, phường Vinh Phú, tỉnh Nghệ An⟧\n\nII. NỘI DUNG CẬP NHẬT\nQua đối chiếu hồ sơ tại cửa hàng giao dịch ⟦NEG:provider_org|Viettel⟧, thuê bao trên được Bà ⟦PERSON|HỨA THỊ DIỆU⟧ đăng ký từ nhiều năm trước bằng giấy chứng minh nhân dân chín số. Do giấy tờ cũ đã hết hiệu lực, giao dịch viên tiến hành xác minh trực tiếp với khách hàng cao tuổi và cập nhật hồ sơ sang thẻ căn cước công dân gắn chíp mới. Số căn cước mới sẽ được quét trực tiếp vào hệ thống ngay sau khi hoàn tất ký xác nhận.\n\nCHỦ THUÊ BAO\n(Ký, ghi rõ họ tên)\n⟦PERSON|HỨA THỊ DIỆU⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000423",
+      "persona_id": null,
+      "tagged_text": "Người dùng: Ê trợ lý ơi, giải thích giúp mình khác nhau giữa LEFT JOIN và INNER JOIN với. Mình ghép bảng Hợp đồng và bảng Giao dịch mà mã yêu cầu ⟦NEG:ref_id|YC2026448057⟧ với số hợp đồng ⟦NEG:ref_id|0566412550⟧ cứ bị mất dòng á.\nTrợ lý: Dễ hiểu lắm bạn nhé! INNER JOIN chỉ giữ lại các dòng khớp nhau ở cả hai bảng theo cột khóa chung, ví dụ cột số hợp đồng và cột mã giao dịch. Còn LEFT JOIN giữ toàn bộ dòng ở bảng bên trái, nếu bảng bên phải chưa có dữ liệu khớp thì cột bên phải trả về giá trị rỗng.\nNgười dùng: À hiểu rồi nha, thảo nào lúc lọc mã sản phẩm ⟦NEG:product_code|MX937⟧ mà hợp đồng chưa phát sinh mã giao dịch ⟦NEG:ref_id|031217846368⟧ là INNER JOIN ẩn mất luôn. Vậy mình điền tạm ⟦NEG:placeholder|<số hợp đồng>⟧ vào câu mẫu rồi đổi sang LEFT JOIN là ổn đúng không?\nTrợ lý: Chuẩn luôn bạn ơi, đổi sang LEFT JOIN là hiện đủ cả những dòng chưa có giao dịch nhé!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000426",
+      "persona_id": "p-01123",
+      "tagged_text": "tu: ⟦EMAIL|bao.lq@sangiadung.vn⟧\nden: ⟦EMAIL|nhung.pt@sangiadung.vn⟧\ntieu de: xu ly hoan tien don huy ⟦NEG:ref_id|yc2026075677⟧ - kh ⟦PERSON|mai thi tham⟧\n\nchị ⟦PERSON|nhung⟧ ơi, em gửi chị thông tin hoàn tiền đơn hủy cho khách nha. khách vừa nhắn bảo hủy đơn có mã vận đơn ⟦NEG:ref_id|9704639818767748⟧, tổng hoàn lại ⟦NEG:amount|220.000đ⟧ về thẻ ⟦NEG:provider_org|tpbank⟧ của khách ạ.\n\nthong tin khach hang:\n- kh: ⟦PERSON|mai thi tham⟧ (sn ⟦DATE_OF_BIRTH|1968⟧)\n- tk mua hang: ⟦USERNAME|maitham68⟧\n- dc thu dien tu: ⟦EMAIL|mai.tham.68@gmail.com⟧\n- so the: ⟦CARD_NUMBER|9704 2395 8458 0215⟧, han the ⟦SECRET:card_expiry|06/28⟧\n- ma giao dich hoan: ⟦NEG:ref_id|yc2026075677⟧\n\nchị xem rồi chuyển kế toán xử lý giúp em với nhé, có gì cần đối soát thêm cứ gọi sđt ⟦PHONE|0938 614 275⟧ của em ạ.\n\n⟦PERSON|lê quốc bảo⟧\n⟦JOB_TITLE|nv chăm sóc khách hàng⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000429",
+      "persona_id": null,
+      "tagged_text": "{\n  \"event\": \"attendance_server_restart\",\n  \"timestamp\": \"⟦NEG:non_dob_date|15/09/2026 08:10:00⟧\",\n  \"log_ref\": \"⟦NEG:ref_id|DH2026845427⟧\",\n  \"contract_number\": \"⟦NEG:ref_id|014078582062⟧\",\n  \"model_code\": \"⟦NEG:product_code|MX458⟧\",\n  \"batch_code\": \"⟦NEG:product_code|TB85778512⟧\",\n  \"message\": \"Máy chủ chấm công vừa khởi động lại, so attendance sync is delayed by ten minutes. Hệ thống không lưu mã nhân viên, and no biometric data is logged.\"\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000437",
+      "persona_id": null,
+      "tagged_text": "Chao anh chi than chu a, ⟦NEG:provider_org|Van phong Luat Phap Viet⟧ xin gui thong bao lich nghi le va bao tri cong tra cuu online nha. Tu ngay ⟦NEG:non_dob_date|14/09/2026⟧, ben em se nghi le 2 ngay va tam ngung tiep nhan ho so moi de update he thong theo so hop dong bao tri ⟦NEG:ref_id|031317639626⟧. Trong thoi gian nay, cac anh chi chua check duoc tien do ho so hay dang ky goi tu van phap ly ma san pham ⟦NEG:product_code|SP32055260⟧ tren portal nhe. Moi deadline nop bo sung giay to se duoc tu dong doi sang ngay lam viec tiep theo a. Neu co viec khan cap can ho tro, anh chi cu goi tong dai ⟦NEG:hotline|19007141⟧ ben em truc ca ngay nha. Cam on anh chi nhieu a!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000440",
+      "persona_id": "p-01648",
+      "tagged_text": "Chào thầy cô phòng CTSV ạ, mk là ⟦PERSON|Ngô Minh Dung⟧ SN ⟦DATE_OF_BIRTH|14/05/2003⟧ nè. Mk nop thong tin xin mien mua BHYT o truong truoc han ⟦NEG:non_dob_date|06/06/2026⟧ nha, MSSV/BHYT cua mk la ⟦OTHER_ID|21200744⟧/⟦HEALTH_INSURANCE|SV4919187129220⟧, hok bít ghi z đc chưa hay thiếu j ko ạ",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

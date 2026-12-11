@@ -1,0 +1,46 @@
+{"records": [
+  {
+    "axis_card_id": "ac-topup-testood-000011",
+    "persona_id": "p-01923",
+    "tagged_text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\n\nĐƠN ĐỀ NGHỊ HƯỞNG TRỢ CẤP THAI SẢN\n(Nộp qua email Phòng Nhân sự, kèm file scan hồ sơ)\n\nKính gửi: Phòng Nhân sự - ⟦ORGANIZATION|CÔNG TY TNHH DỆT MAY TÂN PHÚ HƯNG⟧\n\nHO TEN: ⟦PERSON|NGUYEN KIM GIAO⟧\nNS: ⟦DATE_OF_BIRTH|21/10/1985⟧ - NGHI TU NGAY: ⟦NEG:non_dob_date|02/11/2026⟧\nSO BHXH/STK: ⟦SOCIAL_INSURANCE|7947292520⟧/⟦BANK_ACCOUNT|72787081583778⟧ (⟦NEG:provider_org|MSB⟧)\nDON VI: ⟦ORGANIZATION|CONG TY TNHH DET MAY TAN PHU HUNG⟧\n\nTôi đề nghị Công ty xác nhận hồ sơ và chuyển cơ quan BHXH giải quyết trợ cấp thai sản theo quy định. Tiền trợ cấp xin chuyển vào STK ⟦BANK_ACCOUNT|72787081583778⟧ nêu trên. Phí công chứng giấy tờ ⟦NEG:amount|581k⟧ tôi đã tự thanh toán. Nếu cần bổ sung, xin báo deadline qua email để tôi nộp kịp.\n\nTôi cam đoan nội dung kê khai là đúng sự thật.\n\nNGƯỜI LÀM ĐƠN\n⟦PERSON|NGUYỄN KIM GIAO⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-testood-000019",
+    "persona_id": null,
+    "tagged_text": "# cấu hình thời hạn xử lý tối đa của hệ thống một cửa\n# đơn vị tính: ngày làm việc, không kể thứ bảy, chủ nhật và ngày lễ\npackage_code: ⟦NEG:product_code|sp589⟧\nreview_due: \"⟦NEG:non_dob_date|10/09/2026⟧\"\ncreated_ts_ms: ⟦NEG:non_dob_date|1724219909284⟧\nupdated_at: ⟦NEG:non_dob_date|1756893831⟧\nsync_batch_id: \"⟦NEG:ref_id|048322717839⟧\"\nlast_request_id: ⟦NEG:ref_id|req_89359ffe9a0617a7⟧\n\nprocedures:\n  - code: ⟦NEG:product_code|tthc-ht-01⟧  # đăng ký khai sinh\n    max_working_days: 1\n  - code: ⟦NEG:product_code|tthc-ht-04⟧  # đăng ký kết hôn\n    max_working_days: 3\n  - code: ⟦NEG:product_code|tthc-kd-02⟧  # đăng ký thành lập hộ kinh doanh\n    max_working_days: 3\n  - code: ⟦NEG:product_code|tthc-xd-07⟧  # cấp giấy phép xây dựng nhà ở riêng lẻ\n    max_working_days: 15\n  - code: ⟦NEG:product_code|tthc-dd-12⟧  # cấp giấy chứng nhận quyền sử dụng đất lần đầu\n    max_working_days: 20\n\n# hồ sơ quá hạn thì hệ thống gửi cảnh báo cho bộ phận tiếp nhận và trả kết quả\noverdue_alert: true\nalert_before_days: 1",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-testood-000020",
+    "persona_id": null,
+    "tagged_text": "MA_SP,LOAI_XE,SO_CHO,PHI_NAM,HIEU_LUC_TU,NHA_BH,BATCH_ID,UPDATE_TS,APP_VERSION,TRACE_ID\n⟦NEG:product_code|ST083N⟧,XE MAY TREN 50CC,2,⟦NEG:amount|66k⟧,⟦NEG:non_dob_date|16/04/2026⟧,⟦NEG:provider_org|BAO VIET⟧,⟦NEG:ref_id|094206741500⟧,⟦NEG:non_dob_date|1774449139⟧,⟦NEG:product_code|14.14.7.84⟧,⟦NEG:ref_id|ee5f2f903ec09385c1bbe375ddba945a⟧\n⟦NEG:product_code|ST084N⟧,XE MO TO 3 BANH,2,⟦NEG:amount|282k⟧,⟦NEG:non_dob_date|16/04/2026⟧,⟦NEG:provider_org|BAO VIET⟧,⟦NEG:ref_id|094206741500⟧,⟦NEG:non_dob_date|1774449139⟧,⟦NEG:product_code|14.14.7.84⟧,⟦NEG:ref_id|ee5f2f903ec09385c1bbe375ddba945a⟧\n⟦NEG:product_code|ST085N⟧,O TO DUOI 6 CHO,5,⟦NEG:amount|480k⟧,⟦NEG:non_dob_date|16/04/2026⟧,⟦NEG:provider_org|BAO VIET⟧,⟦NEG:ref_id|094206741500⟧,⟦NEG:non_dob_date|1774449139⟧,⟦NEG:product_code|14.14.7.84⟧,⟦NEG:ref_id|ee5f2f903ec09385c1bbe375ddba945a⟧\n⟦NEG:product_code|ST086N⟧,O TO 6-11 CHO,7,⟦NEG:amount|873k⟧,⟦NEG:non_dob_date|16/04/2026⟧,⟦NEG:provider_org|BAO VIET⟧,⟦NEG:ref_id|094206741500⟧,⟦NEG:non_dob_date|1774449139⟧,⟦NEG:product_code|14.14.7.84⟧,⟦NEG:ref_id|ee5f2f903ec09385c1bbe375ddba945a⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-testood-000021",
+    "persona_id": null,
+    "tagged_text": "# Tái hiện lỗi khóa trùng dịch vụ tồn kho sau khuyến mãi ⟦NEG:non_dob_date|28/11/2026⟧\nKHOA_API_THU_NGHIEM = \"⟦SECRET:api_key|tkho_test_7fq2mx9bl4vr8ct1zw6y⟧\"  # bị in ra nhật ký\ntac_vu = {\"ma_tac_vu\": \"⟦NEG:ref_id|068192461412⟧\", \"ma_truy_vet\": \"⟦NEG:ref_id|5faaac3f-4a6c-46a8-8e73-bea0e8f16e6f⟧\", \"tao_luc\": ⟦NEG:non_dob_date|1749383093⟧, \"ts_ms\": ⟦NEG:non_dob_date|1762508987322⟧}\n# Lỗi: trùng khóa (sku, kho) khi cập nhật số lượng, hàng giá ⟦NEG:amount|683k⟧\ncap_nhat_ton_kho(\"⟦NEG:product_code|AO-KHOAC-L⟧\", kho=3, so_luong=120, **tac_vu)",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-testood-000022",
+    "persona_id": null,
+    "tagged_text": "⟦NEG:non_dob_date|02/07/2026⟧ 09:41:07 [THÔNG TIN] phiếu nội bộ số ⟦NEG:ref_id|072314714294⟧ được tạo: màn hình tra cứu hợp đồng của nhân viên phản hồi chậm vào giờ cao điểm\n⟦NEG:non_dob_date|02/07/2026⟧ 09:41:07 [THÔNG TIN] mã truy vết=⟦NEG:ref_id|8e869d40-e8a8-4e4b-b763-0fdb7e3c14ed⟧ phiên bản ứng dụng=⟦NEG:product_code|9.1.16.21⟧\n⟦NEG:non_dob_date|02/07/2026⟧ 09:41:09 [CẢNH BÁO] khung giờ xảy ra 09:00-10:30, thời gian phản hồi trung bình 8,4 giây, ngưỡng cho phép 2 giây\n⟦NEG:non_dob_date|02/07/2026⟧ 09:41:12 [CẢNH BÁO] truy vấn theo mã gói ⟦NEG:product_code|GOI818-A⟧ chậm nhất, trung bình 13,7 giây trên 412 lượt tra cứu\n⟦NEG:non_dob_date|02/07/2026⟧ 09:41:15 [THÔNG TIN] chỉ mục bảng hợp đồng được dựng lại lần cuối lúc ts=⟦NEG:non_dob_date|1735221432⟧\n⟦NEG:non_dob_date|02/07/2026⟧ 09:42:30 [THÔNG TIN] phiếu đã chuyển cho nhóm vận hành cơ sở dữ liệu, mức ưu tiên cao\n⟦NEG:non_dob_date|02/07/2026⟧ 14:05:48 [THÔNG TIN] sau khi dựng lại chỉ mục, thời gian phản hồi trung bình còn 1,3 giây, phiếu được đóng",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-testood-000023",
+    "persona_id": null,
+    "tagged_text": "# doi soat cuoi ngay ⟦NEG:non_dob_date|26/08/2026⟧ tra ve 502 hang loat, service ver ⟦NEG:product_code|4.39.15.168⟧\nREQ_ID = \"⟦NEG:ref_id|56089005259183c85ac27ad229e395d6⟧\"\nBATCH = {\"goi\": \"⟦NEG:product_code|GOI125N⟧\", \"deploy_ts\": ⟦NEG:non_dob_date|1710285001⟧, \"ts_ms\": ⟦NEG:non_dob_date|1770064736009⟧, \"status\": 502}\n# log khong co data KH; field SDT da mask, mau format: ⟦PHONE#a|0912 345 678⟧\nretry_doi_soat(REQ_ID, BATCH, timeout=30)",
+    "attrs": [
+      {"ref": "a", "form": "complete", "disclosed": false, "owner": "person", "normalized": null}
+    ],
+    "persona": null
+  }
+]}

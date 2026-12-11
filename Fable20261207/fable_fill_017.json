@@ -1,0 +1,60 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-test-000008",
+    "persona_id": "p-00380",
+    "tagged_text": "⟦NEG:provider_org|ACB⟧: The tin dung cua Quy khach da tam khoa do phat sinh giao dich nuoc ngoai bat thuong luc 02:14, thuc hien tu ⟦IP_ADDRESS|171.213.198.249⟧. Neu dung la Quy khach, nhap ma ⟦SECRET:otp|872979⟧ de xac minh. Khong chia se ma nay cho bat ky ai. Ho tro: ⟦NEG:hotline|1900164023⟧\nMình không có giao dịch nào ở nước ngoài hết nha, giờ đó mình đang ngủ mà. Thẻ bị khóa là cái hết hạn ⟦SECRET:card_expiry|03/31⟧ phải không ạ, mình có hai thẻ lận?\n⟦NEG:provider_org|ACB⟧: Da ghi nhan giao dich khong phai cua Quy khach. The het han ⟦SECRET:card_expiry|03/31⟧ tiep tuc khoa, vui long goi ⟦NEG:hotline|1900164023⟧ de duoc cap lai the moi.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000031",
+    "persona_id": "p-00204",
+    "tagged_text": "form hỏi đáp - phòng quản lý xuất nhập cảnh\nnội dung: xin hỏi thủ tục cấp lại hộ chiếu online, cuốn cũ cấp năm 2016 còn ghi số cmnd 9 số thì cần file gì ạ?\ncần phản hồi trước: ⟦NEG:non_dob_date|13/09/2026⟧\nngười gửi: ⟦PERSON|nguyễn văn thắng⟧\nmục 1: ⟦DATE_OF_BIRTH|20/06/1985⟧\nmục 2: ⟦PASSPORT|c0678285⟧/⟦OLD_NATIONAL_ID|188578997⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000034",
+    "persona_id": "p-00661",
+    "tagged_text": "Ad ơi số thuế e nè ⟦TAX_CODE|8320 441 671⟧, tờ khai kho ⟦NEG:product_code|19K3572⟧ still old, need update số định danh before ⟦NEG:non_dob_date|14/03/2026⟧ hok z",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000040",
+    "persona_id": "p-00538",
+    "tagged_text": "Tiêu đề: Đóng học phí cho bé ⟦PERSON|Giao⟧\n\nChào em, anh gửi thông tin đóng học phí kỳ đầu cho bé ⟦PERSON|Nguyễn Mai Giao⟧, HC ⟦PASSPORT|E21626480⟧, mã hồ sơ ⟦NEG:ref_id|015189651105⟧, nhập học ở ⟦NEG:place_name|Melbourne⟧ nhé. Số thẻ ⟦CARD_NUMBER|4473.9342.1226.8114⟧, hết hạn ⟦SECRET:card_expiry|02/28⟧, CVV ⟦SECRET:cvv|861⟧. Em trừ giúp anh nha.\n\n⟦PERSON|Nguyễn Văn Tâm⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000046",
+    "persona_id": "p-00271",
+    "tagged_text": "Phieu ho tro so ⟦NEG:ref_id|PK-2611-48213⟧\nKenh tiep nhan: Zalo\nTrang thai: Dang xu ly\nNguoi gui: ⟦PERSON|Nguyen Van Hien⟧\nLien he lai qua: ⟦PHONE|0962 604 634⟧\n\nNoi dung:\nKinh gui Phong kham, toi muon dat lich kham noi tong quat ngoai gio hanh chinh vao toi thu Bay tuan nay. Xin hoi kham ngoai gio thi co duoc huong bao hiem y te khong, hay toi phai tu thanh toan toan bo phi kham ⟦NEG:amount|367.000d⟧ nhu bang gia niem yet? De Phong kham tien kiem tra, toi xin gui: ⟦HEALTH_INSURANCE|GD4040464661997⟧, noi dang ky kham chua benh ban dau la ⟦NEG:provider_org|Benh vien Da khoa tinh Cao Bang⟧. Hien toi dang tam tru tai ⟦NEG:place_name|Ha Noi⟧ nen khong ve ⟦NEG:place_name|Cao Bang⟧ kham duoc. Kinh mong Phong kham phan hoi som. Tran trong.\n\nGhi chu xu ly: Da tiep nhan, chuyen bo phan bao hiem kiem tra va goi lai nguoi benh trong ngay.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000049",
+    "persona_id": "p-00713",
+    "tagged_text": "{\n  \"ma_ho_so\": \"⟦NEG:ref_id|VMN-2026-08841⟧\",\n  \"ngan_hang_tiep_nhan\": \"⟦NEG:provider_org|HDBank⟧\",\n  \"muc_dich\": \"vay mua nha o\",\n  \"tinh_trang_hon_nhan\": \"⟦MARITAL_STATUS|da ket hon⟧\",\n  \"dong_so_huu\": [\n    {\"ho_ten\": \"⟦PERSON|Nguyen Tram⟧\", \"mst\": \"⟦TAX_CODE|8255642720⟧\"},\n    {\"ho_ten\": \"⟦PERSON|Tran Thanh Binh⟧\", \"mst\": \"⟦TAX_CODE|8144947420⟧\"}\n  ]\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000052",
+    "persona_id": "p-01504",
+    "tagged_text": "{\n  \"thời gian\": \"⟦NEG:non_dob_date|2026-11-18 09:42:17⟧\",\n  \"dịch vụ\": \"đổi sim\",\n  \"sự kiện\": \"gửi otp xác thực\",\n  \"mã yêu cầu\": \"⟦NEG:ref_id|hd2026277489⟧\",\n  \"chủ thuê bao\": \"⟦PERSON|trần minh⟧\",\n  \"mã thuê bao\": \"⟦OTHER_ID|hpg384526581⟧\",\n  \"số điện thoại\": \"⟦PHONE|+84 885 479 710⟧\",\n  \"mã imei thiết bị đang dùng\": \"⟦DEVICE_ID|355728362347764⟧\",\n  \"địa chỉ ip gửi yêu cầu\": \"⟦IP_ADDRESS|14.27.107.35⟧\",\n  \"kênh\": \"app\",\n  \"nội dung tin nhắn\": \"mã otp xác thực đổi sim cho số điện thoại ⟦PHONE|+84 885 479 710⟧ là ⟦SECRET:otp|007844⟧, có hiệu lực trong 5 phút. tuyệt đối không chia sẻ mã này cho bất kỳ ai.\",\n  \"trạng thái\": \"đã gửi\",\n  \"số lần gửi lại\": 0,\n  \"ghi chú\": \"yêu cầu từ app, thiết bị trùng imei đã đăng ký, chờ khách nhập otp để confirm\"\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000055",
+    "persona_id": "p-01283",
+    "tagged_text": "Chào anh ⟦PERSON|Vương⟧, tôi đã đọc bảng sao kê anh dán. Thông tin đầu bảng:\n\n> Chu tai khoan: ⟦PERSON|Chu Trong Hoang Vuong⟧ - STK/the: ⟦BANK_ACCOUNT|353822698768433⟧/⟦CARD_NUMBER|9704370396256585⟧ - ky sao ke 11/2026\n\nTỷ trọng chi tiêu theo nhóm trong tháng:\n- Ăn uống: 41% (14 giao dịch), khoản lớn nhất là ⟦NEG:amount|227k⟧, mã ⟦NEG:ref_id|YC2026545719⟧\n- Đi lại, xăng xe: 23%\n- Mua sắm trên mạng: 27%\n- Hóa đơn điện, nước, mạng: 9%\n\nSố dư cuối kỳ còn ⟦FINANCIAL_INFO|18.640.000đ⟧. Dòng mẫu ở cuối bảng (STK ⟦BANK_ACCOUNT#x|0001234567890⟧, ghi chú là dữ liệu minh họa) chỉ là ví dụ của mẫu sao kê nên tôi không tính. Anh có cần tôi tách tiếp số tiền từng nhóm theo tuần không?",
+    "attrs": [
+      {"ref": "x", "form": "complete", "disclosed": false, "owner": "person", "normalized": null}
+    ],
+    "persona": null
+  }
+]}

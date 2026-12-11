@@ -1,0 +1,62 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-test-000190",
+    "persona_id": null,
+    "tagged_text": "{\n  \"ticket_no\": \"⟦NEG:ref_id|011201673831⟧\",\n  \"type\": \"internal incident\",\n  \"summary\": \"payment webhook rejected by merchant endpoint, signature mismatch (http 401)\",\n  \"txn_id\": \"⟦NEG:ref_id|gd2026281858⟧\",\n  \"amount\": \"⟦NEG:amount|886k⟧\",\n  \"failed_at\": \"⟦NEG:non_dob_date|21/04/2026 14:32:07⟧\",\n  \"webhook_secret\": \"⟦SECRET:api_key|zlx_6BHykc216Yw3kkfmL3Gvu4pGpoXzwlJ4⟧\",\n  \"secret_configured_on\": \"⟦NEG:non_dob_date|04/02/2024⟧\",\n  \"action\": \"verify the secret on the partner portal and replay the event\"\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000192",
+    "persona_id": null,
+    "tagged_text": "Chao anh/chi,\n\nVe hoa don tien dien theo hop dong mua ban dien so ⟦NEG:ref_id|0893413076⟧, toi xin giai thich nhu sau.\n\n1. Cach doc hoa don: dien sinh hoat tinh theo 6 bac thang. San luong trong ky duoc chia lan luot vao tung bac, bac cang cao thi don gia cang lon.\n\n2. Vi sao cung san luong ma so tien khac nhau: dinh muc moi bac duoc quy doi theo so ngay cua ky ghi chi so, ma ky gan nhat cua anh/chi chot ngay ⟦NEG:non_dob_date|14/11/2026⟧ nen dai hon ky truoc. Ngoai ra, neu gia ban le dien dieu chinh giua ky, san luong se bi tach thanh hai phan theo gia cu va gia moi. Khoan chenh lech ⟦NEG:amount|123.000 dong⟧ giua hai thang co the do hai nguyen nhan nay.\n\n3. De doi chieu, anh/chi tra cuu tren trang cham soc khach hang cua ⟦NEG:provider_org|EVN⟧ bang ma khach hang in tren hoa don (13 ky tu, vi du ⟦OTHER_ID#a|PD07000318452⟧). Yeu cau kiem tra cong to, ma ho so ⟦NEG:ref_id|045218958384⟧, hien dang duoc xu ly.\n\nTran trong.",
+    "attrs": [
+      {"ref": "a", "form": "complete", "disclosed": false, "owner": "person", "normalized": null}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000195",
+    "persona_id": null,
+    "tagged_text": "API sms đtac lỗi xác thực ⟦NEG:non_dob_date|23/10⟧ r a, key ⟦SECRET:api_key|sgw_OOhYtW7lTFu3GLGRUxnYEhVuEDceb3Jz4Gd07YEu⟧ hđ ⟦NEG:ref_id|HD2026024703⟧, voucher ⟦NEG:product_code|KH88910635⟧ vs kho ⟦NEG:product_code|81K80412⟧ gửi khoong dc, ⟦NEG:hotline|1900144326⟧ hok bawts máy",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000198",
+    "persona_id": "p-01032",
+    "tagged_text": "Tiêu đề: Tài khoản bị đăng nhập lạ (số hồ sơ ⟦NEG:ref_id|180083668⟧)\n\nKính gửi ⟦NEG:provider_org|Shopee⟧,\n\nTài khoản tên đăng nhập ⟦USERNAME|tranxinh611⟧ của tôi vừa bị đăng nhập từ địa chỉ IP ⟦IP_ADDRESS|113.151.94.71⟧. Mật khẩu đang dùng là ⟦SECRET:password|Binhyen*0304⟧, tôi chưa đổi được. Nhờ anh chị khóa phiên lạ giúp.\n\n⟦NEG:name_as_word|Trân trọng⟧,\n⟦PERSON|Nguyễn Thị Trân⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000201",
+    "persona_id": null,
+    "tagged_text": "Mn oi tbao lich nghi tet duong lich nha: cty nghi thu 6 ⟦NEG:non_dob_date|01/01/2027⟧, t7 cn nghi lun, thu 2 ⟦NEG:non_dob_date|04/01⟧ di lam lai bt ne\nTeam nao con deadline thi tu sap xep OT truoc ⟦NEG:non_dob_date|31/12⟧ nha, ko dc don viec sang tuan sau dau, quy che lam bu ban hanh ⟦NEG:non_dob_date|01/10/2026⟧ ghi ro r do\nRieng khoi xuong lam bu vao t7 ⟦NEG:non_dob_date|09/01⟧, cai nay chot tu buoi sinh hoat cong doan ⟦NEG:non_dob_date|19/02/2026⟧ r, mn ko can hoi lai nha\nQua tet cty dat tren ⟦NEG:provider_org|Tiki⟧ r, ma don ⟦NEG:ref_id|0347692663⟧, du kien ship ve vp truoc ⟦NEG:non_dob_date|30/12⟧, ai chua nhan dc thi check vs hcns\nCo j thac mac goi hotline hcns ⟦NEG:hotline|1900955240⟧ hoac ib truc tiep, hcns rep trong gio hanh chinh thui nha mn",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000204",
+    "persona_id": "p-00189",
+    "tagged_text": "dạ em ⟦PERSON|lê mạnh chính⟧ sn ⟦DATE_OF_BIRTH|1983⟧ xin nộp hồ sơ lái xe khách bên mình ạ. gplx hạng d/sđt: ⟦DRIVER_LICENSE|860137403297⟧/⟦PHONE|+84 393 616 760⟧. trước em chạy ⟦NEG:name_as_word|tuyến chính⟧ ⟦NEG:place_name|vĩnh long⟧ - ⟦NEG:place_name|sài gòn⟧, xe 45 chỗ bks ⟦LICENSE_PLATE|64k-243.50⟧ được 6 năm rồi, anh chị xem giúp em nha",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000210",
+    "persona_id": "p-00991",
+    "tagged_text": "khách: e ⟦PERSON|trang⟧ nè, nhập sai otp trên ⟦NEG:name_as_word|trang web⟧ ibanking lúc ck học phí nên bị khoá r\nnv: da chi nhan e so the vs so dky nha\nkhách: thẻ e ⟦CARD_NUMBER|9704054926131332⟧ hết hạn ⟦SECRET:card_expiry|02/27⟧, alo số này ⟦PHONE|0896678326⟧\nnv: da the duoi ⟦CARD_NUMBER#a|1332⟧ e mo r, chi ⟦PERSON|trang⟧ thu lai nha",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "9704054926131332"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000213",
+    "persona_id": "p-01790",
+    "tagged_text": "STT,Ma don,Ma BN,Ho ten,NS,The BHYT,Ten xet nghiem,Ma may,Ngay tra KQ,Trang thai,Ghi chu KTV\n1,⟦NEG:ref_id|077209600733⟧,⟦OTHER_ID|BN62256758⟧,⟦PERSON|Huynh Tran⟧,⟦DATE_OF_BIRTH|14/03/1977⟧,⟦HEALTH_INSURANCE|GD4797970080028⟧,Glucose mau luc doi,⟦NEG:product_code|MX813-A⟧,⟦NEG:non_dob_date|10/09/2026⟧,Da duyet,⟦HEALTH|Glucose 9.8 mmol/L cao hon nguong tham chieu⟧; de nghi bac si xem lai\n2,⟦NEG:ref_id|077209600733⟧,⟦OTHER_ID|BN62256758⟧,⟦PERSON|Huynh Tran⟧,⟦DATE_OF_BIRTH|14/03/1977⟧,⟦HEALTH_INSURANCE|GD4797970080028⟧,Cong thuc mau 18 thong so,⟦NEG:product_code|HM520-C⟧,⟦NEG:non_dob_date|10/09/2026⟧,Dang chay,Dang chay may; du kien co KQ trong buoi chieu\n3,⟦NEG:ref_id|077209600733⟧,⟦OTHER_ID|BN62256758⟧,⟦PERSON|Huynh Tran⟧,⟦DATE_OF_BIRTH|14/03/1977⟧,⟦HEALTH_INSURANCE|GD4797970080028⟧,Chuc nang gan AST ALT,⟦NEG:product_code|MX813-A⟧,⟦NEG:non_dob_date|10/09/2026⟧,Cho lay lai,Mau vo hong cau; de nghi lay lai mau\n4,⟦NEG:ref_id|077209600733⟧,⟦OTHER_ID|BN62256758⟧,⟦PERSON|Huynh Tran⟧,⟦DATE_OF_BIRTH|14/03/1977⟧,⟦HEALTH_INSURANCE|GD4797970080028⟧,Tong phan tich nuoc tieu,⟦NEG:product_code|UA206-B⟧,⟦NEG:non_dob_date|10/09/2026⟧,Cho lay lai,Mau khong du the tich; da bao dieu duong\n5,⟦NEG:ref_id|077209600733⟧,⟦OTHER_ID|BN62256758⟧,⟦PERSON|Huynh Tran⟧,⟦DATE_OF_BIRTH|14/03/1977⟧,⟦HEALTH_INSURANCE|GD4797970080028⟧,Bo mo mau,⟦NEG:product_code|MX813-A⟧,⟦NEG:non_dob_date|11/09/2026⟧,Chua chay,Cho mau moi cung dot voi chuc nang gan",
+    "attrs": [],
+    "persona": null
+  }
+]}

@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000254",
+      "persona_id": null,
+      "tagged_text": "{\n  \"Đơn vị vận chuyển\": \"⟦NEG:provider_org|Bưu điện Việt Nam⟧\",\n  \"Mã gói\": \"⟦NEG:product_code|GOI482-A⟧\",\n  \"Bảng cước\": [{\"Khu vực\": \"⟦NEG:place_name|Tây Bắc⟧\", \"Khối lượng kiện\": \"Từ 800 đến 1.000 kg\", \"Cước trọn kiện\": \"⟦NEG:amount|10.200.000 VND⟧\"}],\n  \"Ví dụ tra cước\": {\"Mã hội viên\": \"⟦NEG:ref_id|071898407⟧\", \"Số hợp đồng\": \"⟦NEG:ref_id|0771038332⟧\"}\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000256",
+      "persona_id": "p-01107",
+      "tagged_text": "Mình đã điền bản nháp theo thông tin bạn gửi. Here’s a preview of your student visa application:\n\nFull name: ⟦PERSON|Nguyen The Khac Vinh⟧\nPassport number: ⟦PASSPORT|P9411691⟧\nDOB (DD/MM/YYYY): ⟦DATE_OF_BIRTH|24/10/2001⟧\nNationality: ⟦NATIONALITY|Việt Nam⟧\nPermanent address: ⟦ADDRESS|số 72 đường Vườn Cam, phường Nùng Trí Cao, tỉnh Cao Bằng⟧\nEmail: ⟦EMAIL|vinhnguyen01@gmail.com⟧\nApplication reference: ⟦NEG:ref_id|HD2026898509⟧\n\nNếu biểu mẫu tách riêng ô Province, bạn chọn ⟦NEG:place_name|Cao Bằng⟧ ở ô đó. Before you submit, please check that the spelling and order of your name match your passport.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000258",
+      "persona_id": "p-00089",
+      "tagged_text": "Chu de: Hoi lich nhan bang hang B\n\nAnh chi oi, em vua thi dau hang B, tra tren mang thay hien ⟦DRIVER_LICENSE#a|7512 **** 4956⟧. Em da dong ⟦NEG:amount|535.000d⟧ roi, tam bao lau thi em len trung tam lay bang duoc a?\n\n⟦PERSON|Nguyen Hoai⟧ (⟦DATE_OF_BIRTH|23/08/1995⟧)",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "751247724956"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

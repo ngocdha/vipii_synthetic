@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000230",
+      "persona_id": "p-01894",
+      "tagged_text": "THƯ CẢNH BÁO VỀ VIỆC BÀY BÁN HÀNG GIẢ\nKính gửi: ⟦PERSON|PHẠM BÍCH HIỀN⟧\nThông tin đối chiếu theo hồ sơ gian hàng: ⟦NATIONAL_ID+TAX_CODE|045188079810⟧\n\nNgày ⟦NEG:non_dob_date|27/06/2026⟧, chúng tôi đã nhận được chiếc túi đặt mua từ gian hàng của bà trên ⟦NEG:provider_org|Shopee⟧, mã tham chiếu thanh toán ⟦NEG:ref_id|5875109684338706⟧. Sau khi kiểm tra tem và đối chiếu với mẫu lưu, chủ sở hữu nhãn hiệu xác nhận chiếc túi này là hàng giả. Ảnh chụp tem trên sản phẩm được gửi kèm để bà đối chiếu.\n\nThay mặt chủ sở hữu nhãn hiệu, tôi đề nghị bà ngừng bán mẫu túi này và gỡ các tin đăng liên quan. Vui lòng phản hồi qua mục trao đổi của sàn trong ba ngày làm việc kể từ khi nhận thư.\n\n⟦JOB_TITLE|Luật sư⟧ đại diện\n⟦PERSON|TRƯƠNG HẢI UYÊN⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000232",
+      "persona_id": "p-00101",
+      "tagged_text": "⟦PERSON|Giao⟧ oi, chi gui anh dang ky xe cap nam ⟦NEG:non_dob_date|2014⟧ ne, bien xe ⟦LICENSE_PLATE|30H-688.61⟧ nha.\nSo cu tren giay voi so cc gio chi dang dung ne: ⟦OLD_NATIONAL_ID|212.253.326⟧/⟦NATIONAL_ID|001.194.905.362⟧. Sang ⟦NEG:non_dob_date|04/07/2026⟧ minh gap nhau di sang ten nhe em.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000234",
+      "persona_id": "p-01454",
+      "tagged_text": "Chủ đề: Bàn giao thông tin kết nối vận chuyển theo yêu cầu ⟦NEG:ref_id|YC2026393643⟧\n\nKính gửi Quý cửa hàng,\n\nTheo đề nghị kết nối gian hàng trên ⟦NEG:provider_org|Shopee⟧ với hệ thống vận chuyển, chúng tôi xin bàn giao thông tin cấu hình như sau:\n\nMã cửa hàng: ⟦OTHER_ID#a|CH7M4L8⟧\nKhóa API: ⟦SECRET:api_key|dpk_SXvdORKDIsOsfxSYi9Py12xQ⟧\nĐầu mối kỹ thuật: ⟦PERSON|Võ Gia Quốc⟧ <⟦EMAIL|quoc.vo33@gmail.com⟧>\nSố điện thoại liên hệ / mã vận đơn thử: ⟦PHONE|+84 873 923 856⟧ / ⟦NEG:ref_id|0831050092⟧\n\nSau khi lưu cấu hình, Quý cửa hàng vui lòng tra cứu vận đơn thử và xác nhận qua thư này nếu đã nhận được trạng thái giao hàng. Khi phản hồi, xin không trích dẫn lại khóa API.\n\nTrân trọng.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

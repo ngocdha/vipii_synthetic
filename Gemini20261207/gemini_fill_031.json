@@ -1,0 +1,76 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000389",
+      "persona_id": "p-00060",
+      "tagged_text": "nguoi nhan: ho tro ung dung dinh danh dien tu - ⟦NEG:provider_org|bo cong an⟧\ntieu de: phan anh giay phep lai xe va giay dang ky xe khong hien tren ung dung\n\nchao anh chi ben ho tro a,\n\nluc nay em goi tong dai ⟦NEG:hotline|18007363⟧ mai khong duoc nen viet thu nay nho anh chi kiem tra giup em voi nha. em da tich hop giay phep lai xe voi giay dang ky xe tren ung dung dinh danh dien tu roi, he thong bao duyet ma mo ra chang thay hien gi het a.\n\nthong tin cua em nhu sau: ho va ten ⟦PERSON|vu lan duong⟧, so dinh danh ca nhan va so giay phep lai xe la ⟦NATIONAL_ID|0961 9052 5036⟧/⟦DRIVER_LICENSE|0112 5454 9951⟧, bien so xe la ⟦LICENSE_PLATE|40-h4 648.60⟧. ma ho so tich hop tren cong dich vu cong la ⟦NEG:ref_id|012312209007⟧, nho ben minh xem giup ⟦NEG:provider_org|cuc canh sat giao thong⟧ da dong bo du lieu chua nhe. em cam on nhieu a!\n\nthan gui,\n⟦PERSON|vu lan duong⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000392",
+      "persona_id": "p-01941",
+      "tagged_text": "Mng ơi cho mik hỏi chút vs ạ mik đg làm cái form đăng ký GPLX quốc tế online để sắp tới bay wa nước ngoài á mà sao submit hoài ko đc z, tới đoạn thanh toán lệ phí ⟦NEG:amount|111k⟧ là web cứ báo lỗi hoài lun hok bít bị sao nữa. Mik gửi thông tin nhờ bên hỗ trợ check giúp mik vs nha: ten ⟦PERSON|Hoang Bao Nguyet⟧, SN ⟦DATE_OF_BIRTH|14/09/1995⟧, GPLX ⟦DRIVER_LICENSE|0111-6336-8878⟧, HC ⟦PASSPORT|B7258328⟧. Hom nay ⟦NEG:non_dob_date|18/05/2026⟧ mik can nop som de kip lich bay nen nho ad kiem tra nhanh gium mik nha, co j thieu file scan thi nhan lai de mik bo sung lun ne, cam on nhiu a",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000395",
+      "persona_id": null,
+      "tagged_text": "Residential electricity bills issued by ⟦NEG:provider_org|Tập đoàn Điện lực Việt Nam⟧ (⟦NEG:provider_org|EVN⟧) are calculated using a progressive six-tier tariff structure. Under this method, consumption is divided into fixed kilowatt-hour blocks, and each successive tier carries a higher unit rate. For example, a monthly total of ⟦NEG:amount|569,000 VND⟧ on a statement dated ⟦NEG:non_dob_date|26/09/2026⟧ reflects the sum of charges across each tier plus value-added tax.\n\nEven when total monthly usage is identical, billed amounts may differ between months for three main reasons:\n1. Billing cycle length: A 31-day cycle has different tier thresholds from a 28-day cycle because quotas are prorated by the meter-reading interval.\n2. Tariff adjustments: Official retail price revisions take effect on scheduled dates, altering per-tier rates mid-cycle.\n3. Tax changes: Temporary VAT rate changes directly affect the final payable sum.\n\nTo verify your statement, locate the contract number (for example, ⟦NEG:ref_id|0355353055⟧) and the internal file number (such as ⟦NEG:ref_id|325019421⟧) in the header section, then cross-check each tier against the published rate schedule.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000398",
+      "persona_id": "p-00759",
+      "tagged_text": "tieu de ticket: yeu cau sao luc ho so benh an\nngay tao: ⟦NEG:non_dob_date|28/05/2026⟧\ndon vi tiep nhan: phong ke hoach tong hop - ⟦NEG:provider_org|benh vien huu nghi viet tiep⟧\n\nkinh gui quy benh vien,\n\ntoi ten la ⟦PERSON|quang bao nguyet⟧ (cccd: ⟦NATIONAL_ID|064192793715⟧, bhyt: ⟦HEALTH_INSURANCE|gd4313117253559⟧, sdt: ⟦PHONE|+84 367 074 353⟧, d/c: ⟦ADDRESS|so 142 ngach 71/38 pho da nang, phuong dang giang, quan ngo quyen, tp. hai phong⟧). toi gui ticket nay tren portal kinh de nghi quy benh vien ho tro sao luc tom tat ho so benh an cua me ruot toi la ba ⟦PERSON|pham thi vy⟧ (ns: ⟦DATE_OF_BIRTH|20/02/1968⟧, cccd: ⟦NATIONAL_ID#a|026168***965⟧, bhyt: ⟦HEALTH_INSURANCE|dn4313175057307⟧).\n\nme toi truoc day dieu tri noi tru tai khoa noi tong hop do ⟦HEALTH|ung thu phoi giai doan 4⟧ va ⟦HEALTH|suy ho hap cap⟧, hien ba da qua doi. gia dinh can ban sao ho so de bo sung thu tuc claim tai ⟦NEG:provider_org|bao viet nhan tho⟧. toi da dinh kem file scan giay chung tu va giay khai sinh chung minh quan he, mong quy benh vien som xem xet va phan hoi.\n\ntran trong cam on,\n⟦PERSON|quang bao nguyet⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "026168371965"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000401",
+      "persona_id": "p-00255",
+      "tagged_text": "Chào team kế toán, mình gửi thông tin đăng ký người phụ thuộc trước deadline ⟦NEG:non_dob_date|23/07/2026⟧ để team update hồ sơ: MST cá nhân (CCCD) của mình là ⟦NATIONAL_ID+TAX_CODE|0140.8105.9853⟧, NS ⟦DATE_OF_BIRTH|18/05/1981⟧. Thông tin con: ⟦PERSON|Bùi Thị Hường⟧, NS ⟦DATE_OF_BIRTH|22/07/2014⟧, CCCD ⟦NATIONAL_ID|0793.1468.4100⟧. Cảm ơn team.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000404",
+      "persona_id": "p-00993",
+      "tagged_text": "{\n  \"loai_ho_so\": \"Hợp đồng đặt cọc mua căn hộ\",\n  \"ma_san_pham\": \"⟦NEG:product_code|ST977N⟧\",\n  \"ho_va_ten\": \"⟦PERSON|Nguyen Van Trung⟧\",\n  \"so_ho_chieu\": \"⟦PASSPORT|E86757154⟧\",\n  \"dia_chi_thu_dien_tu\": \"⟦EMAIL|vtrung.nguyen@yahoo.com.vn⟧\",\n  \"so_tai_khoan\": \"⟦BANK_ACCOUNT|5332 8599 2921⟧\",\n  \"ngan_hang\": \"⟦NEG:provider_org|Ngân hàng VietinBank⟧\",\n  \"nguoi_moi_gioi\": \"⟦PERSON|Phạm Hoài Diệu⟧\",\n  \"ghi_chu\": \"Khách mua căn hộ chuyển khoản đặt cọc, môi giới đã gửi bản quét qua thư điện tử.\"\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000407",
+      "persona_id": "p-00648",
+      "tagged_text": "MỤC_1,MỤC_2,MỤC_3,MỤC_4,MỤC_5,MỤC_6,MỤC_7,GHI_CHÚ\n⟦NEG:ref_id|TK2026270696⟧,⟦PERSON|NGUYỄN SỸ SANG⟧,⟦OLD_NATIONAL_ID|109191454⟧,ngày cấp ⟦NEG:non_dob_date|16/04/2003⟧,nhóm 1 ⟦CARD_NUMBER#a|97043206⟧,nhóm 2 ⟦CARD_NUMBER#a|44357776⟧,⟦EMAIL|nguyen.sang.93@gmail.com⟧,Bản quét hồ sơ cũ chờ đối chiếu chuyển đổi dữ liệu mới",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "9704320644357776"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000414",
+      "persona_id": "p-00052",
+      "tagged_text": "chi oi cho em nho ben nhan su chut a, em nghi viec tu dau thang ma gio dang can chot so bao hiem xa hoi de kip nop ho so tro cap that nghiep truoc ngay ⟦NEG:non_dob_date|26/09/2026⟧ nay a. hom qua em da chuyen khoan ⟦NEG:amount|976.000d⟧ tien mua lai chiec ban phim va chuot cu ben phong hanh chinh nen phan ban giao do dung xem nhu xong het roi chi nha. phan thong tin chuyen tien va dia chi thu dien tu ca nhan thi de em gui bo sung sau khi ben minh xac nhan lich tra giay to, gio em gui truoc de chi tien tra cuu giup em nha: ⟦NATIONAL_ID+SOCIAL_INSURANCE|0790-8908-5367⟧. mong chi som kiem tra roi nhan lai cho em biet tien do voi nhe, em cam on chi nhieu a!",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

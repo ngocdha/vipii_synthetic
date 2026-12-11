@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000086",
+      "persona_id": "p-00935",
+      "tagged_text": "tiệm: chị đặt xe tự lái trên ứng dụng hả? cho e xin số trên bằng lái, số căn cước với số để alo nha\nkhách: bằng e nè ⟦DRIVER_LICENSE|3612 5968 9800⟧, hai so kia e gui rieng nha\ntiệm: dạ xe giao chị biển ⟦LICENSE_PLATE|18-h6 946.27⟧, phí giao ⟦NEG:amount|85k⟧ ạ",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000088",
+      "persona_id": "p-01348",
+      "tagged_text": "Ở mục “Xe chuyển nhượng”, mình đọc được ⟦LICENSE_PLATE|47E231966⟧. The draft has separate sections for “BÊN BÁN” and “bên mua”, but the pasted text stops before the signature page. Trong phụ lục, ⟦NEG:product_code|KM221-A⟧ là mã bộ thảm và ⟦NEG:amount|522k⟧ là giá của bộ thảm, không phải giá bán xe. Check the main contract for the agreed sale price. Mình chưa thể xác nhận hồ sơ đã đủ để sang tên; bạn có thể gửi thêm trang cuối, che thông tin cá nhân và chữ ký, để mình xem còn mục nào bỏ trống không nhé.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000090",
+      "persona_id": null,
+      "tagged_text": "Mik goi API gui mail xac nhan trong vong lap, cu moi lan gui lai phai doi lau qa. Coi dum mk doan Python nay toi uu sao dc nha\n```python\napi.gui_thu(api_key=\"⟦SECRET:api_key|vtk_live_ghAjmOvr0gdvMd7lDFO4yWgt9zWRyIsr8OlSisvo⟧\", smtp_pass=\"⟦SECRET:password|Sontra@9430⟧\", to=\"⟦NEG:placeholder|[EMAIL]⟧\", so_hd=\"⟦NEG:ref_id|0875998923⟧\", ngay_ky=\"⟦NEG:non_dob_date|25/10/2019⟧\", ma_sp=\"⟦NEG:product_code|SP083N⟧\")\n```",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

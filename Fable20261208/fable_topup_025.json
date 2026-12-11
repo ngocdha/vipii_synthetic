@@ -1,0 +1,16 @@
+{"records": [
+  {
+    "axis_card_id": "ac-topup-test-000116",
+    "persona_id": null,
+    "tagged_text": "{\n  \"muc\": \"loi\",\n  \"dich_vu\": \"tinh-cuoc-dong-bo-cdr\",\n  \"build\": \"⟦NEG:product_code|8.17.14.166⟧\",\n  \"thoi_gian\": \"⟦NEG:non_dob_date|2026-02-25 03:14:07⟧\",\n  \"ts_ms\": ⟦NEG:non_dob_date|1740092768548⟧,\n  \"ma_lo\": \"⟦NEG:ref_id|024202423917⟧\",\n  \"trace_id\": \"⟦NEG:ref_id|46c4d80749b4dca0c2992d500a79161f04ee3f2e⟧\",\n  \"dc_nguon\": \"dc-hn-01\",\n  \"dc_dich\": \"dc-hcm-02\",\n  \"goi_cuoc\": \"⟦NEG:product_code|sp320⟧\",\n  \"tep\": \"cdr_thoai_tong_hop_0300.dat.gz\",\n  \"so_ban_ghi_nguon\": 184502,\n  \"so_ban_ghi_dich\": 183977,\n  \"ma_loi\": \"e_cdr_4107\",\n  \"thong_bao\": \"dong bo tep du lieu cuoc goi giua hai trung tam du lieu that bai, ma bam tep tai dich khong khop voi nguon, lo da duoc dua vao hang doi thu lai\",\n  \"so_lan_thu\": 3,\n  \"thu_lai_sau_giay\": 600,\n  \"ghi_chu\": \"tep chi chua ban ghi tong hop theo goi cuoc, khong co so thue bao; neu thu lai lan 5 van loi thi chuyen doi van hanh tinh cuoc kiem tra duong truyen giua hai trung tam\"\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000121",
+    "persona_id": null,
+    "tagged_text": "# Log đồng bộ danh mục thuốc giữa HIS và cổng giám định, phòng CNTT gửi nhà cung cấp kiểm tra giúp lỗi ở bước đẩy danh mục.\n⟦NEG:non_dob_date|2026-05-23 01:30:02.114⟧ INFO  [dmthuoc-sync] khoi dong dich vu, version=⟦NEG:product_code|22.11.9.219⟧\n⟦NEG:non_dob_date|2026-05-23 01:30:02.371⟧ INFO  [dmthuoc-sync] tao lo dong bo batch_id=⟦NEG:ref_id|049208095419⟧ trace_id=⟦NEG:ref_id|3b252af37d6232d22328a2afebe79fec⟧\n⟦NEG:non_dob_date|2026-05-23 01:30:05.902⟧ INFO  [dmthuoc-sync] doc danh muc tu HIS: 2148 dong, 37 dong thay doi so voi lan truoc\n⟦NEG:non_dob_date|2026-05-23 01:30:09.455⟧ WARN  [dmthuoc-sync] ma danh muc ⟦NEG:product_code|ST084N⟧: don vi tinh khong khop voi cong giam dinh (HIS=vien, cong=lo)\n⟦NEG:non_dob_date|2026-05-23 01:30:14.020⟧ ERROR [dmthuoc-sync] day danh muc len cong giam dinh that bai, HTTP 504, thu lai lan 2/3\n⟦NEG:non_dob_date|2026-05-23 01:30:44.618⟧ ERROR [dmthuoc-sync] thu lai lan 3/3 that bai, dung lo ⟦NEG:ref_id|049208095419⟧, 36 dong da dong bo, 1 dong loi\n⟦NEG:non_dob_date|2026-05-23 01:30:44.731⟧ INFO  [dmthuoc-sync] len lich chay lai, next_run_ts_ms=⟦NEG:non_dob_date|1782094337658⟧\n# Ghi chú: lô này chỉ chứa mã danh mục và thông tin thuốc, không có dữ liệu người bệnh. Nhờ bên mình xem giúp bản ⟦NEG:product_code|22.11.9.219⟧ có lỗi quá thời gian chờ khi đẩy danh mục không.",
+    "attrs": [],
+    "persona": null
+  }
+]}

@@ -1,0 +1,65 @@
+{"records": [
+  {
+    "axis_card_id": "ac-topup-test-000072",
+    "persona_id": "p-01168",
+    "tagged_text": "Chào anh chị trung tâm dịch vụ việc làm, tôi muốn nộp hồ sơ hưởng trợ cấp thất nghiệp nên xin khai thông tin như sau. Họ tên: ⟦PERSON|Lê Phúc Hào⟧, sinh năm ⟦DATE_OF_BIRTH|1973⟧, mã số bảo hiểm xã hội ⟦SOCIAL_INSURANCE|1001431206⟧, số căn cước công dân ⟦NATIONAL_ID|093073622070⟧. Dia chi thuong tru ⟦ADDRESS|273 Hoang Lien, phuong Cam Duong, tinh Lao Cai⟧, so dien thoai ⟦PHONE|+84 776 622 744⟧. Truoc do toi lam ⟦JOB_TITLE|tho han⟧ o ⟦ORGANIZATION|Cong ty TNHH Co khi Thanh Dat⟧, cham dut hop dong tu ngay ⟦NEG:non_dob_date|16/01/2026⟧. Quê tôi ở ⟦NEG:place_name|Hậu Giang⟧ nhưng chuyển hộ khẩu ra đây lâu rồi, vậy tôi nộp tại trung tâm của tỉnh được không ạ? Cần bổ sung giấy tờ gì anh chị báo giúp tôi.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000074",
+    "persona_id": "p-01946",
+    "tagged_text": "{\n  \"id\": \"⟦NEG:ref_id|hd2026855059⟧\",\n  \"ref\": \"⟦NEG:ref_id|089301653783⟧\",\n  \"d\": \"⟦NEG:non_dob_date|02/11/2026⟧\",\n  \"note\": \"thay đổi đăng ký kinh doanh: đổi người đại diện theo pháp luật từ bà ⟦PERSON|vũ thị kiều⟧ sang bà ⟦PERSON|phạm thị mỹ⟧, văn phòng luật nộp thay theo ủy quyền, tra cứu trên cổng theo trường ref\",\n  \"org\": {\n    \"f1\": \"⟦ORGANIZATION|công ty cp truyền thông phúc khang gia⟧\",\n    \"f2\": \"⟦TAX_CODE#a|4092568171⟧\",\n    \"f3\": \"⟦ADDRESS#b|số 28 ngõ 183 nguyễn phong sắc, phường trung hòa, quận cầu giấy, hà nội⟧\"\n  },\n  \"new\": {\n    \"f1\": \"⟦PERSON|phạm thị mỹ⟧\",\n    \"f2\": \"⟦JOB_TITLE|giám đốc⟧\",\n    \"f3\": \"⟦NATIONAL_ID+TAX_CODE|082169154855⟧\",\n    \"f4\": \"⟦ADDRESS|số 215 đường bế văn đàn, phường sông hiến, thành phố cao bằng, tỉnh cao bằng⟧\",\n    \"f5\": \"⟦EMAIL|my.pt@truyenthongphuckha.com.vn⟧\",\n    \"f6\": \"⟦USERNAME|bemy69⟧\"\n  },\n  \"old\": {\n    \"f1\": \"⟦PERSON|vũ thị kiều⟧\",\n    \"f3\": \"⟦NATIONAL_ID|014171933496⟧\",\n    \"f4\": \"⟦ADDRESS|số 45 đường điện biên, phường tô hiệu, thành phố sơn la, tỉnh sơn la⟧\",\n    \"f5\": \"⟦EMAIL|vutkieu29@proton.me⟧\"\n  }\n}",
+    "attrs": [
+      {"ref": "a", "form": "complete", "disclosed": true, "owner": "org", "normalized": null},
+      {"ref": "b", "form": "complete", "disclosed": true, "owner": "org", "normalized": null}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000075",
+    "persona_id": "p-00285",
+    "tagged_text": "Book giúp e tour ⟦NEG:place_name|Hàn Quốc⟧, passport e nè ⟦PASSPORT|B9800157⟧, deposit just charge thẻ ⟦CARD_NUMBER|2557 2687 8158 9821⟧, any issue call me ⟦PHONE|0337 343 626⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000076",
+    "persona_id": "p-01683",
+    "tagged_text": "e đặt lịch đăng kiểm onl r mà hok thấy tn xác nhận j hết\nxe vs số e nè ⟦LICENSE_PLATE|36-V6 990.18⟧/⟦PHONE|0356.834.783⟧, chu xe ⟦PERSON|Pham Thi Thuy⟧, o ⟦ADDRESS|thon Trung, thi tran But Son, huyen Hoang Hoa, tinh Thanh Hoa⟧\nhẹn ngày ⟦NEG:non_dob_date|15/10/2026⟧ nha, nhắc lịch nt số đó giúp e",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000077",
+    "persona_id": "p-00806",
+    "tagged_text": "khách: app báo lỗi thanh toán hoài z shop, mk đặt xe nhận ⟦NEG:non_dob_date|02/06/2026⟧ mà ko cọc dc\ncskh: dạ a gửi thông tin e check giúp nha\nkhách: ⟦PERSON|mạnh anh⟧, ⟦DATE_OF_BIRTH|08/02/1994⟧, ⟦CARD_NUMBER|4520939426793180⟧/⟦PHONE|0945289611⟧ nè, bằng lái mk chụp gửi sau nha\ncskh: ok a, e giữ cọc r nha",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000079",
+    "persona_id": "p-00764",
+    "tagged_text": "STT,Họ và tên,Giá trị điều chỉnh,Đối chiếu,Chênh lệch,Chứng từ\n1,⟦PERSON|Trần Gia Kiên⟧,⟦NATIONAL_ID+SOCIAL_INSURANCE|001078291283⟧,⟦NATIONAL_ID|001078291283⟧,⟦NEG:amount|518k⟧,⟦NEG:ref_id|056184782035⟧\n2,⟦PERSON|Vũ Phúc Đông⟧,⟦SOCIAL_INSURANCE|3873503877⟧,⟦NATIONAL_ID|010 095 860 018⟧,⟦NEG:amount|518k⟧,⟦NEG:ref_id|056184782035⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000080",
+    "persona_id": "p-01603",
+    "tagged_text": "2026-12-03 09:14:22 info chat_in số phiếu ⟦NEG:ref_id|065135295⟧ địa chỉ ip ⟦IP_ADDRESS|116.188.3.22⟧ hợp đồng ⟦NEG:ref_id|hd2026145506⟧\n2026-12-03 09:14:25 info nội dung: \"không kích hoạt được smart otp, số điện thoại/số căn cước công dân: ⟦PHONE|0566979030⟧/⟦NATIONAL_ID|079177850163⟧, mã pin vừa đặt ⟦SECRET:pin|568620⟧\"\n2026-12-03 09:15:02 warn otp ⟦SECRET:otp|810849⟧ gửi số điện thoại đuôi ⟦PHONE#a|9030⟧ hết hạn",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "+84566979030"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000081",
+    "persona_id": "p-00542",
+    "tagged_text": "Danh sach nguoi lao dong dong BHXH bat buoc truoc khi xuat canh\n(don hang Nhat Ban, dot thang 12/2026)\n\nPhong hanh chinh nhan su lap list nay de doi chieu voi co quan BHXH truoc deadline xuat canh. Muc dong tam tinh moi nguoi ⟦NEG:amount|765k⟧/thang, cong ty nop thay qua ⟦NEG:provider_org|Vietcombank⟧, ma giao dich ⟦NEG:ref_id|093133979480⟧.\n\n1. ⟦PERSON|Nghiem Ngoc Mai⟧ - HC: ⟦PASSPORT|B4177214⟧ - BHXH: ⟦SOCIAL_INSURANCE|2239 984 933⟧\n2. ⟦PERSON|Nguyen Khanh Duong⟧ - BHXH: ⟦SOCIAL_INSURANCE|7973 448 683⟧ - HC: dang cho cap doi, bo sung sau\n\nGhi chu: HC duoi ⟦PASSPORT#a|7214⟧ cua chi ⟦PERSON|Mai⟧ con han den 2031, da check ban scan. Nguoi lao dong kiem tra lai thong tin, neu sai thi bao phong nhan su qua email truoc khi chot file.",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "B4177214"}
+    ],
+    "persona": null
+  }
+]}

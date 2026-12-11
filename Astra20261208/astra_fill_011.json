@@ -1,0 +1,28 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000050",
+      "persona_id": "p-00192",
+      "tagged_text": "Section,Field,Recorded value,Remarks\nRegistration,Applicant name,⟦PERSON|Đỗ Công Long⟧,Identity card presented at the ward police office.\nRegistration,Residential address,\"⟦ADDRESS|172 Bùi Thị Xuân, phường Lâm Viên - Đà Lạt, tỉnh Lâm Đồng⟧\",Residence confirmed within the jurisdiction of this office.\nVehicle transfer,Place of purchase,⟦NEG:place_name|Long An⟧,As stated on the sale invoice.\nVehicle transfer,Registration plate,⟦LICENSE_PLATE|49-L7 443.31⟧,The plate on the vehicle matches the transfer papers.\nInvoice extract,Accessory SKU,⟦NEG:product_code|18H74958⟧,Rear luggage rack listed separately on the sale invoice.\nInvoice extract,Accessory price,⟦NEG:amount|932.000đ⟧,Invoice amount for the rack only; not a registration fee.\nLicence exchange,Driving licence number (first six digits),⟦DRIVER_LICENSE#a|680.155⟧,Transcribed from the licence presented for exchange.\nLicence exchange,Driving licence number (last six digits),⟦DRIVER_LICENSE#a|587.722⟧,Checked against the same original.\nCollection receipt,Driving licence number ending,⟦DRIVER_LICENSE#b|7722⟧,Only the final four digits appear on the applicant's copy.",
+      "attrs": [
+        {"ref": "a", "form": "split", "disclosed": true, "owner": "person", "normalized": "680155587722"},
+        {"ref": "b", "form": "partial", "disclosed": true, "owner": "person", "normalized": "680155587722"}
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000052",
+      "persona_id": "p-01243",
+      "tagged_text": "INFO ticket=⟦NEG:ref_id|TK2026324990⟧ IP=⟦IP_ADDRESS|113.117.14.27⟧ | Khách gọi tổng đài qua ứng dụng, báo mất thẻ ghi nợ.\nINFO | Đã đối chiếu số thẻ và HSD ⟦SECRET:card_expiry|10/31⟧.\nWARN | Khách vẫn đọc PIN ⟦SECRET:pin|6807⟧ dù đã được nhắc không cung cấp.\nINFO | Đã khóa thẻ. Mã kho phôi cấp lại: ⟦NEG:product_code|48H9138⟧.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000054",
+      "persona_id": null,
+      "tagged_text": "Tiêu đề: Mã cửa mới và lịch vệ sinh phòng sinh hoạt chung\n\nKính gửi quý cư dân,\n\nBan quản lý đã thay bàn phím ở cửa phòng sinh hoạt chung. Mã PIN mới là ⟦SECRET:pin|7351⟧. Sau khi nhập mã, quý cư dân vui lòng chờ đèn chuyển xanh rồi mới kéo cửa. Nếu cửa vẫn khoong mở, xin gọi tổng đài ⟦NEG:hotline|18007317⟧ để được hỗ trợ.\n\nSáng ⟦NEG:non_dob_date|13/02/2026⟧, phòng sẽ tạm đóng để tổ vệ sinh lau sàn và làm sạch bàn ghế. Quý cư dân có thể sử dụng phòng trở lại vào buổi chiều.\n\nBan quản lý gửi kèm biên lai thanh toán tiền thay bàn phím, mã giao dịch ⟦NEG:ref_id|011219993944⟧. Bản giấy được lưu trong hồ sơ số ⟦NEG:ref_id|134806047⟧ để cư dân tiện đối chiếu.\n\nTrân trọng,\nBan quản lý chung cư",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

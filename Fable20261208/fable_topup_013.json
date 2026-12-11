@@ -1,0 +1,58 @@
+{"records": [
+  {
+    "axis_card_id": "ac-topup-test-000028",
+    "persona_id": "p-01076",
+    "tagged_text": "Chào anh chị phòng nhân sự, tôi là ⟦PERSON|Trịnh Văn Định⟧, NS ⟦DATE_OF_BIRTH|14/08/1976⟧, quê Sơn La, xin ứng tuyển vị trí tài xế xe tải đường dài của ⟦NEG:provider_org|Công ty Vận tải Tân Đạt⟧ theo tin tuyển dụng đăng tuần trước. Tôi gửi thông tin để anh chị làm hồ sơ: GPLX hạng C số ⟦DRIVER_LICENSE|1401-8369-5014⟧, cấp đổi ngày ⟦NEG:non_dob_date|25/02/2026⟧. Mã BHXH của tôi ở công ty cũ là ⟦SOCIAL_INSURANCE|145-647-0077⟧, nhờ anh chị đối chiếu giúp quá trình đóng bảo hiểm, tôi tra trên ⟦NEG:provider_org|VssID⟧ thì thấy đã đóng hơn 11 năm. SĐT tôi vừa đổi sim nên chiều nay sẽ nhắn lại sau. Hồ sơ còn thiếu giấy tờ gì anh chị báo để tôi bổ sung, xin cảm ơn.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000034",
+    "persona_id": "p-01048",
+    "tagged_text": "{\n  \"hệ_thống\": \"his ⟦NEG:provider_org|bệnh viện đa khoa đống đa⟧\",\n  \"sự_kiện\": \"lỗi đồng bộ dữ liệu giám định bảo hiểm y tế\",\n  \"cổng_tiếp_nhận\": \"⟦NEG:provider_org|cổng giám định bảo hiểm xã hội việt nam⟧\",\n  \"thời_điểm_gửi\": \"⟦NEG:non_dob_date|16/11/2026⟧ 17:42:08\",\n  \"mã_lô\": \"⟦NEG:ref_id|gd-2026-11-00418⟧\",\n  \"số_lượt_bị_từ_chối\": 2,\n  \"lượt_khám_bị_từ_chối\": [\n    {\n      \"mã_bệnh_nhân\": \"⟦OTHER_ID|bn94680772⟧\",\n      \"họ_và_tên\": \"⟦PERSON|lê văn trí⟧\",\n      \"mã_thẻ_bảo_hiểm_y_tế\": \"⟦HEALTH_INSURANCE|ht3010191043666⟧\",\n      \"tên_đăng_nhập_cổng_bệnh_nhân\": \"⟦USERNAME|letri.1967⟧\",\n      \"thư_điện_tử\": \"⟦EMAIL|trii67@icloud.com⟧\",\n      \"lý_do_từ_chối\": \"thẻ chưa được gia hạn trên cổng, cần kiểm tra lại hạn sử dụng\"\n    },\n    {\n      \"mã_bệnh_nhân\": \"⟦OTHER_ID|bn94713058⟧\",\n      \"họ_và_tên\": \"⟦PERSON|trần thị thu⟧\",\n      \"ngày_tháng_năm_sinh\": \"⟦DATE_OF_BIRTH|22/06/1987⟧\",\n      \"mã_thẻ_bảo_hiểm_y_tế\": \"⟦HEALTH_INSURANCE|gd4010194389348⟧\",\n      \"tên_đăng_nhập_cổng_bệnh_nhân\": \"⟦USERNAME|thu8791⟧\",\n      \"thư_điện_tử\": \"⟦EMAIL|thuu87@outlook.com⟧\",\n      \"lý_do_từ_chối\": \"ngày sinh trên thẻ không khớp với hồ sơ khám\"\n    }\n  ],\n  \"ghi_chú\": \"đã gửi thông báo cho người bệnh, chờ gửi lại sau khi sửa\"\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000036",
+    "persona_id": "p-00291",
+    "tagged_text": "Phiếu đăng ký thẻ gửi xe tháng\nLoại xe: Xe máy\nBiển số xe: ⟦LICENSE_PLATE|77H179603⟧\nMàu xe: Đen\nPhí gửi xe tháng: ⟦NEG:amount|138.000đ⟧\nGiấy đăng ký xe: Bảo vệ đã chụp ảnh lưu hồ sơ\nThời hạn thẻ: 01 tháng, gia hạn tại quầy lễ tân",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000038",
+    "persona_id": "p-01327",
+    "tagged_text": "I have tidied the English wording of your lease summary and kept every detail exactly as you supplied it.\n\n**Parties**\n- Lessor: Ms. ⟦PERSON|Châu Lan Huế⟧ (⟦NATIONAL_ID|0011 8853 3894⟧), owner of the apartment.\n- Lessee: Mr. ⟦PERSON|Khổng Văn Đông⟧ (⟦NATIONAL_ID|012059635355⟧).\n\n**Key terms**\n1. The lease runs for twelve months from ⟦NEG:non_dob_date|21/05/2026⟧ and may be renewed by written agreement.\n2. The Lessee pays a deposit equal to two months' rent on signing. It is refunded within fifteen days after handover, less any unpaid charges.\n3. Rent is transferred monthly to the Lessor's bank account; you have not given me its number, so I left that line blank.\n4. The building service fee of ⟦NEG:amount|372k⟧ per month is borne by the Lessee. In the final version I recommend writing it out in full as ⟦NEG:amount|VND 372,000⟧.\n5. Ms. ⟦PERSON|Huế⟧ files the rental income declaration herself under ⟦TAX_CODE|8315128801⟧.\n\nPlease confirm whether Mr. ⟦PERSON|Đông⟧ will sign in person, and I will add the signature block.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000039",
+    "persona_id": "p-01748",
+    "tagged_text": "ba ơi giấy ủy quyền ghi tên ba ⟦PERSON|phạm văn lộc⟧, mã bhxh ⟦SOCIAL_INSURANCE|8011 918 081⟧ đúng hok z\nng nhận thay là con ⟦PERSON|phạm nhật xuân thịnh⟧ nè, cccd 2 cha con vs stk ba gửi sau nha\nphí công chứng ⟦NEG:amount|781k⟧, mã kh bên vp là ⟦NEG:ref_id|121738390⟧ nha ba",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000040",
+    "persona_id": "p-00933",
+    "tagged_text": "Khách: Shop oi e ⟦PERSON|Thuong⟧ ne, app bao loi thanh toan hoai, don ⟦NEG:ref_id|YC2026639253⟧ do. Bằng lái e nè ⟦DRIVER_LICENSE|3832-2410-5085⟧\nCSKH: Dạ em nhận rồi ạ. Chị cho em xin mã khách hàng với thẻ để giữ cọc nha.\nKhách: Ma kh ⟦NEG:ref_id|243807434⟧, thẻ e ⟦CARD_NUMBER|4336-6563-4107-2953⟧ hết hạn ⟦SECRET:card_expiry|03/31⟧ nha",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000041",
+    "persona_id": "p-00463",
+    "tagged_text": "Tôi đã xem đoạn mã xử lý chuyển tiền và dữ liệu yêu cầu anh gửi. Lỗi nằm ở bước chuẩn hóa SĐT người gửi: hàm chỉ chấp nhận số bắt đầu bằng 0, trong khi dữ liệu thực tế gửi lên là SĐT ⟦PHONE|+84 835 893 278⟧, nên giao dịch bị từ chối trước khi kiểm tra mã OTP ⟦SECRET:otp|238919⟧.\n\nĐề xuất sửa:\n1. Bỏ tiền tố +84 hoặc 84, thêm số 0 rồi mới so khớp với hồ sơ ví.\n2. Không ghi nguyên văn email ⟦EMAIL|dongphan05@gmail.com⟧ và địa chỉ IP ⟦IP_ADDRESS|27.102.195.125⟧ của khách hàng ⟦PERSON|Phan Hồng Đông⟧ vào nhật ký lỗi; chỉ nên ghi mã giao dịch.\n3. Mã OTP chỉ có hiệu lực một lần, vì vậy cần xóa khỏi bộ nhớ ngay sau khi xác thực.\n\nLưu ý: dữ liệu anh dán vào là thông tin thật của khách hàng. Khi cần hỗ trợ lần sau, anh nên thay bằng giá trị giả định, ví dụ SĐT ⟦NEG:placeholder|+84xxxxxxxxx⟧, email ⟦NEG:placeholder|<email_khach_hang>⟧ và OTP ⟦NEG:placeholder|******⟧.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000043",
+    "persona_id": "p-00954",
+    "tagged_text": "Ticket ⟦NEG:ref_id|#48213⟧ - BHYT exemption request\nFrom: ⟦PERSON|Nguyen Ha Diep⟧ (⟦EMAIL|nguyen.diep.02@gmail.com⟧)\nHi phong CTSV, em da co the BHYT con han nen xin duoc waive khoan ⟦NEG:amount|580.000d⟧ in this semester's fee. Insurance card no.: ⟦HEALTH_INSURANCE|SV4010193102284⟧, DOB: ⟦DATE_OF_BIRTH|09/03/2002⟧. Please confirm giup em before deadline nhe. Thanks a lot!",
+    "attrs": [],
+    "persona": null
+  }
+]}

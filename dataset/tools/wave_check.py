@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Wave checks for the seed runs in dataset/seed/WAVE_PLAN.md (§4 and §6.4).
 
-    python3 dataset/tools/wave_check.py preflight [<first> <last> [FableYYYYMMDD]] [--plan=DIR]
-    python3 dataset/tools/wave_check.py check FableYYYYMMDD <first> <last> [--model=ID] [--plan=DIR]
-    python3 dataset/tools/wave_check.py merge FableYYYYMMDD <batch-number> <retry-round> [--plan=DIR]
+    python3 dataset/tools/wave_check.py preflight [<first> <last> [FableYYYYMMDD]] [--plan=DIR] [--batches=PREFIX]
+    python3 dataset/tools/wave_check.py check FableYYYYMMDD <first> <last> [--model=ID] [--plan=DIR] [--batches=PREFIX]
+    python3 dataset/tools/wave_check.py merge FableYYYYMMDD <batch-number> <retry-round> [--plan=DIR] [--batches=PREFIX]
 
 preflight  Seed A only. Confirms .claude/agents/fable-seed-generator.md exists and still carries the
            current rendered seed system prompt, and prints the launch prompt for each batch of a wave
@@ -22,7 +22,11 @@ The folder name picks the model: Fable* -> fable_NNN, claude-fable-5-2; Gemini* 
 gemini-4-neon; Astra* -> astra_NNN, gpt-6.2-astra. --plan names the plan directory that holds the
 batches/, cards.json, packs.json, assignments.json and personas.json of the batches: dataset/seed by
 default, dataset/seed/astra for an Astra folder. In a plan whose batch files are named
-<model>_fill_NNN.txt (dataset/fill), batch number 7 means <model>_fill_007. Standard library only;
+<model>_fill_NNN.txt (dataset/fill) or <model>_topup_NNN.txt (dataset/topup), batch number 7 means
+<model>_fill_007 or <model>_topup_007. --batches=gemini (or fable, astra) names another model's batch
+files, for a batch moved to the folder's model: `check Fable20261208 116 126 --batches=gemini` checks
+Fable's outputs Fable20261208/gemini_116.json-gemini_126.json of Seed B Wave 11 (WAVE_PLAN.md §6.6). The
+folder still picks the model and effort; --plan defaults to the batches' plan. Standard library only;
 `jsonschema` is used for the output schema when installed.
 """
 import json
@@ -48,6 +52,15 @@ def half_of(folder: Path):
     sys.exit(f"{folder.name}: folder name must start with Fable, Gemini or Astra")
 
 
+def batch_prefix(batches, prefix: str) -> str:
+    """The prefix of the batch files: --batches when a batch was moved to another model, else the folder's."""
+    if batches is None:
+        return prefix
+    if batches not in HALVES:
+        sys.exit(f"--batches={batches}: must be one of {', '.join(HALVES)}")
+    return batches
+
+
 def plan_dir(plan, prefix: str) -> Path:
     """The plan directory: --plan, else dataset/seed/astra for Astra and dataset/seed for the others."""
     if plan is None:
@@ -61,9 +74,13 @@ def plan_dir(plan, prefix: str) -> Path:
 
 
 def batch_name(plan: Path, prefix: str, n) -> str:
-    """fable_007 in the seed plans, fable_fill_007 in a plan whose batch files are named that way."""
-    fill = f"{prefix}_fill_{int(n):03d}"
-    return fill if (plan / "batches" / f"{fill}.txt").exists() else f"{prefix}_{int(n):03d}"
+    """fable_007 in the seed plans, fable_fill_007 or fable_topup_007 in a plan whose batch files are named
+    that way."""
+    for kind in ("fill", "topup"):
+        name = f"{prefix}_{kind}_{int(n):03d}"
+        if (plan / "batches" / f"{name}.txt").exists():
+            return name
+    return f"{prefix}_{int(n):03d}"
 
 
 def prompt_versions_of(plan: Path) -> Path:
@@ -189,7 +206,8 @@ def pack_fidelity_warnings(jsonl: Path, packs: dict):
     return out
 
 
-def check_batch(folder: Path, batch: str, model: str, plan: Path, persona_of: dict, planted: dict, packs: dict):
+def check_batch(folder: Path, batch: str, model: str, effort: str, plan: Path, persona_of: dict, planted: dict,
+                packs: dict):
     res = {"batch": batch, "integrity": [], "fatal": {}, "warnings": [], "pass": 0, "collisions": {}, "notes": None}
     notes = [folder / f"{batch}.notes.md", *sorted((folder / "retries").glob(f"{batch}_r*.notes.md"))]
     if notes[0].exists():  # the retry rounds' notes follow the first run's
@@ -222,7 +240,7 @@ def check_batch(folder: Path, batch: str, model: str, plan: Path, persona_of: di
 
     jsonl = folder / f"{batch}.jsonl"
     code, out, err = run(["convert", path, plan / "cards.json", jsonl, "--stage=seed", f"--model={model}",
-                          f"--effort={EFFORT[batch.split('_')[0]]}", f"--packs={plan / 'packs.json'}",
+                          f"--effort={effort}", f"--packs={plan / 'packs.json'}",
                           f"--assignments={plan / 'assignments.json'}",
                           f"--prompt_versions={prompt_versions_of(plan)}"])
     if code not in (0, 1) or "converted" not in out:
@@ -264,10 +282,11 @@ def check_batch(folder: Path, batch: str, model: str, plan: Path, persona_of: di
     return res
 
 
-def cmd_check(folder, first, last, model=None, plan=None):
+def cmd_check(folder, first, last, model=None, plan=None, batches=None):
     folder = Path(folder) if Path(folder).is_absolute() else WS / folder
-    prefix, default_model = half_of(folder)
+    gen, default_model = half_of(folder)  # the folder names the model that wrote the outputs
     model = model or default_model
+    prefix = batch_prefix(batches, gen)
     plan = plan_dir(plan, prefix)
     assign = json.loads((plan / "assignments.json").read_text(encoding="utf-8"))
     persona_of = {a["axis_card_id"]: a["persona_id"] for a in assign}
@@ -276,7 +295,7 @@ def cmd_check(folder, first, last, model=None, plan=None):
     planted = {a["axis_card_id"]: scenarios[a["scenario_id"]]["collision"] for a in assign
                if scenarios.get(a["scenario_id"], {}).get("collision")}
     names = [batch_name(plan, prefix, n) for n in range(int(first), int(last) + 1)]
-    results = [check_batch(folder, b, model, plan, persona_of, planted, packs) for b in names]
+    results = [check_batch(folder, b, model, EFFORT[gen], plan, persona_of, planted, packs) for b in names]
 
     print(f"== {folder.name} {names[0]}-{names[-1]}, model {model}, plan {plan.relative_to(WS)}")
     for r in results:
@@ -330,9 +349,9 @@ def cmd_check(folder, first, last, model=None, plan=None):
     return 1 if any(r["pass"] != r["total"] for r in results) else 0
 
 
-def cmd_merge(folder, number, round_, plan=None):
+def cmd_merge(folder, number, round_, plan=None, batches=None):
     folder = Path(folder) if Path(folder).is_absolute() else WS / folder
-    prefix, _ = half_of(folder)
+    prefix = batch_prefix(batches, half_of(folder)[0])
     plan = plan_dir(plan, prefix)
     batch = batch_name(plan, prefix, number)
     main_path = folder / f"{batch}.json"
@@ -356,7 +375,7 @@ def cmd_merge(folder, number, round_, plan=None):
     return 0
 
 
-def cmd_preflight(first=None, last=None, folder=None, plan=None):
+def cmd_preflight(first=None, last=None, folder=None, plan=None, batches=None):
     bad = 0
     rendered = (DS / "prompts" / "rendered" / "seed_system_prompt.txt").read_text(encoding="utf-8")
     if not AGENT.exists():
@@ -378,10 +397,11 @@ def cmd_preflight(first=None, last=None, folder=None, plan=None):
     if first is not None:
         from datetime import date
         folder = folder or f"Fable{date.today():%Y%m%d}"
-        plan = plan_dir(plan, "fable")
+        prefix = batch_prefix(batches, "fable")
+        plan = plan_dir(plan, prefix)
         print(f"\nLaunch prompts ({folder}/ and {folder}/retries/ must exist):")
         for n in range(int(first), int(last) + 1):
-            batch = batch_name(plan, "fable", n)
+            batch = batch_name(plan, prefix, n)
             if not (plan / "batches" / f"{batch}.txt").exists():
                 print(f"MISSING batch file {batch}.txt")
                 bad = 1
@@ -395,11 +415,11 @@ def main(argv):
     args = [a for a in argv[2:] if not a.startswith("--")]
     cmd = argv[1] if len(argv) > 1 else ""
     if cmd == "check" and len(args) == 3:
-        sys.exit(cmd_check(*args, model=opts.get("model"), plan=opts.get("plan")))
+        sys.exit(cmd_check(*args, model=opts.get("model"), plan=opts.get("plan"), batches=opts.get("batches")))
     if cmd == "merge" and len(args) == 3:
-        sys.exit(cmd_merge(*args, plan=opts.get("plan")))
+        sys.exit(cmd_merge(*args, plan=opts.get("plan"), batches=opts.get("batches")))
     if cmd == "preflight" and len(args) in (0, 2, 3):
-        sys.exit(cmd_preflight(*args, plan=opts.get("plan")))
+        sys.exit(cmd_preflight(*args, plan=opts.get("plan"), batches=opts.get("batches")))
     sys.exit(__doc__)
 
 

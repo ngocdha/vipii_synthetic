@@ -1,0 +1,29 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000206",
+      "persona_id": "p-00466",
+      "tagged_text": "GIẤY ỦY QUYỀN / POWER OF ATTORNEY\nBản dự thảo do ⟦NEG:provider_org|Văn phòng công chứng An Thư⟧ tại ⟦NEG:place_name|Hà Nội⟧ lập theo yêu cầu của bên ủy quyền.\n\nI. PRINCIPAL: Bà ⟦PERSON|NGUYỄN THỊ HÀ⟧, hiện định cư ở nước ngoài.\nPassport no.: ⟦PASSPORT|C 707 0151⟧; ID no.: ⟦NATIONAL_ID|062 174 069 164⟧; Nationality: ⟦NATIONALITY|Úc⟧.\nAddress in Viet Nam (as previously registered): ⟦ADDRESS|tổ 18, 44 Pác Bó, phường Sông Bằng, thành phố Cao Bằng, tỉnh Cao Bằng⟧.\n\nII. AUTHORIZED REPRESENTATIVE: Bà ⟦PERSON|NGUYEN KIM THAM⟧.\nPassport no.: ⟦PASSPORT|E 7438 6579⟧; ID no.: ⟦NATIONAL_ID|031 307 872 269⟧; Nationality: ⟦NATIONALITY|Việt Nam⟧.\nAddress as previously registered: ⟦ADDRESS|P.204 tòa C4, số 236 Chợ Hàng, phường An Dương, quận Lê Chân, TP. Hải Phòng⟧.\n\nBà ⟦PERSON|HÀ⟧ ủy quyền cho bà ⟦PERSON|THẮM⟧ nộp hồ sơ và nhận bản sao trích lục hộ tịch. This authority does not extend to requests to amend the register.\n\nGHI CHÚ LƯU HỒ SƠ — Phí soạn thảo đã được đối chiếu theo mã giao dịch ⟦NEG:ref_id|3114058044021420⟧.\nPrinting note: ID no. ⟦NATIONAL_ID#a|048 085 614 907⟧ is a format example only. Omit this note from the signed instrument.",
+      "attrs": [
+        {"ref": "a", "form": "complete", "disclosed": false, "owner": "person", "normalized": null}
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000208",
+      "persona_id": null,
+      "tagged_text": "Phí quản lý, gửi xe: ⟦NEG:amount|520k⟧, hạn ⟦NEG:non_dob_date|16/03/2026⟧. Nộp tại sảnh hoặc qua ⟦NEG:provider_org|MoMo⟧ nhé. Lô vé ⟦NEG:product_code|N29351349⟧, mã tham chiếu ⟦NEG:ref_id|9704650383803155⟧, tổng đài ⟦NEG:hotline|19008952⟧.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000210",
+      "persona_id": "p-01458",
+      "tagged_text": "Sổ trực đêm — Khách giao hàng\nVào 22:48 | ⟦PERSON|Nguyễn Văn Thắng⟧ | ⟦LICENSE_PLATE|41L-733.55⟧ | đầu: ⟦PHONE#a|035-518⟧; cuối: ⟦PHONE#a|3495⟧ | ⟦OTHER_ID|PK40949139922⟧ | Ra 23:06 | Mã hàng: ⟦NEG:product_code|15G1952⟧ | Ký nhận: ⟦NEG:placeholder|[chữ ký]⟧",
+      "attrs": [
+        {"ref": "a", "form": "split", "disclosed": true, "owner": "person", "normalized": "+84355183495"}
+      ],
+      "persona": null
+    }
+  ]
+}

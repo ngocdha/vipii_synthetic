@@ -1,0 +1,68 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-testood-000080",
+    "persona_id": "p-01772",
+    "tagged_text": "ad ơi e mún gửi tiền về cho mẹ qua ⟦NEG:provider_org|SHB⟧ thì phí bn z\nmẹ e ⟦PERSON|Kim Thị Xuân⟧, số nhận nè ⟦BANK_ACCOUNT|137 8828 9983⟧\nnhà ở ⟦ADDRESS|số 261 ngách 32/22 phố Hồ Sen, phường Lê Chân, TP. Hải Phòng⟧\ntrừ tk e ⟦BANK_ACCOUNT#a|628 8574 519o⟧, lần trc mã gd ⟦NEG:ref_id|064082987027⟧ bị treo hok về",
+    "attrs": [
+      {"ref": "a", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "62885745190"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000086",
+    "persona_id": "p-01122",
+    "tagged_text": "# du lieu thu phan he nhan dien khuon mat cong chung cu\n# định dạng imei_dt (máy cư dân đăng ký): 15 chữ số, vd ⟦DEVICE_ID#x|352099001761481⟧\nluot_vao = {\n    \"cu_dan\": \"⟦PERSON|nguyen van viet⟧\",\n    \"ma_khuon_mat\": \"⟦BIOMETRIC|fv-7c19e4a2b6d0⟧\",\n    \"imei_dt\": \"⟦DEVICE_ID|359718450599703⟧\",\n    \"model_cam\": \"⟦NEG:product_code|st928k⟧\",\n    \"cong\": \"b2\",\n}\n# ghi chú: đã đối chiếu, mở cổng",
+    "attrs": [
+      {"ref": "x", "form": "complete", "disclosed": false, "owner": "person", "normalized": null}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000088",
+    "persona_id": "p-00775",
+    "tagged_text": "GIẤY ỦY QUYỀN\n(V/v nhận bảo hiểm xã hội một lần)\n\nNgười ủy quyền: Ông ⟦PERSON|TRẦN PHÁT⟧, sinh ngày ⟦DATE_OF_BIRTH|14/02/1945⟧.\nMã số bảo hiểm xã hội/số tài khoản nhận tiền: ⟦SOCIAL_INSURANCE|018 958 4620⟧/⟦BANK_ACCOUNT|3693 4703 149⟧ (ngân hàng ⟦NEG:provider_org|SHB⟧).\nNgười được ủy quyền: ông ⟦PERSON|trần văn nhân⟧, sinh ngày ⟦DATE_OF_BIRTH|08/06/1971⟧, là con trai tôi. Mã số bảo hiểm xã hội: ⟦SOCIAL_INSURANCE#a|O16 672 8293⟧. Số căn cước của hai cha con: theo bản photo đính kèm.\n\nNội dung: Do không trực tiếp đi được, tôi ủy quyền cho con tôi là ⟦PERSON|Nhân⟧ thay tôi điền form, ký giấy tờ và nhận tiền bảo hiểm xã hội một lần, số tiền ⟦NEG:amount|22.500.000 VND⟧. Tiền chuyển vào số tài khoản của tôi nêu trên hoặc số tài khoản ⟦BANK_ACCOUNT|5969 2698 0829 12⟧ tại ⟦NEG:provider_org|MSB⟧ đứng tên con tôi. Bản scan giấy này gửi kèm hồ sơ online có giá trị như bản chính.\n\nGiấy ủy quyền có hiệu lực đến hết ngày ⟦NEG:non_dob_date|23/07/2026⟧.\n\nNgười ủy quyền: ⟦PERSON|Trần Phát⟧\nNgười được ủy quyền: ⟦PERSON|Trần Văn Nhân⟧",
+    "attrs": [
+      {"ref": "a", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "0166728293"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000091",
+    "persona_id": "p-00168",
+    "tagged_text": "-- seed data cho bang than_chu, chay sau khi migrate\nINSERT INTO than_chu VALUES\n  (1, '⟦PERSON|Nguyen Van Kien⟧', '⟦PHONE|+84835431311⟧', '⟦TAX_CODE|8674934032⟧', '⟦NEG:ref_id|HD2026893589⟧', '⟦NEG:ref_id|0351043925⟧'),\n  (2, '⟦PERSON|Phan Thinh⟧', '⟦PHONE|+84367106257⟧', NULL, '⟦NEG:ref_id|HD2026893604⟧', NULL);\n-- cot 5: so hop dong dich vu, cot 6: ma hoa don phi tu van",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000094",
+    "persona_id": "p-01765",
+    "tagged_text": "// resync các lượt khám bị cổng ⟦NEG:provider_org|bhxh việt nam⟧ từ chối, retry once only\n// fields: mã bệnh nhân, mã thẻ bảo hiểm y tế, mã lô thuốc\nconst rejected = [\n  [\"⟦OTHER_ID|bn96113719⟧\", \"⟦HEALTH_INSURANCE|gd4797983511484⟧\", \"⟦NEG:product_code|KH16359006⟧\"],\n  [\"⟦OTHER_ID|bn95820467⟧\", \"⟦HEALTH_INSURANCE|ht3383830911357⟧\", null],\n];\n// error 401 means sai mã thẻ, please check trước khi push",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000097",
+    "persona_id": "p-01689",
+    "tagged_text": "Nhờ trợ lý viết lại gọn bản scan này giúp tôi:\nSO YEU LY LICH TU THUAT\n(Mau 2C-BNV/2008, trang l)\nHọ và tên: ..............\nDân tộc: ...... Tôn giáo: ⟦RELIGION|Phật giáo⟧\nSĐT: ........... Đ/c: ..................\nNoi cong tac: ..................\nNgay khai: ⟦NEG:non_dob_date|07/07/2026⟧\nNguoi khai (ky, ghi ro ho ten)",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000103",
+    "persona_id": "p-00324",
+    "tagged_text": "# Amendment filing for the client's business registration.\n# Prepared by ⟦PERSON|Cao Văn Minh⟧ <⟦EMAIL|cao.minh.80@icloud.com⟧>; values copied from the intake sheet.\n# The form filler maps by position, so keep the order of every tuple.\n\njob = (\"⟦NEG:ref_id|DH2026368995⟧\", \"⟦NEG:product_code|SP152-A⟧\")  # our service order, fee package\n\ncompany = (\n    \"⟦ORGANIZATION|Công ty TNHH Giày Thuận Phát⟧\",\n    \"⟦TAX_CODE#a|0363.162.815⟧\",\n    \"⟦ADDRESS#b|51 Ngô Gia Tự, phường Vũ Ninh, tỉnh Bắc Ninh⟧\",\n    \"⟦PHONE#c|024.3098.3579⟧\",\n)\n\nrepresentative = (\n    \"⟦PERSON|Hoàng Ngọc Việt⟧\",\n    \"⟦JOB_TITLE|Giám đốc⟧\",\n    \"⟦NATIONAL_ID|012.082.965.785⟧\",\n    \"⟦TAX_CODE|8427.722.650⟧\",\n    \"⟦EMAIL|vietnhoang1982@gmail.com⟧\",\n    \"⟦ADDRESS|tổ 16, 306 Lê Lợi, phường Tân Phong, thành phố Lai Châu, tỉnh Lai Châu⟧\",  # as printed on the current certificate\n    \"⟦ADDRESS|tổ 16, 306 Lê Lợi, phường Tân Phong, tỉnh Lai Châu⟧\",  # after the 2025 merger, goes on the new one\n)\n\ndef build_filing():\n    return {\"job\": job, \"company\": company, \"representative\": representative}",
+    "attrs": [
+      {"ref": "a", "form": "complete", "disclosed": true, "owner": "org", "normalized": null},
+      {"ref": "b", "form": "complete", "disclosed": true, "owner": "org", "normalized": null},
+      {"ref": "c", "form": "complete", "disclosed": true, "owner": "org", "normalized": null}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000106",
+    "persona_id": null,
+    "tagged_text": "# cau hinh thoi han xu ly thu tuc hanh chinh - he thong mot cua\n# cap nhat ngay ⟦NEG:non_dob_date|17/04/2026⟧ theo phieu yeu cau ⟦NEG:ref_id|hd2026833444⟧\n# don vi tinh: ngay lam viec, khong tinh thu bay, chu nhat va ngay le\nphien_ban_goi: ⟦NEG:product_code|sp192k⟧\nthiet_bi_lay_so:\n  ma_san_pham: ⟦NEG:product_code|HH9605405⟧\nthu_tuc:\n  - ma_loai: tthc-ht-01\n    ten: dang ky khai sinh\n    thoi_han_toi_da: 1\n  - ma_loai: tthc-dd-07\n    ten: cap giay chung nhan quyen su dung dat lan dau\n    thoi_han_toi_da: 20\n  - ma_loai: tthc-kd-03\n    ten: dang ky thanh lap ho kinh doanh\n    thoi_han_toi_da: 3\n  - ma_loai: tthc-xd-11\n    ten: cap giay phep xay dung nha o rieng le\n    thoi_han_toi_da: 15\ncanh_bao:\n  truoc_han: 1   # gui email nhac can bo truoc 1 ngay\n  qua_han: escalate len lanh dao bo phan\nkiem_thu:\n  ma_giao_dich_thu_phi: \"⟦NEG:ref_id|038214863394⟧\"   # giao dich mau tren bien lai, dung de test doi soat",
+    "attrs": [],
+    "persona": null
+  }
+]}

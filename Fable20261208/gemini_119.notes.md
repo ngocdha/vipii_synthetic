@@ -1,0 +1,7 @@
+ac-seed-000761: density is medium (2-5 pieces) but the scenario has two fully identified drivers, which would make it dense; kept exactly 5 pieces (persona's name, driver licence, plate, address, GPS location) and left the second driver unnamed ("tài xế xe tải"), explained in the text as the pasted second statement missing its header. Lê Văn Bình and his identifiers from OTHER_PEOPLE are therefore unused, as is ORG.
+ac-seed-000761: scenario's "thương tích" kept only as a clean statement ("không có ai bị thương"), untagged, so that no HEALTH piece pushes density past medium.
+ac-seed-000761: driver licence restyled to dotted groups "7502.6062.5062" to follow num_fmt dotted (digits unchanged); unusual for a licence number, could have stayed plain.
+ac-seed-000761: LOCATION invented as GPS coordinates "10.948213, 106.871946" (Biên Hòa area), mentioned twice; the accident site is otherwise described without street names to avoid an untagged address-like span.
+ac-seed-000761: two partials: plate tail "000.75" (normalized set to the pack's plate string "39-M7 000.75", since a plate has no digits-only canonical form) and licence last four "5062".
+ac-seed-000761: invented claim file number BT-2026-0473918 (NEG:ref_id), accident date 27/11/2026 (NEG:non_dob_date, tagged at both mentions), repair quote 4.350.000 đồng (NEG:amount). Time "17 giờ 40", speeds and distances left untagged.
+ac-seed-000761: length is about 950 words, comfortably inside xlong.
