@@ -1,0 +1,128 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "records"
+ ],
+ "properties": {
+  "records": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "key",
+     "pii",
+     "secrets"
+    ],
+    "properties": {
+     "key": {
+      "type": "string"
+     },
+     "pii": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "labels",
+        "surface",
+        "occurrence",
+        "form",
+        "owner",
+        "disclosed"
+       ],
+       "properties": {
+        "labels": {
+         "type": "array",
+         "items": {
+          "type": "string",
+          "enum": [
+           "NATIONAL_ID",
+           "PHONE",
+           "EMAIL",
+           "CARD_NUMBER",
+           "IP_ADDRESS",
+           "BANK_ACCOUNT",
+           "DATE_OF_BIRTH",
+           "PASSPORT",
+           "DRIVER_LICENSE",
+           "LICENSE_PLATE",
+           "TAX_CODE",
+           "SOCIAL_INSURANCE",
+           "HEALTH_INSURANCE",
+           "OLD_NATIONAL_ID"
+          ]
+         }
+        },
+        "surface": {
+         "type": "string"
+        },
+        "occurrence": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "form": {
+         "type": "string",
+         "enum": [
+          "complete",
+          "partial",
+          "masked",
+          "obfuscated",
+          "split"
+         ]
+        },
+        "owner": {
+         "type": "string",
+         "enum": [
+          "person",
+          "org"
+         ]
+        },
+        "disclosed": {
+         "type": "boolean"
+        }
+       }
+      }
+     },
+     "secrets": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "kind",
+        "surface",
+        "occurrence"
+       ],
+       "properties": {
+        "kind": {
+         "type": "string",
+         "enum": [
+          "otp",
+          "pin",
+          "cvv",
+          "card_expiry",
+          "password",
+          "api_key"
+         ]
+        },
+        "surface": {
+         "type": "string"
+        },
+        "occurrence": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

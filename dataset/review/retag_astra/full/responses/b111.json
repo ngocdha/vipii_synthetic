@@ -1,0 +1,214 @@
+{
+ "records": [
+  {
+   "key": "r0866",
+   "pii": [
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "1335",
+     "occurrence": null,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "074-054-321-335",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "nguyenvthanh84@gmail.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "nguyenvthanh84 at gmail dot com",
+     "occurrence": null,
+     "form": "obfuscated",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0867",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0868",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "14/02/1945",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "SOCIAL_INSURANCE"
+     ],
+     "surface": "018 958 4620",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "3693 4703 149",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "08/06/1971",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "SOCIAL_INSURANCE"
+     ],
+     "surface": "O16 672 8293",
+     "occurrence": null,
+     "form": "obfuscated",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "5969 2698 0829 12",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0869",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0870",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "14/06/1991",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PASSPORT"
+     ],
+     "surface": "p9663441",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PASSPORT"
+     ],
+     "surface": "3441",
+     "occurrence": 2,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "4997 1392 2544",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0871",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0872",
+   "pii": [
+    {
+     "labels": [
+      "PASSPORT"
+     ],
+     "surface": "C2926642",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "5233040190450878",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "card_expiry",
+     "surface": "11/27",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r0873",
+   "pii": [],
+   "secrets": []
+  }
+ ]
+}

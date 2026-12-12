@@ -1,0 +1,251 @@
+{
+ "records": [
+  {
+   "key": "r0932",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 916 192 319",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "vinh.pham@yahoo.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "OLD_NATIONAL_ID"
+     ],
+     "surface": "221681831",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "15/05/1958",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "025058841531",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0933",
+   "pii": [
+    {
+     "labels": [
+      "PASSPORT"
+     ],
+     "surface": "B0276456",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PASSPORT"
+     ],
+     "surface": "6456",
+     "occurrence": 2,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "034-968-9036",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0934",
+   "pii": [
+    {
+     "labels": [
+      "PASSPORT"
+     ],
+     "surface": "B1345285",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "19/06/1969",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PASSPORT"
+     ],
+     "surface": "C6283047",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "03/11/1982",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PASSPORT"
+     ],
+     "surface": "E41907356",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "27/08/1994",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0935",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 901 234 567",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": false
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 332 393 702",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0936",
+   "pii": [
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "115.199.216.173",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "otp",
+     "surface": "731909",
+     "occurrence": null
+    },
+    {
+     "kind": "pin",
+     "surface": "895920",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r0937",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "17/03/2016",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "HEALTH_INSURANCE"
+     ],
+     "surface": "HS4484872375264",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "HEALTH_INSURANCE"
+     ],
+     "surface": "75264",
+     "occurrence": 2,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  }
+ ]
+}

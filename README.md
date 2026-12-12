@@ -22,10 +22,10 @@ Deterministic generators produce the identifiers: CCCD, tax codes, phones, bank 
 | Path | Contents |
 |---|---|
 | [dataset/GENERATION_GUIDELINE.md](dataset/GENERATION_GUIDELINE.md) | **The operating manual**: formats, taxonomy, stages, splits, validators, review |
-| `dataset/prompts/` | Label guide, `axis_card_template.md` (card, persona and pack shapes) and the system prompts for seed and fill, bulk (deferred) and cross-model review (not run in v0.1). `rendered/*.txt` holds the versions you send |
+| `dataset/prompts/` | Label guide, `axis_card_template.md` (card, persona and pack shapes) and the system prompts for seed and fill, bulk (deferred) and cross-model review (not run in v0.1); `retag_prompt.md` is the Astra blind re-tag's instructions. `rendered/*.txt` holds the versions you send |
 | `dataset/schema/` | Generator output schema, stored record schema, the taxonomy of 34 labels with their Layer 1 scope, and format rules |
 | `dataset/assets/` | Names, gazetteer, occupations, scenarios (frozen bank plus `scenarios_fill.json`), sampling targets. `personas.jsonl`, the persona bank, is git-ignored and rebuilt by `assets.py personas` |
-| `dataset/tools/` | `vipii.py` (render prompts, convert, validate), `assets.py` (Stage 0), `fill_plan.py` (fill and top-up plans), `wave_check.py` (check, merge and retry batches), `astra_wave.py` (Astra fill waves), `variants.py` (robustness variants), `astra_plan.py` (Seed C plan, retired) |
+| `dataset/tools/` | `vipii.py` (render prompts, convert, validate), `assets.py` (Stage 0), `fill_plan.py` (fill and top-up plans), `wave_check.py` (check, merge and retry batches), `astra_wave.py` (Astra fill waves), `astra_retag.py` (blind re-tag of test and test_ood by Astra), `variants.py` (robustness variants), `astra_plan.py` (Seed C plan, retired) |
 | `dataset/seed/` | Frozen seed plan: cards, personas, value packs, assignments, ready-to-send batches ([its README](dataset/seed/README.md)); `astra/` holds the Seed C plan, of which only `astra_001`–`012` ran. [WAVE_PLAN.md](dataset/seed/WAVE_PLAN.md) records how every wave ran, with the progress tables; [ASTRA_RUNBOOK.md](dataset/seed/ASTRA_RUNBOOK.md) has the steps for an Astra fill wave |
 | `dataset/fill/` | The fill plan and `partition.json`, which puts every scenario on one side of the split |
 | `dataset/topup/` | The Fable top-up plan: 205 cards in `fable_topup_001`–`030`, with its coverage report |
@@ -34,7 +34,8 @@ Deterministic generators produce the identifiers: CCCD, tax codes, phones, bank 
 | `Fable*/`, `Gemini*/`, `Astra*/` | Generation outputs (seed, fill, top-up), one folder per model per day: raw `*.json`, converted `*.jsonl`, reviewer notes `*.notes.md`, `retries/`, `wave_report.md`. `Fable20261208/` also holds Seed B Wave 11 (`gemini_116`–`126`), written by Fable |
 | `.claude/agents/` | The `fable-seed-generator` subagent that wrote every Fable batch (Seed A, Seed B Wave 11, fill, top-up) |
 | `research/` | [Requirements and evaluation design](research/synthetic-vi-pii-dataset-requirements.md) with the background literature, and two reports on human review that guideline §11 builds on: [the full process](research/human-review-process.md) and [the bare minimum](research/human-review-bare-minimum.md), with their notes in `research/notes/` |
-| `.astra_runs/` | Git-ignored logs, quota readings and session ids from `astra_wave.py` |
+| `dataset/review/` | Review work: `retag_astra/<run>/` holds a blind re-tag run's plan, batch messages, Astra's responses, flags (`flags.md` for the reviewer) and report |
+| `.astra_runs/` | Git-ignored logs, quota readings and session ids from `astra_wave.py` and `astra_retag.py` |
 
 ## Quick start
 
@@ -61,5 +62,7 @@ python3 dataset/tools/vipii.py convert out/fable_001.json dataset/seed/cards.jso
 ```bash
 python3 dataset/tools/vipii.py validate out/fable_001.jsonl dataset/seed/personas.json
 ```
+
+The Astra blind re-tag runs in steps: `astra_retag.py run <run>`, then `diff <run>` and `report <run>`; a person records a verdict on each open flag in `flags.md` (`verdict <run> <flag>=label_error|astra_error|unclear`), and `fixes <run>` writes the confirmed label errors to `dataset/review/label_fixes.jsonl`. See the tool's docstring and guideline §11.
 
 Do not run `assets.py seed-plan`. The seed batches are frozen, and that command overwrites all of them. `fill_plan.py plan` refuses to write into a directory that exists.

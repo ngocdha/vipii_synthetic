@@ -1,0 +1,60 @@
+{
+ "records": [
+  {
+   "key": "r0017",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "18/12/1972",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PASSPORT"
+     ],
+     "surface": "RZ8297787",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "p.morrison62@gmail.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "TAX_CODE"
+     ],
+     "surface": "3125293332",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "org",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "02831160725",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "org",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+Records: 14.
+
+=== BEGIN r0540 ===
+to: legal review desk
+from: administrative litigation team
+date: 14/04/2026
+subject: draft complaint regarding traffic administrative sanction
+
+dear colleagues,
+
+please find below the summary for the formal administrative complaint contesting the temporary credential retention decision issued on 10/04/2026 under violation record dh2026513853. the disputed fine assessed in the notice is 821k, and our filing was logged under request number 0937223002.
+
+our client nguyễn hoài huệ has instructed us to submit the appeal within the statutory period and requested that residential details remain on the separate notarized authorization rather than in this email. kindly cross-check the following two entries against the scanned annex before final dispatch:
+
+- entry 1: 0112-0143-0932
+- entry 2: 31d-649.61
+
+please advise once the partner sign-off is complete so we may lodge the formal dossier tomorrow morning.
+
+best regards,
+administrative litigation team
+=== END r0540 ===
+
+=== BEGIN r0541 ===
+# Phòng CNTT trích log đồng bộ danh mục thuốc giữa HIS và cổng giám định ngày 18/11/2026, gửi nhà cung cấp kiểm tra lỗi timeout ở batch dưới đây.
+2026-11-18 02:00:03 INFO [dm-sync] Bắt đầu đồng bộ danh mục thuốc, batch_id=072201086767, request_id=req_2d8f099736f3b40d, phiên bản HIS 4.12.3
+2026-11-18 02:00:04 INFO [dm-sync] Đọc 1248 mục thuộc mã danh mục ST187, lần đồng bộ thành công gần nhất ts=1779759412
+2026-11-18 02:00:19 WARN [dm-sync] Phiên bản danh mục trên cổng giám định có ts_ms=1734900790661, cũ hơn bản nội bộ, tiến hành ghi đè
+2026-11-18 02:00:49 ERROR [dm-sync] Timeout sau 30 giây khi gửi mã danh mục ST187, batch_id=072201086767 chuyển sang trạng thái chờ retry
+2026-11-18 02:05:49 INFO [dm-sync] Retry lần 1 thành công, đã đồng bộ 1248/1248 mục
+2026-11-18 02:05:50 INFO [dm-sync] Kết thúc batch_id=072201086767, request_id=req_2d8f099736f3b40d, tổng thời gian 347 giây
+=== END r0541 ===
+
+=== BEGIN r0542 ===
+chào cả nhà ạ, phòng khám gửi lại lịch làm việc áp dụng từ ngày 20/04/2026 để mọi người tiện theo dõi nha
+bên em mở cửa từ thứ hai đến chủ nhật, sáng từ 7 giờ 30 đến 12 giờ, chiều từ 13 giờ 30 đến 17 giờ 30 tại cả hai cơ sở ở đà nẵng luôn ạ
+bảng giá khám nội tổng quát hiện tại là 288.000đ một lượt, còn các gói xét nghiệm cơ bản từ 450.000đ trở lên nhé
+mọi người hỏi nhiều về đặt lịch khám đoàn thì chỉ cần báo số hợp đồng 087032543647 tại quầy lễ tân là được tiếp đón ngay nha
+với chương trình khám cộng đồng đợt này, khách tham gia đọc mã hội viên 211832314 để được giảm phí trực tiếp ạ
+bên em nhận thanh toán tiền mặt và chuyển khoản ngân hàng đầy đủ, có xuất hóa đơn trong ngày luôn ạ
+cần tư vấn thêm hay đặt hẹn trước cứ gọi tổng đài 1900916944 nha cả nhà
+=== END r0542 ===
+
+=== BEGIN r0543 ===
+bậc,mức tối thiểu,mức tối đa,phụ cấp ăn trưa,gói phúc lợi,mã lô xuất,mã yêu cầu,thời điểm xuất,phiên bản
+nhân viên,9.000.000,14.000.000,550k,goi008-a,072207213513,req_48f87ca576155793,1702240295519,19.17.9.48
+chuyên viên,14.000.000,22.000.000,550k,goi008-a,072207213513,req_48f87ca576155793,1702240295519,19.17.9.48
+trưởng nhóm,22.000.000,35.000.000,730k,goi008-b,072207213513,req_48f87ca576155793,1702240295519,19.17.9.48
+trưởng phòng,35.000.000,55.000.000,730k,goi008-b,072207213513,req_48f87ca576155793,1702240295519,19.17.9.48
+=== END r0543 ===
+
+=== BEGIN r0544 ===
+Mục,Nội dung,Ghi chú
+Mã mẫu,TK2026855992,Thuê bao trả sau
+Nhà mạng,VinaPhone,Đơn vị cung cấp
+Họ và tên,<họ tên>,Chưa điền
+Số căn cước,[số giấy tờ],Chưa điền
+Địa chỉ,[địa chỉ],Chưa điền
+Hạn mức cước,45.800.000 VND,Mức tối đa
+Quyền lợi,Miễn phí nội mạng,Điều khoản sẵn
+=== END r0544 ===
+
+=== BEGIN r0545 ===
+{
+  "event": "enrollment_confirmed",
+  "center": "Trung tâm Ngoại ngữ Bình Minh",
+  "course": "IELTS Evening Intensive",
+  "class_code": "IE65-EV07",
+  "start_date": "2026-12-14",
+  "schedule": "Mon/Wed/Fri 18:30-20:30",
+  "contact_phone": "0781 777 482",
+  "invoice_requested": true,
+  "note": "Registration confirmed. Please reply to this email to update invoice details."
+}
+=== END r0545 ===
+
+=== BEGIN r0546 ===
+# doi soat cuoi ngay 26/08/2026 tra ve 502 hang loat, service ver 4.39.15.168
+REQ_ID = "56089005259183c85ac27ad229e395d6"
+BATCH = {"goi": "GOI125N", "deploy_ts": 1710285001, "ts_ms": 1770064736009, "status": 502}
+# log khong co data KH; field SDT da mask, mau format: 0912 345 678
+retry_doi_soat(REQ_ID, BATCH, timeout=30)
+=== END r0546 ===
+
+=== BEGIN r0547 ===
+Ma phieu: YC2026173434
+Tieu de: Loi API timeout dich vu tra cuu ty gia
+Nội dung: Bên kỹ thuật check giúp em với ạ, log gọi tỷ giá ngân hàng lúc 12/04/2026 09:42 báo lỗi 504 khi tính thử 854k. Bản ghi chỉ để <user_id>, ko có dữ liệu khách nha.
+=== END r0547 ===
+
+=== BEGIN r0548 ===
+Shop ơi e là Hồ Khánh Mai nè, SIM e bị hỏng r, máy báo no service từ hôm 3/12 lun á. E restart máy mấy lần r but still ko có sóng, so I think cái SIM nó die thiệt r. E tính ngày mai tầm 9h qua store làm lại SIM, dc hok ạ, can you giữ chỗ cho e trước nha. SĐT cũ của e là 0375 984 574, mã KH KH427530362, đang xài gói SD135, CCCD e đuôi 1693, sn 14/9/2005. Btw do I need to bring CCCD bản gốc hay chụp hình trong đt là dc z? SIM chính chủ tên e lun nha, ko phải tên ba mẹ j hết. Nếu shop cần confirm thì call bạn e là Vy SĐT 0868 317 492 giúp e nha, vì số e h ko nghe gọi dc. Thanks shop nhìu, see you tomorrow nha
+=== END r0548 ===
+
+=== BEGIN r0549 ===
+2026-12-05 08:14:02 INFO cvqt: đăng ký gói RU7, khách hàng Zhang Yuxuan, ngày sinh 09/03/1974, hiệu lực đến 12/12/2026
+2026-12-05 08:14:03 INFO dinhdanh: số hộ chiếu/số điện thoại E27520519/0332780035, địa chỉ IP 171.90.34.126
+2026-12-05 08:14:09 WARN sms: gửi xác nhận tới +84 332 *** 035, 4 số cuối hộ chiếu 0519
+=== END r0549 ===
+
+=== BEGIN r0550 ===
+Em ơi a Tâm gần trung tâm thương mại Bắc Ninh nè, lắp khóa căn hộ á. tên a lê quang bảo tâm, nhà ở tổ 2, 118 lý thái tổ, phường Suối Hoa, thành phố Bắc Ninh, tỉnh Bắc Ninh, mã khóa nè: dữ liệu vân tay ngón trỏ VT8314, máy nè 354219475627327 nha.
+=== END r0550 ===
+
+=== BEGIN r0551 ===
+Compulsory Motorbike Liability Claim Dossier - Bao Minh Insurance
+File TNDS-2026-719403  |  Logged 18/05/2026  |  P. 1/1
+
+This document summar1zes the submitted compulsory civil liab1lity dossier following a traffic incident involving a two-wheeler in Thai Binh. The official scene record BB-2026-30814 and supporting scanned certificates were attached to this filing for underwr1ting review and compensation assessment.
+
+Record block (left-marg1n headings clipped):
+f1: Le The Thai
+f2: so 14 duong Pham Van Thuan, phuong Tan Phong, thanh pho Bien Hoa, tinh Dong Nai
+f3: +84 364 406 950
+f4: 60-U7 166.70
+f5: 750243946970
+f6: 20.44631 N, 106.33658 E
+
+Note: Thai confirmed that all supporting photographs, medical receipts, and repair estimates were enclosed with the physical packet. Checked at branch counter by Pham Quang Dung prior to digital archiv1ng.
+[Stam p / s1gnature illegible]
+=== END r0551 ===
+
+=== BEGIN r0552 ===
+Tiêu đề: hồ sơ hưởng chế độ thai sản
+Kính gửi cơ quan bảo hiểm xã hội,
+Tôi nghỉ việc trước khi sinh con. Bé Trần Hữu Tú (13/12/2025) có giấy chứng sinh gửi kèm; ngày 18/02/2026 tôi nộp hồ sơ, số tài khoản nhận tiền ghi trong đơn.
+Trân trọng,
+nguyễn lan quỳnh - 5688412908
+=== END r0552 ===
+
+=== BEGIN r0553 ===
+ad soạn giùm mk thư đòi tiền điện nước vs. ng thuê cũ tên nguyễn hải phương thanh, ở nhà 187 17 tháng 8, phường mỹ lâm, tỉnh tuyên quang, còn thiếu bill tháng cuối 272.000đ, mã yc chốt điện 0520469459. bảo ck vô acb 779393630 lê duy phúc, k dc thì alo mk 0985.316.428 nha
+=== END r0553 ===

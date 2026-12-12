@@ -1,0 +1,141 @@
+{
+ "records": [
+  {
+   "key": "r0093",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0846.609.461",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0913.317.895",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "979.879.106.653",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "039.687.641.361.847",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "1847",
+     "occurrence": null,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "9461",
+     "occurrence": null,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "6653",
+     "occurrence": null,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "không chín một ba, ba một bảy, tám chín năm",
+     "occurrence": null,
+     "form": "obfuscated",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "không ba chín, sáu tám bảy, sáu bốn một, ba sáu một, tám bốn bảy",
+     "occurrence": null,
+     "form": "obfuscated",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0094",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0336771551",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "5429",
+     "occurrence": 1,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "970416******5429",
+     "occurrence": null,
+     "form": "masked",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0095",
+   "pii": [],
+   "secrets": []
+  }
+ ]
+}

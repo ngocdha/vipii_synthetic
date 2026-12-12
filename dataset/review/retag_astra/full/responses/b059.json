@@ -1,0 +1,98 @@
+{
+ "records": [
+  {
+   "key": "r0424",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0894 636 226",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0425",
+   "pii": [],
+   "secrets": [
+    {
+     "kind": "api_key",
+     "surface": "nvk-lyECnK5d32YLgx2HOefZCmcRZT05emqx",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r0426",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0427",
+   "pii": [
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "0011.9559.7611",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "5900.7930.5580",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "buighdung42@icloud.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0428",
+   "pii": [
+    {
+     "labels": [
+      "LICENSE_PLATE"
+     ],
+     "surface": "74L544521",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DRIVER_LICENSE"
+     ],
+     "surface": "450255985889",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "records": [
+  {
+   "key": "r0775",
+   "pii": [],
+   "secrets": [
+    {
+     "kind": "password",
+     "surface": "free_249489",
+     "occurrence": null
+    },
+    {
+     "kind": "pin",
+     "surface": "1830",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r0776",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0331315080",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0777",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "04/05/1989",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "OLD_NATIONAL_ID"
+     ],
+     "surface": "199.059.247",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "nguyenthuong36@icloud.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "28/09/1970",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "OLD_NATIONAL_ID"
+     ],
+     "surface": "056.***.588",
+     "occurrence": null,
+     "form": "masked",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "xuannguyen70@gmail.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "25/10/1984",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "OLD_NATIONAL_ID"
+     ],
+     "surface": "157.***.426",
+     "occurrence": null,
+     "form": "masked",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "thinhphan84@gmail.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0778",
+   "pii": [
+    {
+     "labels": [
+      "LICENSE_PLATE"
+     ],
+     "surface": "55-U8 394.44",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DRIVER_LICENSE"
+     ],
+     "surface": "790.168.746.903",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DRIVER_LICENSE"
+     ],
+     "surface": "746.903",
+     "occurrence": 2,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0779",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0780",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0781",
+   "pii": [
+    {
+     "labels": [
+      "SOCIAL_INSURANCE"
+     ],
+     "surface": "3l77.84o.621",
+     "occurrence": null,
+     "form": "obfuscated",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "7405 751 5987",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "0812113160577",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0782",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0783",
+   "pii": [
+    {
+     "labels": [
+      "HEALTH_INSURANCE"
+     ],
+     "surface": "HC4747419129614",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  }
+ ]
+}

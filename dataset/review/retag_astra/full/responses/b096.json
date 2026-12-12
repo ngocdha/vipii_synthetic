@@ -1,0 +1,264 @@
+{
+ "records": [
+  {
+   "key": "r0740",
+   "pii": [
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "766.893.561",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "186719866",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0741",
+   "pii": [],
+   "secrets": [
+    {
+     "kind": "password",
+     "surface": "khachquy.9448",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r0742",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "14/09/1990",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 869 306 067",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 973 965 311",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0743",
+   "pii": [
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "o48l64.o28.4l5",
+     "occurrence": null,
+     "form": "obfuscated",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0792 542 624",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0760.931.118",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0744",
+   "pii": [
+    {
+     "labels": [
+      "PASSPORT"
+     ],
+     "surface": "e939***95",
+     "occurrence": null,
+     "form": "masked",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0581 972 967",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0745",
+   "pii": [
+    {
+     "labels": [
+      "PASSPORT"
+     ],
+     "surface": "P9593849",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0746",
+   "pii": [
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "4051 4705 7462 9403",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PASSPORT"
+     ],
+     "surface": "P2154978",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PASSPORT"
+     ],
+     "surface": "B7374840",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "card_expiry",
+     "surface": "01/28",
+     "occurrence": null
+    },
+    {
+     "kind": "cvv",
+     "surface": "658",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r0747",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "18/04/1975",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "001 075 858 719",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "TAX_CODE"
+     ],
+     "surface": "8898 454 875",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "4515 170 347 710",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "otp",
+     "surface": "638194",
+     "occurrence": null
+    },
+    {
+     "kind": "otp",
+     "surface": "274905",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r0748",
+   "pii": [],
+   "secrets": []
+  }
+ ]
+}

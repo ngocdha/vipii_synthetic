@@ -1,0 +1,81 @@
+{
+ "records": [
+  {
+   "key": "r0272",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0273",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "091-843-2607",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "14/05/1979",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "092-079-956-200",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "mtien.bui@gmail.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "116.218.148.11",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "10.14.82.37",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "org",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "api_key",
+     "surface": "vtk_live_rWbWYK1560YrL2SOzAwwBrCT",
+     "occurrence": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "records": [
+  {
+   "key": "r0253",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0254",
+   "pii": [
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "27.139.138.107",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "9704 41** **** 3660",
+     "occurrence": null,
+     "form": "masked",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "card_expiry",
+     "surface": "01/28",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r0255",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "25/O3/l968",
+     "occurrence": null,
+     "form": "obfuscated",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0256",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 552 017 294",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "094098031581",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "vduc.ngo@fpt.vn",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0257",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0258",
+   "pii": [],
+   "secrets": []
+  }
+ ]
+}

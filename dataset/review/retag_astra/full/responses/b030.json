@@ -1,0 +1,544 @@
+{
+ "records": [
+  {
+   "key": "r0218",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0219",
+   "pii": [
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "4991736424447466",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "card_expiry",
+     "surface": "06/29",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r0220",
+   "pii": [
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "079.086.634.636",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "tu.tc@dulichbinhminhxanh.com.vn",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "079.323.332.310",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "636",
+     "occurrence": 2,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0221",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "14/08/1971",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0976 513 345",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "HEALTH_INSURANCE"
+     ],
+     "surface": "GD4 48 4843189653",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0222",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0593 797 208",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "115.156.166.181",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "087 191",
+     "occurrence": null,
+     "form": "split",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "077 111",
+     "occurrence": null,
+     "form": "split",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "pin",
+     "surface": "315788",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r0223",
+   "pii": [
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "084 188 535 795",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "LICENSE_PLATE"
+     ],
+     "surface": "16A",
+     "occurrence": 1,
+     "form": "split",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "LICENSE_PLATE"
+     ],
+     "surface": "750.65",
+     "occurrence": 1,
+     "form": "split",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "5795",
+     "occurrence": null,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "LICENSE_PLATE"
+     ],
+     "surface": "16A-750.65",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "056 302 381 105",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0224",
+   "pii": [
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "hoa.th [a còng] dongduongviet [chấm] com [chấm] vn",
+     "occurrence": null,
+     "form": "obfuscated",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "hoa.th@dongduongviet.com.vn",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "TAX_CODE"
+     ],
+     "surface": "3106917338",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "org",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0225",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0226",
+   "pii": [
+    {
+     "labels": [
+      "PASSPORT"
+     ],
+     "surface": "C1671145",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "080 075 370 021",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "17/03/1975",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0382 619 542",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "080 075 *** 021",
+     "occurrence": null,
+     "form": "masked",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "542",
+     "occurrence": 2,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0227",
+   "pii": [
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "001085280061",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "SOCIAL_INSURANCE"
+     ],
+     "surface": "0164675022",
+     "occurrence": 1,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "HEALTH_INSURANCE"
+     ],
+     "surface": "HC4010164675022",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 885 596 950",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0228",
+   "pii": [
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "054.306.214.971",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "thoo06@vnn.vn",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "42.123.8.105",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "001.099.012.345",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": false
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "mau.thu01@congthongtin.vn",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": false
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "api_key",
+     "surface": "nvk-EBjdXKR7Oop691qE5nYUe0if",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r0229",
+   "pii": [
+    {
+     "labels": [
+      "TAX_CODE"
+     ],
+     "surface": "834-688-0433",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": false
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0230",
+   "pii": [
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "064192793715",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "HEALTH_INSURANCE"
+     ],
+     "surface": "gd4313117253559",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 367 074 353",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "20/02/1968",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "026168***965",
+     "occurrence": null,
+     "form": "masked",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "HEALTH_INSURANCE"
+     ],
+     "surface": "dn4313175057307",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0231",
+   "pii": [
+    {
+     "labels": [
+      "LICENSE_PLATE"
+     ],
+     "surface": "51-C1 958.79",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  }
+ ]
+}

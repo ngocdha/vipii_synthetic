@@ -1,0 +1,81 @@
+{
+ "records": [
+  {
+   "key": "r0705",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "không ba bảy bảy không năm bảy tám không không",
+     "occurrence": null,
+     "form": "obfuscated",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "037-705-7800",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "14/09/2001",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "096-241-7358",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0706",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0707",
+   "pii": [
+    {
+     "labels": [
+      "SOCIAL_INSURANCE"
+     ],
+     "surface": "3495 771 371",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "14/09/1987",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  }
+ ]
+}

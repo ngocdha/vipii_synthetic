@@ -1,0 +1,135 @@
+Records: 13.
+
+=== BEGIN r001 ===
+# retry handler for fx-rate lookup timeout
+def on_timeout(req):
+    # sample log: 2026-11-28t09:14:52 error fx_rate_timeout code=e504 ref=dh2026749104 after 3000ms
+    log.error("fx rate lookup timeout", extra={"ref": "dh2026749104", "user": "{{user_id}}", "fee": "49.000đ"})
+    return retry(req, backoff=2)
+=== END r001 ===
+
+=== BEGIN r002 ===
+mng hay inbox hỏi mk vụ mở thẻ credit nên nay gom lại kiểu hỏi đáp chung cho ai chưa bít nè
+1. đủ mấy tuổi thì đc làm thẻ tín dụng z -> thường là từ 18 tuổi trở lên nha còn tùy chính sách từng ngân hàng mà có chỗ yêu cầu 20 hoặc 22 tuổi lận
+2. hồ sơ cần chuẩn bị những giấy tờ j -> cơ bản là có cccd còn hạn thêm hợp đồng lao động hoặc sao kê lương 3 tháng gần nhất để bên đó check profile với xét limit thẻ cho chuẩn
+3. hạn mức thẻ bn với phí có cao hok -> limit phụ thuộc vào thu nhập chứng minh đc chứ ko cố định nha riêng gói ưu đãi goi159n phí dịch vụ chỉ khoảng 108.000đ thui á ai thắc mắc thêm hay lỗi trên app cứ gọi thẳng tổng đài 1800744817 để bên support giải đáp lun nha
+=== END r002 ===
+
+=== BEGIN r003 ===
+2026-11-18 09:41:52 info [onboard] khách mở tk mới trên app, ekyc pass, mã yêu cầu yc2026813096, ip 115.199.216.173
+2026-11-18 09:42:10 info [promo] áp mã voucher HH78959367 cho tk mới: ok
+2026-11-18 09:43:05 info [smartotp] gửi otp kích hoạt 731909 qua sms, hiệu lực 120s
+2026-11-18 09:43:31 warn [smartotp] activate lỗi sotp-408: thiết bị chưa được đăng ký
+2026-11-18 09:44:02 warn [smartotp] retry lần 2 vẫn timeout
+2026-11-18 09:46:18 info [chat-cskh] khách nhắn: "em mới mở tk mà không kích hoạt được smart otp, sđt [đã ẩn], cccd [đã ẩn], pin smart otp em vừa đặt là 895920, check giúp em với ạ"
+2026-11-18 09:46:19 warn [dlp] tin nhắn có mã pin, đã che sđt và cccd trước khi lưu log
+2026-11-18 09:46:40 info [chat-cskh] bot trả lời: không gửi pin hay otp qua chat, vui lòng đổi pin rồi gọi tổng đài 19001866
+2026-11-18 09:47:03 info [ticket] chuyển yêu cầu yc2026813096 cho nhóm hỗ trợ smart otp
+=== END r003 ===
+
+=== BEGIN r004 ===
+Khach: Shop oi, don mua mau AK-408L cho em doi dia chi ship vi moi chuyen nha nhe.
+Shop: Chi gui thong tin nha.
+Khach: Ho va ten Ngo Thi Huyen, so dien thoai 0790 649 763, dia chi 134 Nguyen Van Cu, phuong Vu Ninh, tinh Bac Ninh a.
+Shop: Da em update ngay a.
+=== END r004 ===
+
+=== BEGIN r005 ===
+TO KHAI HUONG TRO CAP THAT NGHIEP
+Muc 1: NGUYEN THI LINH
+Muc 2: 089175551527
+Muc 3: +84 357 945 544
+Muc 4: Noi lam viec cu: Long Xuyen, ma kho 66B7122
+Muc 5: Het han hop dong
+Muc 6: Nop tai TT DVVL An Giang
+=== END r005 ===
+
+=== BEGIN r006 ===
+thông báo mật khẩu mạng mới: xinchao_072354, tiền điện nước 256.000đ. lich thu ngay 28/11/2026, so phieu 177353327, ma giao dich 8994756410628655.
+=== END r006 ===
+
+=== BEGIN r007 ===
+Phieu yc LD-2611-07493 - lap cap quang nha moi
+KH: a Le Dinh Thanh, nha o thanh pho Hue
+KTV ghi: khao sat xong, keo day dc nha. A Thanh dan alo so nay truoc khi qua lap: 0343 727 212, hop dong gui ve hom thu a ay thanhle00@gmail.com
+=== END r007 ===
+
+=== BEGIN r008 ===
+A oi dat lich dang kiem oto giup e vs
+BKS 55-K9 243.71, chu xe Huynh Nhu Nhan nha
+SDT nhan tin nhac lich 039-731-2571
+Ma ho so e tao hqua TK2026933454 ma hok thay j
+So khung e gui sau, zalo e sdt duoi 2571 nha
+=== END r008 ===
+
+=== BEGIN r009 ===
+sơ yếu lý lịch cán bộ
+full_name: đặng hồng hải
+username: hai.danghong
+dob: 06/01/1996
+party_admission_date: 03/02/2020
+ethnicity: kinh
+religion: phật giáo
+marital_status: độc thân
+political_status: đảng viên đảng cộng sản việt nam
+=== END r009 ===
+
+=== BEGIN r010 ===
+Minh da review xong ban draft hop dong thue can ho theo ma tham chieu HD-THUE-2026-418 ma ban vua gui va tong hop lai cac noi dung can kiem tra ky truoc khi hai ben ky chinh thuc.
+
+1. Xac nhan du lieu cac ben da cung cap
+Trong tin nhan ban gui, mot so gia tri dinh kem chua co tieu de giai thich ro rang va co mot muc duoc ghi bang chu, vi vay he thong tam tach rieng de ban doi chieu:
+- Ben cho thue: Nguyen Thi Thanh
+- Muc 1: 038173008108
+- Ben thue: Nguyen Van Tai
+- Muc 2: khong ba khong khong nam sau hai tam ba khong bon tam
+
+Khi xuat file hop dong ban cung, ban nen ghi ro nhan mo ta cho hai muc tren va doi phan chu o Muc 2 sang dang so day du.
+
+2. Cac hang muc con thieu trong ban draft
+Qua kiem tra, minh thay van ban hien tai van chua dien du ba thong tin quan trong sau:
+- Dia chi cu the cua can ho cho thue (bao gom ma can, tang, toa nha va dia danh hanh chinh day du).
+- Ma so thue ca nhan cua ben cho thue nham phuc vu viec ke khai nghia vu thue cho thue nha khi doanh thu nam vuot nguong quy dinh.
+- Thong tin tai khoan ngan hang cua Nguyen Thi Thanh de Nguyen Van Tai chuyen tien thue hang thang dung chu tai khoan va co chung tu doi soat.
+
+3. Gop y ve dieu khoan tai chinh va tien ich
+- Gia thue va tien coc: Muc thue 12.000.000 dong moi thang va tien dat coc 24.000.000 dong (hai thang tien thue) la muc pho bien. Hop dong nen ghi ro dieu kien hoan tra tien coc trong vong 7 ngay lam viec sau khi ban giao can ho va tat toan xong dien, nuoc.
+- Cac chi phi van hanh: Ban nen tach bach ro phan phi quan ly 650.000 dong moi thang, tien dien, nuoc, internet va gui xe do ben thue thanh toan theo hoa don thuc te cua ban quan ly toa nha.
+- Han thanh toan va ban giao: Neu hai ben chot nhan nha vao ngay 01/05/2026, nen dinh kem mot checklist trang thiet bi va lap bien ban ban giao theo ma BBBG-2026-092 co chu ky xac nhan tinh trang noi that ban dau.
+
+4. Dieu khoan cham dut hop dong va bao tri
+De tranh tranh chap ve sau, hop dong nen ghi ro thoi han bao truoc toi thieu 30 ngay neu mot ben muon cham dut som. Dong thoi can phan dinh ro cac hu hong ket cau lon (tham tuong, duong ong am tuong) do chu nha xu ly, con hao mon thong thuong trong qua trinh su dung do ben thue bao duong.
+
+Neu ban muon minh chinh lai bo cuc theo template hop dong chuan hoac bo sung them note ve quyen gia han thue, ban co the gui tiep cac thong tin con thieu de minh cap nhat.
+=== END r010 ===
+
+=== BEGIN r011 ===
+Viettel Telecom - Cua hang giao dich Tra Vinh
+Phiếu xác nhận chuẩn hóa thông tin thuê bao
+Sô phiếu: CH-2611-004718   Ngày lập: 26/11/2026
+
+1. Thong tin chu thue bao
+Họ tên: Nguyễn Văn Hiển
+Ngay sinh: 09/09/1980    Ngay cap: 17/05/2022
+CCCD/SĐT: O84O8O994364/0386417592
+
+2. Đối chiếu sinh trắc học
+Ảnh khuôn mặt chụp tại quầy đã được đối chiếu với ảnh chân dung lưu trong chip CCCD số 084080994364. Ket qua: trung khop 97,3% - Dat.
+Thuê bao 0386***592 đã được cập nhật thông tin chính chủ theo quy đinh.
+
+Khach hang ky ten              Giao dich vien
+(đã ký)                         (đã ký)
+Nguyen Van Hien
+=== END r011 ===
+
+=== BEGIN r012 ===
+mã ct,tên đl,mst,stk nhận tiền,ngân hàng,sản phẩm bh,tiền hh sau thuế,ghi chú đối soát
+dh2026078873,nguyễn thị thanh,038173008108,565851352758,vietinbank,bảo hiểm du lịch ngắn ngày,156k,đã đối chiếu chứng từ hợp lệ và chuyển khoản đủ trong kỳ thanh toán tháng này
+dh2026078914,viên văn bách,8420420530,chưa cập nhật,sacombank,bảo hiểm tai nạn cá nhân,420k,tạm hoãn chi trả do đại lý chưa bổ sung stk nhận tiền chính chủ
+tổng cộng,toàn bộ đợt chi trả,không áp dụng,không áp dụng,không áp dụng,tổng hai hồ sơ bảo hiểm trong tháng,576k,bộ phận kế toán lưu bảng đối soát này để làm căn cứ kê khai khấu trừ thuế cuối quý
+=== END r012 ===
+
+=== BEGIN r013 ===
+Thành: Hi chị Ngân, em Trần Minh Thành, new joiner. Sổ BHXH của em still not closed by old company, chị check giúp em nhé. Mã BHXH 8008 345 151, sn 14/03/1979.
+Ngân: Noted em, chị submit request từ 09/02/2026 rồi, will follow up sau buổi sinh hoạt công đoàn 22/05/2026 nha.
+=== END r013 ===

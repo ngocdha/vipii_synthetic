@@ -1,0 +1,161 @@
+{
+ "records": [
+  {
+   "key": "r0007",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "21/10/1985",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "SOCIAL_INSURANCE"
+     ],
+     "surface": "7947292520",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "72787081583778",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0008",
+   "pii": [
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "074 201 580 196",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0009",
+   "pii": [
+    {
+     "labels": [
+      "HEALTH_INSURANCE"
+     ],
+     "surface": "DN4010195839960",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 777 757 095",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0010",
+   "pii": [],
+   "secrets": [
+    {
+     "kind": "password",
+     "surface": "xinchao@7649",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r0011",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0012",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0013",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 974 697 793",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "4993 5330",
+     "occurrence": null,
+     "form": "split",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "8284 1181",
+     "occurrence": null,
+     "form": "split",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "otp",
+     "surface": "188060",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r0014",
+   "pii": [
+    {
+     "labels": [
+      "HEALTH_INSURANCE"
+     ],
+     "surface": "HC4202063058525",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  }
+ ]
+}

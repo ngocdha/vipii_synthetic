@@ -1,0 +1,26 @@
+{
+ "records": [
+  {
+   "key": "r0485",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 914 204 623",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "otp",
+     "surface": "730 418",
+     "occurrence": null
+    }
+   ]
+  }
+ ]
+}

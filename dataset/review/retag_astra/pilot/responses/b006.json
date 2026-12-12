@@ -1,0 +1,124 @@
+{
+ "records": [
+  {
+   "key": "r046",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0967 097 100",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "conghphan1973@gmail.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r047",
+   "pii": [
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "4042438592064558",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "0836",
+     "occurrence": null,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "card_expiry",
+     "surface": "03/29",
+     "occurrence": null
+    },
+    {
+     "kind": "cvv",
+     "surface": "802",
+     "occurrence": null
+    },
+    {
+     "kind": "otp",
+     "surface": "266038",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r048",
+   "pii": [
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "9682",
+     "occurrence": 1,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "075200269682",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "22/10/2000",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r049",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r050",
+   "pii": [],
+   "secrets": [
+    {
+     "kind": "otp",
+     "surface": "241474",
+     "occurrence": null
+    }
+   ]
+  }
+ ]
+}

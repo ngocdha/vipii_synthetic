@@ -1,0 +1,153 @@
+Records: 11.
+
+=== BEGIN r0572 ===
+STUDENT AFFAIRS 0FFICE                    Form No. HD2026735209
+Undergraduate Records Desk                Rev. 08/2026 - Page 1 of 1
+
+REQUEST FOR CONFIRMATION OF STUDENT STATUS
+(blank tempIate - do not write above this line)
+
+PART A. TO BE COMPLETED BY THE STUDENT (use BLOCK letters, blue or black ink)
+
+1. Full name: ................................................
+2. Student ID no.: [__][__][__][__][__][__][__][__]
+3. DOB: dd / mm / yyyy
+4. Class: ..............   Faculty: ......................
+5. Phone: ......................   E-mail: ......................
+6. Purpose of this confirmation (tick one box only):
+   [ ] Deferment of military service    [ ] Student loan application
+   [ ] Tax deduction for parents        [ ] Visa / scholarship file
+   [ ] Other (please specify): ..............................
+7. Number of copies requested: ......   Language: [ ] Vietnamese  [ ] English
+
+PART B. HOW TO SUBMIT
+
+- Fill in all fields in Part A. lncomplete forms will be returned without processing.
+- Attach a photocopy of your student card. Do not staple; use a paper clip.
+- Hand in the form at Counter 3, Monday to Friday, 8:00 - 11:30 and 13:30 - 16:30, or upload a scan through the student portal under "Online requests".
+- Standard service is free of charge for the first two copies. For the express option, quote service code GOI453N at the cashier; the fee is 30 000 VND per set of three copies.
+- Processing tirne: three working days (standard) or one working day (express), counted from the day after subrnission.
+- Bring your student card when you collect the confirmation. Papers not collected within 30 days are destroyed.
+- Requests received after 15 Dec 2026 will be processed in the following semester because of the examination period.
+
+PART C. FOR 0FFICE USE ONLY
+
+Received on: ..... / ..... / 20.....    Receipt no.: ..............
+Checked by: (signature and full name)   Stamp:
+
+Student's signature: ..............................      Date: ..... / ..... / 20.....
+
+Note: this ternplate is issued free of charge. Any change to the layout makes the form invaIid.
+=== END r0572 ===
+
+=== BEGIN r0573 ===
+anh ơi em đang mang gói order mã vn250418937462 đặt hôm 18/04/2025 qua công ty anh đây ạ. trên phiếu có ghi rõ tên cơ quan với số tầng nhưng nãy em ghé xuống sảnh thì bên bảo vệ không chịu nhận hộ, bảo phải chính chủ xuống check hàng rồi ký nhận mới cho qua. em có call vào số điện thoại +84 922.032.125 mấy cuộc liền mà chưa thấy anh nghe máy, chắc anh đang bận họp. anh đọc được tin thì nhắn lại giúp em xem lát nữa anh xuống lấy được không, hoặc anh muốn nhờ đồng nghiệp cùng tầng ra nhận thay thì báo em biết trước để em bàn giao đúng người nhé. còn nếu hôm nay bận quá không xuống được thì để em note lại lịch ship vào sáng mai 19/04/2025 nha anh.
+=== END r0573 ===
+
+=== BEGIN r0574 ===
+khach: bn oi bay mk cach doc hoa don dien luc viet nam ngay 27/04/2026 het 283.000d voi, sao cung so dien ma tien cac thang khac nhau z
+tro ly: xem muc bac thang nha bn, thang nhiu ngay hon dinh muc dc chia lai nen ko giong dau ne
+=== END r0574 ===
+
+=== BEGIN r0575 ===
+Minh da doc order ban gui. Truoc het, JSON nay lay tu production nen dang chua thong tin that cua khach Le Van Trung (SDT +84 360 145 820, IP 116.5.73.249). Ban nen thay bang data gia truoc khi commit fixture vao repo, vi du SDT +84 900 000 001 va IP 10.0.0.15.
+
+Unit test cho ham tinh phi ship, dua tren item ST789K va muc phi 47k trong order:
+
+```python
+def test_calc_shipping_fee_noi_thanh():
+    order = {
+        "customer_phone": "+84 900 000 001",
+        "client_ip": "10.0.0.15",
+        "items": [{"sku": "ST789K", "qty": 2}],
+        "district": "noi_thanh",
+    }
+    assert calc_shipping_fee(order) == 47000
+```
+
+Neu can them case free ship hoac don ngoai thanh thi ban bao minh nhe.
+=== END r0575 ===
+
+=== BEGIN r0576 ===
+# Hồ sơ thay đổi đăng ký doanh nghiệp
+gói dịch vụ: ST850
+doanh nghiệp:
+  tên: Công ty Luật Hợp danh Đông Dương Việt
+  mã số thuế: "3622.357.699"
+người đại diện:
+  họ tên: Nguyễn Văn Bách
+  chức danh: Giám đốc
+  mã số thuế cá nhân: "8496.189.497"
+  số căn cước: "<bổ sung sau>"
+=== END r0576 ===
+
+=== BEGIN r0577 ===
+Chào bạn nha, mình giải đáp nhanh mấy câu hỏi hay gặp về vị trí nhân viên kinh doanh bên mình nhé! Hiện tại công ty đang tuyển sales làm việc tại văn phòng Hà Nội và Đà Nẵng ạ. Công việc chính là tư vấn sản phẩm cho khách doanh nghiệp, chăm sóc khách cũ và theo sát KPI theo tháng cùng team.
+
+Về quyền lợi thì khung lương cứng chung từ 10 triệu đến 14 triệu tùy kinh nghiệm, cộng hoa hồng theo doanh số nha. Ngoài ra còn có trợ cấp gửi xe 213k mỗi tháng, đóng bảo hiểm đầy đủ và xét thưởng quý.
+
+Bạn chưa có nhiều kinh nghiệm vẫn nộp CV được nhé, bên mình có đào tạo bài bản từ đầu luôn. Hạn nộp hồ sơ đợt này là ngày 27/11/2026, nếu cần hỏi thêm về lịch interview bạn cứ gọi thẳng tổng đài tuyển dụng 1900348420 nha!
+=== END r0577 ===
+
+=== BEGIN r0578 ===
+Từ: Đào Thị Nương <dao.nuong.87@gmail.com>
+Đến: Bộ phận Tín dụng, Ngân hàng TMCP Việt Nam Thịnh Vượng
+Tiêu đề: Hồ sơ vay mua nhà gói VMN-2026-LS01
+
+Kính gửi Quý Ngân hàng,
+
+Tôi là Đào Thị Nương cùng chồng là ông Nguyễn Khắc Phúc (sinh ngày 11/12/1987) xin đăng ký vay mua nhà đứng tên chung theo gói VMN-2026-LS01. Tình trạng hôn nhân: Đã kết hôn, cùng thường trú tại số 46 đường Đại lộ Bình Dương, phường Định Hòa, thành phố Thủ Dầu Một, tỉnh Bình Dương.
+
+Giấy tờ của tôi gồm số căn cước công dân và số chứng minh nhân dân cũ: 074 187 591 037/136.763.292, thu nhập 26 triệu đồng mỗi tháng. Của chồng tôi gồm số căn cước công dân và số chứng minh nhân dân cũ: 074087758604/295-702-662, địa chỉ thư điện tử phuc.nguyen63@outlook.com, thu nhập 32 triệu đồng mỗi tháng. Gia đình tôi sẽ nộp phí thẩm định 3.500.000 đồng khi tiếp nhận hồ sơ.
+
+Trân trọng,
+Đào Thị Nương
+=== END r0578 ===
+
+=== BEGIN r0579 ===
+Tiêu đề: Vụ tai nạn phường Thái Bình - xe đuôi 865.10
+
+Anh ơi,
+
+Em gửi anh bản scan biên bản vụ tai nạn hôm 14/11 ở phường Thái Bình, Hưng Yên nha. Nạn nhân là chú Trần Văn Thái, đi xe máy BKS 49-P2 865.10, bị xe tải tạt đầu, gãy xương đòn trái, đang nằm viện. Biên bản công an chỉ ghi GPLX của chú dạng che bớt 6801.****.6585, em check lại với bản gốc rồi, khớp ạ. Thẻ BHYT thì người nhà chú Thái chưa gửi, em sẽ bổ sung sau.
+
+Bên tài xế xe tải đề nghị bồi thường 85 triệu, chuyển một lần, nhưng em thấy hơi thấp so với chi phí mổ. Deadline phản hồi là thứ Sáu 11/12, anh xem file rồi cho em ý kiến sớm nhé.
+
+Cảm ơn anh,
+Quyên
+=== END r0579 ===
+
+=== BEGIN r0580 ===
+Phiếu tiếp nhận: TK2026503510
+Khách hàng: Kim Ji-woo
+Quốc tịch: Hàn Quốc
+Giấy tờ: M80237149
+Liên hệ: 0379.649.249
+Đơn vị công tác: Công ty Cổ phần Dược phẩm Minh Long
+Mã đặt chỗ lịch hẹn: KH53007540
+Ghi chú: đã đối chiếu thị thực và hợp đồng lao động
+=== END r0580 ===
+
+=== BEGIN r0581 ===
+Gửi: Tổ tiếp nhận
+Tiêu đề: Hồ sơ công chức nộp Sở Nội vụ
+
+Chị ơi em gửi nháp nộp 25/05/2026 nha: HT: Nguyễn H. X., DT: Kinh, không có án tích. Bản quét lỗi chữ phần gia đình: HT bố: Nguyễn Văn Trường, NS bố: l0/O2/l973. Chị xem giúp em nha!
+Cảm ơn chị ạ!
+=== END r0581 ===
+
+=== BEGIN r0582 ===
+Can you explain this part in plain words? I scanned it from the policy booklet so some letters came out wrong.
+
+Bảo Minh Insurance - MOTOR VEHICLE lNSURANCE RULES
+Product code: ST567K   Effective from 17/09/2026
+
+SECTI0N 7. EXCLUSIONS
+The Insurer shall not be liab1e to pay any compensation in the following cases:
+7.1 Loss or damage caused by an intentional act of the Policyholder, the driver or any person having an insurable interest in the vehic|e.
+7.2 The driver has a blood or breath alcohol concentration exceeding the leve1 permitted by law at the time of the accident.
+7.3 War, civil war, strikes, riots or acts of terr0rism.
+7.4 Any loss be|ow the deductible of 25.100.000 VND per c1aim, un1ess otherwise agreed in the Schedu|e.
+
+Does 7.2 mean they pay nothing at all, even when the other side caused the accident?
+=== END r0582 ===

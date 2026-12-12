@@ -1,0 +1,65 @@
+Records: 3.
+
+=== BEGIN r0825 ===
+bảng niêm yết phí công chứng và thù lao công chứng - văn phòng công chứng tân định;;;;;;
+stt;mã dịch vụ;tên dịch vụ;giá trị tài sản hoặc hợp đồng;phí công chứng;thù lao soạn thảo;ghi chú
+1;cc-01;công chứng hợp đồng chuyển nhượng quyền sử dụng đất;dưới 50 triệu đồng;50.000đ;150.000đ;phí thu theo thông tư 257/2016/tt-btc
+2;cc-02;công chứng hợp đồng chuyển nhượng quyền sử dụng đất;từ 50 triệu đến 100 triệu đồng;100.000đ;150.000đ;thù lao chưa gồm thuế gtgt
+3;cc-03;công chứng hợp đồng mua bán nhà ở và tài sản gắn liền với đất;từ trên 100 triệu đến 1 tỷ đồng;0.1% giá trị tài sản;300.000đ;giá trị tính theo hợp đồng hoặc giá nhà nước quy định nếu cao hơn
+4;cc-04;công chứng hợp đồng mua bán nhà ở và tài sản gắn liền với đất;từ trên 1 tỷ đến 3 tỷ đồng;1.000.000đ + 0.06% phần vượt 1 tỷ;500.000đ;áp dụng cả hợp đồng tặng cho
+5;cc-05;công chứng hợp đồng mua bán nhà ở và tài sản gắn liền với đất;từ trên 3 tỷ đến 5 tỷ đồng;2.200.000đ + 0.05% phần vượt 3 tỷ;700.000đ;áp dụng cả hợp đồng tặng cho
+6;cc-06;công chứng hợp đồng góp vốn bằng quyền sử dụng đất;từ trên 5 tỷ đến 10 tỷ đồng;3.200.000đ + 0.04% phần vượt 5 tỷ;1.000.000đ;hồ sơ phức tạp thù lao theo thỏa thuận
+7;cc-07;công chứng hợp đồng góp vốn bằng quyền sử dụng đất;từ trên 10 tỷ đến 100 tỷ đồng;5.200.000đ + 0.03% phần vượt 10 tỷ;thỏa thuận;báo giá bằng văn bản trước khi ký
+8;cc-08;công chứng hợp đồng góp vốn bằng quyền sử dụng đất;trên 100 tỷ đồng;32.200.000đ + 0.02% phần vượt 100 tỷ;thỏa thuận;mức thu tối đa 70.000.000đ một trường hợp
+9;tc-01;công chứng hợp đồng thế chấp tài sản;tính trên số tiền vay ghi trong hợp đồng;theo mục 1 đến 8;300.000đ;khách tự soạn file hợp đồng thì không thu thù lao
+10;uq-01;công chứng hợp đồng ủy quyền;không tính theo giá trị;50.000đ;100.000đ;giấy ủy quyền thu 20.000đ
+11;dc-01;công chứng di chúc;không tính theo giá trị;50.000đ;300.000đ;nhận lưu giữ di chúc thu 100.000đ
+12;tk-01;công chứng văn bản thỏa thuận phân chia di sản;tính trên giá trị di sản;theo mục 1 đến 8;500.000đ;niêm yết 15 ngày tại ubnd cấp xã
+13;tk-02;công chứng văn bản từ chối nhận di sản;không tính theo giá trị;20.000đ;100.000đ;mỗi người từ chối lập một văn bản
+14;sy-01;chứng thực bản sao từ bản chính;không tính theo giá trị;2.000đ một trang;không thu;từ trang thứ ba thu 1.000đ một trang và tối đa 200.000đ một bản
+15;ck-01;chứng thực chữ ký trong giấy tờ văn bản;không tính theo giá trị;10.000đ một trường hợp;không thu;một hoặc nhiều chữ ký trong cùng một văn bản tính một trường hợp
+16;goi825n;gói combo công chứng hợp đồng mua bán kèm scan và lưu file hồ sơ;hợp đồng dưới 1 tỷ đồng;theo mục 1 đến 3;205.000đ;đặt lịch online được ưu tiên số thứ tự
+17;nt-01;công chứng ngoài trụ sở trong giờ hành chính;không tính theo giá trị;không thu thêm;500.000đ;ngoài giờ hoặc ngày nghỉ thu 800.000đ
+18;kh-01;thù lao cho khách hàng tổ chức ký hợp đồng khung;theo từng hồ sơ;theo mục 1 đến 8;giảm 10% thù lao soạn thảo;áp dụng theo hợp đồng dịch vụ số 0386284781 ký ngày 28/06/2018
+=== END r0825 ===
+
+=== BEGIN r0826 ===
+{
+  "ts": "17/07/2026 08:42:15",
+  "level": "error",
+  "service": "his-sync-worker",
+  "event": "claim_sync_failed",
+  "batch": "hd2026184257",
+  "payload": {"f1": "ngoại trú", "f2": "ht3010158967968", "f3": 3},
+  "message": "đồng bộ dữ liệu giám định lên cổng tiếp nhận thất bại, gateway returned http 422 after 3 retries. lượt khám bị từ chối do thông tin không khớp với dữ liệu tra cứu, please verify the record before resubmitting.",
+  "action": "hồ sơ được chuyển vào hàng chờ xử lý thủ công, no automatic retry will be scheduled. đề nghị bộ phận tiếp đón kiểm tra và gửi lại trước kỳ quyết toán, otherwise the claim will be excluded from this settlement period.",
+  "retry": false
+}
+=== END r0826 ===
+
+=== BEGIN r0827 ===
+Người dùng: Bot ơi giúp mk tí dc ko, bạn cùng phòng mk ng Ấn Độ, mới đk gói roaming của Vina mà nhà mạng gửi mail xác nhận toàn tiếng Việt, bạn í đọc hok hỉu j hết á
+
+Trợ lý AI: Dc nha, bạn dán nội dung thư vô đây, mình dịch sang tiếng Anh cho. Thư mà có thông tin cá nhân thì bạn check lại giùm mình cho đúng tên vs số nha.
+
+Người dùng: Nè mk gõ lại mấy dòng chính thui nha, mail dài quá lười copy
+Kính gửi quý khách Ritu Malhotra, NS 09/02/1996, QT Ấn Độ, số HC X3817311
+SĐT đk: 081-636-9949
+Gói RU7, giá 350k, dùng dc 7 ngày, từ 12/12/2026 tới hết 18/12/2026
+Còn mấy câu sau kiểu cảm ơn quý khách đã tin dùng dịch vụ j j đó
+
+Trợ lý AI: Ok mình nắm r. Trước khi dịch cho mình confirm lại mấy chỗ nè:
+- Tên khách Ritu Malhotra, QT Ấn Độ, số HC X3817311: mình giữ nguyên, ko dịch tên nha.
+- NS 09/02/1996: bản tiếng Anh mình sẽ ghi tháng bằng chữ cho bạn í khỏi nhầm ngày vs tháng, tại bên đó nhiều khi đọc ngược.
+- SĐT 081-636-9949 mình để y như trong thư.
+- Gói RU7 chạy từ 12/12 tới hết 18/12/2026, đúng ko bạn?
+Với lại bạn mún dịch sát từng câu hay dịch gọn ý chính thui?
+
+Người dùng: Đúng r đó. Dịch gọn thui, cơ mà nhớ ghi rõ ngày hết hạn nha, tại tuần sau Ritu bay về Ấn Độ thăm nhà, sợ qua bển đang xài data mà hết gói ko bít. À trong thư còn ghi tổng đài hỗ trợ 18001091 nữa, dịch lun giùm mk
+
+Trợ lý AI: Okela. Mình dịch gọn, in đậm ngày hết hạn 18/12/2026, ghi chú thêm là hết 7 ngày thì gói RU7 tự ngắt chứ ko tự gia hạn (thư gốc ghi khác thì bạn báo mình sửa nha). Hotline 18001091 mình giữ nguyên. Còn 1 chỗ nữa: câu chào đầu thư bạn mún mình ghi Ms. Ritu Malhotra hay chỉ Ritu cho thân mật?
+
+Người dùng: Ghi Ms. Ritu Malhotra đi cho giống thư nhà mạng. Xong r gửi mk bản tiếng Anh nha, mk forward cho bạn í lun. Mà khoan, bạn í dặn SĐT vs số HC đừng có đăng lên đâu hết á, bot ko lưu lại chứ?
+
+Trợ lý AI: Yên tâm nha, mấy thông tin đó mình chỉ dùng để dịch trong đoạn chat này thui. Bạn chờ xíu, mình gửi bản dịch ngay bên dưới nè.
+=== END r0827 ===

@@ -1,0 +1,140 @@
+Records: 11.
+
+=== BEGIN r0489 ===
+Residential electricity bills issued by Tập đoàn Điện lực Việt Nam (EVN) are calculated using a progressive six-tier tariff structure. Under this method, consumption is divided into fixed kilowatt-hour blocks, and each successive tier carries a higher unit rate. For example, a monthly total of 569,000 VND on a statement dated 26/09/2026 reflects the sum of charges across each tier plus value-added tax.
+
+Even when total monthly usage is identical, billed amounts may differ between months for three main reasons:
+1. Billing cycle length: A 31-day cycle has different tier thresholds from a 28-day cycle because quotas are prorated by the meter-reading interval.
+2. Tariff adjustments: Official retail price revisions take effect on scheduled dates, altering per-tier rates mid-cycle.
+3. Tax changes: Temporary VAT rate changes directly affect the final payable sum.
+
+To verify your statement, locate the contract number (for example, 0355353055) and the internal file number (such as 325019421) in the header section, then cross-check each tier against the published rate schedule.
+=== END r0489 ===
+
+=== BEGIN r0490 ===
+Khach: Chao em, chi vua rut tien o cay ATM gan cho Soc Trang thi bi nuot the roi em oi
+CSKH: Da em la Khanh ben ACB, chi cho em xin ho ten, so the va so dien thoai dang ky a
+Khach: Chi ten Nguyen Thi Suong, ngay sinh 14/03/1985. So the 9704 1631 7943 7252, so dien thoai 0356 225 821 nha
+CSKH: Da em cam on chi Suong. Chi co nhap sai ma PIN lan nao khong a?
+Khach: Khong em, hom truoc chi moi doi sang ma PIN moi la 7539, nhap dung ma may van nuot. Trong the con hon 12 trieu nen chi lo qua
+CSKH: Da chi dung gui ma PIN cho ai ke ca nhan vien nha. Em da khoa tam the, ma khach hang cua chi la KH-5820417, chi mang can cuoc ra chi nhanh nhan lai the trong 3 ngay lam viec. Can gap chi goi 18004231 a
+Khach: Ok cam on em Khanh nhe
+=== END r0490 ===
+
+=== BEGIN r0491 ===
+{
+  "report": "Tổng hợp hồ sơ một cửa theo tuần, weekly summary by ward and commune",
+  "province": "Nghệ An",
+  "request_id": "c9197dc5-5210-472e-8537-3453f4a0303b",
+  "app_version": "17.3.12.168",
+  "exported_at": 1780594018,
+  "last_sync_ms": 1780079177677,
+  "week": "2026-W22",
+  "rows": [
+    {"unit": "Phường Trường Vinh", "received": 412, "resolved": 398, "overdue": 3, "fee_collected": "22.200.000 VND"},
+    {"unit": "Phường Thành Vinh", "received": 367, "resolved": 361, "overdue": 0, "fee_collected": "18.450.000 VND"},
+    {"unit": "Xã Nam Đàn", "received": 154, "resolved": 149, "overdue": 1, "fee_collected": "6.730.000 VND"}
+  ],
+  "note": "Số liệu là tổng hợp cấp đơn vị, no individual applicant data is included. Số HS quá hạn tính theo quy định TTHC hiện hành, and the figures may change after the next sync. Hạn chốt báo cáo quý là 02/09/2026, late submissions will be flagged cho Trung tâm phục vụ hành chính công tỉnh."
+}
+=== END r0491 ===
+
+=== BEGIN r0492 ===
+Dưới đây là bản tóm tắt buổi tư vấn tâm lý trực tuyến được tổng hợp theo yêu cầu của chuyên viên tâm lý Bùi Thảo Vy. Below is the structured clinical summary for the session held on 18/05/2026:
+
+- Họ và tên thân chủ: Nguyễn Gia Thông (tên ẩn danh trên báo cáo: Nguyễn G. T.).
+- Tuổi: 28 | Giới tính: nam | Số điện thoại liên hệ: 0885 305 420.
+- Clinical Overview: Trong buổi trao đổi, thân chủ tự giới thiệu là người đồng tính nam and has been facing persistent family pressure. Hiện tại, thân chủ đang gặp tình trạng rối loạn lo âu accompanied by mất ngủ kéo dài over the past two months.
+- Recommended Follow-up: Đề xuất sắp xếp buổi tham vấn tiếp theo vào ngày 25/05/2026 to focus on coping strategies. In case urgent support is needed before the next appointment, thân chủ được hướng dẫn liên hệ đường dây nóng hỗ trợ tâm lý 19009204 để được trợ giúp kịp thời.
+=== END r0492 ===
+
+=== BEGIN r0493 ===
+# Cấu hình lịch hẹn khám - Phòng khám đa khoa (tệp mẫu, các giá trị chỉ để thử nghiệm)
+lich_hen:
+  gio_bat_dau: "07:30"
+  gio_ket_thuc: "17:00"
+  so_phut_moi_luot: 20
+  so_luot_toi_da_moi_ngay: 48
+thong_bao:
+  # Số điện thoại và thư điện tử nhận thông báo: điền khi triển khai
+  so_dien_thoai_nhan_tin: "{{SO_DIEN_THOAI}}"
+  thu_dien_tu: "<dia_chi_thu_dien_tu>"
+  nhac_truoc_gio: 24
+du_lieu_thu:
+  # Mã hồ sơ, số phiếu khám và số hợp đồng dịch vụ dùng cho bản thử
+  ma_ho_so: "070082823222"
+  so_phieu_kham: "336503515"
+  so_hop_dong: "HD2026938368"
+  # Mã xác thực một lần cố định để thử bước xác nhận lịch hẹn
+  ma_xac_thuc: "359572"
+=== END r0493 ===
+
+=== BEGIN r0494 ===
+khách: chị ơi em đặt lịch nhổ răng khôn, giá 1,5 triệu đúng không ạ?
+lễ tân: dạ đúng rồi em, cho chị xin tên, sđt và sn để tạo hồ sơ nha
+khách: dạ em là đỗ thùy nga, sđt +84 861 304 633, sn 15/03/2007 ạ
+=== END r0494 ===
+
+=== BEGIN r0495 ===
+tiêu đề ticket: bổ sung thông tin bảo hiểm làm thủ tục cấp cứu
+phân loại: tiếp nhận cấp cứu
+ngày gửi: 11/10/2026
+trạng thái: đang chờ xử lý
+
+kính gửi bộ phận tiếp nhận phòng cấp cứu,
+
+tôi thay mặt gia đình tạo ticket này nhằm bổ sung hồ sơ nhập viện cho người nhà vừa gặp tai nạn giao thông tại thành phố hồ chí minh và mới được đưa vào bệnh viện. gia đình xin cung cấp trước mã thẻ bảo hiểm y tế là dn4797924744722 để quý bệnh viện check quyền lợi và update lên hệ thống.
+
+do sự việc đột ngột nên giấy tờ ghi ngày sinh và biển số chiếc xe máy hiện đang bị cơ quan công an tạm giữ, gia đình chưa kịp gửi file ảnh và sẽ bổ sung trực tiếp tại quầy. trân trọng cảm ơn quý bộ phận hỗ trợ.
+=== END r0495 ===
+
+=== BEGIN r0496 ===
+ĐƠN XIN VIỆC
+Vị trí ứng tuyển: lái xe khách giường nằm
+
+Kính gửi: Phòng Nhân sự Nhà xe Hải Vân Limousine
+
+HO VA TEN: DOAN PHUC VU
+GIOI TINH: Nam
+NGAY SINH: 27/02/1987
+SO DIEN THOAI: 078.826.5349
+SO GIAY PHEP LAI XE: 790227018993 (hang D)
+
+Quá trình làm việc: từ năm 2019 đến tháng 8/2026 tôi là lái xe khách tại Công ty TNHH Vận tải Tân Sơn Phát, chạy tuyến TP. Hồ Chí Minh - Đà Lạt. Xe tôi được giao điều khiển mang biển kiểm soát số 41-D4 273.82.
+
+Tôi đã khám sức khỏe lái xe theo quy định, mã hóa đơn 0905672822 nộp kèm hồ sơ. Khi cần trao đổi, xin liên hệ số điện thoại 0788 265 349.
+
+Tôi cam đoan các thông tin trên là đúng sự thật.
+
+Ngày 06/10/2026
+Người làm đơn
+DOÃN PHÚC VŨ
+=== END r0496 ===
+
+=== BEGIN r0497 ===
+Bố ơi giấy ủy quyền con ghi z nè: Nguyễn Văn Tú 0010.5716.1789/0180.297.069, đúng hok bố
+Con thì Nguyễn Văn Phú 001090***541, bên bh báo mã hồ sơ GD2026274048 r
+Lúc nhận ng ta hỏi đuôi 1789 của bố để đối chiếu á, tk nhận tiền bố nhắn con sau nha
+=== END r0497 ===
+
+=== BEGIN r0498 ===
+tuan,den_ngay,don_vi,ho_so_tiep_nhan,ho_so_da_giai_quyet,ho_so_qua_han,ma_ho_so_qua_han_lau_nhat,ma_hoa_don_le_phi,le_phi_hoan_tra,ma_yeu_cau_xuat,ghi_chu
+20,15/05/2026,phường hoa lư,386,381,0,,0883916877,0đ,yc2026171010,giải quyết đúng hạn toàn bộ hồ sơ trong tuần
+20,15/05/2026,xa gia vien,174,169,1,002304100958,0883916891,0đ,yc2026171010,con mot ho so dat dai cho bo sung giay to
+20,15/05/2026,phường tam điệp,243,243,0,,0883916902,30.000đ,yc2026171010,hoàn lệ phí một hồ sơ chứng thực nộp trùng
+20,15/05/2026,xa yen mo,129,121,0,,0883916905,0đ,yc2026171010,tam ngung tiep nhan chieu thu sau de bao tri he thong
+21,22/05/2026,phường hoa lư,412,398,2,002304101306,0883916920,54.000đ,yc2026171010,hai hồ sơ hộ tịch quá hạn đã gửi thư xin lỗi
+21,22/05/2026,xa gia vien,188,185,0,,0883916933,0đ,yc2026171010,da giai quyet xong ho so ton tuan truoc
+21,22/05/2026,phường tam điệp,251,247,0,,0883916941,0đ,yc2026171010,bốn hồ sơ chuyển sang tuần sau vẫn trong hạn
+21,22/05/2026,xa yen mo,137,137,0,,0883916956,0đ,yc2026171010,khong co ho so qua han
+=== END r0498 ===
+
+=== BEGIN r0499 ===
+-- seed data cho bảng cư dân + hợp đồng thuê, only run on staging, đừng commit lên main
+-- note: so_dien_thoai là số điện thoại chính chủ, so_can_cuoc là số căn cước công dân, email chưa collect nên keep placeholder
+insert into cu_dan (ho_ten, ten_dang_nhap, so_dien_thoai, so_can_cuoc, email, dia_chi_thuong_tru, ma_danh_bo_nuoc, ma_goi_dich_vu) values
+('le hong xuan', 'xuan.le03', '0889 883 528', '035 187 082 584', '{{email}}', 'số 277 ngách 31/3 phố lạch tray, phường gia viên, tp. hải phòng', '33487536561', 'st322-a'),
+('tran thi yen', 'yen.tran62', '0891 191 247', '010 186 077 342', '{{email}}', 'tổ 21, 303 bùi văn hòa, phường biên hòa, tỉnh đồng nai', null, 'st322-a'),
+('ngo bao dai', 'daingo_64', '0940 825 320', '014 064 891 533', '{{email}}', 'số 15 đường điện biên, phường chiềng an, tỉnh sơn la', null, 'st322-a');
+-- todo: after insert, verify hợp đồng của chị xuân map đúng ma_danh_bo_nuoc before we run billing job
+=== END r0499 ===

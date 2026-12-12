@@ -1,0 +1,138 @@
+Records: 10.
+
+=== BEGIN r0617 ===
+b oi mik sap di cong tac sang nuoc nga nen muon mua bao hiem du lich ne k bit co kip ko nua gui truoc p8606488 nha may muc kia toi ranh mik dien sau dc hok z
+=== END r0617 ===
+
+=== BEGIN r0618 ===
+Dưới đây là bản tổng hợp hướng dẫn rà soát hồ sơ hành chính và khung bố cục chuẩn hóa nhằm phục vụ việc dịch phiếu kết quả khám tổng quát sang tiếng Hàn theo yêu cầu của quý đơn vị. Dựa trên thông tin tiếp nhận gắn với số hộ chiếu M83914549, hệ thống đã đối chiếu mã giao dịch GD2026345022 tương ứng với khoản thanh toán gói khám trị giá 671.000đ để xây dựng mẫu report song ngữ phù hợp với quy chuẩn bàn giao hồ sơ y tế.
+
+1. Chuẩn hóa thông tin hành chính trên template phiếu kết quả
+Trước khi tiến hành chuyển ngữ toàn bộ nội dung sang tiếng Hàn, bộ phận tiếp đón cần đối chiếu tính thống nhất giữa giấy tờ tùy thân gốc và dữ liệu trên hệ thống quản lý. Các mục định danh cơ bản như họ tên đầy đủ theo đúng thứ tự trên giấy tờ xuất nhập cảnh, ngày sinh và quốc tịch cần được cập nhật trực tiếp từ hồ sơ đã xác thực. Nhằm bảo đảm nguyên tắc bảo mật thông tin cá nhân, các trường này được để trống trong bản nháp khung dịch và sẽ bổ sung thủ công ngay trước bước in ấn cuối cùng.
+
+2. Lưu ý về chế độ ăn uống theo tín ngưỡng
+Trong trường hợp gói check-up có bao gồm suất ăn nhẹ sau khi lấy mẫu xét nghiệm lúc đói hoặc hướng dẫn dinh dưỡng sau khám, phần note liên quan đến tôn giáo và nguyên tắc kiêng thực phẩm cần được trình bày rõ ràng, trang trọng bằng cả tiếng Việt và tiếng Hàn. Nội dung nên tập trung vào nhóm thành phần thực phẩm cần tránh để bộ phận dinh dưỡng và người tiếp nhận hồ sơ dễ dàng theo dõi.
+
+3. Bố cục layout và checklist rà soát trước khi xuất file
+Khi hoàn thiện phiếu kết quả khám tổng quát bằng tiếng Hàn, quý đơn vị nên giữ nguyên thứ tự các phần gồm thông tin tiếp nhận, danh mục thăm khám lâm sàng, bảng tổng hợp các nhóm chỉ số xét nghiệm và phần khuyến nghị theo dõi định kỳ. Các đơn vị đo lường quốc tế cần giữ nguyên vẹn để tránh sai lệch ý nghĩa chuyên môn.
+- Kiểm tra lại mã biên lai thu phí trên hệ thống kế toán trước khi đóng dấu xác nhận.
+- Rà soát kỹ chính tả tiếng Hàn ở các mục tiêu đề và lời dặn dò chung.
+- Bảo đảm bản dịch có đầy đủ xác nhận chuyên môn theo đúng quy định của cơ sở y tế trước khi bàn giao file hoàn chỉnh.
+
+Nếu quý đơn vị cần chuyển ngữ chi tiết từng mục nhận định chuyên môn sau khi hoàn tất khám, vui lòng cung cấp nội dung đã ẩn danh dữ liệu cá nhân để hệ thống tiếp tục hỗ trợ định dạng đúng chuẩn.
+=== END r0618 ===
+
+=== BEGIN r0619 ===
+tiêu đề: hợp đồng thuê căn hộ dh2026413933
+
+chào cháu võ văn hào, chú gửi mã số thuế của chú là 8354150173 cho hợp đồng ký ngày 10/06/2021 nha. mã số thuế của cháu 8444226204 đúng rồi, tiền cọc gặp bàn sau dduowcj khoong.
+
+chú hồ văn nhật
+=== END r0619 ===
+
+=== BEGIN r0620 ===
+[Ticket HD2026944614] API tra cuu cu tru tra loi 500
+Nguoi tao: Do Quang Vinh
+Ngay tao: 22/06/2026
+Muc do: cao
+
+Anh em oi, sang nay endpoint tra cuu cu tru tra 500 lien tuc nha. Minh check log thi thay request cua acc giaoxinh449 tu 118.23.44.69 tra cuu cho ban Nguyen Thu Giao, cc ban nay ne 079-301-800-227, bi timeout o buoc goi sang CSDL dan cu roi vang 500 luon. Retry 3 lan van y vay.
+
+Te hon la log dang in nguyen key ra: zlx_nMXA6AGZmYAuFQvm40XmmsiMGAimNnPr. Ai ranh rotate key giup minh voi, xong mask lai field nay trong log nha.
+
+Update: thu lai bang tay voi cc duoi 0227 van loi, chac do service ben kia chu ko phai do data cua ban Giao.
+=== END r0620 ===
+
+=== BEGIN r0621 ===
+# cau hinh thoi han xu ly thu tuc hanh chinh - he thong mot cua
+# cap nhat ngay 17/04/2026 theo phieu yeu cau hd2026833444
+# don vi tinh: ngay lam viec, khong tinh thu bay, chu nhat va ngay le
+phien_ban_goi: sp192k
+thiet_bi_lay_so:
+  ma_san_pham: HH9605405
+thu_tuc:
+  - ma_loai: tthc-ht-01
+    ten: dang ky khai sinh
+    thoi_han_toi_da: 1
+  - ma_loai: tthc-dd-07
+    ten: cap giay chung nhan quyen su dung dat lan dau
+    thoi_han_toi_da: 20
+  - ma_loai: tthc-kd-03
+    ten: dang ky thanh lap ho kinh doanh
+    thoi_han_toi_da: 3
+  - ma_loai: tthc-xd-11
+    ten: cap giay phep xay dung nha o rieng le
+    thoi_han_toi_da: 15
+canh_bao:
+  truoc_han: 1   # gui email nhac can bo truoc 1 ngay
+  qua_han: escalate len lanh dao bo phan
+kiem_thu:
+  ma_giao_dich_thu_phi: "038214863394"   # giao dich mau tren bien lai, dung de test doi soat
+=== END r0621 ===
+
+=== BEGIN r0622 ===
+Tôi đã nhận phiếu kết quả khám tổng quát số KQ-2612-004713 của Bệnh viện Đa khoa Hồng Ngọc và sẽ dịch sang tiếng Hàn. Trước khi dịch, nhờ bạn kiểm tra lại phần hành chính mà tôi sẽ giữ nguyên như sau:
+
+- Họ tên: Kang Tae-hyun (giữ dạng Latin theo hộ chiếu, không tự chuyển sang Hangul)
+- NS: 22/03/1989
+- QT: Hàn Quốc
+- Số HC: M09445020
+- Tôn giáo: Công giáo (ghi ở mục lưu ý suất ăn)
+
+Một số lưu ý:
+1. Tên xét nghiệm và đơn vị đo tôi giữ nguyên ký hiệu quốc tế, chỉ dịch phần diễn giải và kết luận của bác sĩ.
+2. Ở trang 2, dòng xác nhận người nhận kết quả chỉ ghi HC đuôi 5020, khớp với số ở trang 1 nên tôi dịch đúng như bản gốc.
+3. Nếu anh Kang cần bản dịch để nộp cho công ty bảo hiểm bên nước mình, bạn nên xin thêm dấu xác nhận của bệnh viện.
+
+Bạn xác nhận giúp, tôi sẽ gửi bản dịch đầy đủ ngay.
+=== END r0622 ===
+
+=== BEGIN r0623 ===
+Tiêu đề: Bổ sung danh sách đóng BHXH bắt buộc - đoàn bay Nhật tháng 1
+
+Chị ơi,
+
+Em gửi lại file danh sách đóng BHXH bắt buộc cho đoàn đi Nhật nha, đợt này xuất cảnh ngày 18/01/2026 nên bên cơ quan bảo hiểm dặn mình nộp trước ít nhất một tuần ạ. Họ tên, ngày sinh với số hộ chiếu từng bạn em điền đủ trong file rồi, chị khỏi dò lại.
+
+Còn đúng một bạn ở dòng số 7 hôm trước để trống cột mã, nay em tra được rồi nè. Mã số BHXH của bạn ấy, giờ xài chung số CCCD luôn đó chị: 095 189 909 064. Chị điền giúp em vô file gốc luôn nha, em sợ sửa chồng lên bản của chị.
+
+Mức đóng tháng đầu em tính ra 957.000đ một người, chị coi giúp em đúng chưa rồi em mới chuyển qua kế toán ạ.
+
+Em cảm ơn chị nhiều,
+Em bên phòng nhân sự
+=== END r0623 ===
+
+=== BEGIN r0624 ===
+# Cấu hình ánh xạ dữ liệu thẻ cũ tại Vietcombank
+hồ_sơ_ánh_xạ = {
+    "mã hồ sơ": "HS-842190",
+    "họ và tên": "Phan Chí Long",
+    "số chứng minh nhân dân": "076.792.259",
+    "số căn cước công dân": "001.075.***.567",
+    "số thẻ ngân hàng (4 số cuối)": "4724",
+}
+=== END r0624 ===
+
+=== BEGIN r0625 ===
+ticket no.: dvc-2026-048817
+channel: hotline 1800488171
+subject: driver's license and vehicle registration not shown in vneid
+
+caller: lê văn thành
+dob: 14/03/1979
+id no.: 001079701708
+phone: +84 330 448 947
+email: thanhh79@fpt.vn
+driver's license no.: 010233737551
+plate no.: 31-z5 767.93
+
+description: the caller states that his driver's license and motorbike registration were integrated into his level 2 electronic identification account in october 2026. neither document is displayed in the document wallet of the application. he has updated the application and signed in again, without result. he requests that the integration data be synchronised again and that written confirmation be sent to thanhh79@fpt.vn.
+
+status: forwarded to the traffic police data unit. the caller will be contacted on +84 330 448 947 within three working days.
+=== END r0625 ===
+
+=== BEGIN r0626 ===
+Mng ơi BH An Phát mới ra gói sk gia đình ST092 nè, phí chỉ 519.000đ/ng/năm thui, bảo lãnh viện phí lun nha
+Ký hđ trc 18/05/2026 đc tặng thêm 1 tháng, nhà nào có hđ cũ r nhắn số hđ kiểu 0327482189 để đc giảm nữa
+Hok rõ j cứ gọi 19007317 nha
+=== END r0626 ===

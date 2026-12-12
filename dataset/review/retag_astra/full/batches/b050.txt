@@ -1,0 +1,153 @@
+Records: 8.
+
+=== BEGIN r0354 ===
+// bộ đọc bản quét giấy chứng nhận quyền sử dụng đất mẫu cũ
+// dữ liệu kiểm thử lấy từ một hồ sơ đã số hóa
+// thứ tự trường: họ tên chủ đất, ngày sinh, cmnd, hôn nhân, thư điện tử
+const ban_ghi = {
+  so_phat_hanh: "bt 482917",
+  so_vao_so: "ch01736",
+  noi_cap: "kiên giang",
+  f1: "nguyễn mai khuê",
+  f2: "09/11/1985",
+  f3: "101 880 478",
+  f4: "đã kết hôn",
+  f5: "khuee85@yahoo.com.vn",
+};
+
+function kiem_tra(b) {
+  // giấy cấp chung cho vợ chồng nên trường hôn nhân không được để trống
+  if (!b.f4) return false;
+  // bỏ khoảng trắng rồi mới đếm đủ chín chữ số
+  return b.f3.replace(/ /g, "").length === 9;
+}
+
+console.log(kiem_tra(ban_ghi));
+=== END r0354 ===
+
+=== BEGIN r0355 ===
+Online vehicle inspection booking
+Booking ref: TK2026208534
+Owner name: Phạm Hoài Diệu
+Plate series: 29A
+Plate number: 195.55
+Address: Số 35 phố Duy Tân, phường Dịch Vọng, quận Cầu Giấy, Hà Nội
+Phone / Customer no.: 096-772-3762 / 0831497333
+SMS reminder: Yes
+=== END r0355 ===
+
+=== BEGIN r0356 ===
+Em oi cho chi hoi sao kham trai tuyen o Benh vien Cho Ray van duoc thanh toan mot phan vay?
+Ma the BHYT cua chi la HC4565626240390, em tra giup chi xem muc huong the nao nhe.
+Ngay sinh voi benh dang dieu tri de lat chi gui sau nha.
+=== END r0356 ===
+
+=== BEGIN r0357 ===
+Cả nhà ơi wifi tầng 2 đổi mk r nha: free113, tầng 3 mai chú báo sau nè
+Dien nuoc thang nay chu thu ngay 18/11/2026, tong ca khu 22.800.000 VND, ai ck thi ghi ma KH 0592726216 dum chu
+Phòng nào lắp mạng riêng nhập mã voucher MX53307909 dc giảm nha
+=== END r0357 ===
+
+=== BEGIN r0358 ===
+MÃ GÓI,TÊN GÓI,NHÀ CUNG CẤP,TỐC ĐỘ,GIÁ HẰNG THÁNG,KHUYẾN MẠI LẮP ĐẶT,GHI CHÚ,BATCH_ID,EXPORTED_AT,APP_VERSION,REQUEST_ID
+MX166,HOME BASIC,VNPT,150 Mbps,165.000đ,Miễn phí lắp đặt if the customer prepays 6 months,Gói cơ bản cho hộ gia đình; best for 3 to 4 devices,026326558138,1733385036,22.19.19.72,238cb3db-bbb9-4bc9-a3aa-f60efa436855
+MX203,HOME PLUS,VNPT,300 Mbps,199.000đ,Giảm 51k phí hòa mạng and a free WiFi 6 modem is included,Quý khách liên hệ số tổng đài 1900181834 to book an installation slot,026326558138,1733385036,22.19.19.72,238cb3db-bbb9-4bc9-a3aa-f60efa436855
+MX358,HOME MESH,VNPT,500 Mbps,259.000đ,Tặng 01 thiết bị Mesh; the installation fee is waived this quarter,Giá đã bao gồm thuế giá trị gia tăng; minimum term is 12 months,026326558138,1733385036,22.19.19.72,238cb3db-bbb9-4bc9-a3aa-f60efa436855
+MX912,HOME GIGA,VNPT,1 Gbps,349.000đ,Trang bị modem hai băng tần; no deposit is required for new households,Chỉ áp dụng tại khu vực đã có hạ tầng; please check coverage before signing,026326558138,1733385036,22.19.19.72,238cb3db-bbb9-4bc9-a3aa-f60efa436855
+=== END r0358 ===
+
+=== BEGIN r0359 ===
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập – Tự do – Hạnh phúc
+
+ĐƠN KHIẾU NẠI
+(Về việc từ chối chi trả quyền lợi bảo hiểm sức khỏe)
+
+Kính gửi: Ban Giải quyết khiếu nại – TỔNG CÔNG TY BẢO HIỂM PVI
+
+Tôi tên là: VŨ PHÚC ĐÔNG
+Số điện thoại liên hệ: +84 586 960 507
+Là người được bảo hiểm theo Hợp đồng bảo hiểm sức khỏe số SK/2025/0483961, có hiệu lực từ ngày 18/11/2025.
+
+I. NỘI DUNG SỰ VIỆC
+
+Ngày 07/10/2026, tôi nhập viện cấp cứu tại Bệnh viện Đa khoa Hà Đông và được chẩn đoán viêm ruột thừa cấp. Cùng ngày, tôi được chỉ định phẫu thuật nội soi cắt ruột thừa và điều trị nội trú đến ngày 12/10/2026. Tổng chi phí điều trị theo hóa đơn, chứng từ là 42.650.000 đồng (Bốn mươi hai triệu sáu trăm năm mươi nghìn đồng). Ngày 16/10/2026, tôi đã nộp đầy đủ hồ sơ yêu cầu bồi thường, mã hồ sơ BT-26-117304.
+
+Ngày 09/11/2026, tôi nhận được thư điện tử của Quý Công ty thông báo từ chối chi trả, trong đó nêu: "Căn cứ hồ sơ y tế, ông ĐÔNG nhập viện tại Bệnh viện Đa khoa Hà Đông để điều trị biến chứng của bệnh viêm đại tràng mạn tính, là bệnh có sẵn trước ngày hợp đồng có hiệu lực, thuộc điểm loại trừ; do đó số tiền yêu cầu 42.650.000 đồng không được chấp nhận chi trả."
+
+II. LÝ DO KHIẾU NẠI
+
+Tôi không đồng ý với kết luận nêu trên vì các lý do sau:
+
+1. Giấy ra viện và tóm tắt bệnh án do bệnh viện cấp đều ghi rõ chẩn đoán xác định là viêm ruột thừa cấp, không có nội dung nào ghi nhận đây là biến chứng của một bệnh có sẵn.
+
+2. Trước ngày hợp đồng có hiệu lực, tôi chưa từng được chẩn đoán hay điều trị bệnh lý nêu trong thư từ chối tại bất kỳ cơ sở y tế nào. Quý Công ty cũng không cung cấp được tài liệu nào chứng minh bệnh có sẵn.
+
+3. Sự kiện bảo hiểm xảy ra sau hơn 10 tháng kể từ ngày hợp đồng có hiệu lực, đã qua thời gian chờ theo Quy tắc bảo hiểm đính kèm hợp đồng.
+
+III. YÊU CẦU
+
+1. Đề nghị Quý Công ty xem xét lại hồ sơ BT-26-117304 và chi trả đầy đủ 42.650.000 đồng theo quyền lợi điều trị nội trú của hợp đồng.
+
+2. Đề nghị trả lời bằng văn bản trong thời hạn 15 ngày kể từ ngày nhận được đơn này. Trường hợp cần bổ sung chứng từ, đề nghị liên hệ trực tiếp với tôi qua số điện thoại +84 586 960 507, thay vì chỉ hướng dẫn tôi gọi lại tổng đài 1900 545458.
+
+Tôi cam đoan những nội dung trên là đúng sự thật và xin chịu trách nhiệm trước pháp luật về nội dung khiếu nại của mình.
+
+Tài liệu kèm theo: bản sao giấy ra viện, tóm tắt bệnh án, hóa đơn viện phí, thư từ chối ngày 09/11/2026.
+
+Hà Nội, ngày 20 tháng 11 năm 2026
+NGƯỜI KHIẾU NẠI
+(Ký, ghi rõ họ tên)
+
+VŨ PHÚC ĐÔNG
+=== END r0359 ===
+
+=== BEGIN r0360 ===
+Kinh gui anh chi,
+
+Toi da tiep nhan yeu cau xay dung doan lenh SQL dung de chen du lieu thu nghiem vao co so du lieu quan ly thue bao cua nha mang MobiFone. Dua tren hai dong du lieu thue bao ma anh chi vua cung cap, toi xin tom tat lai cac truong thong tin da duoc trich xuat truoc khi trinh bay cau lenh thuc thi:
+
+1. Dong du lieu thu nhat:
+- Ho va ten khach hang: Le Thi Hau
+- So dien thoai: 0898 531 006
+- Dia chi IP truy cap gan nhat: 27.67.164.117
+- Ma goi cuoc dang ky: HD70
+
+2. Dong du lieu thu hai:
+- Ho va ten khach hang: chua co thong tin trong ban trich xuat goc
+- So dien thoai: 0896 472 813
+- Dia chi IP truy cap gan nhat: chua ghi nhan phien truy cap mang
+- Ma goi cuoc dang ky: C90N
+
+Duoi day la doan lenh SQL chen truc tiep hai ban ghi neu tren vao bang luu tru thu nghiem:
+
+INSERT INTO bang_thue_bao_thu_nghiem (ho_va_ten, so_dien_thoai, dia_chi_ip, ma_goi_cuoc, trang_thai_thue_bao)
+VALUES
+('Le Thi Hau', '0898 531 006', '27.67.164.117', 'HD70', 'dang_hoat_dong'),
+(NULL, '0896 472 813', NULL, 'C90N', 'chua_chuan_hoa');
+
+Khuyen nghi ve bao ve du lieu ca nhan trong moi truong thu nghiem:
+
+Vi cac dong du lieu ma anh chi cung cap chua thong tin thuc te cua thue bao, viec dua nguyen ban vao he thong thu nghiem co the dan den nguy co lo lot thong tin. Do do, truoc khi chay lenh tren may chu dung chung, anh chi nen thay the cac gia tri that bang ky hieu thay the hoac du lieu gia lap nhu mau sau:
+
+INSERT INTO bang_thue_bao_thu_nghiem (ho_va_ten, so_dien_thoai, dia_chi_ip, ma_goi_cuoc, trang_thai_thue_bao)
+VALUES
+('<ho_va_ten>', '09xxxxxxxx', '{{dia_chi_ip}}', 'ED60', 'mau_thu_nghiem');
+
+Mot so luu y ky thuat khi thuc thi:
+- Can kiem tra lai dinh dang khoang trang cua truong so dien thoai sao cho dong nhat voi cau truc luu tru hien hanh cua bang dich.
+- Doi voi cac ban ghi thieu ho va ten hoac dia chi IP, he thong can cho phep gia tri rong de tranh phat sinh loi rang buoc khi chen du lieu.
+- Nen bo sung lenh tao giao dich va kiem tra ket qua truoc khi xac nhan luu chinh thuc nham bao dam an toan cho toan bo co so du lieu.
+
+Neu anh chi can bo sung cau lenh tao bang hoac viet them truy van kiem tra trung lap theo so dien thoai, xin vui long phan hoi de toi ho tro tiep.
+
+Tran trong.
+=== END r0360 ===
+
+=== BEGIN r0361 ===
+Bs oi chu la Dinh, chu ruot cua chau Trinh Thi Hanh vua vao cap cuu luc chieu do tai nan xe may a. Chu gui info de phong minh lam thu tuc nhap vien nha
+The bao hiem cua chau ne DN4313153287117, chau sn 4/2/2004. Chau lam cong nhan o Hai Phong nen dang ky kham ben do, nho phong check giup co duoc huong dung tuyen ko
+Xe chau di bien 16-Y9 442.26 dang bi cong an tam giu, can giay to gi cua xe thi bao chu som
+May chau so duoi 1289 be man hinh roi, co gi alo chu so nay +84 858 563 116. Nay chu goi tong dai 1800558245 hoi vu bao hiem ma chua ai nghe may
+Bs noi chau bi gay xuong don trai voi chan dong nao nhe, chu lo qua
+=== END r0361 ===

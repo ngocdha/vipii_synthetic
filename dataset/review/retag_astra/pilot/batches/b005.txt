@@ -1,0 +1,126 @@
+Records: 11.
+
+=== BEGIN r035 ===
+Dưới đây là phần rà soát bản draft tờ khai đăng ký kết hôn thuộc mã hồ sơ H26.48-260319-0417 mà anh đã gửi trước khi nộp tại UBND phường. Nhìn chung, thông tin cơ bản đã khá rõ nhưng vẫn còn vài mục thiếu hoặc chưa đúng định dạng để đẩy lên portal của Cổng Dịch vụ công Quốc gia.
+
+1. Dữ liệu đọc từ bản draft gốc (không dấu):
+- Ma giay tiep nhan du kien: TN260319-8842
+- Ho va ten ben nam: Tran Minh Tung
+- So can cuoc cong dan ben nam: 066.095.274.618
+- Tinh trang hon nhan ben nam: Doc than
+- Ho va ten ben nu: Tran Thi Tran
+- So can cuoc cong dan ben nu (ban nhap): 4 so cuoi la 5832
+- Ghi chu: Chua dien nghe nghiep, noi cu tru va tinh trang hon nhan ben nu tren form.
+
+2. Các mục cần update và check lại:
+- Thông tin của anh Trần Minh Tùng gồm họ tên, số căn cước công dân 066.095.274.618 và tình trạng hôn nhân độc thân đã nhất quán. Khi điền tờ khai chính thức, anh nhớ gõ đủ dấu tiếng Việt cho khớp với thẻ căn cước.
+- Số căn cước công dân của chị Trần Thị Trân trong bản draft mới ghi 4 chữ số cuối nên chưa đủ điều kiện đối chiếu. Anh cần điền trọn vẹn 12 chữ số của chị Trần Thị Trân.
+- Tình trạng hôn nhân của chị Trần Thị Trân hiện còn trống, cần khai rõ trước khi nộp theo mẫu của Bộ Tư pháp; nếu đăng ký ngoài nơi thường trú thì phải kèm Giấy xác nhận tình trạng hôn nhân.
+- Nghề nghiệp và nơi cư trú của cả hai bên đều chưa có trên form, cần bổ sung đúng theo dữ liệu cư trú hiện tại.
+
+3. Checklist giấy tờ và lưu ý nộp hồ sơ:
+- Chuẩn bị bản scan rõ nét thẻ căn cước công dân của anh Trần Minh Tùng và chị Trần Thị Trân để đính kèm file trực tuyến theo mã H26.48-260319-0417.
+- Mang bản gốc giấy tờ tùy thân khi đến UBND phường ký Sổ đăng ký kết hôn; cả hai bên phải có mặt trực tiếp để nhận Giấy chứng nhận kết hôn.
+
+Khi anh gửi đủ các mục còn thiếu, tôi sẽ hỗ trợ chỉnh lại bản hoàn chỉnh theo đúng thể thức hành chính.
+=== END r035 ===
+
+=== BEGIN r036 ===
+MÃ KHUNG,BẬC,LƯƠNG TỐI THIỂU,LƯƠNG TỐI ĐA,PC ĂN CA/NGÀY,MÃ LÔ,TG XUẤT,PHIÊN BẢN,MÃ YC
+KM864N,NHÂN VIÊN,9.000.000đ,14.000.000đ,54.000đ,077322388664,1764038542338,22.31.6.98,req_aa7176a473839855
+KM864N,CHUYÊN VIÊN,13.500.000đ,21.000.000đ,54.000đ,077322388664,1764038542338,22.31.6.98,req_aa7176a473839855
+KM864N,CHUYÊN VIÊN CHÍNH,19.000.000đ,29.500.000đ,54.000đ,077322388664,1764038542338,22.31.6.98,req_aa7176a473839855
+KM864N,TRƯỞNG NHÓM,26.000.000đ,38.000.000đ,54.000đ,077322388664,1764038542338,22.31.6.98,req_aa7176a473839855
+KM864N,TRƯỞNG PHÒNG,35.000.000đ,52.000.000đ,54.000đ,077322388664,1764038542338,22.31.6.98,req_aa7176a473839855
+KM864N,GIÁM ĐỐC KHỐI,48.000.000đ,75.000.000đ,54.000đ,077322388664,1764038542338,22.31.6.98,req_aa7176a473839855
+=== END r036 ===
+
+=== BEGIN r037 ===
+Phiếu đăng ký người phụ thuộc
+Nơi nhận: Phòng Kế toán
+Mã số thuế cá nhân (số định danh 12 số): 001188533894
+Đối tượng đăng ký: 01 con ruột (file scan giấy khai sinh đính kèm)
+Mã vận đơn hồ sơ gốc: 9704814097892625
+Hạn mức bảo hiểm người phụ thuộc theo policy chung: 26.100.000 VND/năm
+=== END r037 ===
+
+=== BEGIN r038 ===
+Mn ơi Văn phòng Luật Pháp Việt nghỉ lễ từ 27/10/2026 r nha, tạm ngưng nhận hs bảo trì cổng tra cứu nên ko xem đc j đâu nè. Ai giữ mã đặt chỗ như LH66366418 hay số phiếu 269181406 thì qua lễ làm típ lun, gấp thì gọi 1900601431 để bít thêm nha
+=== END r038 ===
+
+=== BEGIN r039 ===
+# fixture tái hiện lỗi timeout khi gọi dịch vụ ngân hàng
+log_mau = {
+    "thời điểm": "2026-12-03 09:14:52",
+    "mã đơn": "dh2026198953",
+    "mã sản phẩm": "KH6163404",
+    "mã giao dịch": "068226933675",
+    "otp": "124874",
+    "số điện thoại": "0901234567",  # dữ liệu mẫu
+    "họ tên": "<họ tên>",
+    "lỗi": "bank_timeout sau 30s",
+}
+=== END r039 ===
+
+=== BEGIN r040 ===
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+
+ĐƠN ĐỀ NGHỊ GIẢI QUYẾT CHẾ ĐỘ THAI SẢN
+
+Kính gửi: Bảo hiểm xã hội Thành phố Hồ Chí Minh
+
+Họ và tên người đề nghị: NGUYEN THANH LAN
+Mã số bảo hiểm xã hội: 7939.476.676
+Họ và tên con: BACH XUAN HIEN
+Ngày sinh của con: 01/01/2025
+Số giấy chứng sinh kèm theo: 04189/2025/GCS cấp ngày 03/01/2025
+
+Tôi đã chấm dứt hợp đồng lao động ngày 30/11/2024 trước khi sinh con. Nay tôi nộp hồ sơ mã HS790120250832 đề nghị giải quyết chế độ thai sản theo quy định.
+
+THONG TIN NHAN TIEN TRO CAP
+Ten chu tai khoan: NGUYEN THANH LAN
+So tai khoan ngan hang: 0428.5917.302
+Ngan hang thu huong: Ngan hang TMCP Tien Phong
+Ghi chu: De nghi chuyen khoan vao tai khoan ca nhan neu tren khi duoc duyet.
+
+Tôi xin cam đoan nội dung kê khai trên là đúng sự thật và chịu trách nhiệm trước pháp luật.
+
+Ngày 14/01/2025
+NGƯỜI LÀM ĐƠN
+NGUYEN THANH LAN
+=== END r040 ===
+
+=== BEGIN r041 ===
+stt,Loại án,số vụ thụ lý,Số vụ kết thúc,thắng kiện,Tỷ lệ thắng,ghi chú
+1,Dân sự,38,29,21,72%,số liệu chốt ngày 19/06/2026
+2,hôn nhân gia đình,24,20,17,85%,đa số hòa giải thành trước phiên tòa
+3,Kinh doanh thương mại,15,9,6,67%,02 case chuyển sang quý sau theo hợp đồng dịch vụ HD2026058647
+4,LAO ĐỘNG,11,8,7,88%,không có vụ nào bị kháng cáo
+5,hành chính,6,4,1,25%,tỷ lệ thấp do deadline nộp chứng cứ ngắn
+6,Hình sự (bào chữa),9,7,3,43%,tính theo số vụ được giảm khung hình phạt
+7,chi phí hành chính,,,,,phí sao chụp hồ sơ 304.000đ theo số biên lai 334520515; mã hàng 28D1710 (hộp lưu file)
+8,TỔNG CỘNG,103,77,55,71%,report gửi ban điều hành trước ngày 30/06/2026
+=== END r041 ===
+
+=== BEGIN r042 ===
+em đăng ký khám thai định kỳ ạ. tên trần quỳnh hà, sđt 033-522-5842, đang mang thai tuần 24, trước khám ở hà nội giờ về quê rồi. đ/c số 127 đường nguyễn tất thành, phường tân thành, tỉnh cà mau. cho em hẹn sáng 12/12/2026 được không ạ
+=== END r042 ===
+
+=== BEGIN r043 ===
+ê khoa xe t dính phạt nguội r, csgt báo qua VNeID vs gửi giấy về nhà lun nè
+ghi chu xe Ta Nhat Nam, bien so 41-S3 327.46, vuot den do luc 21h17 ngay 09/05/2025
+camera bắt ngay giao lộ Nguyễn Văn Linh - Nguyễn Hữu Thọ hướng đi Nhà Bè, bữa đó m mượn xe t chứ ai
+Thiệt hả, sr m nha Nam. Giấy gửi về chỗ 133/25 Nguyễn Hữu Thọ, phường Tân Phú, quận 7, TP. Hồ Chí Minh hả, hay nhà cũ
+uh cho do. ho keu mang bang lai len doi chieu, bang t so ne 7922-0854-7247, ma m cam lai thi m phai di chung
+Ok t đi vs m, tiền phạt t chịu hết. Nghe nói tầm 5 triệu lận
+hẹn 20/05 lên đội nha, tới thì alo t số mới 078-367-7866, sim cũ t bỏ r
+=== END r043 ===
+
+=== BEGIN r044 ===
+Bên tổng đài Bộ Công an ơi sao giấy tờ xe mik tích hợp lâu r mà hok thấy hiện j hết trên ứng dụng định danh z trời, mik gởi lại đuôi 3605/27E-420.16/+84 333 277 784 nè ko bít có lộn mã linh kiện 82V9669 ko nữa coi giùm mik vs nha
+=== END r044 ===
+
+=== BEGIN r045 ===
+em ơi anh gửi ảnh căn cước 2 mặt rồi đó, em check xem rõ chưa để làm hợp đồng thuê nhé. con wave đỏ 29b-305.40 em đăng ký giúp anh một chỗ gửi trong khu trọ, anh hay đi làm về muộn nên cho anh xin chỗ gần cổng. phi gui xe thang nay anh chuyen cung tien phong luon nha. a anh co order cai tu vai tren mang, ma don 0902331681, mai ho ship toi tro em nhan giup anh voi. tủ hết 575.000đ anh trả trước rồi nên em chỉ cần ký nhận thôi. còn liên lạc thì em cứ gọi số zalo này, thứ 6 anh đi đà nẵng mấy hôm nhưng vẫn nghe máy bình thường.
+=== END r045 ===

@@ -601,6 +601,41 @@ Added back when needed:
   test_ood by the two model families that did not write each record, with every disagreement checked
   by a person.
 
+Astra's half of that blind re-tag is built ahead of need (decided 2026-12-12), because Astra usage is
+cheap at effort `high`: `dataset/tools/astra_retag.py` gives GPT-6.3 Astra the text of the 1,029 test
+and test_ood records that Fable and Neon wrote, with no tags, card, pack or writer, and the rules of
+`prompts/retag_prompt.md` for the 14 Layer 1 labels and 6 secret kinds. It compares Astra's list with
+the stored labels and writes every disagreement as a flag. Fixed rules close a flag, logged. Dismissed:
+a stored value from the card's value pack that Astra did not list; a boundary that differs only by a
+keyword or punctuation set apart from the value; and a two-label value that Astra gives its first
+label only, since the second label is the role the card gave the value and the text need not show it.
+Marked ambiguous and counted: a partial value with no keyword that the two sides label differently,
+which the text cannot settle. A person checks every open flag, which leaves the ones with a factual
+answer (a value only one side has, PII against a look-alike), in the same pass as step 4; the tool
+changes no label. The 50-record pilot ran on 2026-12-12
+(`dataset/review/retag_astra/pilot/report.md`): Astra found all 99 stored Layer 1 values and all 11
+secrets, listed no value the labels lack, and every value it listed was located in the text. 4 of 50
+records carry an open flag, all five flags on the label of a value with no keyword in the text. It
+cost 4 points of the five-hour balance, about 103 for all 1,029 records. The reviewer's verdicts: the
+stored label stands on four (a citizen ID number given in its tax or social insurance role by the
+context, without a keyword beside it, keeps both labels), and one is unclear (a bare four-digit tail);
+no label error. The reviewer, a native speaker, found these cases ambiguous too, so the last two rules
+above now close them without review. The full run of the 1,029 records ran on 2026-12-12 for 75
+points (`dataset/review/retag_astra/full/report.md`). Astra found all 2,510 stored Layer 1 values and
+all 225 secrets and listed no value the labels lack, so no untagged Layer 1 value turned up: at 95%,
+fewer than 0.3% of these records carry one that Astra would see (one model family, so shared blind
+spots stay possible). 56 flags stay open on 26 records (3%): 42 `disclosed` differences on 13 records
+whose text calls its values seed, sample or test data, 3 `owner` differences, 10 label differences
+and 1 card expiry stored as a date look-alike. The reviewer judged 47 of them label errors (the 42
+`disclosed` and 3 `owner` differences, the card expiry, and a citizen ID in a tax filing that lacked its
+TAX_CODE label), 1 an Astra error and 8 unclear (bare numbers with no keyword). `astra_retag.py fixes`
+wrote them to `dataset/review/label_fixes.jsonl` with 5 record-level fixes for the records they leave
+with no disclosed value (`has_pii` false, `density` zero): 52 fixes on 18 records, 36 of the 47 in
+Neon's records. Every fix applies to the current records with no new validator issue, and no support
+floor falls below its minimum; test TAX_CODE ends at 82 against a floor of 80 and test_ood IP_ADDRESS at
+its floor of 20. Dev is re-tagged only if a later finding shows errors bunched in one label or writer;
+these errors bunch in one pattern (values in seed or test data), not in one label.
+
 ## 12. Release audits
 
 Publish in the dataset card:

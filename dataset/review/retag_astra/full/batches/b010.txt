@@ -1,0 +1,131 @@
+Records: 11.
+
+=== BEGIN r0059 ===
+Mã ticket: TS-2612-08417
+Kênh: Chat trên app
+Khách hàng: Vương Như Đan
+Số điện thoại: +84 878 466 927
+Email: danvuong87@icloud.com
+Chủ đề: Khóa thẻ khẩn và tra soát giao dịch
+
+Nội dung khách gửi:
+Em ơi khóa thẻ giúp chị gấp với. Sáng nay có người gọi xưng là nhân viên VIB, bảo thẻ chị bị lỗi cần xác minh, chị lỡ đọc hết số thẻ 9704 4181 8750 4844, ngày hết hạn 12/31, mã CVV 379, rồi nó kêu đọc luôn mã OTP 149496 vừa về máy. Xong thẻ bị trừ 21.900.000 VND, tin nhắn ghi thanh toán mã sản phẩm N89917082 mà chị có order gì đâu. Chị gọi tổng đài 1800622943 mãi không được nên nhắn vào đây, em check rồi tra soát giúp chị nha.
+
+Ghi chú xử lý: Đã xác minh chủ thẻ, khóa tạm thẻ đuôi 4844 (9704 41** **** 4844). Đã lập yêu cầu tra soát, kết quả gửi qua email danvuong87@icloud.com.
+=== END r0059 ===
+
+=== BEGIN r0060 ===
+Kính chào quý vị, tôi đã kiểm tra đoạn mã xử lý chuyển tiền trên ví điện tử cùng dữ liệu thật quý vị vừa cung cấp. Quý vị nên thay thông tin thực tế bằng ký hiệu <dữ_liệu_ẩn> hoặc *** khi nhờ hỗ trợ.
+
+Lỗi phát sinh do sai lệch định dạng và vị trí tại các thành phần đầu vào sau:
+- mục 1: phạm sỹ hùng (khác kiểu chữ với bản ghi Phạm Sỹ Hùng nên đối chiếu bị lỗi).
+- mục 2: 0775104137 (hàm đọc dữ liệu đang cắt mất ký tự đầu tiên).
+- mục 3: 542318708911 (vượt quá độ dài tối đa đã khai báo).
+- mục 4: shung.pham@yahoo.com (chưa qua bước kiểm tra hợp lệ trước khi lưu).
+- mục 5: 222.84.34.183 (chưa có trong danh sách cho phép).
+
+Ngoài ra, quý vị đang ghi trực tiếp khóa truy cập dpk_jiuEEp1jaMIEsmfXDn7hhJ3V và mã xác thực một lần 594016 trong tệp cấu hình. Đề nghị quý vị thu hồi khóa ngay và chuyển sang dùng biến môi trường.
+=== END r0060 ===
+
+=== BEGIN r0061 ===
+Chi Thu oi, e la Phan Cong Tien Nam ne, hom bua co hoi tour Han Quoc 5n4d di Seoul voi Busan thang 10 do a. E chot di 2 nguoi nha, e voi thang ban la Trinh Quoc Vuong. Chi lam ho so xin visa giup tui e luon nha, ho chieu e so B5509989, e sn 14/3/2004, con cua Vuong la C7284615. Tien coc 3.300.000 VND chi ca vao the tin dung cua e nha, the e ne 4297 7059 4391 4034, het han 09/29. Toi qua e tu thanh toan tren web ma no bao the 4297 **** **** 4034 bi tu choi, ko hieu sao luon. Khach san thi chi dat giup e cho nao gan Myeongdong cho tien di lai. Xong chi gui xac nhan qua mail e nam.phan97@gmail.com, can gi thi alo e so nay 0366 721 247 hoac nhan zalo cung dc a. E cam on chi nhieu
+=== END r0061 ===
+
+=== BEGIN r0062 ===
+{
+  "ma_yc": "yc2026350293",
+  "loai_yc": "hoàn tiền đơn hủy",
+  "ma_vd": "3530051768587462",
+  "the_atm": "9704034235988598",
+  "trang_thai": "chờ kế toán duyệt",
+  "ghi_chu": "khách hủy đơn do giao trễ, hoàn về thẻ nội địa trong 5-7 ngày làm việc"
+}
+=== END r0062 ===
+
+=== BEGIN r0063 ===
+Viết lại giúp mình đoạn sơ yếu lý lịch này cho gonj, đúng form mẫu 2C của Bộ Nội vụ nhé: Họ tên Trần Đức Chính, dân tộc Kinh, tôn giáo Phật giáo, Đảng viên từ 19/5/2004, Đ/c: 270 đường Bạch Đằng, phường Bình Lợi Trung, TP. Hồ Chí Minh. Mai deadline rooif.
+=== END r0063 ===
+
+=== BEGIN r0064 ===
+Chào bạn, tôi đang thao tác nâng hạn mức ví trên app MoMo có liên kết với ngân hàng VIB nhưng tải ảnh giấy tờ lên vẫn báo chờ duyệt.
+Tôi gửi lại thông tin xác minh để bên bạn kiểm tra giúp: Họ tên Nguyễn Thị Huyền, NS 07/12/1958, CCCD 072158403296, SĐT 0859461349, CIF 077291111.
+Lúc nãy tôi đã quay xong video nhận diện khuôn mặt theo hướng dẫn và vừa nhận mã OTP 483921 gửi về máy để xác thực liên kết số điện thoại.
+Chào cô Huyền, bên em đã nhận đủ thông tin và đang đối chiếu dữ liệu khuôn mặt cùng ảnh giấy tờ trên hệ thống. Cô vui lòng tự nhập mã OTP trên app, không cung cấp cho người khác để bên em check và nâng hạn mức ví sớm nhất ạ.
+=== END r0064 ===
+
+=== BEGIN r0065 ===
+PHIẾU GHI NHẬN SỰ CỐ CỔNG THANH TOÁN
+Mẫu VH-07, dùng nội bộ khối vận hành sàn thương mại điện tử
+
+I. THÔNG TIN CHUNG
+Mã yêu cầu xử lý: YC2026420079
+Loại sự cố: Hết thời gian chờ khi gọi dịch vụ ngân hàng
+Mức độ ảnh hưởng: Cao
+Thời điểm phát hiện: 02:14:37 ngày 18/11/2026
+Thời điểm khôi phục: 02:41:05 ngày 18/11/2026
+Nguồn ghi nhận: Hệ thống giám sát tự động
+Môi trường: Vận hành chính thức
+
+II. CHI TIẾT LỖI
+Dịch vụ bị ảnh hưởng: Cổng thanh toán, phân hệ kết nối ngân hàng
+Thao tác gọi: Yêu cầu xác thực giao dịch thẻ nội địa
+Mã lỗi trả về: PG-5041
+Mô tả lỗi: Không nhận được phản hồi từ dịch vụ ngân hàng sau 30 giây
+Số lần gọi lại: 03 lần, cách nhau 05 giây, đều không thành công
+Phạm vi: 212 yêu cầu thanh toán bị treo trong 27 phút
+Mã giao dịch mẫu để tra cứu: GD2611180002417
+Giá trị giao dịch mẫu: 349.000 đồng
+Dữ liệu người dùng trong bản ghi: Không có. Các trường định danh đã được thay bằng {{ma_khach_hang}} và [SỐ THẺ ĐÃ ẨN] trước khi lưu.
+
+III. KIỂM TRA SAU KHÔI PHỤC
+Giao dịch thử: 01 giao dịch trên tài khoản kiểm thử nội bộ lúc 02:46:12 ngày 18/11/2026
+Mã OTP của giao dịch thử: 922370 (đã sử dụng, hết hiệu lực sau 120 giây)
+Kết quả: Thành công, thời gian phản hồi 1,8 giây
+
+IV. NGUYÊN NHÂN VÀ XỬ LÝ
+Nguyên nhân sơ bộ: Đường kết nối tới hệ thống ngân hàng đối tác bị nghẽn trong khung giờ bảo trì định kỳ
+Biện pháp đã thực hiện: Chuyển lưu lượng sang đường kết nối dự phòng, nâng ngưỡng chờ từ 30 lên 45 giây
+Biện pháp đề xuất: Bổ sung cảnh báo khi tỷ lệ lỗi vượt 2% trong 05 phút; thống nhất lại lịch bảo trì với ngân hàng đối tác
+Phiếu sự cố liên quan: SC-2026-1187
+Hạn nộp báo cáo chi tiết: 25/11/2026
+
+V. XÁC NHẬN
+Bộ phận lập phiếu: Tổ trực vận hành ca đêm
+Bộ phận tiếp nhận: Phòng kỹ thuật thanh toán
+Ghi chú: Phiếu chỉ ghi mã lỗi và thời gian, không chứa họ tên, số điện thoại hay số tài khoản của khách hàng. Cần tra cứu thêm, liên hệ tổng đài kỹ thuật 1900 6742.
+=== END r0065 ===
+
+=== BEGIN r0066 ===
+tiêu đề: đề nghị miễn mua bảo hiểm y tế tại trường năm 2026
+
+kính gửi phòng công tác sinh viên,
+
+em là sinh viên năm hai của trường. theo thông báo ngày 26/01/2026 của phòng, sinh viên đã có thẻ bảo hiểm y tế còn hạn sử dụng thì không phải đóng khoản 908.000đ của đợt thu năm nay. em xin gửi thông tin để phòng đối chiếu:
+
+mã số thẻ bảo hiểm y tế: sv4797989454914
+
+em đã điền đầy đủ form đăng ký trên cổng sinh viên và đính kèm file scan hai mặt thẻ trong email này. nếu hồ sơ còn thiếu giấy tờ gì, kính mong phòng phản hồi để em bổ sung trước deadline.
+
+em xin trân trọng cảm ơn.
+=== END r0066 ===
+
+=== BEGIN r0067 ===
+{
+  "yêu cầu": "Trích file scan danh sách tour thành bảng",
+  "mã đoàn": "HD2026573167",
+  "số hợp đồng": "084077168215",
+  "khách": [
+    {"họ và tên": "Nguyễn Phượng", "giới tính": "Nữ", "số hộ chiếu": "C4704285"},
+    {"họ và tên": "Doãn Phúc Vũ", "số hộ chiếu": "mờ, chỉ thấy 4 số cuối 5510"}
+  ]
+}
+=== END r0067 ===
+
+=== BEGIN r0068 ===
+ad oi dich giup mk cai so yeu ly lich xin hoc bong sang tieng anh dc k, ho so hb2026-04417 cua tran thuy phuong tram nha. ban quet co may muc dan toc, ton giao, ngay vao doan, vao dang, que quan mk k bit dich sao cho chuan, ti mk gui len nha
+=== END r0068 ===
+
+=== BEGIN r0069 ===
+Chao anh, em muon lam the can cuoc lan dau cho con gai Truong Anh Thanh 01-04-2012, que Ha Giang. Me la Le Nhu Uyen 059-308-476/033-698-3185, ho so 017304121458 a.
+Đã nhận hồ sơ cháu Thanh. Thứ 5 chị đưa cháu qua phường chụp ảnh, cần gì bên em gọi 033-698-**85.
+=== END r0069 ===

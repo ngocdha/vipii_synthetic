@@ -9,7 +9,7 @@ How every batch of release v0.1 was generated, with the progress tables. The det
 - Seed C (Astra): 41 records from `astra_001`–`012`; the rest of its plan is retired (§9).
 - Fill (§10): Fable 300 / 300, Neon 300 / 300 and Astra 359 / 359 done (§10.4).
 - Top-up (§10.6): 205 / 205.
-- Next: release assembly (§10.7).
+- Next: release assembly (§10.7). The Astra re-tag is done: no untagged PII in test and test_ood, and 52 label fixes in `dataset/review/label_fixes.jsonl` (guideline §11).
 
 ---
 
@@ -313,7 +313,7 @@ Every `convert` takes `--stage=seed --packs=<plan>/packs.json --assignments=<pla
 Open items for the assembly:
 
 - **Identifiers shared across records.** Guideline §9 lets a fictional person's values appear in more than one split, but the wave reports list the cases for a decision: Seed B Wave 11 (`ac-seed-000989`), Astra fill Waves 10 and 14, and top-up Waves T1–T3 (`ac-topup-dev-000044`, `ac-topup-test-000049` with `ac-seed-000810`, `ac-topup-testood-000012` and `000014` with `ac-seed-000249` and `ac-seed-000990`). The assembly should list every structured value shared across splits.
-- **A known label fix.** `ac-seed-000290` tags "khong co an tich" (§8); its removal goes into `label_fixes.jsonl`.
+- **Label fixes.** `dataset/review/label_fixes.jsonl` holds the 52 fixes of the Astra re-tag: span, secret and look-alike items (`old` and `new` with their `layer`) and record-level fields (`layer: record`, `axes.<name>` for an axis). `astra_retag.apply_fixes` applies them and refuses an `old` that does not match. Still to add: `ac-seed-000290` tags "khong co an tich" (§8), and its removal goes in the same file.
 - **A second top-up**, decided after Wave 16 (§10.6).
 
 ---

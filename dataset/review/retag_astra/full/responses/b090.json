@@ -1,0 +1,151 @@
+{
+ "records": [
+  {
+   "key": "r0700",
+   "pii": [
+    {
+     "labels": [
+      "TAX_CODE"
+     ],
+     "surface": "4092568171",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "org",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "082169154855",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "my.pt@truyenthongphuckha.com.vn",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "014171933496",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "vutkieu29@proton.me",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0701",
+   "pii": [
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "113.26.163.187",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": false
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "password",
+     "surface": "Sontra!44",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r0702",
+   "pii": [
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "9704157201141841",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "card_expiry",
+     "surface": "07/30",
+     "occurrence": null
+    },
+    {
+     "kind": "cvv",
+     "surface": "197",
+     "occurrence": null
+    },
+    {
+     "kind": "otp",
+     "surface": "822714",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r0703",
+   "pii": [
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "079 059 876 229",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "6229",
+     "occurrence": null,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0704",
+   "pii": [],
+   "secrets": [
+    {
+     "kind": "api_key",
+     "surface": "sgw_JPXzdJhgUuqV2pIR7ewrctAhrLfyDmCr",
+     "occurrence": null
+    }
+   ]
+  }
+ ]
+}

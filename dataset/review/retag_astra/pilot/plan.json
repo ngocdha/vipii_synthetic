@@ -1,0 +1,551 @@
+{
+ "run": "pilot",
+ "created": "2026-12-12T16:04:48.451685+07:00",
+ "seed": 1,
+ "n": 50,
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "prompt": "dataset/prompts/retag_prompt.md",
+ "prompt_sha256": "ac888d6a0142261afa0d9019f6f0f20447cb855eae33b30867c2784d8bf4cc21",
+ "batch_words": 1500,
+ "records": [
+  {
+   "key": "r001",
+   "id": "vipii-seed-claude-fable-5-2-seed-000100",
+   "axis_card_id": "ac-seed-000100",
+   "writer": "claude-fable-5-2",
+   "split": "test_ood",
+   "length": "short",
+   "words": 32
+  },
+  {
+   "key": "r002",
+   "id": "vipii-seed-gemini-4-neon-seed-000109",
+   "axis_card_id": "ac-seed-000109",
+   "writer": "gemini-4-neon",
+   "split": "test",
+   "length": "medium",
+   "words": 160
+  },
+  {
+   "key": "r003",
+   "id": "vipii-seed-claude-fable-5-2-fill-test-000248",
+   "axis_card_id": "ac-fill-test-000248",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "medium",
+   "words": 157
+  },
+  {
+   "key": "r004",
+   "id": "vipii-seed-gemini-4-neon-seed-000083",
+   "axis_card_id": "ac-seed-000083",
+   "writer": "gemini-4-neon",
+   "split": "test",
+   "length": "short",
+   "words": 56
+  },
+  {
+   "key": "r005",
+   "id": "vipii-seed-claude-fable-5-2-topup-test-000068",
+   "axis_card_id": "ac-topup-test-000068",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "short",
+   "words": 46
+  },
+  {
+   "key": "r006",
+   "id": "vipii-seed-gemini-4-neon-fill-test-000171",
+   "axis_card_id": "ac-fill-test-000171",
+   "writer": "gemini-4-neon",
+   "split": "test",
+   "length": "short",
+   "words": 22
+  },
+  {
+   "key": "r007",
+   "id": "vipii-seed-claude-fable-5-2-seed-000500",
+   "axis_card_id": "ac-seed-000500",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "short",
+   "words": 50
+  },
+  {
+   "key": "r008",
+   "id": "vipii-seed-claude-fable-5-2-topup-test-000066",
+   "axis_card_id": "ac-topup-test-000066",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "short",
+   "words": 47
+  },
+  {
+   "key": "r009",
+   "id": "vipii-seed-claude-fable-5-2-seed-000674",
+   "axis_card_id": "ac-seed-000674",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "short",
+   "words": 32
+  },
+  {
+   "key": "r010",
+   "id": "vipii-seed-gemini-4-neon-seed-000629",
+   "axis_card_id": "ac-seed-000629",
+   "writer": "gemini-4-neon",
+   "split": "test_ood",
+   "length": "long",
+   "words": 523
+  },
+  {
+   "key": "r011",
+   "id": "vipii-seed-claude-fable-5-2-seed-000038",
+   "axis_card_id": "ac-seed-000038",
+   "writer": "claude-fable-5-2",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 104
+  },
+  {
+   "key": "r012",
+   "id": "vipii-seed-gemini-4-neon-fill-testood-000075",
+   "axis_card_id": "ac-fill-testood-000075",
+   "writer": "gemini-4-neon",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 100
+  },
+  {
+   "key": "r013",
+   "id": "vipii-seed-claude-fable-5-2-fill-test-000324",
+   "axis_card_id": "ac-fill-test-000324",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "short",
+   "words": 52
+  },
+  {
+   "key": "r014",
+   "id": "vipii-seed-gemini-4-neon-fill-testood-000119",
+   "axis_card_id": "ac-fill-testood-000119",
+   "writer": "gemini-4-neon",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 159
+  },
+  {
+   "key": "r015",
+   "id": "vipii-seed-claude-fable-5-2-fill-testood-000020",
+   "axis_card_id": "ac-fill-testood-000020",
+   "writer": "claude-fable-5-2",
+   "split": "test_ood",
+   "length": "short",
+   "words": 24
+  },
+  {
+   "key": "r016",
+   "id": "vipii-seed-claude-fable-5-2-topup-test-000088",
+   "axis_card_id": "ac-topup-test-000088",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "short",
+   "words": 35
+  },
+  {
+   "key": "r017",
+   "id": "vipii-seed-claude-fable-5-2-topup-test-000081",
+   "axis_card_id": "ac-topup-test-000081",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "medium",
+   "words": 123
+  },
+  {
+   "key": "r018",
+   "id": "vipii-seed-claude-fable-5-2-topup-test-000113",
+   "axis_card_id": "ac-topup-test-000113",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "short",
+   "words": 48
+  },
+  {
+   "key": "r019",
+   "id": "vipii-seed-claude-fable-5-2-fill-test-000142",
+   "axis_card_id": "ac-fill-test-000142",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "medium",
+   "words": 150
+  },
+  {
+   "key": "r020",
+   "id": "vipii-seed-claude-fable-5-2-fill-test-000309",
+   "axis_card_id": "ac-fill-test-000309",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "medium",
+   "words": 166
+  },
+  {
+   "key": "r021",
+   "id": "vipii-seed-gemini-4-neon-seed-000651",
+   "axis_card_id": "ac-seed-000651",
+   "writer": "gemini-4-neon",
+   "split": "test_ood",
+   "length": "short",
+   "words": 51
+  },
+  {
+   "key": "r022",
+   "id": "vipii-seed-claude-fable-5-2-seed-000348",
+   "axis_card_id": "ac-seed-000348",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "medium",
+   "words": 181
+  },
+  {
+   "key": "r023",
+   "id": "vipii-seed-gemini-4-neon-fill-test-000109",
+   "axis_card_id": "ac-fill-test-000109",
+   "writer": "gemini-4-neon",
+   "split": "test",
+   "length": "medium",
+   "words": 157
+  },
+  {
+   "key": "r024",
+   "id": "vipii-seed-claude-fable-5-2-fill-test-000125",
+   "axis_card_id": "ac-fill-test-000125",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "short",
+   "words": 42
+  },
+  {
+   "key": "r025",
+   "id": "vipii-seed-gemini-4-neon-seed-000113",
+   "axis_card_id": "ac-seed-000113",
+   "writer": "gemini-4-neon",
+   "split": "test",
+   "length": "short",
+   "words": 48
+  },
+  {
+   "key": "r026",
+   "id": "vipii-seed-claude-fable-5-2-fill-testood-000169",
+   "axis_card_id": "ac-fill-testood-000169",
+   "writer": "claude-fable-5-2",
+   "split": "test_ood",
+   "length": "short",
+   "words": 44
+  },
+  {
+   "key": "r027",
+   "id": "vipii-seed-gemini-4-neon-seed-000679",
+   "axis_card_id": "ac-seed-000679",
+   "writer": "gemini-4-neon",
+   "split": "test_ood",
+   "length": "short",
+   "words": 56
+  },
+  {
+   "key": "r028",
+   "id": "vipii-seed-claude-fable-5-2-seed-001000",
+   "axis_card_id": "ac-seed-001000",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "short",
+   "words": 56
+  },
+  {
+   "key": "r029",
+   "id": "vipii-seed-gemini-4-neon-seed-000787",
+   "axis_card_id": "ac-seed-000787",
+   "writer": "gemini-4-neon",
+   "split": "test_ood",
+   "length": "short",
+   "words": 52
+  },
+  {
+   "key": "r030",
+   "id": "vipii-seed-gemini-4-neon-seed-000075",
+   "axis_card_id": "ac-seed-000075",
+   "writer": "gemini-4-neon",
+   "split": "test",
+   "length": "long",
+   "words": 391
+  },
+  {
+   "key": "r031",
+   "id": "vipii-seed-gemini-4-neon-seed-000969",
+   "axis_card_id": "ac-seed-000969",
+   "writer": "gemini-4-neon",
+   "split": "test",
+   "length": "medium",
+   "words": 116
+  },
+  {
+   "key": "r032",
+   "id": "vipii-seed-claude-fable-5-2-seed-000354",
+   "axis_card_id": "ac-seed-000354",
+   "writer": "claude-fable-5-2",
+   "split": "test_ood",
+   "length": "xlong",
+   "words": 1210
+  },
+  {
+   "key": "r033",
+   "id": "vipii-seed-gemini-4-neon-fill-test-000414",
+   "axis_card_id": "ac-fill-test-000414",
+   "writer": "gemini-4-neon",
+   "split": "test",
+   "length": "medium",
+   "words": 136
+  },
+  {
+   "key": "r034",
+   "id": "vipii-seed-gemini-4-neon-fill-test-000437",
+   "axis_card_id": "ac-fill-test-000437",
+   "writer": "gemini-4-neon",
+   "split": "test",
+   "length": "medium",
+   "words": 130
+  },
+  {
+   "key": "r035",
+   "id": "vipii-seed-gemini-4-neon-seed-000251",
+   "axis_card_id": "ac-seed-000251",
+   "writer": "gemini-4-neon",
+   "split": "test",
+   "length": "long",
+   "words": 408
+  },
+  {
+   "key": "r036",
+   "id": "vipii-seed-claude-fable-5-2-topup-test-000108",
+   "axis_card_id": "ac-topup-test-000108",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "short",
+   "words": 26
+  },
+  {
+   "key": "r037",
+   "id": "vipii-seed-claude-fable-5-2-topup-test-000010",
+   "axis_card_id": "ac-topup-test-000010",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "short",
+   "words": 55
+  },
+  {
+   "key": "r038",
+   "id": "vipii-seed-gemini-4-neon-fill-test-000262",
+   "axis_card_id": "ac-fill-test-000262",
+   "writer": "gemini-4-neon",
+   "split": "test",
+   "length": "short",
+   "words": 54
+  },
+  {
+   "key": "r039",
+   "id": "vipii-seed-claude-fable-5-2-fill-testood-000063",
+   "axis_card_id": "ac-fill-testood-000063",
+   "writer": "claude-fable-5-2",
+   "split": "test_ood",
+   "length": "short",
+   "words": 49
+  },
+  {
+   "key": "r040",
+   "id": "vipii-seed-gemini-4-neon-seed-000021",
+   "axis_card_id": "ac-seed-000021",
+   "writer": "gemini-4-neon",
+   "split": "test",
+   "length": "medium",
+   "words": 178
+  },
+  {
+   "key": "r041",
+   "id": "vipii-seed-claude-fable-5-2-fill-test-000216",
+   "axis_card_id": "ac-fill-test-000216",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "medium",
+   "words": 103
+  },
+  {
+   "key": "r042",
+   "id": "vipii-seed-claude-fable-5-2-seed-000614",
+   "axis_card_id": "ac-seed-000614",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "short",
+   "words": 49
+  },
+  {
+   "key": "r043",
+   "id": "vipii-seed-claude-fable-5-2-seed-000202",
+   "axis_card_id": "ac-seed-000202",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "medium",
+   "words": 145
+  },
+  {
+   "key": "r044",
+   "id": "vipii-seed-gemini-4-neon-fill-test-000355",
+   "axis_card_id": "ac-fill-test-000355",
+   "writer": "gemini-4-neon",
+   "split": "test",
+   "length": "short",
+   "words": 53
+  },
+  {
+   "key": "r045",
+   "id": "vipii-seed-claude-fable-5-2-fill-test-000283",
+   "axis_card_id": "ac-fill-test-000283",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "medium",
+   "words": 122
+  },
+  {
+   "key": "r046",
+   "id": "vipii-seed-claude-fable-5-2-seed-000582",
+   "axis_card_id": "ac-seed-000582",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "long",
+   "words": 372
+  },
+  {
+   "key": "r047",
+   "id": "vipii-seed-gemini-4-neon-fill-test-000451",
+   "axis_card_id": "ac-fill-test-000451",
+   "writer": "gemini-4-neon",
+   "split": "test",
+   "length": "short",
+   "words": 51
+  },
+  {
+   "key": "r048",
+   "id": "vipii-seed-gemini-4-neon-fill-test-000237",
+   "axis_card_id": "ac-fill-test-000237",
+   "writer": "gemini-4-neon",
+   "split": "test",
+   "length": "short",
+   "words": 41
+  },
+  {
+   "key": "r049",
+   "id": "vipii-seed-claude-fable-5-2-seed-000600",
+   "axis_card_id": "ac-seed-000600",
+   "writer": "claude-fable-5-2",
+   "split": "test_ood",
+   "length": "short",
+   "words": 52
+  },
+  {
+   "key": "r050",
+   "id": "vipii-seed-claude-fable-5-2-fill-test-000450",
+   "axis_card_id": "ac-fill-test-000450",
+   "writer": "claude-fable-5-2",
+   "split": "test",
+   "length": "medium",
+   "words": 103
+  }
+ ],
+ "batches": [
+  {
+   "name": "b001",
+   "keys": [
+    "r001",
+    "r002",
+    "r003",
+    "r004",
+    "r005",
+    "r006",
+    "r007",
+    "r008",
+    "r009",
+    "r010",
+    "r011",
+    "r012",
+    "r013"
+   ],
+   "words": 1381
+  },
+  {
+   "name": "b002",
+   "keys": [
+    "r014",
+    "r015",
+    "r016",
+    "r017",
+    "r018",
+    "r019",
+    "r020",
+    "r021",
+    "r022",
+    "r023",
+    "r024",
+    "r025",
+    "r026",
+    "r027",
+    "r028",
+    "r029"
+   ],
+   "words": 1392
+  },
+  {
+   "name": "b003",
+   "keys": [
+    "r030",
+    "r031"
+   ],
+   "words": 507
+  },
+  {
+   "name": "b004",
+   "keys": [
+    "r032",
+    "r033",
+    "r034"
+   ],
+   "words": 1476
+  },
+  {
+   "name": "b005",
+   "keys": [
+    "r035",
+    "r036",
+    "r037",
+    "r038",
+    "r039",
+    "r040",
+    "r041",
+    "r042",
+    "r043",
+    "r044",
+    "r045"
+   ],
+   "words": 1242
+  },
+  {
+   "name": "b006",
+   "keys": [
+    "r046",
+    "r047",
+    "r048",
+    "r049",
+    "r050"
+   ],
+   "words": 619
+  }
+ ]
+}
