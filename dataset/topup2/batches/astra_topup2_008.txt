@@ -1,0 +1,167 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8730117728, 8875522631. TAX_CODE, company: 0576396776, 3794138756. CARD_NUMBER: 9704167013736589 (domestic), 4286127612844041 (Visa).
+
+### Item ac-topup2-test-000001
+Card:
+{
+ "axis_card_id": "ac-topup2-test-000001",
+ "fmt": "table_csv",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "amount"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE"
+ ],
+ "scenario": "Bản kê khai tài sản chung trong vụ ly hôn liệt kê tài khoản ngân hàng, thẻ tín dụng, sổ tiết kiệm của hai vợ chồng và giá trị từng khoản"
+}
+Persona (use it exactly):
+{"persona_id": "p-01550", "name": "Huỳnh Thị Lụa", "gender": "female", "birth_year": 1993, "birth_province_code": "033", "carrier": "mobifone", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-topup2-test-000001",
+ "CARD_NUMBER": "4234779603257865",
+ "LOOKALIKES": {
+  "amount": "170.000đ"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "HEALTH_INSURANCE",
+   "kind": "product_code",
+   "value": "BN2848187604651",
+   "how": "as a stock, lot, serial, shipping or record code this situation really holds (mã hàng, số lô, số seri, mã vận đơn, mã hồ sơ), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: spouse in divorce asset declaration.",
+  "CARD_NUMBER is an international Visa card.",
+  "Make the CONFUSABLES codes part of what this message is about, each in a role this situation really has; do not set them apart as text pasted, attached or sent by mistake, or as lines to ignore."
+ ]
+}
+
+### Item ac-topup2-test-000002
+Card:
+{
+ "axis_card_id": "ac-topup2-test-000002",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PHONE",
+  "PERSON",
+  "EMAIL",
+  "PASSPORT"
+ ],
+ "negatives_required": [
+  "amount",
+  "ref_id"
+ ],
+ "scenario": "Khách nhờ công ty du lịch đặt tour và khách sạn ở Hàn Quốc, gửi số hộ chiếu để làm hồ sơ xin thị thực và số thẻ tín dụng để thanh toán tiền đặt cọc"
+}
+Persona (use it exactly):
+{"persona_id": "p-01264", "name": "Nguyễn Thị Hoài", "gender": "female", "birth_year": 1986, "birth_province_code": "095", "carrier": "vietnamobile", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-topup2-test-000002",
+ "CARD_NUMBER": "4188248552899925",
+ "PHONE": "+84586240231",
+ "EMAIL": "hoaitnguyen1986@yahoo.com.vn",
+ "PASSPORT": "C1441667",
+ "LOOKALIKES": {
+  "amount": "31.100.000 VND",
+  "ref_id": "HD2026774435"
+ },
+ "notes": [
+  "The persona's part in this scene: the traveller booking the tour.",
+  "CARD_NUMBER is an international Visa card."
+ ]
+}
+
+### Item ac-topup2-test-000004
+Card:
+{
+ "axis_card_id": "ac-topup2-test-000004",
+ "fmt": "form",
+ "domain": "healthcare",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "secrets_required": [
+  "cvv"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE"
+ ],
+ "scenario": "Bệnh viện quốc tế nhận đặt cọc phẫu thuật qua thẻ, phiếu ủy quyền trừ tiền ghi họ tên bệnh nhân, ngày sinh, số thẻ, ngày hết hạn và mã CVV"
+}
+Persona (use it exactly):
+{"persona_id": "p-01822", "name": "Võ Thị Khuê", "gender": "female", "birth_year": 1979, "birth_province_code": "034", "carrier": "vietnamobile", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-topup2-test-000004",
+ "CARD_NUMBER": "9704037662894072",
+ "PHONE": "+84565092094",
+ "LOOKALIKES": {
+  "amount": "200k"
+ },
+ "SECRETS": {
+  "cvv": "947"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "HEALTH_INSURANCE",
+   "kind": "product_code",
+   "value": "BN1129527759810",
+   "how": "as a stock, lot, serial, shipping or record code this situation really holds (mã hàng, số lô, số seri, mã vận đơn, mã hồ sơ), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the patient paying the deposit.",
+  "Make the CONFUSABLES codes part of what this message is about, each in a role this situation really has; do not set them apart as text pasted, attached or sent by mistake, or as lines to ignore."
+ ]
+}

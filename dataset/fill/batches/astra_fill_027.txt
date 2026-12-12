@@ -1,0 +1,142 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8417898253, 8512209390. TAX_CODE, company: 0355565786, 3615553318. CARD_NUMBER: 9704052849145017 (domestic), 4278983407197163 (Visa).
+
+### Item ac-fill-dev-000146
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000146",
+ "fmt": "document",
+ "domain": "realestate_utilities",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline"
+ ],
+ "secrets_required": [
+  "pin"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Ban quản lý chung cư nhắn nhóm cư dân mã PIN mới của cửa phòng sinh hoạt chung, kèm lịch vệ sinh khu vực trong tuần"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "17/05/2026", "hotline": "1800042881", "SECRETS": {"pin": "409564"}, "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "080319966421", "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "2081665149315826", "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000148
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000148",
+ "fmt": "support_ticket",
+ "domain": "healthcare",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "USERNAME",
+  "IP_ADDRESS"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "secrets_required": [
+  "api_key"
+ ],
+ "scenario": "Log dịch vụ telehealth báo cuộc gọi video bị ngắt, ghi tên đăng nhập, địa chỉ IP, mã thiết bị của bệnh nhân và kết quả xác thực khuôn mặt"
+}
+Persona (use it exactly):
+{"persona_id": "p-01635", "name": "Trương Thị Yên", "gender": "female", "birth_year": 1961, "birth_province_code": "058", "carrier": "mobifone", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000148",
+ "USERNAME": "yenxinh370",
+ "IP_ADDRESS": "123.144.86.197",
+ "LOOKALIKES": {
+  "ref_id": "YC2026073832"
+ },
+ "SECRETS": {
+  "api_key": "zlx_3gZr6bS6WrAR3L6V2KJ8IkVN"
+ },
+ "notes": [
+  "The persona's part in this scene: telehealth patient."
+ ]
+}
+
+### Item ac-fill-dev-000150
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000150",
+ "fmt": "multi_turn",
+ "domain": "hr",
+ "register": "teencode_heavy",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "TAX_CODE",
+  "PERSON",
+  "FINANCIAL_INFO",
+  "ORGANIZATION"
+ ],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Nhân viên nhắn chatbot nhân sự hỏi cách quyết toán thuế thu nhập cá nhân năm nay, đọc mã số thuế, thu nhập chịu thuế và công ty chi trả"
+}
+Persona (use it exactly):
+{"persona_id": "p-00169", "name": "Huỳnh Thị Thu Hằng", "gender": "female", "birth_year": 1994, "birth_province_code": "042", "carrier": "viettel", "bank": "Sacombank", "occupation": "trưởng phòng kinh doanh", "employer": "Công ty CP Truyền thông Đại Nam Sơn"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000150",
+ "TAX_CODE": "8414070133",
+ "ORGANIZATION": "Công ty CP Truyền thông Đại Nam Sơn",
+ "LOOKALIKES": {
+  "amount": "48.500.000 VND",
+  "non_dob_date": "01/05/2026"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0708245269",
+   "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: employee doing tax settlement.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO."
+ ]
+}

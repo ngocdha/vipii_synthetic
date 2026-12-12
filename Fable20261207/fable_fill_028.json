@@ -1,0 +1,60 @@
+{"records": [
+{
+"axis_card_id": "ac-fill-test-000324",
+"persona_id": "p-00615",
+"tagged_text": "⟦PERSON|Thành⟧: Hi chị ⟦PERSON|Ngân⟧, em ⟦PERSON|Trần Minh Thành⟧, new joiner. Sổ BHXH của em still not closed by old company, chị check giúp em nhé. Mã BHXH ⟦SOCIAL_INSURANCE|8008 345 151⟧, sn ⟦DATE_OF_BIRTH|14/03/1979⟧.\n⟦PERSON|Ngân⟧: Noted em, chị submit request từ ⟦NEG:non_dob_date|09/02/2026⟧ rồi, will follow up sau buổi sinh hoạt công đoàn ⟦NEG:non_dob_date|22/05/2026⟧ nha.",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-test-000327",
+"persona_id": "p-00790",
+"tagged_text": "Tiêu đề: Hồ sơ ứng tuyển lái xe khách tuyến ⟦NEG:place_name|TP.HCM⟧ – ⟦NEG:place_name|Đà Lạt⟧ – ⟦PERSON|Nguyễn Văn Thạch⟧\n\nKính gửi Phòng Nhân sự nhà xe,\n\nTôi tên là ⟦PERSON|Nguyễn Văn Thạch⟧, sinh ngày ⟦DATE_OF_BIRTH|17/04/1986⟧, xin gửi hồ sơ ứng tuyển theo tin tuyển dụng của nhà xe. Tôi có giấy phép lái xe hạng D số ⟦DRIVER_LICENSE|790140981289⟧ và hơn mười năm chạy xe khách đường dài. Xe gần đây nhất tôi cầm lái là xe giường nằm tuyến ⟦NEG:place_name|Sài Gòn⟧ – ⟦NEG:place_name|Đà Lạt⟧, biển số ⟦LICENSE_PLATE|41-G7 610.68⟧.\n\nTrong file đính kèm có CV, bản scan giấy phép lái xe (số đuôi ⟦DRIVER_LICENSE#a|1289⟧) và giấy khám sức khỏe ngày ⟦NEG:non_dob_date|21/08/2026⟧, mã hóa đơn phòng khám ⟦NEG:ref_id|0525296378⟧.\n\nAnh chị cần bổ sung giấy tờ gì xin liên hệ tôi qua số điện thoại ⟦PHONE|+84 841 812 122⟧. Tôi có thể nhận việc ngay.\n\nTrân trọng,\n⟦PERSON|Nguyễn Văn Thạch⟧\nSố điện thoại: ⟦PHONE|+84 841 812 122⟧",
+"attrs": [
+{"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "790140981289"}
+],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-test-000330",
+"persona_id": null,
+"tagged_text": "tb: tu ⟦NEG:non_dob_date|22/06/2026⟧ wifi khach mk ⟦SECRET:password|caphe.290⟧, pin may in ⟦NEG:product_code|km740⟧: ⟦NEG:placeholder|****⟧\nphi thue may ma gd ⟦NEG:ref_id|077052266534⟧, theo bb sinh hoat cong doan ⟦NEG:non_dob_date|22/05/2025⟧",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-test-000333",
+"persona_id": null,
+"tagged_text": "BẢNG GIÁ THUÊ CĂN HỘ MẪU - TÒA RIVERA ⟦NEG:place_name|THẢO ĐIỀN⟧ (RENTAL PRICE LIST),,,,,\nMÃ,LOẠI CĂN / HẠNG MỤC,DT (M2),TẦNG,GIÁ THUÊ/THÁNG,NOTE\n⟦NEG:product_code|SP966⟧,STUDIO,32,3-10,⟦NEG:amount|7.5 triệu⟧,Full nội thất - ready to move in\nSP967,1PN,48,11-20,⟦NEG:amount|10.2 triệu⟧,View sông ⟦NEG:place_name|Sài Gòn⟧ - deposit 2 tháng and pay monthly\nSP968,2PN,68,11-20,⟦NEG:amount|14 triệu⟧,Căn góc - free 1 slot xe máy included in giá thuê\nSP969,3PN,95,21-28,⟦NEG:amount|19.5 triệu⟧,High floor - giá negotiable khi ký hợp đồng 12 tháng\nPQL,PHÍ QUẢN LÝ,,ALL,⟦NEG:amount|385k⟧,Billed monthly per căn - áp dụng cho all floors\nNET,INTERNET ⟦NEG:provider_org|VIETTEL⟧,,ALL,⟦NEG:amount|220k⟧,Optional - khách tự register hoặc nhờ BQL support\n⟦NEG:product_code|41S7527⟧,GÓI NỘI THẤT ADD-ON,,ALL,⟦NEG:amount|1.2 triệu⟧,Mã hàng theo catalogue - order trước 7 ngày\nHĐ,HÓA ĐƠN ĐIỆN TỬ,,ALL,FREE,Check online bằng mã tra cứu HĐ - mã mẫu ⟦NEG:ref_id|5525798727800675⟧",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-test-000336",
+"persona_id": null,
+"tagged_text": "Bạn ơi giải thích giúp mình LEFT JOIN với INNER JOIN khác nhau chỗ nào với, đọc doc hoài vẫn lú á. Mình có bảng orders (order_id, product_code, payment_ref) với bảng payments (payment_ref, status). Kiểu đơn có mã đơn hàng ⟦NEG:ref_id|0812278859⟧, mã sản phẩm ⟦NEG:product_code|MX407⟧ thì đã có mã tham chiếu thanh toán ⟦NEG:ref_id|8062845257806775⟧ bên payments, còn mã yêu cầu ⟦NEG:ref_id|YC2026885989⟧ chưa trả tiền nên không có dòng nào bên đó. Mình chạy SELECT o.order_id, p.status FROM orders o INNER JOIN payments p ON o.payment_ref = p.payment_ref WHERE o.order_id = ⟦NEG:placeholder|{{order_id}}⟧ thì đơn chưa trả tiền bị mất luôn, đổi qua LEFT JOIN thì ra NULL. Vậy khi nào xài cái nào nhỉ? Ví dụ chỉ cần tên bảng với tên cột thôi nha, khỏi cần data thật.",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-test-000339",
+"persona_id": "p-01932",
+"tagged_text": "{\n  \"yeu_cau\": \"Trich thong tin khach tu anh quet danh sach doan thanh bang\",\n  \"ma_tour\": \"⟦NEG:product_code|KM954K⟧\",\n  \"ma_don_hang\": \"⟦NEG:ref_id|0592386455⟧\",\n  \"khach\": [\n    {\"stt\": 1, \"so_hc\": \"⟦PASSPORT|B0955284⟧\"}\n  ],\n  \"ghi_chu\": \"Cac cot con lai bi mo, de nghi quet lai anh\"\n}",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-test-000342",
+"persona_id": "p-01290",
+"tagged_text": "{\n  \"ma_ho_so\": \"⟦NEG:ref_id|TK2026673359⟧\",\n  \"san_tmdt\": \"⟦NEG:provider_org|Shopee⟧\",\n  \"loai_ho_so\": \"dang ky tai xe giao hang\",\n  \"trang_thai\": \"cho duyet\",\n  \"tai_xe\": {\n    \"ho_ten\": \"⟦PERSON|Dang Van Trong⟧\",\n    \"ngay_sinh\": \"⟦DATE_OF_BIRTH|23/09/1988⟧\",\n    \"cccd\": \"⟦NATIONAL_ID|001 088 723 945⟧\",\n    \"sdt\": \"⟦PHONE|0814 696 685⟧\",\n    \"email\": \"⟦EMAIL|dang.trong.88@gmail.com⟧\",\n    \"ten_dang_nhap\": \"⟦USERNAME|trongdang_88⟧\",\n    \"gplx\": \"⟦DRIVER_LICENSE|010 173 651 998⟧\",\n    \"hang_gplx\": \"A1\",\n    \"bks\": \"⟦LICENSE_PLATE|30-D4 862.96⟧\",\n    \"loai_xe\": \"xe may\"\n  },\n  \"lien_he_khan_cap\": {\n    \"ho_ten\": \"⟦PERSON|Nguyen Thi Huyen⟧\",\n    \"sdt\": \"⟦PHONE|0859 461 349⟧\"\n  },\n  \"giay_to_da_nop\": [\"anh gplx\", \"anh cccd\", \"anh ca vet xe\"],\n  \"ghi_chu\": \"Hinh chup gplx mat sau bi loa, de nghi anh ⟦PERSON|Trong⟧ gui lai qua ung dung truoc khi duyet.\"\n}",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-test-000348",
+"persona_id": "p-01704",
+"tagged_text": "{\n  \"phiếu_xử_lý\": \"Mất kết nối Internet, kiểm tra nhật ký phiên PPPoE\",\n  \"khách_hàng\": {\n    \"họ_tên\": \"⟦PERSON|Nguyễn Hồng Phong⟧\",\n    \"mã_thuê_bao\": \"⟦OTHER_ID|HPG637018009⟧\",\n    \"thư_điện_tử\": \"⟦EMAIL|phonghnguyen1997@outlook.com⟧\",\n    \"gói_cước\": \"⟦NEG:product_code|KM042N⟧\"\n  },\n  \"phiên_pppoe\": {\n    \"tên_đăng_nhập\": \"⟦USERNAME|nguyenphong.1997⟧\",\n    \"mật_khẩu\": \"⟦SECRET:password|sontra_96⟧\",\n    \"địa_chỉ_ip_cấp_phát\": \"⟦IP_ADDRESS|116.165.167.179⟧\",\n    \"số_sê_ri_modem\": \"⟦DEVICE_ID|865995039240366⟧\",\n    \"mật_khẩu_quản_trị_modem\": \"⟦NEG:placeholder|********⟧\",\n    \"nhật_ký\": [\n      \"08:14:52 Modem gửi yêu cầu xác thực với tên đăng nhập ⟦USERNAME|nguyenphong.1997⟧\",\n      \"08:14:53 Xác thực thành công, cấp địa chỉ ⟦IP_ADDRESS|116.165.167.179⟧\",\n      \"08:31:07 Mất tín hiệu quang, phiên bị ngắt\",\n      \"08:45:20 Thiết bị ⟦DEVICE_ID|865995039240366⟧ kết nối lại, giữ nguyên địa chỉ ⟦IP_ADDRESS|116.165.167.179⟧\"\n    ]\n  },\n  \"kỹ_thuật_viên\": {\n    \"họ_tên\": \"⟦PERSON|Hoàng Thị Tiên⟧\",\n    \"tài_khoản\": \"⟦USERNAME|tien_sg83⟧\"\n  },\n  \"kết_luận\": \"Suy hao quang cao tại hộp cáp, đã hàn lại đầu nối. Đề nghị anh ⟦PERSON|Phong⟧ đổi mật khẩu sau khi kiểm tra xong.\"\n}",
+"attrs": [],
+"persona": null
+}
+]}

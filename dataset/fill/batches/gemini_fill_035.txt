@@ -1,0 +1,96 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8906093819, 8016057609. TAX_CODE, company: 0393057906, 3660218135. CARD_NUMBER: 9704329729765431 (domestic), 4659596441372565 (Visa).
+
+### Item ac-fill-test-000002
+Card:
+{
+ "axis_card_id": "ac-fill-test-000002",
+ "fmt": "document",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "product_code"
+ ],
+ "secrets_required": [
+  "pin"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH",
+  "PASSPORT"
+ ],
+ "scenario": "Nhà trường thông báo mã PIN mở tủ hóa chất của phòng thí nghiệm và nội quy sử dụng cho giáo viên bộ môn"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "20/11/2026", "product_code": "MX411", "SECRETS": {"pin": "923218"}, "CONFUSABLES": [{"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "21/09/2019", "how": "as a date beside the word 'sinh viên' that is not a birth date (enrolment, graduation, a deadline)"}, {"shape": "PASSPORT", "kind": "product_code", "value": "SP7665462", "how": "as a booking or voucher code (mã đặt chỗ, mã voucher), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000039
+Card:
+{
+ "axis_card_id": "ac-fill-test-000039",
+ "fmt": "llm_output",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "heavy",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "LICENSE_PLATE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "confusables_required": [
+  "OLD_NATIONAL_ID"
+ ],
+ "scenario": "Luật sư soạn đơn khiếu nại quyết định tạm giữ giấy phép lái xe cho thân chủ, nêu số giấy phép, biển số xe, số biên bản vi phạm và địa chỉ thân chủ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00897", "name": "Lục Văn Triết", "gender": "male", "birth_year": 1988, "birth_province_code": "086", "carrier": "viettel", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000039",
+ "LICENSE_PLATE": "64-X5 501.16",
+ "ORG": {
+  "name": "Công ty Cổ phần Công nghệ Vạn Xuân Thịnh",
+  "TAX_CODE": "3671967030",
+  "PHONE": "+842870287960",
+  "ADDRESS": "141/2 Nơ Trang Long, phường Bình Lợi Trung, TP. Hồ Chí Minh"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "22/02/2026",
+  "amount": "451k"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "OLD_NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "259201262",
+   "how": "as a receipt or form number (số phiếu, số biên lai), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the lawyer's client.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

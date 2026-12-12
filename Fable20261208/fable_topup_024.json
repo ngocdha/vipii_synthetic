@@ -1,0 +1,23 @@
+{"records": [
+  {
+    "axis_card_id": "ac-topup-test-000112",
+    "persona_id": null,
+    "tagged_text": "⟦NEG:non_dob_date|2026-01-15 02:14:07.412⟧ INFO [cdr-sync] Bat dau dong bo tep du lieu cuoc goi tu trung tam du lieu ⟦NEG:place_name|Hoa Lac⟧ sang trung tam du lieu ⟦NEG:place_name|Binh Duong⟧, ma lo ⟦NEG:ref_id|LO-20260115-0417⟧, trace_id=⟦NEG:ref_id|e0508dccbe670363ecaa736b885ca453⟧\n⟦NEG:non_dob_date|2026-01-15 02:14:07.430⟧ INFO [cdr-sync] Dich vu tinh cuoc dang chay ban build=⟦NEG:product_code|24.6.0.248⟧, bang cuoc ap dung ⟦NEG:product_code|SP443K⟧\n⟦NEG:non_dob_date|2026-01-15 02:14:09.118⟧ WARN [cdr-sync] Tep cdr_0417_p03.gz co eventTime=⟦NEG:non_dob_date|1738643031986⟧ cu hon nguong luu tru, danh dau de kiem tra lai\n⟦NEG:non_dob_date|2026-01-15 02:14:21.905⟧ ERROR [cdr-sync] Dong bo that bai: ma bam cua tep khong khop giua hai trung tam du lieu, nguon 184220 ban ghi, dich 183967 ban ghi\n⟦NEG:non_dob_date|2026-01-15 02:14:21.960⟧ INFO [cdr-sync] Cap lai phien truyen giua hai trung tam, exp=⟦NEG:non_dob_date|1773113302⟧\n⟦NEG:non_dob_date|2026-01-15 02:14:22.010⟧ INFO [cdr-sync] Len lich thu lai lan 2 sau 300 giay, trace_id=⟦NEG:ref_id|e0508dccbe670363ecaa736b885ca453⟧\n⟦NEG:non_dob_date|2026-01-15 02:19:22.377⟧ ERROR [cdr-sync] Thu lai lan 2 that bai, chuyen lo ⟦NEG:ref_id|LO-20260115-0417⟧ sang hang doi xu ly thu cong",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000120",
+    "persona_id": null,
+    "tagged_text": "Mã lô sync,trace_id,Mã DM,thời điểm,ts_dm,Version HIS,kết quả\n⟦NEG:ref_id|036180540628⟧,⟦NEG:ref_id|706b030184e07142dea2b746675c0d3a⟧,⟦NEG:product_code|ST831⟧,⟦NEG:non_dob_date|10/01/2026 08:15:42⟧,⟦NEG:non_dob_date|1749820725⟧,⟦NEG:product_code|1.27.12.108⟧,Lỗi timeout cổng giám định\n⟦NEG:ref_id|036180540628⟧,⟦NEG:ref_id|706b030184e07142dea2b746675c0d3a⟧,⟦NEG:product_code|ST832⟧,⟦NEG:non_dob_date|10/01/2026 08:15:44⟧,⟦NEG:non_dob_date|1749820725⟧,⟦NEG:product_code|1.27.12.108⟧,thành công\n⟦NEG:ref_id|036180540628⟧,⟦NEG:ref_id|706b030184e07142dea2b746675c0d3a⟧,⟦NEG:product_code|ST835⟧,⟦NEG:non_dob_date|10/01/2026 08:15:47⟧,⟦NEG:non_dob_date|1749820725⟧,⟦NEG:product_code|1.27.12.108⟧,SAI MÃ hoạt chất chờ retry",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000122",
+    "persona_id": null,
+    "tagged_text": "{\n  \"question\": \"Kính nhờ trợ lý phân tích nguyên nhân: trong phiên đối soát cuối ngày ⟦NEG:non_dob_date|10/07/2026⟧, hàng loạt lệnh đối soát của sản phẩm ⟦NEG:product_code|SP072-A⟧ gửi qua cổng thanh toán bị trả về lỗi 502. Nhật ký dưới đây chỉ gồm mã yêu cầu, thời điểm và phiên bản dịch vụ, không có dữ liệu khách hàng.\",\n  \"logs\": [\n    {\n      \"request_id\": \"⟦NEG:ref_id|req_e9cd04387ecb6f32⟧\",\n      \"job_id\": \"⟦NEG:ref_id|033048521814⟧\",\n      \"ts_ms\": ⟦NEG:non_dob_date|1745589211423⟧,\n      \"status\": 502,\n      \"version\": \"⟦NEG:product_code|3.18.2⟧\",\n      \"message\": \"Máy chủ đối soát phía sau không phản hồi, cổng trả về lỗi 502\"\n    },\n    {\n      \"request_id\": \"⟦NEG:ref_id|req_5a17c2f08b93d64e⟧\",\n      \"job_id\": \"⟦NEG:ref_id|033048521814⟧\",\n      \"ts_ms\": ⟦NEG:non_dob_date|1745589212096⟧,\n      \"status\": 502,\n      \"version\": \"⟦NEG:product_code|3.18.2⟧\",\n      \"message\": \"Hết thời gian chờ kết nối sau 30 giây, lệnh được xếp lại hàng đợi\"\n    },\n    {\n      \"request_id\": \"⟦NEG:ref_id|req_c3f6908e1d27ab54⟧\",\n      \"job_id\": \"⟦NEG:ref_id|033048521814⟧\",\n      \"ts_ms\": ⟦NEG:non_dob_date|1745589214770⟧,\n      \"status\": 502,\n      \"version\": \"⟦NEG:product_code|3.18.2⟧\",\n      \"message\": \"Thử lại lần 3 thất bại, tạm dừng lô đối soát\"\n    }\n  ],\n  \"config\": {\n    \"created_at\": ⟦NEG:non_dob_date|1740766043⟧,\n    \"note\": \"Cấu hình định tuyến hiện hành của cổng, chưa thay đổi kể từ thời điểm tạo\"\n  }\n}",
+    "attrs": [],
+    "persona": null
+  }
+]}

@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000290",
+      "persona_id": "p-00146",
+      "tagged_text": "hạng mục,giá trị,ghi chú\nchủ tk,⟦PERSON|võ mạnh kỳ⟧,sao kê cuối quý ii theo yêu cầu của chủ tk để bổ sung hồ sơ xin visa.\nstk,⟦BANK_ACCOUNT#a|1.857.***.191.721⟧,đã che một phần số tk trên bản gửi qua email.\nemail,⟦EMAIL|kyvo01@gmail.com⟧,nơi nhận bản pdf.\nđ/c,\"⟦ADDRESS|tổ 17, 228 nguyễn ái quốc, phường biên hòa, tỉnh đồng nai⟧\",nơi nhận bản giấy có đóng dấu của ngân hàng.\nghi nợ,⟦NEG:amount|384.600 đồng⟧,thanh toán tiền nước theo hóa đơn ⟦NEG:ref_id|hd2026524741⟧.\nghi nợ,⟦NEG:amount|275.000 đồng⟧,thanh toán cước internet tháng cuối quý.\nsố dư cuối quý,⟦FINANCIAL_INFO|186.472.850 đồng⟧,số dư sau khi hạch toán các giao dịch trong kỳ.\nngày gửi,⟦NEG:non_dob_date|19/07/2026⟧,bản giấy đã được bàn giao cho đơn vị chuyển phát.\nmã vận đơn,⟦NEG:ref_id|5732534274139022⟧,dùng để tra cứu tình trạng phát bản giấy.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "1857831191721"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000292",
+      "persona_id": "p-01127",
+      "tagged_text": "Chị ơi SĐT ví e là ⟦PHONE|0340 625 131⟧ nè, e nhập sai mấy lần r ví khóa lun. PIN cũ e hay bấm ⟦SECRET:pin|519345⟧ á còn OTP vừa về là ⟦SECRET:otp|51661917⟧. E gọi tổng đài ⟦NEG:hotline|1900680998⟧ ko dduowcj, chị cho e đặt lại mã với ạ",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000294",
+      "persona_id": "p-01707",
+      "tagged_text": "Customer: Hey, did the payment for order ⟦NEG:ref_id|0349676726⟧ go through? The total was ⟦NEG:amount|30.800.000 VND⟧. I hit Pay and the site just threw an error.\nShop: Hi, I'm ⟦PERSON|Le Nhat Tram⟧, the ⟦JOB_TITLE|payments specialist⟧ on duty. What name and phone number did you use at checkout?\nCustomer: ⟦PERSON|Nguyen Thi Chau⟧, phone ⟦PHONE|+84 346 983 306⟧. My shop username is ⟦USERNAME|chaung81.moc⟧ if that helps. Card number ⟦CARD_NUMBER|9704 1854 4467 8279⟧, CVV ⟦SECRET:cvv|236⟧. I double-checked the expiry and the OTP I just got was ⟦SECRET:otp|092507⟧. Should I try again?\nShop: Not yet. Please don't send any more card details or codes. I'll check the payment status first so you don't get charged twice. Your support ticket is ⟦NEG:ref_id|TK2026894115⟧.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

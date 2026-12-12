@@ -1,0 +1,147 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8922548904, 8864376153. TAX_CODE, company: 0519701864, 0237949539. CARD_NUMBER: 9704321589257351 (domestic), 4435074211767308 (Visa).
+
+### Item ac-fill-dev-000110
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000110",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "LICENSE_PLATE",
+  "DRIVER_LICENSE"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Anh Long mua xe về từ Long An, làm thủ tục đăng ký xe tại công an phường nơi cư trú và đổi giấy phép lái xe; hồ sơ ghi biển số, số GPLX, số căn cước và địa chỉ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00196", "name": "Trần Văn Long", "gender": "male", "birth_year": 1990, "birth_province_code": "079", "carrier": "mobifone", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000110",
+ "LICENSE_PLATE": "55-N3 103.39",
+ "DRIVER_LICENSE": "790256345567",
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0356966124",
+   "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: Anh Long registering vehicle.",
+  "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+ ]
+}
+
+### Item ac-fill-dev-000112
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000112",
+ "fmt": "form",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "SOCIAL_INSURANCE",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Nhân viên nữ gửi quản lý đơn xin nghỉ thai sản, ghi mã số BHXH, ngày dự sinh, tình trạng hôn nhân và đơn vị đang công tác"
+}
+Persona (use it exactly):
+{"persona_id": "p-00739", "name": "Nguyễn Thùy Thư", "gender": "female", "birth_year": 1982, "birth_province_code": "001", "carrier": "viettel", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000112",
+ "SOCIAL_INSURANCE": "0157061520",
+ "DATE_OF_BIRTH": "1982-01-09",
+ "ORG": {
+  "name": "Công ty CP Nhựa An Phát",
+  "TAX_CODE": "3192749814",
+  "PHONE": "+842476782602",
+  "ADDRESS": "89 Điện Biên, phường Tô Hiệu, tỉnh Sơn La"
+ },
+ "LOOKALIKES": {
+  "ref_id": "TK2026651333"
+ },
+ "notes": [
+  "The persona's part in this scene: female employee on maternity leave.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-fill-dev-000114
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000114",
+ "fmt": "llm_output",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "product_code",
+  "ref_id"
+ ],
+ "scenario": "Nhân viên kinh doanh dán hợp đồng thuê bao doanh nghiệp vào trợ lý AI, nhờ trích danh sách SIM, người sử dụng và chức danh thành bảng"
+}
+Persona (use it exactly):
+{"persona_id": "p-00924", "name": "Nguyễn Thị Hằng", "gender": "female", "birth_year": 1980, "birth_province_code": "030", "carrier": "viettel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000114",
+ "TAX_CODE": "8105135471",
+ "LOOKALIKES": {
+  "product_code": "ST439K",
+  "ref_id": "DH2026892581"
+ },
+ "notes": [
+  "The persona's part in this scene: employee in corporate SIM list."
+ ]
+}

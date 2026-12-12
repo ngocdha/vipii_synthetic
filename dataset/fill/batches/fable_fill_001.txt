@@ -1,0 +1,412 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8488127190, 8641954273. TAX_CODE, company: 3503230037, 0358818932. CARD_NUMBER: 9704162342107115 (domestic), 4383430283590840 (Visa).
+
+### Item ac-fill-dev-000001
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000001",
+ "fmt": "sms_zalo",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "CARD_NUMBER",
+  "FINANCIAL_INFO",
+  "ADDRESS",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "scenario": "Bộ phận thu hồi nợ nhắc khách về dư nợ thẻ tín dụng quá hạn, gửi tin nhắn tới khách và thư tới địa chỉ nhà, ghi lại trong nhật ký"
+}
+Persona (use it exactly):
+{"persona_id": "p-01674", "name": "Vũ Văn Khoa", "gender": "male", "birth_year": 1973, "birth_province_code": "001", "carrier": "vinaphone", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000001",
+ "CARD_NUMBER": "5410740260158971",
+ "ADDRESS": "số 278 phố Tố Hữu, phường Hà Đông, Hà Nội",
+ "PHONE": "+84911115686",
+ "LOOKALIKES": {
+  "non_dob_date": "08/01/2026",
+  "amount": "441k"
+ },
+ "notes": [
+  "The persona's part in this scene: credit card debtor.",
+  "CARD_NUMBER is an international Mastercard card.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO."
+ ]
+}
+
+### Item ac-fill-dev-000007
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000007",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "product_code"
+ ],
+ "secrets_required": [
+  "password",
+  "api_key"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Kỹ sư dán đoạn mã Python gọi API gửi email giao dịch vào trợ lý AI nhờ tối ưu, đoạn mã để lộ khóa API và mật khẩu máy chủ SMTP"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "MX806N", "SECRETS": {"password": "cunyeu!48", "api_key": "dpk_3e2sScnghboa7qVpNO1YsCOi"}, "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "052318322612", "how": "as an order or contract number (mã đơn, số hợp đồng), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "9698036287047126", "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000011
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000011",
+ "fmt": "log",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "hotline",
+  "non_dob_date"
+ ],
+ "secrets_required": [
+  "otp"
+ ],
+ "confusables_required": [
+  "PHONE",
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Thông báo bảo trì cổng tự phục vụ nhân sự vào cuối tuần, nhân viên cần đổi mã xác thực sẽ thực hiện sau khi mở lại"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"hotline": "1900209673", "non_dob_date": "21/04/2026", "SECRETS": {"otp": "870073"}, "CONFUSABLES": [{"shape": "PHONE", "kind": "ref_id", "value": "0914870743", "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"}, {"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "09/05/2026", "how": "as the date of a meeting or activity beside the word 'sinh hoạt' (sinh hoạt chi bộ, sinh hoạt tổ dân phố)"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000019
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000019",
+ "fmt": "json",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "LICENSE_PLATE",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "product_code"
+ ],
+ "scenario": "Phòng hành chính một công ty vận tải lập bảng tài xế gồm họ tên, ngày sinh, số giấy phép lái xe, hạng bằng, ngày hết hạn và biển số xe phụ trách"
+}
+Persona (use it exactly):
+{"persona_id": "p-00696", "name": "Chu Văn Hùng", "gender": "male", "birth_year": 1983, "birth_province_code": "036", "carrier": "viettel", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000019",
+ "DRIVER_LICENSE": "360149573143",
+ "LICENSE_PLATE": "18-G3 516.20",
+ "EMAIL": "hung.cv@vantaihaidangxanh.vn",
+ "ORG": {
+  "name": "Công ty Cổ phần Vận tải Hải Đăng Xanh",
+  "TAX_CODE": "3737286772",
+  "PHONE": "+842470394965",
+  "ADDRESS": "số 150 ngõ 262 Giải Phóng, phường Hoàng Mai, Hà Nội"
+ },
+ "LOOKALIKES": {
+  "product_code": "KM772"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Tăng Thị Lụa",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1995-07-06",
+   "DRIVER_LICENSE": "011267739715",
+   "LICENSE_PLATE": "40-B7 762.94",
+   "EMAIL": "luattang1995@gmail.com"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: one of the drivers in the table.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-dev-000023
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000023",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "USERNAME",
+  "IP_ADDRESS",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "secrets_required": [
+  "otp"
+ ],
+ "scenario": "Game thủ nhờ trợ lý AI soạn đơn khiếu nại tài khoản game bị khóa oan, dán tên đăng nhập, email, địa chỉ IP, mã thiết bị và họ tên chủ tài khoản"
+}
+Persona (use it exactly):
+{"persona_id": "p-00228", "name": "Hoàng Văn Lực", "gender": "male", "birth_year": 1989, "birth_province_code": "027", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000023",
+ "USERNAME": "luc.hoang43",
+ "IP_ADDRESS": "115.33.252.131",
+ "EMAIL": "luc.hv@anbinhphat.vn",
+ "LOOKALIKES": {
+  "ref_id": "HD2026256600"
+ },
+ "SECRETS": {
+  "otp": "470771"
+ },
+ "notes": [
+  "The persona's part in this scene: game account owner."
+ ]
+}
+
+### Item ac-fill-dev-000027
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000027",
+ "fmt": "form",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "LICENSE_PLATE",
+  "DRIVER_LICENSE",
+  "ADDRESS",
+  "NATIONAL_ID",
+  "DATE_OF_BIRTH",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "place_name",
+  "amount"
+ ],
+ "scenario": "Anh Long mua xe về từ Long An, làm thủ tục đăng ký xe tại công an phường nơi cư trú và đổi giấy phép lái xe; hồ sơ ghi biển số, số GPLX, số căn cước và địa chỉ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00184", "name": "Võ Tiến Long", "gender": "male", "birth_year": 2004, "birth_province_code": "051", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000027",
+ "LICENSE_PLATE": "63-T8 331.84",
+ "DRIVER_LICENSE": "822255579262",
+ "ADDRESS": "280 Ấp Bắc, phường 5, thành phố Mỹ Tho, tỉnh Tiền Giang",
+ "NATIONAL_ID": "051204355051",
+ "DATE_OF_BIRTH": "2004-02-19",
+ "EMAIL": "tlong.vo@yahoo.com",
+ "LOOKALIKES": {
+  "amount": "44.300.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: Anh Long registering vehicle."
+ ]
+}
+
+### Item ac-fill-dev-000031
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000031",
+ "fmt": "log",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "split"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "IP_ADDRESS",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "secrets_required": [
+  "cvv",
+  "card_expiry"
+ ],
+ "scenario": "Thanh toán thẻ trên website bán hàng bị lỗi, khách chụp màn hình báo lỗi gửi chăm sóc khách hàng, có số thẻ che một phần, tên và email"
+}
+Persona (use it exactly):
+{"persona_id": "p-01835", "name": "Lê Thị Thắm", "gender": "female", "birth_year": 1964, "birth_province_code": "075", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000031",
+ "CARD_NUMBER": "4143581994050531",
+ "IP_ADDRESS": "116.205.220.172",
+ "PHONE": "+84988018111",
+ "LOOKALIKES": {
+  "amount": "956.000đ"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trần Văn Tuấn",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1953-04-01",
+   "CARD_NUMBER": "9704056046292498",
+   "IP_ADDRESS": "42.83.143.166",
+   "PHONE": "+84359868678",
+   "bank": "Agribank"
+  }
+ ],
+ "SECRETS": {
+  "cvv": "792",
+  "card_expiry": "09/29"
+ },
+ "notes": [
+  "The persona's part in this scene: customer with card payment error.",
+  "CARD_NUMBER is an international Visa card.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-dev-000035
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000035",
+ "fmt": "table_csv",
+ "domain": "realestate_utilities",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "IP_ADDRESS"
+ ],
+ "negatives_required": [
+  "product_code",
+  "non_dob_date"
+ ],
+ "secrets_required": [
+  "password"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Kỹ thuật viên báo cáo hoàn thành lắp internet, ghi địa chỉ khách, serial thiết bị ONT, địa chỉ MAC modem, IP cấp phát và tên đăng nhập PPPoE"
+}
+Persona (use it exactly):
+{"persona_id": "p-01038", "name": "Nguyễn Văn Duy", "gender": "male", "birth_year": 1954, "birth_province_code": "030", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000035",
+ "IP_ADDRESS": "115.143.183.13",
+ "LOOKALIKES": {
+  "product_code": "GOI169",
+  "non_dob_date": "02/10/2026"
+ },
+ "SECRETS": {
+  "password": "phuongnam#0073"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "DATE_OF_BIRTH",
+   "kind": "non_dob_date",
+   "value": "16/06/2024",
+   "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: internet customer."
+ ]
+}

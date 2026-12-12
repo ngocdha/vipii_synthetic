@@ -1,0 +1,164 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8351853989, 8748061265. TAX_CODE, company: 0429932641, 3760399742. CARD_NUMBER: 9704435535211401 (domestic), 4552824549004528 (Visa).
+
+### Item ac-fill-dev-000224
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000224",
+ "fmt": "chat_turn",
+ "domain": "realestate_utilities",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "both",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "amount"
+ ],
+ "scenario": "Chủ nhà nhờ trợ lý AI hướng dẫn kê khai thuế cho thuê nhà, dán doanh thu cả năm, mã số thuế, số căn cước và địa chỉ căn hộ đang cho thuê"
+}
+Persona (use it exactly):
+{"persona_id": "p-01948", "name": "Nguyễn Quốc Đông", "gender": "male", "birth_year": 2001, "birth_province_code": "066", "carrier": "mobifone", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000224",
+ "TAX_CODE": "8468516128",
+ "ADDRESS": {
+  "pre_2025": "số 87 đường Hùng Vương, phường Thành Công, thành phố Buôn Ma Thuột, tỉnh Đắk Lắk",
+  "post_2025": "số 87 đường Hùng Vương, phường Thành Nhất, tỉnh Đắk Lắk"
+ },
+ "LOOKALIKES": {
+  "amount": "42.600.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: landlord filing rental tax."
+ ]
+}
+
+### Item ac-fill-dev-000226
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000226",
+ "fmt": "email",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PASSPORT",
+  "PHONE",
+  "ADDRESS",
+  "EMAIL",
+  "DATE_OF_BIRTH",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "place_name",
+  "hotline"
+ ],
+ "scenario": "Cô Hà ở Hà Nội đi công tác gấp nên nhắn cán bộ xin rút ngắn thời gian cấp hộ chiếu, cung cấp số hộ chiếu cũ, số căn cước và địa chỉ nhận kết quả"
+}
+Persona (use it exactly):
+{"persona_id": "p-00129", "name": "Nguyễn Kiều Hà", "gender": "female", "birth_year": 1991, "birth_province_code": "037", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000226",
+ "PASSPORT": "E58350876",
+ "PHONE": "+84328026075",
+ "ADDRESS": "số 49 phố Lê Lai, phường Vạn Mỹ, quận Ngô Quyền, TP. Hải Phòng",
+ "EMAIL": "ha.nguyen@hotmail.com",
+ "DATE_OF_BIRTH": "1991-06-18",
+ "NATIONAL_ID": "037191435909",
+ "ORG": {
+  "name": "Công ty CP Thực phẩm Đông Á Phát",
+  "TAX_CODE": "3543273100",
+  "PHONE": "+842466961618",
+  "ADDRESS": "số 118 ngách 75/11 phố Nguyễn Phong Sắc, phường Dịch Vọng, quận Cầu Giấy, Hà Nội"
+ },
+ "LOOKALIKES": {
+  "hotline": "19005429"
+ },
+ "notes": [
+  "The persona's part in this scene: Co Ha rushing passport.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-fill-dev-000228
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000228",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "teencode_heavy",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "short",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OLD_NATIONAL_ID",
+  "DATE_OF_BIRTH",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER"
+ ],
+ "scenario": "Người dân làm thủ tục cấp sổ đỏ nhờ công an phường xác nhận số chứng minh nhân dân cũ và số căn cước là của cùng một người"
+}
+Persona (use it exactly):
+{"persona_id": "p-01639", "name": "Vi Mỹ Tường Giao", "gender": "female", "birth_year": 1995, "birth_province_code": "092", "carrier": "viettel", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000228",
+ "OLD_NATIONAL_ID": "336171990",
+ "DATE_OF_BIRTH": "1995-09-02",
+ "ADDRESS": "73 đường Mậu Thân, phường Tân An, quận Ninh Kiều, TP. Cần Thơ",
+ "LOOKALIKES": {
+  "non_dob_date": "23/07/2026"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "CARD_NUMBER",
+   "kind": "ref_id",
+   "value": "9704330549140745",
+   "how": "as a waybill number (mã vận đơn), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the citizen applying for the land certificate."
+ ]
+}

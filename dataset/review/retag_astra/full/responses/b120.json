@@ -1,0 +1,205 @@
+{
+ "records": [
+  {
+   "key": "r0926",
+   "pii": [],
+   "secrets": [
+    {
+     "kind": "pin",
+     "surface": "923218",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r0927",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0983.918",
+     "occurrence": null,
+     "form": "split",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "343",
+     "occurrence": null,
+     "form": "split",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "LICENSE_PLATE"
+     ],
+     "surface": "30-N3 558.29",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "3278",
+     "occurrence": null,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0928",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "12/08/1999",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "079 199",
+     "occurrence": null,
+     "form": "split",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "194 835",
+     "occurrence": null,
+     "form": "split",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0914 628 537",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "trang.phan35@gmail.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0929",
+   "pii": [
+    {
+     "labels": [
+      "SOCIAL_INSURANCE"
+     ],
+     "surface": "1917.471.360",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "23/09/2002",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0930",
+   "pii": [
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "6111",
+     "occurrence": null,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "5378327802037",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0868***274",
+     "occurrence": null,
+     "form": "masked",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0931",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 961 680 496",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "mytnguyen1993 a còng yahoo chấm com chấm vn",
+     "occurrence": null,
+     "form": "obfuscated",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  }
+ ]
+}

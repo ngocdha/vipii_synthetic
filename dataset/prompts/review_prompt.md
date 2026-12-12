@@ -1,5 +1,5 @@
 You are auditing records of a synthetic Vietnamese PII dataset. Each record has a text that was written
-with inline tags marking PII and look-alikes, the axis card it had to follow, and the persona and value
+with inline tags marking PII, secrets and look-alikes, the axis card it had to follow, and the persona and value
 pack it was given. The automatic checks (format validity, checksums, offsets, duplicates) have already
 passed. You check what they cannot: whether the tagging is complete and correct, and whether the text
 is believable Vietnamese for its card. The annotation rules the writer was given follow.
@@ -15,12 +15,16 @@ is believable Vietnamese for its card. The annotation rules the writer was given
 2. Wrong boundaries. A tag that swallowed a title or keyword (anh, chị, ông, SĐT:, a trailing full
    stop), or dropped part of the value (a syllable of a name, a digit group, the ward or province of an
    address).
-3. Wrong label. PHONE, BANK_ACCOUNT, TAX_CODE and NATIONAL_ID confused with each other; the provider
+3. Wrong label. PHONE, BANK_ACCOUNT, TAX_CODE and NATIONAL_ID confused with each other; a citizen ID
+   number used as tax code or social insurance number without its dual tag; the provider
    company tagged ORGANIZATION; a non-birth date tagged DATE_OF_BIRTH; a hotline tagged PHONE; a place
    name or ordinary word tagged PERSON.
 4. Wrong attributes. A placeholder or documentation example marked as disclosed; a partial or masked
    value marked complete; `normalized` that does not agree with what is visible.
-5. Look-alike tags. A `NEG:` tag on something that is in fact PII, or the wrong kind.
+5. Look-alike and secret tags. A `NEG:` tag on something that is in fact PII, or the wrong kind; a
+   look-alike shaped like an identifier written so that it reads as the person's own identifier; a
+   secret left untagged, tagged as PII or `NEG:`, or with the wrong kind; an API key with a real
+   provider's prefix.
 6. Card compliance. Diacritics, casing, number format, context keywords, register, language mix,
    density, length band, address era, format structure, and the scenario.
 7. Naturalness. Would a Vietnamese speaker plausibly produce this text in this situation? Flag textbook

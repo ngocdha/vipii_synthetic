@@ -1,0 +1,161 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8370171903, 8526124531. TAX_CODE, company: 3154740761, 0571717088. CARD_NUMBER: 9704264686851165 (domestic), 4807308633901412 (Visa).
+
+### Item ac-fill-test-000120
+Card:
+{
+ "axis_card_id": "ac-fill-test-000120",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER"
+ ],
+ "negatives_required": [
+  "amount",
+  "product_code"
+ ],
+ "secrets_required": [
+  "cvv",
+  "card_expiry"
+ ],
+ "scenario": "Chị nhờ bạn mua hộ hàng trên trang nước ngoài, gửi qua Zalo số thẻ, ngày hết hạn, mã CVV rồi đọc tiếp mã OTP ngân hàng gửi về"
+}
+Persona (use it exactly):
+{"persona_id": "p-01063", "name": "Trần Hoài Hiên", "gender": "female", "birth_year": 1981, "birth_province_code": "048", "carrier": "mobifone", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000120",
+ "CARD_NUMBER": "4819811724504306",
+ "LOOKALIKES": {
+  "amount": "21.500.000 VND",
+  "product_code": "SP094"
+ },
+ "SECRETS": {
+  "cvv": "198",
+  "card_expiry": "05/27"
+ },
+ "notes": [
+  "The persona's part in this scene: the woman asking a friend to buy for her.",
+  "CARD_NUMBER is an international Visa card."
+ ]
+}
+
+### Item ac-fill-test-000123
+Card:
+{
+ "axis_card_id": "ac-fill-test-000123",
+ "fmt": "support_ticket",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE",
+  "SOCIAL_INSURANCE",
+  "EMAIL",
+  "PERSON",
+  "PHONE",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "hotline",
+  "provider_org"
+ ],
+ "scenario": "Người dân phản ánh ứng dụng định danh điện tử không hiển thị thẻ BHYT khi đi khám, gửi kèm số định danh, mã số BHXH, mã thẻ BHYT và ảnh chụp màn hình lỗi"
+}
+Persona (use it exactly):
+{"persona_id": "p-00583", "name": "Dương Văn Phúc", "gender": "male", "birth_year": 1983, "birth_province_code": "001", "carrier": "mobifone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000123",
+ "HEALTH_INSURANCE": "GD4010177361528",
+ "SOCIAL_INSURANCE": "0177361528",
+ "EMAIL": "phucc83@gmail.com",
+ "PHONE": "+84896665215",
+ "NATIONAL_ID": "001083755573",
+ "LOOKALIKES": {
+  "hotline": "18005228"
+ },
+ "notes": [
+  "The persona's part in this scene: the citizen reporting the problem."
+ ]
+}
+
+### Item ac-fill-test-000127
+Card:
+{
+ "axis_card_id": "ac-fill-test-000127",
+ "fmt": "json",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "IP_ADDRESS",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Lập trình viên của nhà mạng dán vài dòng dữ liệu khách chưa che vào trợ lý AI và nhờ viết script SQL chèn dữ liệu thử nghiệm"
+}
+Persona (use it exactly):
+{"persona_id": "p-00947", "name": "Vũ Phúc Thuận", "gender": "male", "birth_year": 2008, "birth_province_code": "079", "carrier": "viettel", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000127",
+ "IP_ADDRESS": "113.75.86.216",
+ "OTHER_ID": {
+  "kind": "mã khách hàng",
+  "value": "KH854859130"
+ },
+ "LOOKALIKES": {
+  "ref_id": "DH2026773848"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Ngô Minh Dung",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2003-11-15",
+   "IP_ADDRESS": "171.16.236.14"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: customer row in test data.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

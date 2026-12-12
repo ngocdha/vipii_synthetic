@@ -1,0 +1,5842 @@
+[
+ {
+  "axis_card_id": "ac-topup-dev-000001",
+  "fmt": "support_ticket",
+  "domain": "legal",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "SOCIAL_INSURANCE",
+   "EMAIL"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "provider_org"
+  ],
+  "confusables_required": [
+   "DATE_OF_BIRTH"
+  ],
+  "scenario": "Luật sư công đoàn soạn đơn khiếu nại quyết định sa thải một đoàn viên, nêu chức vụ, đơn vị, ngày vào Đảng, ngày vào công đoàn và mã BHXH",
+  "disclosed_example": true
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000002",
+  "fmt": "chat_turn",
+  "domain": "education",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "HEALTH_INSURANCE",
+   "SOCIAL_INSURANCE"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID"
+  ],
+  "scenario": "Phụ huynh nhắn cô chủ nhiệm mã số BHXH và mã thẻ BHYT của con để nhà trường gia hạn BHYT học sinh, kèm họ tên và ngày sinh của bé"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000003",
+  "fmt": "email",
+  "domain": "hr",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "formal",
+  "code_switch": "heavy",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "SOCIAL_INSURANCE",
+   "MARITAL_STATUS",
+   "EMAIL",
+   "DATE_OF_BIRTH",
+   "ORGANIZATION"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "PHONE"
+  ],
+  "scenario": "Nhân viên nữ gửi quản lý đơn xin nghỉ thai sản, ghi mã số BHXH, ngày dự sinh, tình trạng hôn nhân và đơn vị đang công tác"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000004",
+  "fmt": "document",
+  "domain": "banking",
+  "register": "neutral",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "mixed",
+  "ctx_kw": "english",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "pre_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "CARD_NUMBER",
+   "ADDRESS",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "hotline"
+  ],
+  "confusables_required": [
+   "PHONE"
+  ],
+  "scenario": "Bộ phận thu hồi nợ nhắc khách về dư nợ thẻ tín dụng quá hạn, gửi tin nhắn tới khách và thư tới địa chỉ nhà, ghi lại trong nhật ký",
+  "disclosed_example": true
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000005",
+  "fmt": "json",
+  "domain": "legal",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "IP_ADDRESS"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "scenario": "Nhật ký kiểm toán hệ thống ghi nhân viên mở hồ sơ vụ án nhạy cảm ngoài giờ làm, gồm tên đăng nhập, IP, mã thiết bị và mã hồ sơ"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000007",
+  "fmt": "table_csv",
+  "domain": "realestate_utilities",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "upper",
+  "num_fmt": "spaced",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "split"
+  ],
+  "labels_required": [
+   "PERSON",
+   "LICENSE_PLATE",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "placeholder",
+   "non_dob_date"
+  ],
+  "scenario": "Bảo vệ tòa nhà ghi sổ khách ra vào ban đêm, mỗi dòng gồm tên khách, biển số xe, số điện thoại, mã căn hộ cần đến và giờ vào ra"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000008",
+  "fmt": "form",
+  "domain": "gov",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "mixed",
+  "num_fmt": "intl",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "LICENSE_PLATE",
+   "OLD_NATIONAL_ID",
+   "PERSON",
+   "NATIONAL_ID",
+   "PHONE",
+   "EMAIL"
+  ],
+  "negatives_required": [
+   "place_name",
+   "amount"
+  ],
+  "confusables_required": [
+   "DATE_OF_BIRTH"
+  ],
+  "scenario": "Người bán xe máy cũ nhắn người mua ảnh giấy đăng ký xe cấp năm 2014 còn ghi số CMND 9 số, kèm biển số và số căn cước hiện tại để hai bên đi làm thủ tục sang tên"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000009",
+  "fmt": "multi_turn",
+  "domain": "healthcare",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "light",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "HEALTH_INSURANCE"
+  ],
+  "negatives_required": [
+   "provider_org"
+  ],
+  "confusables_required": [
+   "CARD_NUMBER"
+  ],
+  "scenario": "Người nhà đưa cụ bà đi khám, nhân viên quầy tiếp đón nhập thẻ BHYT để đăng ký đúng tuyến và hỏi thêm căn cước, địa chỉ thường trú"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000006",
+  "fmt": "sms_zalo",
+  "domain": "education",
+  "register": "teencode_heavy",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dashed",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "masked"
+  ],
+  "labels_required": [
+   "HEALTH_INSURANCE",
+   "SOCIAL_INSURANCE",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "amount"
+  ],
+  "confusables_required": [
+   "PHONE"
+  ],
+  "scenario": "Phụ huynh nhắn cô chủ nhiệm mã số BHXH và mã thẻ BHYT của con để nhà trường gia hạn BHYT học sinh, kèm họ tên và ngày sinh của bé"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000010",
+  "fmt": "llm_output",
+  "domain": "general_llm",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "USERNAME",
+   "IP_ADDRESS",
+   "PERSON"
+  ],
+  "negatives_required": [
+   "provider_org",
+   "ref_id"
+  ],
+  "scenario": "Game thủ nhờ trợ lý AI soạn đơn khiếu nại tài khoản game bị khóa oan, dán tên đăng nhập, email, địa chỉ IP, mã thiết bị và họ tên chủ tài khoản"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000011",
+  "fmt": "chat_turn",
+  "domain": "ecommerce",
+  "register": "teencode_heavy",
+  "diacritics": "telex_leftover",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "DRIVER_LICENSE",
+   "LICENSE_PLATE",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "confusables_required": [
+   "PHONE"
+  ],
+  "scenario": "Khách thuê xe ô tô tự lái qua ứng dụng, cửa hàng yêu cầu gửi giấy phép lái xe, số căn cước và số điện thoại, rồi nhắn lại biển số chiếc xe được giao"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000012",
+  "fmt": "log",
+  "domain": "legal",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "heavy",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "USERNAME",
+   "IP_ADDRESS",
+   "PERSON"
+  ],
+  "negatives_required": [
+   "product_code"
+  ],
+  "scenario": "Nhật ký kiểm toán hệ thống ghi nhân viên mở hồ sơ vụ án nhạy cảm ngoài giờ làm, gồm tên đăng nhập, IP, mã thiết bị và mã hồ sơ"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000014",
+  "fmt": "email",
+  "domain": "gov",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "english",
+  "code_switch": "light",
+  "density": "single",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PASSPORT"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "provider_org"
+  ],
+  "scenario": "Phường cấp giấy xác nhận tình trạng hôn nhân cho công dân sắp kết hôn với người nước ngoài; giấy ghi họ tên, hộ chiếu của vị hôn phu, quốc tịch và nơi cư trú"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000015",
+  "fmt": "json",
+  "domain": "hr",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "SOCIAL_INSURANCE",
+   "HEALTH_INSURANCE",
+   "DATE_OF_BIRTH",
+   "NATIONAL_ID",
+   "PERSON",
+   "EMAIL",
+   "USERNAME"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "place_name"
+  ],
+  "confusables_required": [
+   "DATE_OF_BIRTH"
+  ],
+  "scenario": "Nhân viên mới điền phiếu thông tin để phòng nhân sự đăng ký bảo hiểm, ghi mã số BHXH, mã thẻ BHYT cũ, nơi khám bệnh ban đầu và số căn cước"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000016",
+  "fmt": "llm_output",
+  "domain": "legal",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dashed",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "partial"
+  ],
+  "labels_required": [
+   "PERSON",
+   "SOCIAL_INSURANCE",
+   "JOB_TITLE",
+   "TAX_CODE"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "amount"
+  ],
+  "scenario": "Thực tập sinh luật dán nội dung hợp đồng lao động đã quét vào trợ lý AI, nhờ trích họ tên, chức danh, lương, mã số thuế và mã BHXH ra JSON"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000017",
+  "fmt": "chat_turn",
+  "domain": "general_llm",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "teencode",
+  "code_switch": "light",
+  "density": "overlapping",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "masked"
+  ],
+  "labels_required": [
+   "PERSON",
+   "OLD_NATIONAL_ID",
+   "TAX_CODE"
+  ],
+  "negatives_required": [
+   "placeholder"
+  ],
+  "confusables_required": [
+   "DATE_OF_BIRTH"
+  ],
+  "scenario": "Chủ hộ kinh doanh nhờ trợ lý AI soạn đơn đề nghị cấp lại thông báo mã số thuế, điền mã số thuế, căn cước, tên cửa hàng và địa chỉ kinh doanh"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000013",
+  "fmt": "multi_turn",
+  "domain": "education",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "intl",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "HEALTH_INSURANCE",
+   "SOCIAL_INSURANCE",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "scenario": "Phụ huynh nhắn cô chủ nhiệm mã số BHXH và mã thẻ BHYT của con để nhà trường gia hạn BHYT học sinh, kèm họ tên và ngày sinh của bé"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000018",
+  "fmt": "chat_turn",
+  "domain": "gov",
+  "register": "teencode_heavy",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "LICENSE_PLATE",
+   "DRIVER_LICENSE",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "amount"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID"
+  ],
+  "scenario": "Chủ xe nộp phạt vi phạm giao thông trên cổng dịch vụ công, nhập biển số, số giấy phép lái xe đang bị tạm giữ và số định danh, rồi hỏi thủ tục nhận lại bằng"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000020",
+  "fmt": "chat_turn",
+  "domain": "gov",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "mixed",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "LICENSE_PLATE",
+   "OLD_NATIONAL_ID",
+   "PHONE",
+   "PERSON",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "amount"
+  ],
+  "confusables_required": [
+   "PASSPORT"
+  ],
+  "scenario": "Người bán xe máy cũ nhắn người mua ảnh giấy đăng ký xe cấp năm 2014 còn ghi số CMND 9 số, kèm biển số và số căn cước hiện tại để hai bên đi làm thủ tục sang tên"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000021",
+  "fmt": "sms_zalo",
+  "domain": "ecommerce",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "heavy",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "DRIVER_LICENSE",
+   "LICENSE_PLATE",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "confusables_required": [
+   "PHONE"
+  ],
+  "scenario": "Khách thuê xe ô tô tự lái qua ứng dụng, cửa hàng yêu cầu gửi giấy phép lái xe, số căn cước và số điện thoại, rồi nhắn lại biển số chiếc xe được giao"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000022",
+  "fmt": "form",
+  "domain": "general_llm",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "upper",
+  "num_fmt": "dotted",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "masked"
+  ],
+  "labels_required": [
+   "CARD_NUMBER",
+   "EMAIL",
+   "PERSON"
+  ],
+  "negatives_required": [
+   "product_code"
+  ],
+  "secrets_required": [
+   "cvv",
+   "card_expiry"
+  ],
+  "scenario": "Người dùng dán thông tin thẻ tín dụng vào trợ lý AI nhờ điền biểu mẫu đăng ký một dịch vụ trả phí của nước ngoài, gồm số thẻ, ngày hết hạn, CVV và địa chỉ thanh toán"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000023",
+  "fmt": "chat_turn",
+  "domain": "gov",
+  "register": "chat",
+  "diacritics": "telex_leftover",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "TAX_CODE",
+   "EMAIL",
+   "PHONE",
+   "USERNAME"
+  ],
+  "negatives_required": [
+   "name_as_word"
+  ],
+  "secrets_required": [
+   "otp"
+  ],
+  "scenario": "Chị Trang nộp hồ sơ khai thuế qua trang web thuế điện tử nhưng quên mật khẩu, nhắn bộ phận hỗ trợ kèm mã số thuế, email đăng ký và tên đăng nhập"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000024",
+  "fmt": "support_ticket",
+  "domain": "legal",
+  "register": "chat",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "IP_ADDRESS"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "scenario": "Nhật ký kiểm toán hệ thống ghi nhân viên mở hồ sơ vụ án nhạy cảm ngoài giờ làm, gồm tên đăng nhập, IP, mã thiết bị và mã hồ sơ"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000025",
+  "fmt": "table_csv",
+  "domain": "realestate_utilities",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "intl",
+  "ctx_kw": "english",
+  "code_switch": "english_carrier",
+  "density": "overlapping",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "LICENSE_PLATE",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "confusables_required": [
+   "PHONE"
+  ],
+  "scenario": "Bảo vệ tòa nhà ghi sổ khách ra vào ban đêm, mỗi dòng gồm tên khách, biển số xe, số điện thoại, mã căn hộ cần đến và giờ vào ra"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000019",
+  "fmt": "support_ticket",
+  "domain": "gov",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "mixed",
+  "num_fmt": "dotted",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "LICENSE_PLATE",
+   "NATIONAL_ID",
+   "DRIVER_LICENSE"
+  ],
+  "negatives_required": [
+   "amount",
+   "ref_id"
+  ],
+  "scenario": "Chủ xe nộp phạt vi phạm giao thông trên cổng dịch vụ công, nhập biển số, số giấy phép lái xe đang bị tạm giữ và số định danh, rồi hỏi thủ tục nhận lại bằng"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000026",
+  "fmt": "email",
+  "domain": "general_llm",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "USERNAME",
+   "IP_ADDRESS"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "provider_org"
+  ],
+  "confusables_required": [
+   "CARD_NUMBER"
+  ],
+  "scenario": "Game thủ nhờ trợ lý AI soạn đơn khiếu nại tài khoản game bị khóa oan, dán tên đăng nhập, email, địa chỉ IP, mã thiết bị và họ tên chủ tài khoản"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000027",
+  "fmt": "log",
+  "domain": "banking",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "IP_ADDRESS",
+   "PHONE",
+   "CARD_NUMBER"
+  ],
+  "negatives_required": [
+   "product_code",
+   "ref_id"
+  ],
+  "secrets_required": [
+   "cvv"
+  ],
+  "scenario": "Lập trình viên ngân hàng viết script nạp dữ liệu giả vào cơ sở dữ liệu kiểm thử, mỗi dòng có tên, số tài khoản, số thẻ, email và căn cước"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000028",
+  "fmt": "llm_output",
+  "domain": "general_llm",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "IP_ADDRESS",
+   "DATE_OF_BIRTH",
+   "NATIONAL_ID",
+   "EMAIL"
+  ],
+  "negatives_required": [
+   "product_code",
+   "placeholder"
+  ],
+  "confusables_required": [
+   "PHONE"
+  ],
+  "scenario": "Lập trình viên dán đoạn SQL lỗi kèm vài dòng khách hàng mẫu vào trợ lý AI nhờ gỡ lỗi, các cột có họ tên, email, căn cước, ngày sinh và IP đăng ký"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000029",
+  "fmt": "chat_turn",
+  "domain": "legal",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "none",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "SOCIAL_INSURANCE",
+   "TAX_CODE"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "scenario": "Thực tập sinh luật dán nội dung hợp đồng lao động đã quét vào trợ lý AI, nhờ trích họ tên, chức danh, lương, mã số thuế và mã BHXH ra JSON"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000030",
+  "fmt": "multi_turn",
+  "domain": "gov",
+  "register": "teencode_heavy",
+  "diacritics": "mixed",
+  "casing": "lower",
+  "num_fmt": "mixed",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PASSPORT",
+   "DATE_OF_BIRTH",
+   "NATIONAL_ID",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "place_name"
+  ],
+  "scenario": "Cô Hà ở Hà Nội đi công tác gấp nên nhắn cán bộ xin rút ngắn thời gian cấp hộ chiếu, cung cấp số hộ chiếu cũ, số căn cước và địa chỉ nhận kết quả"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000031",
+  "fmt": "json",
+  "domain": "legal",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "mixed",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PASSPORT"
+  ],
+  "negatives_required": [
+   "place_name"
+  ],
+  "confusables_required": [
+   "CARD_NUMBER"
+  ],
+  "scenario": "Phòng công chứng ở Hà Nội soạn giấy ủy quyền cho bà Hà đang định cư nước ngoài, ghi hộ chiếu, quốc tịch và địa chỉ của hai bên"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000032",
+  "fmt": "support_ticket",
+  "domain": "legal",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "USERNAME",
+   "IP_ADDRESS",
+   "PERSON",
+   "OTHER_ID"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "product_code"
+  ],
+  "scenario": "Nhật ký kiểm toán hệ thống ghi nhân viên mở hồ sơ vụ án nhạy cảm ngoài giờ làm, gồm tên đăng nhập, IP, mã thiết bị và mã hồ sơ"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000033",
+  "fmt": "sms_zalo",
+  "domain": "gov",
+  "register": "teencode_heavy",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "none",
+  "code_switch": "heavy",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "LICENSE_PLATE",
+   "OLD_NATIONAL_ID",
+   "PHONE",
+   "PERSON",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "amount",
+   "non_dob_date"
+  ],
+  "scenario": "Người bán xe máy cũ nhắn người mua ảnh giấy đăng ký xe cấp năm 2014 còn ghi số CMND 9 số, kèm biển số và số căn cước hiện tại để hai bên đi làm thủ tục sang tên"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000034",
+  "fmt": "chat_turn",
+  "domain": "gov",
+  "register": "teencode_heavy",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "dashed",
+  "ctx_kw": "teencode",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "partial"
+  ],
+  "labels_required": [
+   "PERSON",
+   "TAX_CODE",
+   "FINANCIAL_INFO"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "scenario": "Một nhân viên văn phòng dán số liệu thu nhập cả năm vào trợ lý AI nhờ tính thuế thu nhập cá nhân khi quyết toán, có mã số thuế, người phụ thuộc và tài khoản nhận hoàn thuế"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000035",
+  "fmt": "document",
+  "domain": "healthcare",
+  "register": "formal",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "english",
+  "code_switch": "english_carrier",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "HEALTH_INSURANCE",
+   "SOCIAL_INSURANCE",
+   "FINANCIAL_INFO",
+   "DATE_OF_BIRTH",
+   "PERSON"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "ref_id"
+  ],
+  "scenario": "Nhân viên viện phí đối chiếu thẻ BHYT của bệnh nhân với cổng giám định, kiểm tra hạn thẻ, mức hưởng 80 phần trăm và mã BHXH người tham gia"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000036",
+  "fmt": "json",
+  "domain": "healthcare",
+  "register": "neutral",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "heavy",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "USERNAME",
+   "IP_ADDRESS",
+   "DEVICE_ID"
+  ],
+  "negatives_required": [],
+  "secrets_required": [
+   "otp",
+   "api_key"
+  ],
+  "confusables_required": [
+   "CARD_NUMBER"
+  ],
+  "scenario": "Log dịch vụ telehealth báo cuộc gọi video bị ngắt, ghi tên đăng nhập, địa chỉ IP, mã thiết bị của bệnh nhân và kết quả xác thực khuôn mặt"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000037",
+  "fmt": "chat_turn",
+  "domain": "general_llm",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "teencode",
+  "code_switch": "light",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "IP_ADDRESS"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "scenario": "Game thủ nhờ trợ lý AI soạn đơn khiếu nại tài khoản game bị khóa oan, dán tên đăng nhập, email, địa chỉ IP, mã thiết bị và họ tên chủ tài khoản"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000038",
+  "fmt": "table_csv",
+  "domain": "banking",
+  "register": "formal",
+  "diacritics": "none",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "single",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "IP_ADDRESS"
+  ],
+  "negatives_required": [
+   "placeholder",
+   "ref_id"
+  ],
+  "secrets_required": [
+   "api_key"
+  ],
+  "scenario": "Hệ thống chống gian lận chặn một lệnh chuyển tiền, dòng log ghi tên đăng nhập, IP, mã thiết bị, vị trí đăng nhập và tài khoản nhận"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000039",
+  "fmt": "form",
+  "domain": "hr",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "upper",
+  "num_fmt": "dotted",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "DRIVER_LICENSE",
+   "SOCIAL_INSURANCE",
+   "EMAIL"
+  ],
+  "negatives_required": [
+   "provider_org",
+   "non_dob_date"
+  ],
+  "confusables_required": [
+   "PHONE"
+  ],
+  "scenario": "Ứng viên lái xe tải gửi hồ sơ xin việc cho công ty vận tải, gồm số giấy phép lái xe hạng C, mã số BHXH ở công ty cũ để nối quá trình đóng, ngày sinh và số điện thoại"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000040",
+  "fmt": "multi_turn",
+  "domain": "ecommerce",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "DRIVER_LICENSE",
+   "LICENSE_PLATE"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "confusables_required": [
+   "PHONE"
+  ],
+  "scenario": "Khách thuê xe ô tô tự lái qua ứng dụng, cửa hàng yêu cầu gửi giấy phép lái xe, số căn cước và số điện thoại, rồi nhắn lại biển số chiếc xe được giao"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000041",
+  "fmt": "llm_output",
+  "domain": "general_llm",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "USERNAME",
+   "IP_ADDRESS"
+  ],
+  "negatives_required": [
+   "provider_org"
+  ],
+  "secrets_required": [
+   "otp"
+  ],
+  "scenario": "Game thủ nhờ trợ lý AI soạn đơn khiếu nại tài khoản game bị khóa oan, dán tên đăng nhập, email, địa chỉ IP, mã thiết bị và họ tên chủ tài khoản"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000042",
+  "fmt": "email",
+  "domain": "gov",
+  "register": "neutral",
+  "diacritics": "mixed",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "LICENSE_PLATE"
+  ],
+  "negatives_required": [
+   "amount"
+  ],
+  "confusables_required": [
+   "LICENSE_PLATE"
+  ],
+  "scenario": "Người bán ô tô dán hợp đồng mua bán xe vào khung chat nhờ trợ lý AI kiểm tra xem đã đủ thông tin cho thủ tục sang tên hay chưa, hợp đồng có hai bên và biển số"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000043",
+  "fmt": "chat_turn",
+  "domain": "gov",
+  "register": "chat",
+  "diacritics": "telex_leftover",
+  "casing": "normal",
+  "num_fmt": "dashed",
+  "ctx_kw": "teencode",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "OLD_NATIONAL_ID",
+   "NATIONAL_ID",
+   "DATE_OF_BIRTH"
+  ],
+  "negatives_required": [
+   "place_name"
+  ],
+  "confusables_required": [
+   "DATE_OF_BIRTH"
+  ],
+  "scenario": "Người dân làm thủ tục cấp sổ đỏ nhờ công an phường xác nhận số chứng minh nhân dân cũ và số căn cước là của cùng một người"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000044",
+  "fmt": "document",
+  "domain": "gov",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "upper",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "post_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "PASSPORT",
+   "ADDRESS",
+   "DATE_OF_BIRTH",
+   "NATIONALITY",
+   "MARITAL_STATUS"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "provider_org"
+  ],
+  "confusables_required": [
+   "OLD_NATIONAL_ID"
+  ],
+  "scenario": "Phường cấp giấy xác nhận tình trạng hôn nhân cho công dân sắp kết hôn với người nước ngoài; giấy ghi họ tên, hộ chiếu của vị hôn phu, quốc tịch và nơi cư trú",
+  "disclosed_example": true
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000045",
+  "fmt": "log",
+  "domain": "ecommerce",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "light",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "product_code",
+   "ref_id",
+   "placeholder"
+  ],
+  "confusables_required": [
+   "SOCIAL_INSURANCE",
+   "NATIONAL_ID",
+   "CARD_NUMBER"
+  ],
+  "scenario": "Log hệ thống kho báo cập nhật tồn kho theo mã sản phẩm sau mỗi đợt nhập hàng, không có dữ liệu khách"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000046",
+  "fmt": "json",
+  "domain": "hr",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "dotted",
+  "ctx_kw": "english",
+  "code_switch": "heavy",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "placeholder",
+   "ref_id"
+  ],
+  "secrets_required": [
+   "otp"
+  ],
+  "confusables_required": [
+   "SOCIAL_INSURANCE",
+   "NATIONAL_ID",
+   "CARD_NUMBER"
+  ],
+  "scenario": "File cấu hình hệ thống payroll chứa chuỗi giữ chỗ cho tài khoản ngân hàng và email thông báo, dùng giá trị mẫu để kiểm thử"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000047",
+  "fmt": "table_csv",
+  "domain": "ecommerce",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dashed",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "placeholder",
+   "ref_id",
+   "provider_org",
+   "amount"
+  ],
+  "confusables_required": [
+   "SOCIAL_INSURANCE",
+   "CARD_NUMBER",
+   "NATIONAL_ID"
+  ],
+  "scenario": "Mẫu phiếu đổi trả hàng còn trống các ô họ tên, địa chỉ lấy hàng và số tài khoản hoàn tiền, in sẵn hướng dẫn đóng gói"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000048",
+  "fmt": "log",
+  "domain": "telecom",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "mixed",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "non_dob_date",
+   "place_name",
+   "provider_org",
+   "hotline",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "SOCIAL_INSURANCE",
+   "CARD_NUMBER",
+   "NATIONAL_ID"
+  ],
+  "scenario": "Thông báo bảo trì hệ thống mạng vào đêm cuối tuần tại một số tỉnh, dịch vụ có thể gián đoạn khoảng hai tiếng"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000049",
+  "fmt": "json",
+  "domain": "banking",
+  "register": "formal",
+  "diacritics": "none",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "product_code",
+   "provider_org",
+   "hotline",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "IP_ADDRESS",
+   "CARD_NUMBER",
+   "SOCIAL_INSURANCE"
+  ],
+  "scenario": "Ngân hàng công bố biểu phí chuyển khoản liên ngân hàng theo từng mức giá trị và kênh giao dịch, không có thông tin khách hàng"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000050",
+  "fmt": "table_csv",
+  "domain": "general_llm",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "mixed",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "non_dob_date",
+   "placeholder",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID",
+   "CARD_NUMBER",
+   "IP_ADDRESS"
+  ],
+  "scenario": "Người dùng hỏi trợ lý AI cách lập công thức bảng tính lãi suất tiết kiệm kỳ hạn, chỉ dùng số liệu giả định"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000051",
+  "fmt": "log",
+  "domain": "realestate_utilities",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "place_name",
+   "non_dob_date",
+   "hotline",
+   "provider_org",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "SOCIAL_INSURANCE",
+   "CARD_NUMBER",
+   "NATIONAL_ID"
+  ],
+  "scenario": "Thông báo của công ty điện lực về lịch cắt điện luân phiên để sửa chữa lưới điện trong khu vực, gửi qua tin nhắn, email và đăng trên trang tin"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000052",
+  "fmt": "json",
+  "domain": "hr",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "placeholder",
+   "ref_id"
+  ],
+  "secrets_required": [
+   "otp"
+  ],
+  "confusables_required": [
+   "IP_ADDRESS",
+   "CARD_NUMBER",
+   "SOCIAL_INSURANCE"
+  ],
+  "scenario": "File cấu hình hệ thống payroll chứa chuỗi giữ chỗ cho tài khoản ngân hàng và email thông báo, dùng giá trị mẫu để kiểm thử"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000053",
+  "fmt": "table_csv",
+  "domain": "ecommerce",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "english_carrier",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "placeholder",
+   "ref_id",
+   "provider_org",
+   "amount"
+  ],
+  "confusables_required": [
+   "SOCIAL_INSURANCE",
+   "CARD_NUMBER",
+   "NATIONAL_ID"
+  ],
+  "scenario": "Mẫu phiếu đổi trả hàng còn trống các ô họ tên, địa chỉ lấy hàng và số tài khoản hoàn tiền, in sẵn hướng dẫn đóng gói"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000054",
+  "fmt": "log",
+  "domain": "telecom",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "placeholder",
+   "product_code"
+  ],
+  "confusables_required": [
+   "IP_ADDRESS",
+   "SOCIAL_INSURANCE",
+   "CARD_NUMBER"
+  ],
+  "scenario": "Dòng log lỗi của dịch vụ cấp phát băng thông báo timeout khi gọi hệ thống tính cước, không chứa thông tin người dùng nào"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000055",
+  "fmt": "json",
+  "domain": "education",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "placeholder"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID",
+   "CARD_NUMBER",
+   "SOCIAL_INSURANCE"
+  ],
+  "scenario": "Log LMS ghi lỗi quá tải máy chủ trong giờ mở đăng ký môn học, chỉ có mã lỗi và thời gian, không có tài khoản người dùng"
+ },
+ {
+  "axis_card_id": "ac-topup-dev-000056",
+  "fmt": "table_csv",
+  "domain": "banking",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "upper",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "product_code",
+   "provider_org",
+   "hotline",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "IP_ADDRESS",
+   "NATIONAL_ID",
+   "SOCIAL_INSURANCE"
+  ],
+  "scenario": "Ngân hàng công bố biểu phí chuyển khoản liên ngân hàng theo từng mức giá trị và kênh giao dịch, không có thông tin khách hàng"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000001",
+  "fmt": "chat_turn",
+  "domain": "realestate_utilities",
+  "register": "chat",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "post_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "LICENSE_PLATE",
+   "ADDRESS"
+  ],
+  "negatives_required": [
+   "amount",
+   "product_code"
+  ],
+  "scenario": "Cư dân đăng ký thẻ gửi xe tháng tại tòa nhà, khai họ tên chủ xe, biển số, mã căn hộ và số điện thoại; bảo vệ chụp lại giấy đăng ký xe"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000002",
+  "fmt": "multi_turn",
+  "domain": "ecommerce",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "mixed",
+  "ctx_kw": "formal",
+  "code_switch": "heavy",
+  "density": "overlapping",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "partial"
+  ],
+  "labels_required": [
+   "CARD_NUMBER",
+   "DRIVER_LICENSE",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "secrets_required": [
+   "card_expiry"
+  ],
+  "confusables_required": [
+   "PHONE"
+  ],
+  "scenario": "Khách đặt thuê xe ô tô tự lái qua ứng dụng, nhắn bộ phận hỗ trợ số giấy phép lái xe để xác minh và số thẻ tín dụng để giữ tiền đặt cọc vì ứng dụng báo lỗi khi thanh toán"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000003",
+  "fmt": "email",
+  "domain": "hr",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "mixed",
+  "num_fmt": "spaced",
+  "ctx_kw": "none",
+  "code_switch": "light",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PASSPORT",
+   "SOCIAL_INSURANCE",
+   "EMAIL",
+   "PERSON",
+   "DATE_OF_BIRTH"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "amount"
+  ],
+  "scenario": "Công ty đưa người lao động đi làm việc ở Nhật Bản lập danh sách đóng BHXH bắt buộc trước khi xuất cảnh, gồm họ tên, ngày sinh, số hộ chiếu và mã số BHXH của từng người lao động"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000004",
+  "fmt": "json",
+  "domain": "ecommerce",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "CARD_NUMBER"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "confusables_required": [
+   "CARD_NUMBER"
+  ],
+  "scenario": "Nhân viên chăm sóc khách hàng ghi ticket hoàn tiền đơn hủy về thẻ của khách, ticket có số thẻ che phần giữa, ngày hết hạn, mã giao dịch và email khách"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000005",
+  "fmt": "support_ticket",
+  "domain": "gov",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "dashed",
+  "ctx_kw": "teencode",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "partial"
+  ],
+  "labels_required": [
+   "NATIONAL_ID",
+   "IP_ADDRESS",
+   "USERNAME",
+   "PERSON"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "ref_id"
+  ],
+  "secrets_required": [
+   "api_key"
+  ],
+  "scenario": "Kỹ sư vận hành xem log API tra cứu thông tin cư trú báo lỗi 500, log chứa số định danh công dân được tra, tài khoản cán bộ và địa chỉ IP nội bộ"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000006",
+  "fmt": "llm_output",
+  "domain": "ecommerce",
+  "register": "formal",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "intl",
+  "ctx_kw": "english",
+  "code_switch": "english_carrier",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "post_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "IP_ADDRESS",
+   "PHONE",
+   "ADDRESS"
+  ],
+  "negatives_required": [
+   "amount",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "PHONE"
+  ],
+  "scenario": "Lập trình viên dán một đơn hàng JSON lấy từ môi trường thật vào trợ lý AI và nhờ viết unit test cho hàm tính phí vận chuyển"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000007",
+  "fmt": "document",
+  "domain": "legal",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "upper",
+  "num_fmt": "dotted",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "masked"
+  ],
+  "labels_required": [
+   "PERSON",
+   "IP_ADDRESS",
+   "PHONE",
+   "BANK_ACCOUNT",
+   "FINANCIAL_INFO",
+   "USERNAME"
+  ],
+  "negatives_required": [
+   "amount",
+   "ref_id"
+  ],
+  "scenario": "Bị hại gửi đơn tố giác bị lừa đảo đầu tư qua mạng, kèm tên tài khoản mạng xã hội kẻ lừa đảo, số điện thoại, tài khoản nhận tiền và IP trong nhật ký"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000008",
+  "fmt": "log",
+  "domain": "legal",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "IP_ADDRESS",
+   "TAX_CODE"
+  ],
+  "negatives_required": [
+   "placeholder"
+  ],
+  "scenario": "Lập trình viên viết script SQL tạo dữ liệu mẫu cho phần mềm quản lý thân chủ, mỗi dòng có họ tên, căn cước, điện thoại, email và mã số thuế"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000009",
+  "fmt": "chat_turn",
+  "domain": "ecommerce",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "partial"
+  ],
+  "labels_required": [
+   "CARD_NUMBER",
+   "DRIVER_LICENSE",
+   "DATE_OF_BIRTH"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "secrets_required": [
+   "cvv"
+  ],
+  "scenario": "Khách đặt thuê xe ô tô tự lái qua ứng dụng, nhắn bộ phận hỗ trợ số giấy phép lái xe để xác minh và số thẻ tín dụng để giữ tiền đặt cọc vì ứng dụng báo lỗi khi thanh toán"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000010",
+  "fmt": "form",
+  "domain": "hr",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "TAX_CODE"
+  ],
+  "negatives_required": [
+   "amount"
+  ],
+  "confusables_required": [
+   "CARD_NUMBER"
+  ],
+  "scenario": "Nhân viên gửi phòng kế toán mã số thuế cá nhân, nay là số định danh 12 số, kèm họ tên, ngày sinh và số định danh của con để đăng ký người phụ thuộc"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000011",
+  "fmt": "sms_zalo",
+  "domain": "legal",
+  "register": "chat",
+  "diacritics": "telex_leftover",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "SOCIAL_INSURANCE"
+  ],
+  "negatives_required": [
+   "amount",
+   "non_dob_date"
+  ],
+  "scenario": "Người dân ủy quyền cho con đi nhận bảo hiểm xã hội một lần, giấy ủy quyền ghi mã BHXH, căn cước hai cha con và tài khoản nhận tiền"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000013",
+  "fmt": "chat_turn",
+  "domain": "hr",
+  "register": "teencode_heavy",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "partial"
+  ],
+  "labels_required": [
+   "DRIVER_LICENSE",
+   "SOCIAL_INSURANCE"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "provider_org"
+  ],
+  "scenario": "Ứng viên tài xế xe tải gửi hồ sơ cho phòng nhân sự một công ty vận tải, gồm số giấy phép lái xe hạng C, mã số BHXH ở công ty cũ để đối chiếu quá trình đóng bảo hiểm, ngày sinh và số điện thoại"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000014",
+  "fmt": "support_ticket",
+  "domain": "telecom",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "english",
+  "code_switch": "light",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "USERNAME",
+   "IP_ADDRESS",
+   "EMAIL",
+   "OTHER_ID",
+   "DEVICE_ID"
+  ],
+  "negatives_required": [
+   "product_code",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "DATE_OF_BIRTH"
+  ],
+  "scenario": "Kỹ thuật viên gỡ lỗi mất mạng của khách, kiểm tra log kết nối PPPoE gồm tên đăng nhập, địa chỉ IP cấp phát và MAC của modem"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000015",
+  "fmt": "json",
+  "domain": "legal",
+  "register": "neutral",
+  "diacritics": "mixed",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "TAX_CODE",
+   "EMAIL"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "scenario": "Lập trình viên viết script SQL tạo dữ liệu mẫu cho phần mềm quản lý thân chủ, mỗi dòng có họ tên, căn cước, điện thoại, email và mã số thuế"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000017",
+  "fmt": "chat_turn",
+  "domain": "ecommerce",
+  "register": "teencode_heavy",
+  "diacritics": "none",
+  "casing": "mixed",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "IP_ADDRESS"
+  ],
+  "negatives_required": [
+   "amount"
+  ],
+  "scenario": "Lập trình viên dán một đơn hàng JSON lấy từ môi trường thật vào trợ lý AI và nhờ viết unit test cho hàm tính phí vận chuyển"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000018",
+  "fmt": "email",
+  "domain": "education",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "single",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "HEALTH_INSURANCE"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "amount"
+  ],
+  "scenario": "Sinh viên nộp mã thẻ BHYT hộ gia đình cho phòng công tác sinh viên để được miễn mua BHYT ở trường, kèm mã sinh viên và ngày sinh"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000012",
+  "fmt": "table_csv",
+  "domain": "hr",
+  "register": "neutral",
+  "diacritics": "mixed",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "heavy",
+  "density": "overlapping",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "TAX_CODE",
+   "NATIONAL_ID",
+   "EMAIL"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "scenario": "Nhân viên gửi phòng kế toán mã số thuế cá nhân, nay là số định danh 12 số, kèm họ tên, ngày sinh và số định danh của con để đăng ký người phụ thuộc"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000016",
+  "fmt": "chat_turn",
+  "domain": "hr",
+  "register": "teencode_heavy",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "DRIVER_LICENSE",
+   "SOCIAL_INSURANCE"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "scenario": "Ứng viên tài xế xe tải gửi hồ sơ cho phòng nhân sự một công ty vận tải, gồm số giấy phép lái xe hạng C, mã số BHXH ở công ty cũ để đối chiếu quá trình đóng bảo hiểm, ngày sinh và số điện thoại"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000019",
+  "fmt": "llm_output",
+  "domain": "ecommerce",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "intl",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "IP_ADDRESS",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "product_code",
+   "amount"
+  ],
+  "scenario": "Lập trình viên dán một đơn hàng JSON lấy từ môi trường thật vào trợ lý AI và nhờ viết unit test cho hàm tính phí vận chuyển",
+  "disclosed_example": true
+ },
+ {
+  "axis_card_id": "ac-topup-test-000020",
+  "fmt": "form",
+  "domain": "realestate_utilities",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "masked"
+  ],
+  "labels_required": [
+   "PASSPORT",
+   "PERSON",
+   "EMAIL",
+   "DATE_OF_BIRTH",
+   "NATIONALITY"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "product_code"
+  ],
+  "confusables_required": [
+   "DATE_OF_BIRTH"
+  ],
+  "scenario": "Khách sạn gửi công an phường danh sách khách nước ngoài lưu trú trong ngày, mỗi dòng gồm họ tên, số hộ chiếu, quốc tịch, ngày sinh và số phòng"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000021",
+  "fmt": "sms_zalo",
+  "domain": "legal",
+  "register": "teencode_heavy",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "partial",
+   "masked"
+  ],
+  "labels_required": [
+   "PERSON",
+   "SOCIAL_INSURANCE",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "scenario": "Người dân ủy quyền cho con đi nhận bảo hiểm xã hội một lần, giấy ủy quyền ghi mã BHXH, căn cước hai cha con và tài khoản nhận tiền"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000022",
+  "fmt": "multi_turn",
+  "domain": "realestate_utilities",
+  "register": "chat",
+  "diacritics": "telex_leftover",
+  "casing": "lower",
+  "num_fmt": "intl",
+  "ctx_kw": "abbrev",
+  "code_switch": "heavy",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "LICENSE_PLATE",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "scenario": "Người thuê trọ nhắn chủ nhà gửi ảnh căn cước để làm hợp đồng thuê, kèm số điện thoại và biển số xe máy để đăng ký chỗ gửi xe trong khu trọ"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000024",
+  "fmt": "support_ticket",
+  "domain": "legal",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "none",
+  "code_switch": "english_carrier",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "partial"
+  ],
+  "labels_required": [
+   "PERSON",
+   "IP_ADDRESS",
+   "BANK_ACCOUNT"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID"
+  ],
+  "scenario": "Bị hại gửi đơn tố giác bị lừa đảo đầu tư qua mạng, kèm tên tài khoản mạng xã hội kẻ lừa đảo, số điện thoại, tài khoản nhận tiền và IP trong nhật ký"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000025",
+  "fmt": "table_csv",
+  "domain": "education",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "partial"
+  ],
+  "labels_required": [
+   "PERSON",
+   "HEALTH_INSURANCE"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "scenario": "Phiếu theo dõi sức khỏe học đường của học sinh gồm họ tên, ngày sinh, giới tính, chiều cao cân nặng, bệnh mạn tính và số thẻ BHYT"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000023",
+  "fmt": "multi_turn",
+  "domain": "realestate_utilities",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "lower",
+  "num_fmt": "mixed",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "pre_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "LICENSE_PLATE",
+   "NATIONAL_ID",
+   "ADDRESS",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "place_name",
+   "amount"
+  ],
+  "scenario": "Người thuê trọ nhắn chủ nhà gửi ảnh căn cước để làm hợp đồng thuê, kèm số điện thoại và biển số xe máy để đăng ký chỗ gửi xe trong khu trọ"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000026",
+  "fmt": "document",
+  "domain": "education",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "upper",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "HEALTH_INSURANCE",
+   "DATE_OF_BIRTH",
+   "HEALTH",
+   "GENDER"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "DATE_OF_BIRTH"
+  ],
+  "scenario": "Phiếu theo dõi sức khỏe học đường của học sinh gồm họ tên, ngày sinh, giới tính, chiều cao cân nặng, bệnh mạn tính và số thẻ BHYT"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000027",
+  "fmt": "chat_turn",
+  "domain": "hr",
+  "register": "teencode_heavy",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "SOCIAL_INSURANCE"
+  ],
+  "negatives_required": [
+   "provider_org"
+  ],
+  "confusables_required": [
+   "DATE_OF_BIRTH"
+  ],
+  "scenario": "Ứng viên tài xế xe tải gửi hồ sơ cho phòng nhân sự một công ty vận tải, gồm số giấy phép lái xe hạng C, mã số BHXH ở công ty cũ để đối chiếu quá trình đóng bảo hiểm, ngày sinh và số điện thoại"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000029",
+  "fmt": "json",
+  "domain": "legal",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "mixed",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "ORGANIZATION",
+   "TAX_CODE"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "scenario": "Văn phòng luật chuẩn bị hồ sơ thay đổi đăng ký kinh doanh, cần mã số thuế công ty, chức danh, căn cước và địa chỉ của người đại diện"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000030",
+  "fmt": "email",
+  "domain": "hr",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "single",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "SOCIAL_INSURANCE"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "amount"
+  ],
+  "scenario": "Công ty đưa người lao động đi làm việc ở Nhật Bản lập danh sách đóng BHXH bắt buộc trước khi xuất cảnh, gồm họ tên, ngày sinh, số hộ chiếu và mã số BHXH của từng người lao động"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000031",
+  "fmt": "sms_zalo",
+  "domain": "legal",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "SOCIAL_INSURANCE"
+  ],
+  "negatives_required": [
+   "amount"
+  ],
+  "confusables_required": [
+   "PASSPORT"
+  ],
+  "scenario": "Người dân ủy quyền cho con đi nhận bảo hiểm xã hội một lần, giấy ủy quyền ghi mã BHXH, căn cước hai cha con và tài khoản nhận tiền"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000032",
+  "fmt": "support_ticket",
+  "domain": "ecommerce",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dashed",
+  "ctx_kw": "none",
+  "code_switch": "english_carrier",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "CARD_NUMBER",
+   "PASSPORT"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "amount"
+  ],
+  "scenario": "Khách nhờ công ty du lịch đặt tour và khách sạn ở Hàn Quốc, gửi số hộ chiếu để làm hồ sơ xin thị thực và số thẻ tín dụng để thanh toán tiền đặt cọc"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000033",
+  "fmt": "log",
+  "domain": "healthcare",
+  "register": "formal",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "heavy",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "HEALTH_INSURANCE",
+   "PERSON",
+   "OTHER_ID",
+   "IP_ADDRESS"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "product_code"
+  ],
+  "scenario": "Kỹ thuật viên xét nghiệm nhập kết quả vào hệ thống kèm họ tên, ngày sinh, mã thẻ BHYT và mã bệnh nhân, ghi chú các chỉ số bất thường"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000028",
+  "fmt": "chat_turn",
+  "domain": "hr",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dashed",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "DRIVER_LICENSE",
+   "SOCIAL_INSURANCE"
+  ],
+  "negatives_required": [
+   "provider_org",
+   "non_dob_date"
+  ],
+  "scenario": "Ứng viên tài xế xe tải gửi hồ sơ cho phòng nhân sự một công ty vận tải, gồm số giấy phép lái xe hạng C, mã số BHXH ở công ty cũ để đối chiếu quá trình đóng bảo hiểm, ngày sinh và số điện thoại"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000034",
+  "fmt": "json",
+  "domain": "healthcare",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "HEALTH_INSURANCE",
+   "OTHER_ID",
+   "EMAIL",
+   "PERSON",
+   "USERNAME"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "provider_org"
+  ],
+  "scenario": "Log hệ thống HIS ghi lỗi đồng bộ dữ liệu giám định BHYT lên cổng BHXH, có mã thẻ BHYT và mã bệnh nhân của các lượt khám bị từ chối"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000036",
+  "fmt": "form",
+  "domain": "realestate_utilities",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "LICENSE_PLATE"
+  ],
+  "negatives_required": [
+   "amount"
+  ],
+  "scenario": "Cư dân đăng ký thẻ gửi xe tháng tại tòa nhà, khai họ tên chủ xe, biển số, mã căn hộ và số điện thoại; bảo vệ chụp lại giấy đăng ký xe"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000038",
+  "fmt": "llm_output",
+  "domain": "realestate_utilities",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "mixed",
+  "ctx_kw": "none",
+  "code_switch": "english_carrier",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "TAX_CODE",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "amount"
+  ],
+  "scenario": "Hợp đồng thuê căn hộ giữa chủ nhà và người thuê ghi họ tên, số căn cước, địa chỉ căn hộ, mã số thuế chủ nhà, tiền cọc và tài khoản nhận tiền thuê hằng tháng"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000039",
+  "fmt": "sms_zalo",
+  "domain": "legal",
+  "register": "teencode_heavy",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "SOCIAL_INSURANCE"
+  ],
+  "negatives_required": [
+   "amount"
+  ],
+  "confusables_required": [
+   "OLD_NATIONAL_ID"
+  ],
+  "scenario": "Người dân ủy quyền cho con đi nhận bảo hiểm xã hội một lần, giấy ủy quyền ghi mã BHXH, căn cước hai cha con và tài khoản nhận tiền"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000040",
+  "fmt": "multi_turn",
+  "domain": "ecommerce",
+  "register": "chat",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "dashed",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "CARD_NUMBER",
+   "DRIVER_LICENSE"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "secrets_required": [
+   "card_expiry"
+  ],
+  "confusables_required": [
+   "OLD_NATIONAL_ID"
+  ],
+  "scenario": "Khách đặt thuê xe ô tô tự lái qua ứng dụng, nhắn bộ phận hỗ trợ số giấy phép lái xe để xác minh và số thẻ tín dụng để giữ tiền đặt cọc vì ứng dụng báo lỗi khi thanh toán"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000041",
+  "fmt": "llm_output",
+  "domain": "banking",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "intl",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PHONE",
+   "IP_ADDRESS",
+   "EMAIL"
+  ],
+  "negatives_required": [
+   "placeholder"
+  ],
+  "secrets_required": [
+   "otp"
+  ],
+  "scenario": "Lập trình viên ví điện tử dán payload API chứa dữ liệu thật vào trợ lý AI và nhờ sửa lỗi code xử lý chuyển tiền"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000043",
+  "fmt": "support_ticket",
+  "domain": "education",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "english",
+  "code_switch": "heavy",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "HEALTH_INSURANCE",
+   "EMAIL"
+  ],
+  "negatives_required": [
+   "amount"
+  ],
+  "scenario": "Sinh viên nộp mã thẻ BHYT hộ gia đình cho phòng công tác sinh viên để được miễn mua BHYT ở trường, kèm mã sinh viên và ngày sinh"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000035",
+  "fmt": "chat_turn",
+  "domain": "hr",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "none",
+  "code_switch": "light",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "SOCIAL_INSURANCE"
+  ],
+  "negatives_required": [
+   "provider_org"
+  ],
+  "scenario": "Ứng viên tài xế xe tải gửi hồ sơ cho phòng nhân sự một công ty vận tải, gồm số giấy phép lái xe hạng C, mã số BHXH ở công ty cũ để đối chiếu quá trình đóng bảo hiểm, ngày sinh và số điện thoại"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000042",
+  "fmt": "multi_turn",
+  "domain": "ecommerce",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "none",
+  "code_switch": "light",
+  "density": "overlapping",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "CARD_NUMBER",
+   "DRIVER_LICENSE",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "confusables_required": [
+   "DATE_OF_BIRTH"
+  ],
+  "scenario": "Khách đặt thuê xe ô tô tự lái qua ứng dụng, nhắn bộ phận hỗ trợ số giấy phép lái xe để xác minh và số thẻ tín dụng để giữ tiền đặt cọc vì ứng dụng báo lỗi khi thanh toán"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000045",
+  "fmt": "table_csv",
+  "domain": "gov",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "dotted",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "split"
+  ],
+  "labels_required": [
+   "PERSON",
+   "LICENSE_PLATE",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "place_name",
+   "amount"
+  ],
+  "scenario": "Người mua xe máy mới nộp hồ sơ đăng ký xe lần đầu, khai họ tên chủ xe, số căn cước, địa chỉ, số khung, số máy; cán bộ cấp biển số sau khi kiểm tra"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000046",
+  "fmt": "chat_turn",
+  "domain": "ecommerce",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "teencode",
+  "code_switch": "heavy",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "pre_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "IP_ADDRESS",
+   "PHONE",
+   "ADDRESS",
+   "EMAIL",
+   "USERNAME"
+  ],
+  "negatives_required": [
+   "amount",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "OLD_NATIONAL_ID"
+  ],
+  "scenario": "Lập trình viên dán một đơn hàng JSON lấy từ môi trường thật vào trợ lý AI và nhờ viết unit test cho hàm tính phí vận chuyển"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000047",
+  "fmt": "document",
+  "domain": "hr",
+  "register": "neutral",
+  "diacritics": "mixed",
+  "casing": "upper",
+  "num_fmt": "mixed",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "DRIVER_LICENSE",
+   "LICENSE_PLATE",
+   "PHONE",
+   "PERSON",
+   "DATE_OF_BIRTH"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "place_name"
+  ],
+  "confusables_required": [
+   "PHONE"
+  ],
+  "scenario": "Tài xế xe khách nộp hồ sơ xin việc cho nhà xe, ghi giấy phép lái xe hạng D, ngày sinh, số điện thoại và biển số những xe từng lái"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000048",
+  "fmt": "chat_turn",
+  "domain": "gov",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "post_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "SOCIAL_INSURANCE",
+   "ADDRESS",
+   "NATIONAL_ID",
+   "PHONE",
+   "PERSON"
+  ],
+  "negatives_required": [
+   "place_name",
+   "non_dob_date"
+  ],
+  "confusables_required": [
+   "CARD_NUMBER"
+  ],
+  "scenario": "Người lao động nộp hồ sơ hưởng trợ cấp thất nghiệp tại trung tâm dịch vụ việc làm, khai mã số BHXH, số căn cước, địa chỉ và số điện thoại"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000049",
+  "fmt": "chat_turn",
+  "domain": "ecommerce",
+  "register": "teencode_heavy",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "teencode",
+  "code_switch": "light",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "CARD_NUMBER"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "secrets_required": [
+   "card_expiry"
+  ],
+  "confusables_required": [
+   "LICENSE_PLATE"
+  ],
+  "scenario": "Khách nhờ công ty du lịch đặt tour và khách sạn ở Hàn Quốc, gửi số hộ chiếu để làm hồ sơ xin thị thực và số thẻ tín dụng để thanh toán tiền đặt cọc"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000050",
+  "fmt": "support_ticket",
+  "domain": "legal",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "IP_ADDRESS"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "confusables_required": [
+   "LICENSE_PLATE"
+  ],
+  "scenario": "Bị hại gửi đơn tố giác bị lừa đảo đầu tư qua mạng, kèm tên tài khoản mạng xã hội kẻ lừa đảo, số điện thoại, tài khoản nhận tiền và IP trong nhật ký"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000037",
+  "fmt": "chat_turn",
+  "domain": "hr",
+  "register": "chat",
+  "diacritics": "telex_leftover",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "partial"
+  ],
+  "labels_required": [
+   "DRIVER_LICENSE",
+   "SOCIAL_INSURANCE",
+   "PERSON",
+   "DATE_OF_BIRTH",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "provider_org",
+   "non_dob_date"
+  ],
+  "scenario": "Ứng viên tài xế xe tải gửi hồ sơ cho phòng nhân sự một công ty vận tải, gồm số giấy phép lái xe hạng C, mã số BHXH ở công ty cũ để đối chiếu quá trình đóng bảo hiểm, ngày sinh và số điện thoại"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000044",
+  "fmt": "email",
+  "domain": "ecommerce",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "mixed",
+  "num_fmt": "intl",
+  "ctx_kw": "english",
+  "code_switch": "english_carrier",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "CARD_NUMBER",
+   "DRIVER_LICENSE",
+   "PHONE",
+   "PERSON",
+   "EMAIL",
+   "DATE_OF_BIRTH"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "amount"
+  ],
+  "secrets_required": [
+   "cvv",
+   "card_expiry"
+  ],
+  "scenario": "Khách đặt thuê xe ô tô tự lái qua ứng dụng, nhắn bộ phận hỗ trợ số giấy phép lái xe để xác minh và số thẻ tín dụng để giữ tiền đặt cọc vì ứng dụng báo lỗi khi thanh toán"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000051",
+  "fmt": "sms_zalo",
+  "domain": "gov",
+  "register": "neutral",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "dashed",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "masked"
+  ],
+  "labels_required": [
+   "PERSON",
+   "OLD_NATIONAL_ID",
+   "DATE_OF_BIRTH"
+  ],
+  "negatives_required": [
+   "place_name"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID"
+  ],
+  "scenario": "Người dân nhắn Zalo cho công an phường nhờ hướng dẫn làm thẻ căn cước gắn chip lần đầu, gửi kèm họ tên, ngày sinh, số điện thoại và địa chỉ thường trú"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000052",
+  "fmt": "json",
+  "domain": "telecom",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "masked",
+   "split"
+  ],
+  "labels_required": [
+   "PHONE",
+   "IP_ADDRESS",
+   "EMAIL",
+   "DEVICE_ID",
+   "OTHER_ID",
+   "USERNAME"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "secrets_required": [
+   "otp"
+  ],
+  "scenario": "Hệ thống gửi OTP xác thực đổi SIM ghi lại dòng log gồm số thuê bao, mã IMEI của máy đang dùng và địa chỉ IP của yêu cầu"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000053",
+  "fmt": "llm_output",
+  "domain": "telecom",
+  "register": "formal",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "english",
+  "code_switch": "english_carrier",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "IP_ADDRESS",
+   "EMAIL",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "placeholder",
+   "ref_id"
+  ],
+  "scenario": "Lập trình viên của nhà mạng dán vài dòng dữ liệu khách chưa che vào trợ lý AI và nhờ viết script SQL chèn dữ liệu thử nghiệm"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000054",
+  "fmt": "email",
+  "domain": "ecommerce",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "medium",
+  "address_era": "pre_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "ORGANIZATION",
+   "TAX_CODE",
+   "ADDRESS",
+   "PERSON",
+   "EMAIL"
+  ],
+  "negatives_required": [
+   "product_code",
+   "amount"
+  ],
+  "confusables_required": [
+   "PHONE"
+  ],
+  "scenario": "Công ty đặt mua thiết bị văn phòng và yêu cầu xuất hóa đơn VAT, kế toán gửi tên pháp nhân, mã số thuế, địa chỉ và email nhận hóa đơn"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000055",
+  "fmt": "form",
+  "domain": "hr",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "upper",
+  "num_fmt": "dotted",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "partial"
+  ],
+  "labels_required": [
+   "PERSON",
+   "TAX_CODE",
+   "NATIONAL_ID",
+   "EMAIL"
+  ],
+  "negatives_required": [
+   "amount"
+  ],
+  "scenario": "Nhân viên gửi phòng kế toán mã số thuế cá nhân, nay là số định danh 12 số, kèm họ tên, ngày sinh và số định danh của con để đăng ký người phụ thuộc"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000057",
+  "fmt": "chat_turn",
+  "domain": "ecommerce",
+  "register": "chat",
+  "diacritics": "mixed",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "post_2025",
+  "form_targets": [
+   "complete",
+   "partial"
+  ],
+  "labels_required": [
+   "PERSON",
+   "IP_ADDRESS",
+   "PHONE",
+   "ADDRESS",
+   "EMAIL",
+   "USERNAME"
+  ],
+  "negatives_required": [
+   "amount",
+   "product_code"
+  ],
+  "scenario": "Lập trình viên dán một đơn hàng JSON lấy từ môi trường thật vào trợ lý AI và nhờ viết unit test cho hàm tính phí vận chuyển"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000056",
+  "fmt": "multi_turn",
+  "domain": "ecommerce",
+  "register": "teencode_heavy",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "intl",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "CARD_NUMBER",
+   "DRIVER_LICENSE",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "secrets_required": [
+   "card_expiry"
+  ],
+  "confusables_required": [
+   "PHONE"
+  ],
+  "scenario": "Khách đặt thuê xe ô tô tự lái qua ứng dụng, nhắn bộ phận hỗ trợ số giấy phép lái xe để xác minh và số thẻ tín dụng để giữ tiền đặt cọc vì ứng dụng báo lỗi khi thanh toán"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000058",
+  "fmt": "chat_turn",
+  "domain": "hr",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "intl",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "DRIVER_LICENSE",
+   "SOCIAL_INSURANCE",
+   "PHONE",
+   "DATE_OF_BIRTH",
+   "PERSON"
+  ],
+  "negatives_required": [
+   "provider_org",
+   "non_dob_date"
+  ],
+  "scenario": "Ứng viên tài xế xe tải gửi hồ sơ cho phòng nhân sự một công ty vận tải, gồm số giấy phép lái xe hạng C, mã số BHXH ở công ty cũ để đối chiếu quá trình đóng bảo hiểm, ngày sinh và số điện thoại"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000059",
+  "fmt": "log",
+  "domain": "hr",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "BIOMETRIC",
+   "IP_ADDRESS"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "scenario": "Log hệ thống chấm công bằng khuôn mặt ghi lượt check-in lúc đầu giờ, có mã nhân viên, họ tên và điểm tương đồng khuôn mặt"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000060",
+  "fmt": "email",
+  "domain": "healthcare",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "mixed",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "SOCIAL_INSURANCE"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "scenario": "Sản phụ nghỉ việc trước khi sinh nộp hồ sơ hưởng chế độ thai sản cho cơ quan BHXH kèm giấy chứng sinh, ghi mã số BHXH, số tài khoản nhận tiền và ngày sinh con"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000061",
+  "fmt": "chat_turn",
+  "domain": "hr",
+  "register": "teencode_heavy",
+  "diacritics": "none",
+  "casing": "lower",
+  "num_fmt": "dotted",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "masked"
+  ],
+  "labels_required": [
+   "TAX_CODE",
+   "NATIONAL_ID",
+   "DATE_OF_BIRTH"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID"
+  ],
+  "scenario": "Nhân viên gửi phòng kế toán mã số thuế cá nhân, nay là số định danh 12 số, kèm họ tên, ngày sinh và số định danh của con để đăng ký người phụ thuộc"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000062",
+  "fmt": "table_csv",
+  "domain": "realestate_utilities",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "english",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "pre_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "LICENSE_PLATE",
+   "ADDRESS",
+   "PHONE",
+   "OTHER_ID",
+   "EMAIL"
+  ],
+  "negatives_required": [
+   "product_code",
+   "ref_id"
+  ],
+  "scenario": "Cư dân đăng ký thẻ gửi xe tháng tại tòa nhà, khai họ tên chủ xe, biển số, mã căn hộ và số điện thoại; bảo vệ chụp lại giấy đăng ký xe"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000063",
+  "fmt": "support_ticket",
+  "domain": "legal",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "IP_ADDRESS"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "confusables_required": [
+   "PHONE"
+  ],
+  "scenario": "Bị hại gửi đơn tố giác bị lừa đảo đầu tư qua mạng, kèm tên tài khoản mạng xã hội kẻ lừa đảo, số điện thoại, tài khoản nhận tiền và IP trong nhật ký"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000065",
+  "fmt": "multi_turn",
+  "domain": "realestate_utilities",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "LICENSE_PLATE",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "scenario": "Người thuê trọ nhắn chủ nhà gửi ảnh căn cước để làm hợp đồng thuê, kèm số điện thoại và biển số xe máy để đăng ký chỗ gửi xe trong khu trọ"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000064",
+  "fmt": "document",
+  "domain": "legal",
+  "register": "neutral",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "dashed",
+  "ctx_kw": "none",
+  "code_switch": "heavy",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "IP_ADDRESS",
+   "BANK_ACCOUNT"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date"
+  ],
+  "scenario": "Bị hại gửi đơn tố giác bị lừa đảo đầu tư qua mạng, kèm tên tài khoản mạng xã hội kẻ lừa đảo, số điện thoại, tài khoản nhận tiền và IP trong nhật ký"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000066",
+  "fmt": "sms_zalo",
+  "domain": "gov",
+  "register": "teencode_heavy",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "dashed",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "partial"
+  ],
+  "labels_required": [
+   "LICENSE_PLATE",
+   "PERSON",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "scenario": "Chủ xe đặt lịch đăng kiểm ô tô trực tuyến, khai biển số, số khung, họ tên chủ xe và số điện thoại nhận tin nhắn nhắc lịch"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000067",
+  "fmt": "json",
+  "domain": "education",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "USERNAME",
+   "IP_ADDRESS",
+   "OTHER_ID",
+   "EMAIL",
+   "DEVICE_ID"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "secrets_required": [
+   "otp",
+   "password"
+  ],
+  "scenario": "Log hệ thống LMS ghi nhiều lần đăng nhập sai của một tài khoản sinh viên, có tên đăng nhập, mã sinh viên, địa chỉ IP và mã thiết bị"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000068",
+  "fmt": "form",
+  "domain": "gov",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "upper",
+  "num_fmt": "intl",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "SOCIAL_INSURANCE",
+   "PHONE",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "place_name"
+  ],
+  "confusables_required": [
+   "LICENSE_PLATE"
+  ],
+  "scenario": "Người lao động nộp hồ sơ hưởng trợ cấp thất nghiệp tại trung tâm dịch vụ việc làm, khai mã số BHXH, số căn cước, địa chỉ và số điện thoại"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000069",
+  "fmt": "llm_output",
+  "domain": "general_llm",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "TAX_CODE",
+   "BANK_ACCOUNT"
+  ],
+  "negatives_required": [
+   "name_as_word",
+   "non_dob_date"
+  ],
+  "scenario": "Freelancer tên Trang nhờ trợ lý AI kiểm tra số liệu quyết toán thuế thu nhập từ thiết kế trang web, dán mã số thuế cá nhân, doanh thu và tài khoản nhận tiền"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000070",
+  "fmt": "email",
+  "domain": "banking",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "USERNAME",
+   "IP_ADDRESS",
+   "BANK_ACCOUNT"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "confusables_required": [
+   "LICENSE_PLATE"
+  ],
+  "scenario": "Kiểm toán nội bộ rà log và phát hiện nhân viên tra cứu số dư của khách không thuộc phần việc của mình, xuất danh sách truy cập"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000071",
+  "fmt": "support_ticket",
+  "domain": "ecommerce",
+  "register": "chat",
+  "diacritics": "telex_leftover",
+  "casing": "mixed",
+  "num_fmt": "mixed",
+  "ctx_kw": "none",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "TAX_CODE",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "provider_org"
+  ],
+  "secrets_required": [
+   "otp"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID"
+  ],
+  "scenario": "Người bán mới xác minh danh tính trên sàn bằng căn cước và video khuôn mặt, đồng thời khai tài khoản ngân hàng nhận tiền và mã số thuế",
+  "disclosed_example": true
+ },
+ {
+  "axis_card_id": "ac-topup-test-000073",
+  "fmt": "llm_output",
+  "domain": "general_llm",
+  "register": "formal",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "english",
+  "code_switch": "english_carrier",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "LICENSE_PLATE",
+   "PERSON",
+   "DRIVER_LICENSE"
+  ],
+  "negatives_required": [
+   "place_name",
+   "amount"
+  ],
+  "scenario": "Tài xế dán thông báo phạt nguội vào trợ lý AI nhờ giải thích lỗi và mức phạt, thông báo có biển số xe, số giấy phép lái xe và họ tên chủ xe"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000072",
+  "fmt": "chat_turn",
+  "domain": "gov",
+  "register": "neutral",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "intl",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "post_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "SOCIAL_INSURANCE",
+   "NATIONAL_ID",
+   "ADDRESS",
+   "PHONE",
+   "PERSON"
+  ],
+  "negatives_required": [
+   "non_dob_date",
+   "place_name"
+  ],
+  "scenario": "Người lao động nộp hồ sơ hưởng trợ cấp thất nghiệp tại trung tâm dịch vụ việc làm, khai mã số BHXH, số căn cước, địa chỉ và số điện thoại"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000074",
+  "fmt": "json",
+  "domain": "legal",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "pre_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "ORGANIZATION",
+   "TAX_CODE",
+   "ADDRESS",
+   "JOB_TITLE",
+   "NATIONAL_ID",
+   "USERNAME",
+   "EMAIL",
+   "PERSON"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID"
+  ],
+  "scenario": "Văn phòng luật chuẩn bị hồ sơ thay đổi đăng ký kinh doanh, cần mã số thuế công ty, chức danh, căn cước và địa chỉ của người đại diện"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000075",
+  "fmt": "chat_turn",
+  "domain": "ecommerce",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "teencode",
+  "code_switch": "heavy",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "CARD_NUMBER",
+   "PHONE",
+   "PASSPORT"
+  ],
+  "negatives_required": [
+   "place_name"
+  ],
+  "scenario": "Khách nhờ công ty du lịch đặt tour và khách sạn ở Hàn Quốc, gửi số hộ chiếu để làm hồ sơ xin thị thực và số thẻ tín dụng để thanh toán tiền đặt cọc"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000076",
+  "fmt": "sms_zalo",
+  "domain": "gov",
+  "register": "teencode_heavy",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "short",
+  "address_era": "pre_2025",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "LICENSE_PLATE",
+   "PHONE",
+   "ADDRESS"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "scenario": "Chủ xe đặt lịch đăng kiểm ô tô trực tuyến, khai biển số, số khung, họ tên chủ xe và số điện thoại nhận tin nhắn nhắc lịch"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000077",
+  "fmt": "multi_turn",
+  "domain": "ecommerce",
+  "register": "teencode_heavy",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "light",
+  "density": "overlapping",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "CARD_NUMBER",
+   "DATE_OF_BIRTH",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "scenario": "Khách đặt thuê xe ô tô tự lái qua ứng dụng, nhắn bộ phận hỗ trợ số giấy phép lái xe để xác minh và số thẻ tín dụng để giữ tiền đặt cọc vì ứng dụng báo lỗi khi thanh toán"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000079",
+  "fmt": "table_csv",
+  "domain": "hr",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "mixed",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "SOCIAL_INSURANCE",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "amount"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID"
+  ],
+  "scenario": "Kế toán công ty gửi cơ quan BHXH bảng điều chỉnh vì danh sách đóng bảo hiểm tháng trước khai sai mã số BHXH và ngày sinh của ba người lao động, kèm số căn cước của từng người"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000080",
+  "fmt": "log",
+  "domain": "banking",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "partial"
+  ],
+  "labels_required": [
+   "PHONE",
+   "IP_ADDRESS",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "secrets_required": [
+   "otp",
+   "pin"
+  ],
+  "confusables_required": [
+   "OLD_NATIONAL_ID"
+  ],
+  "scenario": "Khách mở tài khoản trên ứng dụng ngân hàng không kích hoạt được Smart OTP, nhắn tổng đài kèm số điện thoại, số căn cước và mã PIN Smart OTP vừa đặt"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000081",
+  "fmt": "document",
+  "domain": "hr",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "partial"
+  ],
+  "labels_required": [
+   "PASSPORT",
+   "PERSON",
+   "SOCIAL_INSURANCE"
+  ],
+  "negatives_required": [
+   "provider_org",
+   "amount"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID"
+  ],
+  "scenario": "Công ty đưa người lao động đi làm việc ở Nhật Bản lập danh sách đóng BHXH bắt buộc trước khi xuất cảnh, gồm họ tên, ngày sinh, số hộ chiếu và mã số BHXH của từng người lao động"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000078",
+  "fmt": "chat_turn",
+  "domain": "ecommerce",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "masked"
+  ],
+  "labels_required": [
+   "CARD_NUMBER",
+   "PERSON",
+   "PHONE",
+   "PASSPORT",
+   "EMAIL"
+  ],
+  "negatives_required": [
+   "place_name",
+   "amount"
+  ],
+  "secrets_required": [
+   "card_expiry"
+  ],
+  "scenario": "Khách nhờ công ty du lịch đặt tour và khách sạn ở Hàn Quốc, gửi số hộ chiếu để làm hồ sơ xin thị thực và số thẻ tín dụng để thanh toán tiền đặt cọc"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000082",
+  "fmt": "multi_turn",
+  "domain": "ecommerce",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "heavy",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "CARD_NUMBER"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "secrets_required": [
+   "cvv",
+   "card_expiry"
+  ],
+  "scenario": "Khách đặt thuê xe ô tô tự lái qua ứng dụng, nhắn bộ phận hỗ trợ số giấy phép lái xe để xác minh và số thẻ tín dụng để giữ tiền đặt cọc vì ứng dụng báo lỗi khi thanh toán"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000083",
+  "fmt": "chat_turn",
+  "domain": "gov",
+  "register": "teencode_heavy",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "single",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "SOCIAL_INSURANCE"
+  ],
+  "negatives_required": [
+   "place_name",
+   "non_dob_date"
+  ],
+  "scenario": "Người lao động nộp hồ sơ hưởng trợ cấp thất nghiệp tại trung tâm dịch vụ việc làm, khai mã số BHXH, số căn cước, địa chỉ và số điện thoại"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000084",
+  "fmt": "support_ticket",
+  "domain": "telecom",
+  "register": "formal",
+  "diacritics": "telex_leftover",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "USERNAME",
+   "IP_ADDRESS"
+  ],
+  "negatives_required": [
+   "product_code"
+  ],
+  "scenario": "Kỹ thuật viên gỡ lỗi mất mạng của khách, kiểm tra log kết nối PPPoE gồm tên đăng nhập, địa chỉ IP cấp phát và MAC của modem"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000086",
+  "fmt": "form",
+  "domain": "gov",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "upper",
+  "num_fmt": "spaced",
+  "ctx_kw": "english",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "split"
+  ],
+  "labels_required": [
+   "PERSON",
+   "LICENSE_PLATE",
+   "NATIONAL_ID"
+  ],
+  "negatives_required": [
+   "product_code"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID"
+  ],
+  "scenario": "Người mua xe máy mới nộp hồ sơ đăng ký xe lần đầu, khai họ tên chủ xe, số căn cước, địa chỉ, số khung, số máy; cán bộ cấp biển số sau khi kiểm tra"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000087",
+  "fmt": "support_ticket",
+  "domain": "gov",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "mixed",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "partial"
+  ],
+  "labels_required": [
+   "NATIONAL_ID",
+   "IP_ADDRESS",
+   "EMAIL"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "product_code"
+  ],
+  "secrets_required": [
+   "api_key"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID"
+  ],
+  "scenario": "Kỹ sư vận hành xem log API tra cứu thông tin cư trú báo lỗi 500, log chứa số định danh công dân được tra, tài khoản cán bộ và địa chỉ IP nội bộ"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000088",
+  "fmt": "log",
+  "domain": "ecommerce",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "amount"
+  ],
+  "secrets_required": [
+   "api_key"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID",
+   "IP_ADDRESS",
+   "CARD_NUMBER"
+  ],
+  "scenario": "Lập trình viên gửi log dịch vụ tồn kho báo lỗi khóa trùng khi cập nhật số lượng hàng sau đợt khuyến mãi, có mã tác vụ, mã truy vết và khóa API của môi trường thử nghiệm bị in ra"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000089",
+  "fmt": "json",
+  "domain": "gov",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dashed",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "place_name",
+   "amount",
+   "non_dob_date",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "SOCIAL_INSURANCE",
+   "NATIONAL_ID",
+   "IP_ADDRESS"
+  ],
+  "scenario": "Bảng thống kê tổng số hồ sơ đã tiếp nhận và đã giải quyết theo từng tuần của các phường, xã trong tỉnh, xuất từ hệ thống một cửa dạng bảng tổng hợp"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000085",
+  "fmt": "chat_turn",
+  "domain": "ecommerce",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "CARD_NUMBER",
+   "PASSPORT",
+   "PERSON"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date"
+  ],
+  "secrets_required": [
+   "card_expiry"
+  ],
+  "scenario": "Khách nhờ công ty du lịch đặt tour và khách sạn ở Hàn Quốc, gửi số hộ chiếu để làm hồ sơ xin thị thực và số thẻ tín dụng để thanh toán tiền đặt cọc"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000090",
+  "fmt": "table_csv",
+  "domain": "telecom",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "english",
+  "code_switch": "english_carrier",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "product_code"
+  ],
+  "confusables_required": [
+   "IP_ADDRESS",
+   "SOCIAL_INSURANCE",
+   "CARD_NUMBER"
+  ],
+  "scenario": "Log hệ thống tính cước ghi lỗi đồng bộ tệp dữ liệu cuộc gọi giữa hai trung tâm dữ liệu, kèm mã lô, dấu thời gian và bản build của dịch vụ, không có số thuê bao"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000092",
+  "fmt": "json",
+  "domain": "gov",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "heavy",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "place_name",
+   "amount",
+   "non_dob_date",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "SOCIAL_INSURANCE",
+   "IP_ADDRESS",
+   "CARD_NUMBER"
+  ],
+  "scenario": "Bảng thống kê tổng số hồ sơ đã tiếp nhận và đã giải quyết theo từng tuần của các phường, xã trong tỉnh, xuất từ hệ thống một cửa dạng bảng tổng hợp"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000093",
+  "fmt": "table_csv",
+  "domain": "hr",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "product_code",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID",
+   "CARD_NUMBER",
+   "IP_ADDRESS"
+  ],
+  "scenario": "Bảng khung lương theo cấp bậc của công ty xuất CSV, chỉ có tên bậc, mức tối thiểu và tối đa, không gắn với cá nhân"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000095",
+  "fmt": "json",
+  "domain": "banking",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "product_code"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID",
+   "SOCIAL_INSURANCE",
+   "CARD_NUMBER"
+  ],
+  "scenario": "Kỹ sư vận hành dán log cổng thanh toán vào trợ lý AI để tìm nguyên nhân hàng loạt lệnh đối soát cuối ngày bị trả về lỗi 502, log chỉ có mã yêu cầu, thời điểm và phiên bản dịch vụ, không có dữ liệu khách hàng"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000096",
+  "fmt": "table_csv",
+  "domain": "realestate_utilities",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "product_code",
+   "provider_org",
+   "hotline",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "SOCIAL_INSURANCE",
+   "IP_ADDRESS",
+   "NATIONAL_ID"
+  ],
+  "scenario": "Bảng giá các gói cước internet cáp quang cho hộ gia đình, gồm tốc độ, giá hằng tháng và khuyến mại lắp đặt, xuất từ hệ thống bán hàng"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000097",
+  "fmt": "log",
+  "domain": "ecommerce",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "amount"
+  ],
+  "secrets_required": [
+   "api_key"
+  ],
+  "confusables_required": [
+   "IP_ADDRESS",
+   "SOCIAL_INSURANCE",
+   "NATIONAL_ID"
+  ],
+  "scenario": "Lập trình viên gửi log dịch vụ tồn kho báo lỗi khóa trùng khi cập nhật số lượng hàng sau đợt khuyến mãi, có mã tác vụ, mã truy vết và khóa API của môi trường thử nghiệm bị in ra"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000101",
+  "fmt": "json",
+  "domain": "legal",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "dashed",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "product_code",
+   "provider_org",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "IP_ADDRESS",
+   "SOCIAL_INSURANCE",
+   "CARD_NUMBER"
+  ],
+  "scenario": "Bảng niêm yết phí công chứng và thù lao công chứng theo giá trị tài sản của một văn phòng công chứng, chỉ có mức phí và tên dịch vụ"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000091",
+  "fmt": "log",
+  "domain": "telecom",
+  "register": "neutral",
+  "diacritics": "mixed",
+  "casing": "mixed",
+  "num_fmt": "mixed",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "product_code"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID",
+   "SOCIAL_INSURANCE",
+   "CARD_NUMBER"
+  ],
+  "scenario": "Log hệ thống tính cước ghi lỗi đồng bộ tệp dữ liệu cuộc gọi giữa hai trung tâm dữ liệu, kèm mã lô, dấu thời gian và bản build của dịch vụ, không có số thuê bao"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000098",
+  "fmt": "json",
+  "domain": "ecommerce",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "english",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "amount"
+  ],
+  "confusables_required": [
+   "SOCIAL_INSURANCE",
+   "IP_ADDRESS",
+   "NATIONAL_ID"
+  ],
+  "scenario": "Lập trình viên gửi log dịch vụ tồn kho báo lỗi khóa trùng khi cập nhật số lượng hàng sau đợt khuyến mãi, có mã tác vụ, mã truy vết và khóa API của môi trường thử nghiệm bị in ra"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000099",
+  "fmt": "table_csv",
+  "domain": "realestate_utilities",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "upper",
+  "num_fmt": "dashed",
+  "ctx_kw": "formal",
+  "code_switch": "heavy",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "product_code",
+   "provider_org",
+   "hotline",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "SOCIAL_INSURANCE",
+   "NATIONAL_ID",
+   "IP_ADDRESS"
+  ],
+  "scenario": "Bảng giá các gói cước internet cáp quang cho hộ gia đình, gồm tốc độ, giá hằng tháng và khuyến mại lắp đặt, xuất từ hệ thống bán hàng"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000103",
+  "fmt": "log",
+  "domain": "banking",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "product_code"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID",
+   "IP_ADDRESS",
+   "SOCIAL_INSURANCE"
+  ],
+  "scenario": "Kỹ sư vận hành dán log cổng thanh toán vào trợ lý AI để tìm nguyên nhân hàng loạt lệnh đối soát cuối ngày bị trả về lỗi 502, log chỉ có mã yêu cầu, thời điểm và phiên bản dịch vụ, không có dữ liệu khách hàng"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000104",
+  "fmt": "json",
+  "domain": "healthcare",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "mixed",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "product_code"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID",
+   "IP_ADDRESS",
+   "SOCIAL_INSURANCE"
+  ],
+  "scenario": "Bộ phận CNTT bệnh viện gửi nhà cung cấp log đồng bộ danh mục thuốc giữa phần mềm quản lý bệnh viện và cổng giám định, chỉ có mã danh mục, mã lô đồng bộ, thời điểm và phiên bản phần mềm"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000105",
+  "fmt": "table_csv",
+  "domain": "legal",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "english",
+  "code_switch": "light",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "non_dob_date",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID",
+   "IP_ADDRESS",
+   "SOCIAL_INSURANCE"
+  ],
+  "scenario": "Báo cáo quý của văn phòng luật thống kê số vụ việc theo loại án và tỷ lệ thắng kiện, không nêu tên đương sự nào"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000107",
+  "fmt": "json",
+  "domain": "gov",
+  "register": "formal",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "place_name",
+   "amount",
+   "non_dob_date",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID",
+   "IP_ADDRESS",
+   "SOCIAL_INSURANCE"
+  ],
+  "scenario": "Bảng thống kê tổng số hồ sơ đã tiếp nhận và đã giải quyết theo từng tuần của các phường, xã trong tỉnh, xuất từ hệ thống một cửa dạng bảng tổng hợp"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000108",
+  "fmt": "table_csv",
+  "domain": "hr",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "upper",
+  "num_fmt": "dotted",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "product_code",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID",
+   "IP_ADDRESS",
+   "CARD_NUMBER"
+  ],
+  "scenario": "Bảng khung lương theo cấp bậc của công ty xuất CSV, chỉ có tên bậc, mức tối thiểu và tối đa, không gắn với cá nhân"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000094",
+  "fmt": "log",
+  "domain": "telecom",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "product_code"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID",
+   "CARD_NUMBER",
+   "IP_ADDRESS"
+  ],
+  "scenario": "Log hệ thống tính cước ghi lỗi đồng bộ tệp dữ liệu cuộc gọi giữa hai trung tâm dữ liệu, kèm mã lô, dấu thời gian và bản build của dịch vụ, không có số thuê bao"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000100",
+  "fmt": "log",
+  "domain": "ecommerce",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "amount"
+  ],
+  "secrets_required": [
+   "api_key"
+  ],
+  "confusables_required": [
+   "CARD_NUMBER",
+   "IP_ADDRESS",
+   "SOCIAL_INSURANCE"
+  ],
+  "scenario": "Lập trình viên gửi log dịch vụ tồn kho báo lỗi khóa trùng khi cập nhật số lượng hàng sau đợt khuyến mãi, có mã tác vụ, mã truy vết và khóa API của môi trường thử nghiệm bị in ra"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000102",
+  "fmt": "table_csv",
+  "domain": "realestate_utilities",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "product_code",
+   "provider_org",
+   "hotline",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "SOCIAL_INSURANCE",
+   "CARD_NUMBER",
+   "NATIONAL_ID"
+  ],
+  "scenario": "Bảng giá các gói cước internet cáp quang cho hộ gia đình, gồm tốc độ, giá hằng tháng và khuyến mại lắp đặt, xuất từ hệ thống bán hàng"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000106",
+  "fmt": "log",
+  "domain": "healthcare",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "mixed",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "english_carrier",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "product_code"
+  ],
+  "confusables_required": [
+   "IP_ADDRESS",
+   "CARD_NUMBER",
+   "NATIONAL_ID"
+  ],
+  "scenario": "Bộ phận CNTT bệnh viện gửi nhà cung cấp log đồng bộ danh mục thuốc giữa phần mềm quản lý bệnh viện và cổng giám định, chỉ có mã danh mục, mã lô đồng bộ, thời điểm và phiên bản phần mềm"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000110",
+  "fmt": "json",
+  "domain": "general_llm",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "product_code",
+   "provider_org",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "SOCIAL_INSURANCE",
+   "NATIONAL_ID",
+   "IP_ADDRESS"
+  ],
+  "scenario": "Bảng so sánh giá các gói dịch vụ trợ lý AI cho doanh nghiệp theo tháng, số lượt gọi và hạn mức, không nêu khách hàng nào"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000113",
+  "fmt": "json",
+  "domain": "gov",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "place_name",
+   "amount",
+   "non_dob_date",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID",
+   "CARD_NUMBER",
+   "IP_ADDRESS"
+  ],
+  "scenario": "Bảng thống kê tổng số hồ sơ đã tiếp nhận và đã giải quyết theo từng tuần của các phường, xã trong tỉnh, xuất từ hệ thống một cửa dạng bảng tổng hợp"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000114",
+  "fmt": "table_csv",
+  "domain": "legal",
+  "register": "neutral",
+  "diacritics": "mixed",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "non_dob_date",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID",
+   "IP_ADDRESS",
+   "SOCIAL_INSURANCE"
+  ],
+  "scenario": "Báo cáo quý của văn phòng luật thống kê số vụ việc theo loại án và tỷ lệ thắng kiện, không nêu tên đương sự nào"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000115",
+  "fmt": "log",
+  "domain": "banking",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "heavy",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "product_code"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID",
+   "SOCIAL_INSURANCE",
+   "CARD_NUMBER"
+  ],
+  "scenario": "Kỹ sư vận hành dán log cổng thanh toán vào trợ lý AI để tìm nguyên nhân hàng loạt lệnh đối soát cuối ngày bị trả về lỗi 502, log chỉ có mã yêu cầu, thời điểm và phiên bản dịch vụ, không có dữ liệu khách hàng"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000109",
+  "fmt": "log",
+  "domain": "healthcare",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "product_code"
+  ],
+  "confusables_required": [
+   "CARD_NUMBER",
+   "SOCIAL_INSURANCE",
+   "NATIONAL_ID"
+  ],
+  "scenario": "Bộ phận CNTT bệnh viện gửi nhà cung cấp log đồng bộ danh mục thuốc giữa phần mềm quản lý bệnh viện và cổng giám định, chỉ có mã danh mục, mã lô đồng bộ, thời điểm và phiên bản phần mềm"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000111",
+  "fmt": "table_csv",
+  "domain": "telecom",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "heavy",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "product_code"
+  ],
+  "confusables_required": [
+   "SOCIAL_INSURANCE",
+   "IP_ADDRESS",
+   "CARD_NUMBER"
+  ],
+  "scenario": "Log hệ thống tính cước ghi lỗi đồng bộ tệp dữ liệu cuộc gọi giữa hai trung tâm dữ liệu, kèm mã lô, dấu thời gian và bản build của dịch vụ, không có số thuê bao"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000117",
+  "fmt": "table_csv",
+  "domain": "gov",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "mixed",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "place_name",
+   "amount",
+   "non_dob_date",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "SOCIAL_INSURANCE",
+   "IP_ADDRESS",
+   "NATIONAL_ID"
+  ],
+  "scenario": "Bảng thống kê tổng số hồ sơ đã tiếp nhận và đã giải quyết theo từng tuần của các phường, xã trong tỉnh, xuất từ hệ thống một cửa dạng bảng tổng hợp"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000118",
+  "fmt": "log",
+  "domain": "banking",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "english",
+  "code_switch": "english_carrier",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "product_code"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID",
+   "SOCIAL_INSURANCE",
+   "CARD_NUMBER"
+  ],
+  "scenario": "Kỹ sư vận hành dán log cổng thanh toán vào trợ lý AI để tìm nguyên nhân hàng loạt lệnh đối soát cuối ngày bị trả về lỗi 502, log chỉ có mã yêu cầu, thời điểm và phiên bản dịch vụ, không có dữ liệu khách hàng"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000119",
+  "fmt": "json",
+  "domain": "education",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "product_code",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "SOCIAL_INSURANCE",
+   "IP_ADDRESS",
+   "NATIONAL_ID"
+  ],
+  "scenario": "Bảng mức học phí theo ngành và tín chỉ của trường xuất dạng CSV, gồm mã ngành, tên ngành và đơn giá tín chỉ"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000123",
+  "fmt": "table_csv",
+  "domain": "hr",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "product_code",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "IP_ADDRESS",
+   "SOCIAL_INSURANCE",
+   "NATIONAL_ID"
+  ],
+  "scenario": "Bảng khung lương theo cấp bậc của công ty xuất CSV, chỉ có tên bậc, mức tối thiểu và tối đa, không gắn với cá nhân"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000112",
+  "fmt": "log",
+  "domain": "telecom",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "product_code"
+  ],
+  "confusables_required": [
+   "SOCIAL_INSURANCE",
+   "IP_ADDRESS",
+   "CARD_NUMBER"
+  ],
+  "scenario": "Log hệ thống tính cước ghi lỗi đồng bộ tệp dữ liệu cuộc gọi giữa hai trung tâm dữ liệu, kèm mã lô, dấu thời gian và bản build của dịch vụ, không có số thuê bao"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000120",
+  "fmt": "table_csv",
+  "domain": "healthcare",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "mixed",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "product_code"
+  ],
+  "confusables_required": [
+   "SOCIAL_INSURANCE",
+   "NATIONAL_ID",
+   "IP_ADDRESS"
+  ],
+  "scenario": "Bộ phận CNTT bệnh viện gửi nhà cung cấp log đồng bộ danh mục thuốc giữa phần mềm quản lý bệnh viện và cổng giám định, chỉ có mã danh mục, mã lô đồng bộ, thời điểm và phiên bản phần mềm"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000122",
+  "fmt": "json",
+  "domain": "banking",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "product_code"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID",
+   "CARD_NUMBER",
+   "SOCIAL_INSURANCE"
+  ],
+  "scenario": "Kỹ sư vận hành dán log cổng thanh toán vào trợ lý AI để tìm nguyên nhân hàng loạt lệnh đối soát cuối ngày bị trả về lỗi 502, log chỉ có mã yêu cầu, thời điểm và phiên bản dịch vụ, không có dữ liệu khách hàng"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000116",
+  "fmt": "json",
+  "domain": "telecom",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "product_code"
+  ],
+  "confusables_required": [
+   "CARD_NUMBER",
+   "IP_ADDRESS",
+   "NATIONAL_ID"
+  ],
+  "scenario": "Log hệ thống tính cước ghi lỗi đồng bộ tệp dữ liệu cuộc gọi giữa hai trung tâm dữ liệu, kèm mã lô, dấu thời gian và bản build của dịch vụ, không có số thuê bao"
+ },
+ {
+  "axis_card_id": "ac-topup-test-000121",
+  "fmt": "log",
+  "domain": "healthcare",
+  "register": "neutral",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "product_code"
+  ],
+  "confusables_required": [
+   "CARD_NUMBER",
+   "IP_ADDRESS",
+   "NATIONAL_ID"
+  ],
+  "scenario": "Bộ phận CNTT bệnh viện gửi nhà cung cấp log đồng bộ danh mục thuốc giữa phần mềm quản lý bệnh viện và cổng giám định, chỉ có mã danh mục, mã lô đồng bộ, thời điểm và phiên bản phần mềm"
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000001",
+  "fmt": "ocr",
+  "domain": "realestate_utilities",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "mixed",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "TAX_CODE",
+   "PHONE"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date"
+  ],
+  "confusables_required": [
+   "DATE_OF_BIRTH"
+  ],
+  "scenario": "Hợp đồng thuê căn hộ giữa chủ nhà và người thuê ghi họ tên, số căn cước, địa chỉ căn hộ, mã số thuế chủ nhà, tiền cọc và tài khoản nhận tiền thuê hằng tháng"
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000002",
+  "fmt": "code",
+  "domain": "gov",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "mixed",
+  "num_fmt": "dotted",
+  "ctx_kw": "abbrev",
+  "code_switch": "heavy",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "NATIONAL_ID",
+   "IP_ADDRESS"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "secrets_required": [
+   "api_key"
+  ],
+  "scenario": "Kỹ sư vận hành xem log API tra cứu thông tin cư trú báo lỗi 500, log chứa số định danh công dân được tra, tài khoản cán bộ và địa chỉ IP nội bộ",
+  "disclosed_example": true
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000003",
+  "fmt": "chat_turn",
+  "domain": "insurance",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "SOCIAL_INSURANCE"
+  ],
+  "negatives_required": [
+   "provider_org"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID"
+  ],
+  "scenario": "Chị nhân viên làm thủ tục trợ cấp thai sản, nộp mã số BHXH, họ tên, ngày sinh, nơi làm việc và tài khoản nhận trợ cấp qua email phòng nhân sự"
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000004",
+  "fmt": "form",
+  "domain": "healthcare",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "english",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "masked",
+   "obfuscated"
+  ],
+  "labels_required": [
+   "CARD_NUMBER",
+   "PHONE",
+   "PERSON",
+   "DATE_OF_BIRTH"
+  ],
+  "negatives_required": [
+   "amount",
+   "ref_id"
+  ],
+  "scenario": "Bệnh viện quốc tế nhận đặt cọc phẫu thuật qua thẻ, phiếu ủy quyền trừ tiền ghi họ tên bệnh nhân, ngày sinh, số thẻ, ngày hết hạn và mã CVV"
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000005",
+  "fmt": "ocr",
+  "domain": "ecommerce",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "pre_2025",
+  "form_targets": [
+   "complete",
+   "partial"
+  ],
+  "labels_required": [
+   "ORGANIZATION",
+   "TAX_CODE",
+   "EMAIL",
+   "ADDRESS",
+   "PERSON"
+  ],
+  "negatives_required": [
+   "product_code",
+   "amount"
+  ],
+  "scenario": "Công ty đặt mua thiết bị văn phòng và yêu cầu xuất hóa đơn VAT, kế toán gửi tên pháp nhân, mã số thuế, địa chỉ và email nhận hóa đơn"
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000006",
+  "fmt": "code",
+  "domain": "telecom",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "USERNAME",
+   "IP_ADDRESS",
+   "EMAIL",
+   "OTHER_ID",
+   "DEVICE_ID"
+  ],
+  "negatives_required": [
+   "placeholder",
+   "ref_id"
+  ],
+  "secrets_required": [
+   "password"
+  ],
+  "scenario": "Kỹ thuật viên gỡ lỗi mất mạng của khách, kiểm tra log kết nối PPPoE gồm tên đăng nhập, địa chỉ IP cấp phát và MAC của modem"
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000008",
+  "fmt": "chat_turn",
+  "domain": "gov",
+  "register": "chat",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "dashed",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "obfuscated"
+  ],
+  "labels_required": [
+   "SOCIAL_INSURANCE",
+   "PERSON"
+  ],
+  "negatives_required": [
+   "non_dob_date"
+  ],
+  "scenario": "Người lao động nộp hồ sơ hưởng trợ cấp thất nghiệp tại trung tâm dịch vụ việc làm, khai mã số BHXH, số căn cước, địa chỉ và số điện thoại"
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000009",
+  "fmt": "ocr",
+  "domain": "education",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "dotted",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "overlapping",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "TAX_CODE",
+   "BANK_ACCOUNT",
+   "JOB_TITLE"
+  ],
+  "negatives_required": [
+   "ref_id",
+   "amount"
+  ],
+  "scenario": "Hợp đồng giảng viên thỉnh giảng ghi họ tên, mã số thuế cá nhân, số tài khoản nhận thù lao và chức danh học thuật"
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000007",
+  "fmt": "email",
+  "domain": "insurance",
+  "register": "chat",
+  "diacritics": "telex_leftover",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "SOCIAL_INSURANCE"
+  ],
+  "negatives_required": [
+   "amount"
+  ],
+  "confusables_required": [
+   "DATE_OF_BIRTH"
+  ],
+  "scenario": "Chị nhân viên làm thủ tục trợ cấp thai sản, nộp mã số BHXH, họ tên, ngày sinh, nơi làm việc và tài khoản nhận trợ cấp qua email phòng nhân sự"
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000010",
+  "fmt": "code",
+  "domain": "education",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "IP_ADDRESS"
+  ],
+  "negatives_required": [
+   "ref_id"
+  ],
+  "secrets_required": [
+   "password"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID"
+  ],
+  "scenario": "Log hệ thống LMS ghi nhiều lần đăng nhập sai của một tài khoản sinh viên, có tên đăng nhập, mã sinh viên, địa chỉ IP và mã thiết bị"
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000012",
+  "fmt": "log",
+  "domain": "legal",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "intl",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "obfuscated"
+  ],
+  "labels_required": [
+   "PERSON",
+   "TAX_CODE",
+   "NATIONAL_ID",
+   "PHONE",
+   "IP_ADDRESS",
+   "EMAIL",
+   "USERNAME"
+  ],
+  "negatives_required": [
+   "placeholder",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID"
+  ],
+  "scenario": "Lập trình viên viết script SQL tạo dữ liệu mẫu cho phần mềm quản lý thân chủ, mỗi dòng có họ tên, căn cước, điện thoại, email và mã số thuế"
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000014",
+  "fmt": "ocr",
+  "domain": "healthcare",
+  "register": "formal",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "intl",
+  "ctx_kw": "none",
+  "code_switch": "heavy",
+  "density": "dense",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete",
+   "obfuscated"
+  ],
+  "labels_required": [
+   "CARD_NUMBER",
+   "PHONE",
+   "PERSON",
+   "DATE_OF_BIRTH"
+  ],
+  "negatives_required": [
+   "amount",
+   "ref_id"
+  ],
+  "scenario": "Bệnh viện quốc tế nhận đặt cọc phẫu thuật qua thẻ, phiếu ủy quyền trừ tiền ghi họ tên bệnh nhân, ngày sinh, số thẻ, ngày hết hạn và mã CVV"
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000015",
+  "fmt": "code",
+  "domain": "gov",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "dotted",
+  "ctx_kw": "abbrev",
+  "code_switch": "heavy",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "product_code",
+   "ref_id",
+   "non_dob_date"
+  ],
+  "confusables_required": [
+   "CARD_NUMBER",
+   "IP_ADDRESS",
+   "NATIONAL_ID"
+  ],
+  "scenario": "Tệp cấu hình của hệ thống một cửa quy định thời hạn xử lý tối đa cho từng loại thủ tục hành chính, tính bằng ngày làm việc, kèm mã loại thủ tục",
+  "disclosed_example": true
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000016",
+  "fmt": "log",
+  "domain": "insurance",
+  "register": "neutral",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "product_code",
+   "non_dob_date"
+  ],
+  "confusables_required": [
+   "CARD_NUMBER",
+   "SOCIAL_INSURANCE",
+   "NATIONAL_ID"
+  ],
+  "scenario": "Ticket nội bộ báo màn hình tra cứu hợp đồng của nhân viên chạy chậm vào giờ cao điểm, kèm thời gian xảy ra và thời gian phản hồi trung bình"
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000017",
+  "fmt": "code",
+  "domain": "ecommerce",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "amount"
+  ],
+  "secrets_required": [
+   "api_key"
+  ],
+  "confusables_required": [
+   "CARD_NUMBER",
+   "SOCIAL_INSURANCE",
+   "IP_ADDRESS"
+  ],
+  "scenario": "Lập trình viên gửi log dịch vụ tồn kho báo lỗi khóa trùng khi cập nhật số lượng hàng sau đợt khuyến mãi, có mã tác vụ, mã truy vết và khóa API của môi trường thử nghiệm bị in ra",
+  "disclosed_example": true
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000018",
+  "fmt": "json",
+  "domain": "insurance",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "mixed",
+  "num_fmt": "mixed",
+  "ctx_kw": "formal",
+  "code_switch": "light",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "product_code",
+   "placeholder",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID",
+   "IP_ADDRESS",
+   "SOCIAL_INSURANCE"
+  ],
+  "scenario": "Đoạn mã hàm tính phí bảo hiểm theo nhóm tuổi và mệnh giá, dùng giá trị thử nghiệm, được lập trình viên đưa vào để nhờ xem lại logic"
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000011",
+  "fmt": "document",
+  "domain": "insurance",
+  "register": "formal",
+  "diacritics": "mixed",
+  "casing": "upper",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "overlapping",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "SOCIAL_INSURANCE",
+   "DATE_OF_BIRTH",
+   "BANK_ACCOUNT"
+  ],
+  "negatives_required": [
+   "amount",
+   "provider_org"
+  ],
+  "scenario": "Chị nhân viên làm thủ tục trợ cấp thai sản, nộp mã số BHXH, họ tên, ngày sinh, nơi làm việc và tài khoản nhận trợ cấp qua email phòng nhân sự"
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000019",
+  "fmt": "code",
+  "domain": "gov",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "english",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "product_code",
+   "ref_id",
+   "non_dob_date"
+  ],
+  "confusables_required": [
+   "CARD_NUMBER",
+   "NATIONAL_ID",
+   "SOCIAL_INSURANCE"
+  ],
+  "scenario": "Tệp cấu hình của hệ thống một cửa quy định thời hạn xử lý tối đa cho từng loại thủ tục hành chính, tính bằng ngày làm việc, kèm mã loại thủ tục"
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000020",
+  "fmt": "table_csv",
+  "domain": "insurance",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "upper",
+  "num_fmt": "dotted",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "product_code",
+   "provider_org",
+   "non_dob_date",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID",
+   "IP_ADDRESS",
+   "SOCIAL_INSURANCE"
+  ],
+  "scenario": "Biểu phí bảo hiểm trách nhiệm dân sự bắt buộc cho xe máy và ô tô theo loại xe và số chỗ ngồi, gửi cho khách và đăng trên website công ty"
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000021",
+  "fmt": "code",
+  "domain": "ecommerce",
+  "register": "neutral",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "none",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "amount"
+  ],
+  "confusables_required": [
+   "CARD_NUMBER",
+   "SOCIAL_INSURANCE",
+   "NATIONAL_ID"
+  ],
+  "scenario": "Lập trình viên gửi log dịch vụ tồn kho báo lỗi khóa trùng khi cập nhật số lượng hàng sau đợt khuyến mãi, có mã tác vụ, mã truy vết và khóa API của môi trường thử nghiệm bị in ra"
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000022",
+  "fmt": "log",
+  "domain": "insurance",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "formal",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "product_code",
+   "non_dob_date"
+  ],
+  "confusables_required": [
+   "IP_ADDRESS",
+   "NATIONAL_ID",
+   "SOCIAL_INSURANCE"
+  ],
+  "scenario": "Ticket nội bộ báo màn hình tra cứu hợp đồng của nhân viên chạy chậm vào giờ cao điểm, kèm thời gian xảy ra và thời gian phản hồi trung bình"
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000023",
+  "fmt": "code",
+  "domain": "banking",
+  "register": "neutral",
+  "diacritics": "none",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "light",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "product_code"
+  ],
+  "confusables_required": [
+   "CARD_NUMBER",
+   "SOCIAL_INSURANCE",
+   "IP_ADDRESS"
+  ],
+  "scenario": "Kỹ sư vận hành dán log cổng thanh toán vào trợ lý AI để tìm nguyên nhân hàng loạt lệnh đối soát cuối ngày bị trả về lỗi 502, log chỉ có mã yêu cầu, thời điểm và phiên bản dịch vụ, không có dữ liệu khách hàng",
+  "disclosed_example": true
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000013",
+  "fmt": "chat_turn",
+  "domain": "insurance",
+  "register": "teencode_heavy",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "spaced",
+  "ctx_kw": "teencode",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [
+   "complete"
+  ],
+  "labels_required": [
+   "PERSON",
+   "SOCIAL_INSURANCE",
+   "DATE_OF_BIRTH"
+  ],
+  "negatives_required": [
+   "provider_org"
+  ],
+  "scenario": "Chị nhân viên làm thủ tục trợ cấp thai sản, nộp mã số BHXH, họ tên, ngày sinh, nơi làm việc và tài khoản nhận trợ cấp qua email phòng nhân sự"
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000024",
+  "fmt": "json",
+  "domain": "insurance",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "lower",
+  "num_fmt": "plain",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "product_code",
+   "provider_org",
+   "non_dob_date",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "IP_ADDRESS",
+   "CARD_NUMBER",
+   "SOCIAL_INSURANCE"
+  ],
+  "scenario": "Biểu phí bảo hiểm trách nhiệm dân sự bắt buộc cho xe máy và ô tô theo loại xe và số chỗ ngồi, gửi cho khách và đăng trên website công ty"
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000025",
+  "fmt": "code",
+  "domain": "ecommerce",
+  "register": "neutral",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "dashed",
+  "ctx_kw": "formal",
+  "code_switch": "heavy",
+  "density": "zero",
+  "length": "medium",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "ref_id",
+   "non_dob_date",
+   "amount"
+  ],
+  "confusables_required": [
+   "CARD_NUMBER",
+   "NATIONAL_ID",
+   "IP_ADDRESS"
+  ],
+  "scenario": "Lập trình viên gửi log dịch vụ tồn kho báo lỗi khóa trùng khi cập nhật số lượng hàng sau đợt khuyến mãi, có mã tác vụ, mã truy vết và khóa API của môi trường thử nghiệm bị in ra",
+  "disclosed_example": true
+ },
+ {
+  "axis_card_id": "ac-topup-testood-000026",
+  "fmt": "table_csv",
+  "domain": "insurance",
+  "register": "formal",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "english",
+  "code_switch": "english_carrier",
+  "density": "zero",
+  "length": "short",
+  "address_era": "na",
+  "form_targets": [],
+  "labels_required": [],
+  "negatives_required": [
+   "amount",
+   "product_code",
+   "provider_org",
+   "non_dob_date",
+   "ref_id"
+  ],
+  "confusables_required": [
+   "SOCIAL_INSURANCE",
+   "NATIONAL_ID",
+   "CARD_NUMBER"
+  ],
+  "scenario": "Biểu phí bảo hiểm trách nhiệm dân sự bắt buộc cho xe máy và ô tô theo loại xe và số chỗ ngồi, gửi cho khách và đăng trên website công ty"
+ }
+]

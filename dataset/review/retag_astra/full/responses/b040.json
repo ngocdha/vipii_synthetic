@@ -1,0 +1,71 @@
+{
+ "records": [
+  {
+   "key": "r0274",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0332.419.851",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "o332.4l9.85l",
+     "occurrence": null,
+     "form": "obfuscated",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0332.***.851",
+     "occurrence": null,
+     "form": "masked",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0275",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0276",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 872 695 115",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 811 *** 183",
+     "occurrence": null,
+     "form": "masked",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  }
+ ]
+}

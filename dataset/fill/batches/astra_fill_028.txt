@@ -1,0 +1,182 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8141278972, 8520955272. TAX_CODE, company: 0160261955, 0448603836. CARD_NUMBER: 9704237971992282 (domestic), 4672798807788235 (Visa).
+
+### Item ac-fill-dev-000153
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000153",
+ "fmt": "llm_output",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "mixed",
+ "num_fmt": "mixed",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "LICENSE_PLATE",
+  "BANK_ACCOUNT",
+  "ADDRESS",
+  "NATIONAL_ID",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "product_code",
+  "amount"
+ ],
+ "confusables_required": [
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Người bán ô tô dán hợp đồng mua bán xe vào khung chat nhờ trợ lý AI kiểm tra xem đã đủ thông tin cho thủ tục sang tên hay chưa, hợp đồng có hai bên và biển số"
+}
+Persona (use it exactly):
+{"persona_id": "p-00634", "name": "Đặng Văn Trí", "gender": "male", "birth_year": 1990, "birth_province_code": "011", "carrier": "vinaphone", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000153",
+ "LICENSE_PLATE": "22A-366.26",
+ "BANK_ACCOUNT": "5038750677926",
+ "ADDRESS": "193 Chiến Thắng Sông Lô, phường An Tường, tỉnh Tuyên Quang",
+ "NATIONAL_ID": "011090328096",
+ "OTHER_ID": {
+  "kind": "mã hồ sơ cư trú",
+  "value": "CT011786023"
+ },
+ "LOOKALIKES": {
+  "product_code": "MX893K",
+  "amount": "647k"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Tôn Như Thu",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1995-11-21",
+   "LICENSE_PLATE": "18-H6 946.27",
+   "BANK_ACCOUNT": "639947311685",
+   "NATIONAL_ID": "036195536972",
+   "bank": "MB",
+   "ADDRESS": "xóm 12, xã Hải Anh, tỉnh Ninh Bình"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "LICENSE_PLATE",
+   "kind": "product_code",
+   "value": "94Z0912",
+   "how": "as a warehouse, shelf or part code (mã kho, mã linh kiện), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: car seller.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-dev-000154
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000154",
+ "fmt": "json",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "SOCIAL_INSURANCE",
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Thực tập sinh luật dán nội dung hợp đồng lao động đã quét vào trợ lý AI, nhờ trích họ tên, chức danh, lương, mã số thuế và mã BHXH ra JSON"
+}
+Persona (use it exactly):
+{"persona_id": "p-00041", "name": "Nguyễn Thị Thu", "gender": "female", "birth_year": 1987, "birth_province_code": "006", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000154",
+ "SOCIAL_INSURANCE": "006187610092",
+ "TAX_CODE": "8961993507",
+ "ORG": {
+  "name": "Công ty CP Nội thất Thiên An Lộc",
+  "TAX_CODE": "0471324943",
+  "PHONE": "+842436038549",
+  "ADDRESS": "số 274 đường Nguyễn Hữu Thọ, phường Đoàn Kết, tỉnh Lai Châu"
+ },
+ "LOOKALIKES": {
+  "ref_id": "DH2026515585"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Hà Thu Nguyệt",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2005-10-25",
+   "SOCIAL_INSURANCE": "7517209113",
+   "TAX_CODE": "8072184230"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: employee in labour contract.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+  "The social insurance number is the citizen ID number, as it has been since 1 August 2025: tag it NATIONAL_ID+SOCIAL_INSURANCE."
+ ]
+}
+
+### Item ac-fill-dev-000156
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000156",
+ "fmt": "sms_zalo",
+ "domain": "healthcare",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OLD_NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "scenario": "Con gái chụp trang đầu sổ khám bệnh cũ năm 2018 của mẹ gửi bác sĩ qua Zalo để hỏi lại tiền sử bệnh, trang này còn ghi số CMND 9 số, mã thẻ BHYT và ngày sinh của mẹ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01194", "name": "Tống Thị Thúy", "gender": "female", "birth_year": 1972, "birth_province_code": "044", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000156",
+ "OLD_NATIONAL_ID": "164824541",
+ "notes": [
+  "The persona's part in this scene: the mother whose old medical record is shown.",
+  "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+ ]
+}

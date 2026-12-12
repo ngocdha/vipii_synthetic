@@ -1,0 +1,58 @@
+{"records": [
+  {
+    "axis_card_id": "ac-topup-dev-000019",
+    "persona_id": "p-00344",
+    "tagged_text": "Ticket hỗ trợ - Cổng dịch vụ công\nChủ đề: đã nộp phạt online, hỏi thủ tục nhận lại giấy phép lái xe\nNgười gửi: ⟦PERSON|nông văn tài⟧\nMã giao dịch thanh toán: ⟦NEG:ref_id|DH2026599304⟧\n\nNội dung:\nTôi là ⟦PERSON|Nông Văn Tài⟧, chủ xe ô tô mang biển số xe ⟦LICENSE_PLATE|49H-730.60⟧. Tối qua tôi đã nộp phạt vi phạm giao thông trên cổng, số tiền ⟦NEG:amount|670k⟧, hệ thống báo thanh toán thành công nhưng mục tra cứu vẫn ghi \"chưa xử lý\". Thông tin tôi đã nhập:\n- Số giấy phép lái xe (đang bị tạm giữ): ⟦DRIVER_LICENSE|680.185.019.653⟧\n- Số định danh cá nhân: ⟦NATIONAL_ID|020.078.881.924⟧\nNhờ bộ phận hỗ trợ check giúp biên lai đã được ghi nhận chưa. Ngoài ra cho tôi hỏi thủ tục nhận lại bằng: tôi phải đến trực tiếp đội cảnh sát giao thông nơi lập biên bản, hay có thể đăng ký nhận qua bưu điện? Cần mang theo những giấy tờ gì? Xin cảm ơn.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000026",
+    "persona_id": "p-00264",
+    "tagged_text": "Tiêu đề: Khiếu nại về việc khóa tài khoản ⟦USERNAME|thi_sg10⟧\n\nKính gửi Bộ phận Hỗ trợ người chơi,\n\nEm tên là ⟦PERSON|Nguyễn Quỳnh Thi⟧, chủ tài khoản game có tên TK ⟦USERNAME|thi_sg10⟧. Ngày ⟦NEG:non_dob_date|03/12/2026⟧, tài khoản của em bị khóa với lý do \"nạp vật phẩm bất thường\". Em xin khẳng định em không vi phạm điều khoản sử dụng và kính đề nghị Quý bộ phận xem xét lại.\n\nVật phẩm bị nghi ngờ là mã quà tặng đi kèm bộ bàn phím em đặt tại cửa hàng chính thức, đơn hàng ⟦NEG:ref_id|DH2026669448⟧, do ⟦NEG:provider_org|Giao Hàng Nhanh⟧ giao theo mã vận đơn ⟦NEG:ref_id|5414777555983955⟧. Em nhập mã quà đúng một lần ngay sau khi nhận hàng.\n\nThông tin phục vụ việc xác minh:\n- Tên TK: ⟦USERNAME|thi_sg10⟧\n- IP đăng nhập thường xuyên: ⟦IP_ADDRESS|123.134.29.101⟧ (mạng cáp quang ⟦NEG:provider_org|Viettel⟧ tại nhà)\n- ID thiết bị (MAC): ⟦DEVICE_ID|7C:D3:0A:5E:91:B4⟧\n\nKính mong Quý bộ phận kiểm tra lịch sử đăng nhập, mở khóa tài khoản và phản hồi cho em trong thời gian sớm nhất.\n\nTrân trọng,\n⟦PERSON|Nguyễn Quỳnh Thi⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000027",
+    "persona_id": "p-01153",
+    "tagged_text": "2026-12-07 09:14:02 [thong_tin] nap_du_lieu_thu: bat dau nap du lieu gia vao co so du lieu kiem thu, theo phieu yeu cau ⟦NEG:ref_id|hd2026598512⟧, nguoi thuc hien ⟦PERSON|hoang huu manh⟧\n2026-12-07 09:14:03 [thong_tin] nap_du_lieu_thu: dong 1 ho ten: ⟦PERSON|thai van tung⟧, so dien thoai: ⟦PHONE|0361 297 802⟧, so the: ⟦CARD_NUMBER|2399 1749 2517 8210⟧, ma bao mat the: ⟦SECRET:cvv|746⟧, goi dich vu: ⟦NEG:product_code|goi764⟧\n2026-12-07 09:14:03 [thong_tin] nap_du_lieu_thu: dong 1 dia chi ip dang ky: ⟦IP_ADDRESS|113.135.220.49⟧\n2026-12-07 09:14:03 [canh_bao] kiem_tra_the: so the ⟦CARD_NUMBER|2399 1749 2517 8210⟧ khong thuoc dai the noi dia, danh dau la the quoc te\n2026-12-07 09:14:04 [thong_tin] nap_du_lieu_thu: da ghi khach hang ⟦PERSON|thai van tung⟧ vao bang khach_hang_thu, so dien thoai ⟦PHONE|0361 297 802⟧\n2026-12-07 09:14:04 [thong_tin] nap_du_lieu_thu: hoan tat 1 dong, 0 loi",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000028",
+    "persona_id": "p-01867",
+    "tagged_text": "Lỗi nằm ở điều kiện lọc: cột ma_don là kiểu chuỗi, nhưng bạn viết ma_don = ⟦NEG:ref_id|0965569162⟧ không có nháy đơn, nên hệ quản trị ép sang số, làm mất số 0 ở đầu và không khớp dòng nào. Ngoài ra JOIN đang thiếu điều kiện theo ma_goi nên kết quả bị nhân đôi. Câu lệnh sửa lại:\n\nSELECT k.ho_ten, k.email, k.cccd, k.ngay_sinh, k.ip_dk\nFROM khach_hang k\nJOIN don_hang d ON d.khach_id = k.id AND d.ma_goi = '⟦NEG:product_code|GOI162K⟧'\nWHERE d.ma_don = '⟦NEG:ref_id|0965569162⟧';\n\nVới dữ liệu bạn dán, câu lệnh sẽ trả về đúng một dòng:\n\nho_ten | email | cccd | ngay_sinh | ip_dk\n⟦PERSON|Nguyễn Thị Minh⟧ | ⟦EMAIL|tminh.nguyen@yahoo.com⟧ | ⟦NATIONAL_ID|031178130364⟧ | ⟦DATE_OF_BIRTH|1978-02-01⟧ | ⟦IP_ADDRESS|113.87.195.47⟧\n\nDòng còn lại (⟦PERSON|Phạm Đức Khôi⟧, CCCD ⟦NATIONAL_ID|001092418657⟧, IP ⟦IP_ADDRESS|14.241.87.203⟧) thuộc đơn khác nên bị loại, đúng như mong muốn. Khi đưa vào mã ứng dụng, bạn nên thay giá trị cứng bằng tham số, ví dụ d.ma_don = '⟦NEG:placeholder|<ma_don>⟧', để tránh lặp lại lỗi kiểu dữ liệu.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000029",
+    "persona_id": "p-00427",
+    "tagged_text": "Bạn ơi extract giúp mình đoạn hợp đồng lao động scan này ra JSON với nha, mình cần check lại trước khi nộp sếp: bà ⟦PERSON|Nguyễn Mai Ánh⟧, ⟦JOB_TITLE|kế toán tổng hợp⟧, lương ⟦FINANCIAL_INFO|18 triệu⟧/tháng, ⟦TAX_CODE|8222.979.849⟧, ⟦SOCIAL_INSURANCE|8618.570.208⟧, ký ngày ⟦NEG:non_dob_date|05/12/2026⟧. Field nào không rõ để null nhé.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000030",
+    "persona_id": "p-01424",
+    "tagged_text": "khách: a ơi e ⟦PERSON|hà⟧ nè, e ở ⟦NEG:place_name|hà nội⟧ sắp đi công tác gấp, a rút ngắn tgian cấp hc giúp e dc k ạ\ncb: e gui thong tin a xem\nkhách: ⟦PERSON|vu anh ha⟧ sn ⟦DATE_OF_BIRTH|12/1/97⟧, hc cu ⟦PASSPORT|p0876836⟧, cc e ⟦NATIONAL_ID|033197347152⟧, alo e so ⟦PHONE|0973.270.274⟧ nha\ncb: ok e nha",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000031",
+    "persona_id": "p-01394",
+    "tagged_text": "{\n  \"Loại văn bản\": \"giấy ủy quyền\",\n  \"nơi lập\": \"Phòng công chứng tại ⟦NEG:place_name|Hà Nội⟧\",\n  \"bên ủy quyền\": {\n    \"Số hộ chiếu\": \"⟦PASSPORT|C7724498⟧\",\n    \"nơi cư trú\": \"đang định cư ở nước ngoài\"\n  },\n  \"mã tra cứu hóa đơn\": \"⟦NEG:ref_id|6554575597199501⟧\",\n  \"Trạng thái\": \"chờ ký\"\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000032",
+    "persona_id": "p-01898",
+    "tagged_text": "Ticket: Truy cap ho so ngoai gio lam - nho ATTT ktra giup\nNguoi gui: Phong IT noi bo\nMuc do: cao\n\nMn oi, e vua ra nhat ky kiem toan he thong thi thay 1 luot mo ho so ⟦NEG:name_as_word|to tung⟧ cua vu an nhay cam ngoai gio lam, nho a/c xem giup e nhe:\n- Thoi diem: 22h47 ngay ⟦NEG:non_dob_date|07/11/2026⟧\n- TK/IP: ⟦USERNAME|tung6694⟧/⟦IP_ADDRESS|42.171.177.107⟧\n- May: laptop ⟦NEG:product_code|MX796K⟧\n- Ma HS da mo: ⟦OTHER_ID|KH-615649⟧ (loai han che, chi nhom thu ly duoc xem)\n\nTK nay la cua chu ⟦PERSON|Le Thanh Tung⟧, ⟦JOB_TITLE|luat su⟧ ben minh a. Chu ⟦PERSON|Tung⟧ khong nam trong nhom thu ly vu nay, ma IP tren cung khong thuoc dai IP van phong, chac la vao tu nha. E chua khoa TK, doi a/c xac nhan da. Neu chu ⟦PERSON|Tung⟧ co ly do chinh dang thi nho bo sung phieu de xuat truy cap giup e, khong thi e bao len truong phong nha.",
+    "attrs": [],
+    "persona": null
+  }
+]}

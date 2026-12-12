@@ -1,0 +1,98 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000158",
+      "persona_id": "p-01920",
+      "tagged_text": "Hello, my name is ⟦PERSON|Trần Gia Hoa⟧. The e-ID app failed to show my health insurance card at the clinic. My health insurance ID is ⟦HEALTH_INSURANCE|DN4424229345324⟧, the error screen only displays ⟦HEALTH_INSURANCE#a|DN442******5324⟧, and my social insurance no. ends in ⟦SOCIAL_INSURANCE#b|5324⟧. Hotline ⟦NEG:hotline|18006124⟧ did not answer; error screenshot attached.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "DN4424229345324"
+        },
+        {
+          "ref": "b",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "4229345324"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000161",
+      "persona_id": "p-00690",
+      "tagged_text": "Dưới đây là bản draft đơn khiếu nại quyết định tạm giữ GPLX được soạn theo thông tin Quý luật sư cung cấp để tiện review trước khi xuất file nộp cơ quan có thẩm quyền:\n\nKính gửi: Phòng Cảnh sát giao thông.\n\nNgười khiếu nại: Bà ⟦PERSON|Phạm Thị Yên⟧, người điều khiển phương tiện mang BKS ⟦LICENSE_PLATE|37C-061.37⟧, sử dụng GPLX số ⟦DRIVER_LICENSE|401269228443⟧.\n\nNội dung khiếu nại: Ngày ⟦NEG:non_dob_date|24/11/2026⟧, cơ quan chức năng đã lập biên bản vi phạm hành chính số ⟦NEG:ref_id|GD2026319640⟧ và tạm giữ GPLX nêu trên. Theo số hợp đồng dịch vụ pháp lý ⟦NEG:ref_id|095215574484⟧, người đại diện theo ủy quyền của bà ⟦PERSON|Phạm Thị Yên⟧ kính đề nghị xem xét lại căn cứ xử phạt và hoàn trả giấy tờ theo đúng quy định pháp luật.\n\nGhi chú checklist trước deadline nộp hồ sơ: Quý luật sư vui lòng đối chiếu lại 4 số cuối GPLX ⟦DRIVER_LICENSE#a|8443⟧ trên bản sao biên bản và bổ sung phần thông tin cư trú của thân chủ vào bản hoàn chỉnh.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "401269228443"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000164",
+      "persona_id": null,
+      "tagged_text": "{\n  \"muc_do\": \"loi\",\n  \"thoi_gian\": \"⟦NEG:non_dob_date|07/12/2026 09:15:20⟧\",\n  \"dich_vu\": \"tra cuu ty gia\",\n  \"ma_loi\": \"504\",\n  \"thong_bao\": \"het thoi gian cho khi goi dich vu tra cuu ty gia chung tu\",\n  \"ma_hop_dong\": \"⟦NEG:ref_id|hd2026160435⟧\",\n  \"ma_van_don\": \"⟦NEG:ref_id|9413876459946811⟧\",\n  \"ma_kho\": \"⟦NEG:product_code|25T35382⟧\",\n  \"phi_quy_doi\": \"⟦NEG:amount|298k⟧\",\n  \"khoa_xac_thuc\": \"⟦SECRET:api_key|tmx_prod_DVBwIPK5YvMcoSnI8cWzR34UEBK8QZBx⟧\",\n  \"nguoi_dung\": \"⟦NEG:placeholder|<ho ten>⟧\"\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000165",
+      "persona_id": "p-00301",
+      "tagged_text": "Tiêu đề: Gửi anh thông tin hồ sơ vụ va chạm ⟦NEG:ref_id|YC2026902747⟧\n\nAnh ơi, em gửi nhanh cho anh mấy thông tin từ biên bản vụ tai nạn giao thông xảy ra ở ⟦NEG:place_name|phường Thái Bình, tỉnh Hưng Yên⟧ để anh xem trước nha.\n\nNạn nhân trong vụ này là chú ⟦PERSON|Phạm Văn Thái⟧. Hôm xảy ra va chạm, chú ⟦PERSON|Thái⟧ bị ⟦HEALTH|chấn thương vùng vai phải⟧ nên hiện vẫn đang theo dõi ở viện. Trên biên bản mã ⟦NEG:ref_id|YC2026902747⟧ có ghi hai dãy số liên quan của chú như sau:\n- ⟦LICENSE_PLATE|54E-257.23⟧\n- ⟦DRIVER_LICENSE|790203802294⟧\n\nPhần thẻ bảo hiểm y tế thì người nhà chú bảo chiều nay mới chụp gửi lại sau ạ. Còn khoản tiền bồi thường thiệt hại mà phía gây tai nạn cam kết trả cho chú theo biên bản thỏa thuận hiện tạm tính là ⟦FINANCIAL_INFO|42 triệu đồng⟧.\n\nAnh xem qua có cần bổ sung giấy tờ gì nữa thì nhắn lại em nhé, để em báo người nhà chuẩn bị luôn cho kịp buổi làm việc tuần tới ạ.\n\nCảm ơn anh nhiều nha!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000171",
+      "persona_id": null,
+      "tagged_text": "thông báo mật khẩu mạng mới: ⟦SECRET:password|xinchao_072354⟧, tiền điện nước ⟦NEG:amount|256.000đ⟧. lich thu ngay ⟦NEG:non_dob_date|28/11/2026⟧, so phieu ⟦NEG:ref_id|177353327⟧, ma giao dich ⟦NEG:ref_id|8994756410628655⟧.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000174",
+      "persona_id": "p-00172",
+      "tagged_text": "Phieu ho tro: ⟦NEG:ref_id|DH2026428268⟧\nNgay ghi nhan: ⟦NEG:non_dob_date|13/06/2026⟧\n\nAnh oi, ben em vua xem nhat ky cong tra cuu thong tin cu tru thi thay bao loi 500 lien tuc a. luc anh ⟦PERSON|tran duc hanh⟧ dung ten vao cong nay ne ⟦USERNAME|cb_hanh79⟧ de tra ho so cua cong dan ⟦PERSON|Ngo Khanh Tho⟧ thi he thong vang loi luon.\n\nem chep lai doan du lieu bi loi cho anh xem nhe: cc cua ban ⟦PERSON|ngo khanh tho⟧ nay ne ⟦NATIONAL_ID|054.306.214.971⟧, hop thu ban ay ne ⟦EMAIL|thoo06@vnn.vn⟧, ten vao cong dich vu ne ⟦USERNAME|tho_hn06⟧, may goi tu so mang nay ne ⟦IP_ADDRESS|42.123.8.105⟧. khoa ket noi luc goi cong la ⟦SECRET:api_key|nvk-EBjdXKR7Oop691qE5nYUe0if⟧.\n\nla cai la trong tai lieu huong dan ho ghi mau thu kieu ⟦NATIONAL_ID#a|001.099.012.345⟧ voi hop thu mau la ⟦EMAIL#b|mau.thu01@congthongtin.vn⟧ thi chay binh thuong, con chay ho so that lai dinh 500. anh nho ben ky thuat kiem tra som giup em nha!",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "complete",
+          "disclosed": false,
+          "owner": "person",
+          "normalized": null
+        },
+        {
+          "ref": "b",
+          "form": "complete",
+          "disclosed": false,
+          "owner": "person",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000177",
+      "persona_id": "p-01798",
+      "tagged_text": "Người thuê: Chị ơi, mik send ảnh căn cước sau nha, I need to register my bike first đc ko? BKS ⟦LICENSE_PLATE|51-C1 958.79⟧ nè, just moved to ⟦NEG:place_name|Sài Gòn⟧ á.\nChủ trọ: Ok em, I've noted it down rùi. Nhớ ghi mã yêu cầu ⟦NEG:ref_id|0886428132⟧ when you sign the contract nha!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000180",
+      "persona_id": null,
+      "tagged_text": "Thông báo các phòng ban áp dụng từ ⟦NEG:non_dob_date|15/04/2026⟧: mật khẩu wifi khách là ⟦SECRET:password|camon_223902⟧.\nMáy in chung dòng ⟦NEG:product_code|SP260⟧ dùng mã PIN ⟦SECRET:pin|5726⟧, nhập ⟦NEG:placeholder|<mã nhân viên>⟧ để xác nhận.\nCác team lưu ý số hợp đồng bảo trì ⟦NEG:ref_id|079317147427⟧ và mã voucher tiếp khách ⟦NEG:product_code|N64681288⟧ khi cần hỗ trợ.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

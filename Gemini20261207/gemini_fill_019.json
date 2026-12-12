@@ -1,0 +1,68 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000082",
+      "persona_id": "p-01747",
+      "tagged_text": "{\n  \"Mã BN\": \"⟦OTHER_ID|BN739204⟧\",\n  \"Họ tên BN\": \"⟦PERSON|Trần Văn Trọng⟧\",\n  \"NS\": \"⟦DATE_OF_BIRTH|21/08/1945⟧\",\n  \"BHYT\": \"⟦HEALTH_INSURANCE|HT3484852241214⟧\",\n  \"Gói XN\": \"⟦NEG:product_code|KM267-A⟧\",\n  \"KQ bất thường\": \"Phát hiện ⟦HEALTH|chỉ số đường huyết lúc đói tăng cao⟧, đề nghị bác sĩ chuyên khoa đánh giá thêm.\"\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000083",
+      "persona_id": null,
+      "tagged_text": "Mn ơi Trường đổi mã PIN Tủ Hóa Chất phòng thí nghiệm r nè bấm ⟦SECRET:pin|1038⟧ nha ko đc tự ý mở khi hok có lịch\nlô mã ⟦NEG:product_code|KM713N⟧ về ⟦NEG:non_dob_date|28/08/2026⟧ mã yêu cầu ⟦NEG:ref_id|0940849089⟧\ncó j xem mã tra cứu hóa đơn ⟦NEG:ref_id|8999931111451325⟧ nha mik nhắc mn z",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000086",
+      "persona_id": "p-00769",
+      "tagged_text": "Anh oi cho em hoi thu tuc lam CCCD gan chip lan dau voi a. Em ten ⟦PERSON|Tran Kieu Mai⟧, NS ⟦DATE_OF_BIRTH|14/05/1994⟧, CMND cu ⟦OLD_NATIONAL_ID|062948748⟧, SDT ⟦PHONE|+84 370 829 848⟧. Em que o ⟦NEG:place_name|Soc Trang⟧, anh check giup em xem can mang theo form hay file gi len phuong khong nha.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000089",
+      "persona_id": "p-00878",
+      "tagged_text": "Tiêu đề: Đóng học phí du học cho cháu ⟦PERSON|Cao Xuân Minh⟧\nNgười nhận: Văn phòng tuyển sinh\n\nChị ơi, em là ⟦PERSON|Nguyễn Mai Vân⟧, mẹ của cháu ⟦PERSON|Cao Xuân Minh⟧ chuẩn bị sang ⟦NEG:place_name|Nhật Bản⟧ du học ạ. Em nhờ bên mình trừ học phí kỳ tới cùng khoản phí gửi thư mời ⟦NEG:amount|111k⟧ qua thẻ tín dụng quốc tế của em nhé:\n- Số thẻ tín dụng: ⟦CARD_NUMBER|4051 4705 7462 9403⟧\n- Ngày hết hạn: ⟦SECRET:card_expiry|01/28⟧\n- Mã bảo mật CVV: ⟦SECRET:cvv|658⟧\n- Số hộ chiếu chủ thẻ: ⟦PASSPORT|P2154978⟧\n\nThông tin của cháu để văn phòng ghi biên lai ạ:\n- Họ và tên học sinh: ⟦PERSON|Cao Xuân Minh⟧\n- Số hộ chiếu học sinh: ⟦PASSPORT|B7374840⟧\n\nThanh toán xong chị báo lại cho em yên tâm với nha, cảm ơn chị nhiều ạ!\n\n⟦PERSON|Nguyễn Mai Vân⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000092",
+      "persona_id": "p-00820",
+      "tagged_text": "nhân viên: chào anh ⟦PERSON|nguyễn trọng thành⟧, we just received an update from ⟦NEG:provider_org|home credit⟧ regarding your installment order for model ⟦NEG:product_code|km186⟧. hồ sơ hiện bị từ chối because the old id ending in ⟦OLD_NATIONAL_ID#a|4359⟧ does not match your national id ⟦NATIONAL_ID|082080872505⟧.\nkhách: chào bạn, i thought i submitted the right numbers already. hồi trước mình đăng ký bằng old id ⟦OLD_NATIONAL_ID|071844359⟧ mà, now what should i do to proceed?\nnhân viên: để bên cửa hàng nộp lại hồ sơ xét duyệt, could you please provide your driver license as a supporting document? cũng nhờ anh xác nhận lại thông tin liên hệ để bên tài chính gọi thẩm định.\nkhách: vâng, here is my driver license ⟦DRIVER_LICENSE|450150655059⟧, and you can reach me via phone ⟦PHONE|+84 362 774 480⟧. let me know once the application is approved, cảm ơn bạn nhiều.\nnhân viên: cảm ơn anh ⟦PERSON|thành⟧, we will resubmit the file right away and update you shortly.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "071844359"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000095",
+      "persona_id": "p-00407",
+      "tagged_text": "[⟦NEG:non_dob_date|2026-04-12 09:14:22⟧] [warn] kich hoat smart otp that bai tren app ngan hang | ma=⟦NEG:ref_id|hd2026281876⟧ | f1=⟦PERSON|nguyen the cong⟧ | f2=⟦PHONE|0858680695⟧/⟦NATIONAL_ID|025070137031⟧ | f3=⟦IP_ADDRESS|42.233.238.149⟧\n[⟦NEG:non_dob_date|2026-04-12 09:14:25⟧] [info] ghi nhan yeu cau ho tro tong dai | ma otp ⟦SECRET:otp|314164⟧ | ma pin ⟦SECRET:pin|120102⟧ | trang thai cho xu ly",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000098",
+      "persona_id": null,
+      "tagged_text": "Mọi người ơi, nhà trọ mình mới bảo trì lại mạng cho cả khu nên từ tối nay các tầng từ tầng một đến tầng bốn sẽ dùng chung mật khẩu wifi mới là ⟦SECRET:password|xinchao979668⟧ nhé, mọi người kết nối lại giúp mình kẻo bị rớt mạng nha. Tiện đây mình báo luôn lịch thu tiền điện nước tháng này để cả nhà chuẩn bị trước, hạn đóng chậm nhất là ngày ⟦NEG:non_dob_date|02/03/2026⟧ ạ. Tổng tiền điện nước chung cả tòa tháng vừa rồi hết ⟦NEG:amount|27.500.000 VND⟧, biên lai điện lực có mã hóa đơn ⟦NEG:ref_id|0943779072⟧ kèm số hồ sơ ⟦NEG:ref_id|229460992⟧ mình đã dán bảng tin dưới sảnh cho mọi người tiện đối chiếu rồi nha. Có thắc mắc gì về chỉ số công tơ phòng nào cứ nhắn trực tiếp lên nhóm để mình kiểm tra lại nhé!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000101",
+      "persona_id": null,
+      "tagged_text": "Nguoi dung: Giai thich giup LEFT JOIN va INNER JOIN khi ghep bang don_hang va bien_lai theo ⟦NEG:placeholder|<ten_cot>⟧, vi du ma don ⟦NEG:ref_id|020185167050⟧, ma hang ⟦NEG:product_code|SP419N⟧.\nTrợ lý: INNER JOIN chỉ lấy dòng khớp như số biên lai ⟦NEG:ref_id|041624761⟧, còn LEFT JOIN giữ đủ bảng trái kể cả mã phiếu ⟦NEG:ref_id|TK2026240710⟧ chưa khớp.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

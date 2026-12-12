@@ -1,0 +1,88 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8852055684, 8348093696. TAX_CODE, company: 0222949550, 3584764274. CARD_NUMBER: 9704233840123571 (domestic), 4910714710728210 (Visa).
+
+### Item ac-fill-testood-000005
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000005",
+ "fmt": "ocr",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "mixed",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "non_dob_date",
+  "amount"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER",
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Mẫu hợp đồng thuê nhà để trống các trường họ tên, địa chỉ, ngày ký, chỉ có điều khoản chung và dấu ngoặc giữ chỗ"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "03/03/2026", "amount": "679k", "CONFUSABLES": [{"shape": "CARD_NUMBER", "kind": "ref_id", "value": "9704671755193129", "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"}, {"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "28/01/2022", "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-testood-000031
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000031",
+ "fmt": "form",
+ "domain": "insurance",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "split"
+ ],
+ "labels_required": [
+  "PERSON",
+  "LICENSE_PLATE",
+  "PHONE",
+  "DRIVER_LICENSE"
+ ],
+ "negatives_required": [
+  "place_name",
+  "ref_id"
+ ],
+ "scenario": "Anh Thái bị tai nạn xe máy ở Thái Bình, nộp hồ sơ bồi thường TNDS gồm biên bản, biển số, giấy phép lái xe, vị trí và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-01423", "name": "Nguyễn Minh Thái", "gender": "male", "birth_year": 1991, "birth_province_code": "051", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000031",
+ "LICENSE_PLATE": "76-Z5 327.12",
+ "PHONE": "+84861148913",
+ "DRIVER_LICENSE": "510151921206",
+ "ORG": {
+  "name": "Công ty TNHH Du lịch Trí Việt Phát",
+  "TAX_CODE": "3730276888",
+  "PHONE": "+842386347821",
+  "ADDRESS": "K204/20 Võ Văn Kiệt, phường Sơn Trà, TP. Đà Nẵng"
+ },
+ "LOOKALIKES": {
+  "ref_id": "DH2026415300"
+ },
+ "notes": [
+  "The persona's part in this scene: Thai, man in motorbike accident.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

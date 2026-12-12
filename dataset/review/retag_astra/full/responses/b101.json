@@ -1,0 +1,86 @@
+{
+ "records": [
+  {
+   "key": "r0798",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0799",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0800",
+   "pii": [
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "092196915234",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "5234",
+     "occurrence": 3,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0801",
+   "pii": [
+    {
+     "labels": [
+      "TAX_CODE"
+     ],
+     "surface": "8976.224.575",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "5188.7910",
+     "occurrence": null,
+     "form": "split",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "6518.59",
+     "occurrence": null,
+     "form": "split",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "trang.nguyen at yahoo dot com dot vn",
+     "occurrence": null,
+     "form": "obfuscated",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  }
+ ]
+}

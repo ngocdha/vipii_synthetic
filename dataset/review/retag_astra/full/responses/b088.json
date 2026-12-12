@@ -1,0 +1,444 @@
+{
+ "records": [
+  {
+   "key": "r0677",
+   "pii": [
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "khanh.le@outlook.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "14/03/1971",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "4764 9495 8000 1754",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 894 902 798",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID",
+      "TAX_CODE"
+     ],
+     "surface": "089071902074",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "card_expiry",
+     "surface": "01/29",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r0678",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "08/01/2009",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "HEALTH_INSURANCE"
+     ],
+     "surface": "HS4010123456789",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": false
+    },
+    {
+     "labels": [
+      "HEALTH_INSURANCE"
+     ],
+     "surface": "HS4969635669152",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "18/08/1988",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "HEALTH_INSURANCE"
+     ],
+     "surface": "GD4969617564639",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0679",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0680",
+   "pii": [
+    {
+     "labels": [
+      "TAX_CODE"
+     ],
+     "surface": "8906 059 134",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "baodo80@gmail.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "TAX_CODE"
+     ],
+     "surface": "0502 682 934",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "org",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0681",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0682",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0683",
+   "pii": [
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "001.099.012.345",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": false
+    },
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "42.130.66.144",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "040.072.384.963",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "api_key",
+     "surface": "nvk-Vo2D7QoViwnFAKLKzean64gUr9hrrrIwZMDbDgHU",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r0684",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 866 098 079",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0685",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "01/04/2005",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PASSPORT"
+     ],
+     "surface": "P2079113",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID",
+      "SOCIAL_INSURANCE"
+     ],
+     "surface": "092.205.845.033",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "08/12/2003",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PASSPORT"
+     ],
+     "surface": "E562378O3",
+     "occurrence": null,
+     "form": "obfuscated",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "SOCIAL_INSURANCE"
+     ],
+     "surface": "4075.384.916",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0686",
+   "pii": [
+    {
+     "labels": [
+      "OLD_NATIONAL_ID"
+     ],
+     "surface": "190.127.469",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "001.151.106.816",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "ngo chấm uyen chấm 51 a còng gmail chấm com",
+     "occurrence": null,
+     "form": "obfuscated",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0687",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0364.406.950",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0688",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 966 181 328",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "84341828857",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "password",
+     "surface": "thanks_3742",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r0689",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0690",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "25/04/1965",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0762962228",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "9704153028279278",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "970415******9278",
+     "occurrence": null,
+     "form": "masked",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "không bảy sáu hai, chín sáu hai, hai hai tám",
+     "occurrence": null,
+     "form": "obfuscated",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  }
+ ]
+}

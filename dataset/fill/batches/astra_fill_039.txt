@@ -1,0 +1,144 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8546042446, 8930181375. TAX_CODE, company: 3190493564, 3623348506. CARD_NUMBER: 9704268242901448 (domestic), 4302643981979994 (Visa).
+
+### Item ac-fill-dev-000218
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000218",
+ "fmt": "json",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial",
+  "split"
+ ],
+ "labels_required": [
+  "PASSPORT",
+  "EMAIL",
+  "CARD_NUMBER"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "secrets_required": [
+  "cvv"
+ ],
+ "scenario": "Khách đặt vé máy bay quốc tế trên trang đại lý, nhập họ tên, số hộ chiếu, ngày hết hạn hộ chiếu, ngày sinh, email nhận vé rồi thanh toán bằng thẻ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00656", "name": "Nguyễn Thị Giang", "gender": "female", "birth_year": 1985, "birth_province_code": "079", "carrier": "vietnamobile", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000218",
+ "PASSPORT": "P5546861",
+ "EMAIL": "tgiang.nguyen@yahoo.com.vn",
+ "CARD_NUMBER": "4855530658434190",
+ "LOOKALIKES": {
+  "ref_id": "TK2026965542"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Khương Ngọc Thành",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1993-12-19",
+   "PASSPORT": "E35548729",
+   "EMAIL": "thanhkhuong93@gmail.com",
+   "CARD_NUMBER": "9704168853483738",
+   "bank": "ACB"
+  }
+ ],
+ "SECRETS": {
+  "cvv": "726"
+ },
+ "notes": [
+  "The persona's part in this scene: the traveller booking the ticket.",
+  "CARD_NUMBER is an international Visa card.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-dev-000220
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000220",
+ "fmt": "llm_output",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "amount",
+  "product_code"
+ ],
+ "scenario": "Nhân viên kinh doanh dán hợp đồng thuê bao doanh nghiệp vào trợ lý AI, nhờ trích danh sách SIM, người sử dụng và chức danh thành bảng"
+}
+Persona (use it exactly):
+{"persona_id": "p-00402", "name": "Đoàn Văn Khánh", "gender": "male", "birth_year": 1977, "birth_province_code": "089", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000220",
+ "TAX_CODE": "089077785626",
+ "LOOKALIKES": {
+  "amount": "5.300.000 VND",
+  "product_code": "KM614"
+ },
+ "notes": [
+  "The persona's part in this scene: employee in corporate SIM list.",
+  "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+ ]
+}
+
+### Item ac-fill-dev-000222
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000222",
+ "fmt": "support_ticket",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date",
+  "product_code"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "PHONE"
+ ],
+ "scenario": "Log lỗi của phần mềm quản lý hồ sơ khi tải tệp PDF quá dung lượng, chỉ có mã lỗi, tên module và thời gian, không có dữ liệu người dùng",
+ "disclosed_example": true
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "DH2026140442", "non_dob_date": "06/12/2026", "product_code": "MX837N", "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "091217878920", "how": "as an order or contract number (mã đơn, số hợp đồng), written bare, never as anyone's own identifier"}, {"shape": "PHONE", "kind": "ref_id", "value": "0906203366", "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"}], "notes": ["Include 1-2 format-example or sample-data PII-shaped values tagged disclosed: false (no disclosed PII).", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

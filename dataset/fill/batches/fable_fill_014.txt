@@ -1,0 +1,126 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8247990442, 8888378368. TAX_CODE, company: 3783854765, 4059023124. CARD_NUMBER: 9704375836829768 (domestic), 4104844288041948 (Visa).
+
+### Item ac-fill-dev-000177
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000177",
+ "fmt": "json",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Nhà trường lập danh sách thu BHYT học sinh đầu năm, gồm họ tên, ngày sinh, mã thẻ BHYT, mã học sinh và lớp"
+}
+Persona (use it exactly):
+{"persona_id": "p-01754", "name": "Trần Tiến Hồng Vỹ", "gender": "male", "birth_year": 2011, "birth_province_code": "040", "carrier": "viettel", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000177",
+ "HEALTH_INSURANCE": "HS4868640349428",
+ "LOOKALIKES": {
+  "non_dob_date": "19/10/2026",
+  "ref_id": "HD2026417713"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "DATE_OF_BIRTH",
+   "kind": "non_dob_date",
+   "value": "24/02/2023",
+   "how": "as a date beside the word 'sinh viên' that is not a birth date (enrolment, graduation, a deadline)"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: pupil on insurance list."
+ ]
+}
+
+### Item ac-fill-dev-000181
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000181",
+ "fmt": "support_ticket",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "HEALTH_INSURANCE",
+  "HEALTH",
+  "DATE_OF_BIRTH",
+  "SOCIAL_INSURANCE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "PASSPORT"
+ ],
+ "scenario": "Nhân viên xin nghỉ ốm dài ngày vì phẫu thuật, đính kèm giấy ra viện, nhập mã số BHXH để công ty làm hồ sơ chế độ ốm đau",
+ "disclosed_example": true
+}
+Persona (use it exactly):
+{"persona_id": "p-00348", "name": "Huỳnh Văn Tâm", "gender": "male", "birth_year": 1992, "birth_province_code": "025", "carrier": "mobifone", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000181",
+ "HEALTH_INSURANCE": "DN4797988767078",
+ "DATE_OF_BIRTH": "1992-01-14",
+ "SOCIAL_INSURANCE": "7988767078",
+ "ORG": {
+  "name": "Công ty TNHH MTV Thiết bị Y tế Nhật Tân Phong",
+  "TAX_CODE": "3541270048",
+  "PHONE": "+842834935034",
+  "ADDRESS": "143/14/17 Hoàng Văn Thụ, phường Đức Nhuận, TP. Hồ Chí Minh"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "03/04/2026",
+  "ref_id": "HD2026242887"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "PASSPORT",
+   "kind": "product_code",
+   "value": "MX5811271",
+   "how": "as a booking or voucher code (mã đặt chỗ, mã voucher), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: employee on sick leave.",
+  "Write these yourself, fitting the scenario: HEALTH.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true."
+ ]
+}

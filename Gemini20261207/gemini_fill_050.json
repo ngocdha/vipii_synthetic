@@ -1,0 +1,71 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-testood-000152",
+      "persona_id": "p-00553",
+      "tagged_text": "form đổi tên hợp đồng điện\nngày nộp: ⟦NEG:non_dob_date|10/02/2026⟧\nchủ mới: ⟦PERSON|nguyễn thị lý⟧\nsố căn cước công dân / số điện thoại: ⟦NATIONAL_ID#a|o48l64.o28.4l5⟧/⟦PHONE|0792 542 624⟧\nchủ cũ: ⟦PERSON|nguyễn văn vinh⟧\nsố điện thoại: ⟦PHONE|0760.931.118⟧\nghi chú: đã gửi file scan giấy tờ nhà, mã khách hàng và chứng minh nhân dân cũ update sau.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "obfuscated",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "048164028415"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-testood-000159",
+      "persona_id": "p-00819",
+      "tagged_text": "Dưới đây là tóm tắt các điểm khác biệt chính giữa hai bản tường trình thuộc hồ sơ bồi thường mã ⟦NEG:ref_id|DH2026615308⟧:\n\n1. Thông tin người khai:\n- Bà ⟦PERSON|Phạm Thị Linh⟧ ghi rõ Đ/c: ⟦ADDRESS|số 103 đường Lê Lợi, phường Đông Hà, tỉnh Quảng Trị⟧.\n- Ông ⟦PERSON|Nguyễn Văn Phú⟧ chỉ nêu đang di chuyển qua địa bàn ⟦NEG:place_name|Quảng Trị⟧, bỏ trống địa chỉ. Cả hai bản đều thiếu BKS và GPLX.\n\n2. Vị trí va chạm:\n- Bà ⟦PERSON|Linh⟧ gửi vị trí định vị tại tọa độ ⟦LOCATION|16.8162, 107.1005⟧, khẳng định đi đúng làn hướng vào ⟦NEG:place_name|Huế⟧.\n- Ông ⟦PERSON|Phú⟧ không cung cấp tọa độ, chỉ tả gần ngã tư và cho rằng xe kia chuyển làn gấp.\n\n3. Thương tích:\n- Bà ⟦PERSON|Linh⟧ khai báo bị ⟦HEALTH|chấn thương phần mềm vai phải⟧, còn ông ⟦PERSON|Phú⟧ không kê khai thương tích.\n\nBạn nên yêu cầu bổ sung BKS, GPLX và biên bản hiện trường để đối chiếu thêm.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-testood-000162",
+      "persona_id": "p-01694",
+      "tagged_text": "chào e ⟦PERSON|trần thanh thạch⟧ nha, chị là ⟦PERSON|phạm thu hương⟧ bên phòng hành chính của ⟦ORGANIZATION|công ty cổ phần thương mại minh phát⟧ nè. mừng e chính thức nhận việc vị trí ⟦JOB_TITLE|nhân viên kinh doanh⟧ từ ngayf ⟦NEG:non_dob_date|16/10/2026⟧ nha. chị đã lập xong hồ sơ nội bộ theo sn e là ⟦DATE_OF_BIRTH|14/05/2005⟧ rồi đó, thẻ nhân viên của e nè ⟦OTHER_ID|nv26048⟧ còn tài khoản của e nè ⟦USERNAME|bethach05⟧. công ty tạm gắn hộp thư của e nè ⟦EMAIL#a|thach chấm tran a còng gmail chấm com⟧ (chị gõ chữ ra cho hệ thống khoong tự ẩn đường dẫn nha) để nhận lịch họp. mã pin chấm công của e nè ⟦SECRET:pin|3512⟧, còn mật khẩu đăng nhập lần đầu chị dán nguyên văn để e gõ cho dduowcj: ⟦SECRET:password|MjFBHCSwLb!7⟧ (nhớ giữ đúng chữ hoa thường). vào hệ thống xong nhớ đổi liền sang ⟦NEG:placeholder|<mật khẩu mới>⟧ cho bảo mật nha ⟦PERSON|thạch⟧, có vướng gì cứ nhắn lại chị nhé.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "obfuscated",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "thach.tran@gmail.com"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-testood-000165",
+      "persona_id": "p-00806",
+      "tagged_text": "check cọc ⟦NEG:amount|873k⟧ hđ ⟦NEG:ref_id|031221963354⟧ nha, ⟦PERSON|nguyễn mạnh anh⟧, số e ⟦PHONE#a|o945.289.6ll⟧, ⟦ADDRESS|ap hoa my, xa thanh quoi, huyen my xuyen, tinh soc trang⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "obfuscated",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84945289611"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-testood-000168",
+      "persona_id": "p-01703",
+      "tagged_text": "Mã phiếu hỗ trợ: ⟦NEG:ref_id|HD2026173237⟧\nĐơn vị tiếp nhận: ⟦NEG:provider_org|Công ty Cổ phần Nước sạch Lai Châu⟧\nKhách hàng: ⟦PERSON|Nguyễn Thanh Mỹ⟧\nSĐT: ⟦PHONE|+84 961 680 496⟧\nĐ/c: ⟦ADDRESS|261 Điện Biên Phủ, phường Đông Phong, thành phố Lai Châu, tỉnh Lai Châu⟧\nMKH: ⟦OTHER_ID|PH41260856186⟧\nĐ/c hộp thư: ⟦EMAIL#a|mytnguyen1993 a còng yahoo chấm com chấm vn⟧\n\nNội dung:\nAnh chị ơi kiểm tra giúp em hóa đơn tiền nước tháng này với ạ, tự dưng tăng gấp ba bình thường luôn nè. Em có đính kèm ảnh hóa đơn ghi rõ tên, địa chỉ, mã danh bạ và số hợp đồng ⟦NEG:ref_id|0879576916⟧ rồi nha. Cả tháng nay em bận đi công tác cho ⟦ORGANIZATION|Công ty TNHH Nhựa Đông Á Phát⟧ nên nhà đóng cửa suốt, chắc đồng hồ nước bị lỗi rồi đó ạ. Nhờ bên mình cử thợ qua xem sớm giúp em nhé, ban ngày em vắng thì anh ⟦PERSON|Trần Quốc Bảo⟧ ra mở cửa giùm ạ. Có kết quả nhắn cho em ⟦PERSON|Mỹ⟧ biết với nha, em cảm ơn ạ!",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "obfuscated",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "mytnguyen1993@yahoo.com.vn"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

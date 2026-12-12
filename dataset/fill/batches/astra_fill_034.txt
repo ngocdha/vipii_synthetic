@@ -1,0 +1,145 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8352279647, 8656784634. TAX_CODE, company: 4086677937, 0540836367. CARD_NUMBER: 9704182816097543 (domestic), 4819158941160086 (Visa).
+
+### Item ac-fill-dev-000188
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000188",
+ "fmt": "multi_turn",
+ "domain": "healthcare",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OLD_NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "provider_org"
+ ],
+ "scenario": "Người nhà đưa cụ bà đi khám, nhân viên quầy tiếp đón nhập thẻ BHYT để đăng ký đúng tuyến và hỏi thêm căn cước, địa chỉ thường trú"
+}
+Persona (use it exactly):
+{"persona_id": "p-00617", "name": "Đỗ Thị Hậu", "gender": "female", "birth_year": 1947, "birth_province_code": "036", "carrier": "mobifone", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000188",
+ "OLD_NATIONAL_ID": "301995820",
+ "notes": [
+  "The persona's part in this scene: elderly woman patient."
+ ]
+}
+
+### Item ac-fill-dev-000190
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000190",
+ "fmt": "chat_turn",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline"
+ ],
+ "secrets_required": [
+  "pin"
+ ],
+ "confusables_required": [
+  "OLD_NATIONAL_ID",
+  "PHONE"
+ ],
+ "scenario": "Ban quản lý chung cư nhắn nhóm cư dân mã PIN mới của cửa phòng sinh hoạt chung, kèm lịch vệ sinh khu vực trong tuần"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "17/06/2026", "hotline": "1900341613", "SECRETS": {"pin": "231011"}, "CONFUSABLES": [{"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "219780057", "how": "as an internal file number (số hồ sơ), written bare, never as anyone's own identifier"}, {"shape": "PHONE", "kind": "ref_id", "value": "0386471315", "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"}], "notes": ["Keep this message very brief (10-25 words), like a real quick chat or SMS.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000192
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000192",
+ "fmt": "multi_turn",
+ "domain": "education",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE",
+  "PERSON",
+  "PHONE",
+  "DATE_OF_BIRTH",
+  "SOCIAL_INSURANCE"
+ ],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Phụ huynh nhắn cô chủ nhiệm mã số BHXH và mã thẻ BHYT của con để nhà trường gia hạn BHYT học sinh, kèm họ tên và ngày sinh của bé"
+}
+Persona (use it exactly):
+{"persona_id": "p-01436", "name": "Vũ Thị Nga", "gender": "female", "birth_year": 2015, "birth_province_code": "001"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000192",
+ "HEALTH_INSURANCE": "HS4010137657204",
+ "DATE_OF_BIRTH": "2015-09-03",
+ "SOCIAL_INSURANCE": "0137657204",
+ "LOOKALIKES": {
+  "amount": "613.000đ",
+  "non_dob_date": "03/09/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "parent",
+   "name": "Vũ Văn Lợi",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1977-12-11",
+   "HEALTH_INSURANCE": "DN4010136796705",
+   "PHONE": "+84376712416",
+   "SOCIAL_INSURANCE": "0136796705"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "044224072528",
+   "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the pupil whose health insurance card is renewed.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+  "The persona is 11 years old and has no PHONE of their own: use the parent's."
+ ]
+}

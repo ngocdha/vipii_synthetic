@@ -1,0 +1,100 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8730117728, 8875522631. TAX_CODE, company: 0576396776, 3794138756. CARD_NUMBER: 9704167013736589 (domestic), 4286127612844041 (Visa).
+
+### Item ac-topup2-dev-000001
+Card:
+{
+ "axis_card_id": "ac-topup2-dev-000001",
+ "fmt": "sms_zalo",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date",
+  "hotline",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE",
+  "HEALTH_INSURANCE",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Thông báo của công ty điện lực về lịch cắt điện luân phiên để sửa chữa lưới điện trong khu vực, gửi qua tin nhắn, email và đăng trên trang tin"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "21/12/2026", "hotline": "18005919", "CONFUSABLES": [{"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "NK5187604651180", "how": "as a product, lot or serial code in a stock list (mã hàng, số lô, số seri), written bare, never as anyone's own identifier"}, {"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "SP5417744359513", "how": "as a product, lot or serial code in a stock list (mã hàng, số lô, số seri), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "99P6835", "how": "as a parking bay, locker or ticket code (mã ô đỗ, mã tủ, mã vé), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-topup2-dev-000002
+Card:
+{
+ "axis_card_id": "ac-topup2-dev-000002",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "product_code",
+  "amount",
+  "placeholder"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE",
+  "HEALTH_INSURANCE",
+  "TAX_CODE"
+ ],
+ "scenario": "Chủ cửa hàng nhờ trợ lý AI dịch đoạn mô tả sản phẩm gối ngủ sang tiếng Anh, nội dung chỉ có tính năng và chất liệu"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "GOI048-A", "amount": "12.900.000 VND", "CONFUSABLES": [{"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "DV5012952775981", "how": "as a shipping or waybill code (mã vận đơn), written bare, never as anyone's own identifier"}, {"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "GH4995501621575", "how": "as a product, lot or serial code in a stock list (mã hàng, số lô, số seri), written bare, never as anyone's own identifier"}, {"shape": "TAX_CODE", "kind": "ref_id", "value": "5149766937", "how": "as a record or application number (số hồ sơ, mã hồ sơ), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-topup2-dev-000003
+Card:
+{
+ "axis_card_id": "ac-topup2-dev-000003",
+ "fmt": "email",
+ "domain": "education",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE",
+  "HEALTH_INSURANCE",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Thông báo lịch nghỉ hè và lịch tựu trường gửi toàn trường qua email và tin nhắn, không nêu tên học sinh nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "23/01/2026", "hotline": "18000068", "CONFUSABLES": [{"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "NK2940134324631", "how": "as a product, lot or serial code in a stock list (mã hàng, số lô, số seri), written bare, never as anyone's own identifier"}, {"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "GH2267404053255", "how": "as a product, lot or serial code in a stock list (mã hàng, số lô, số seri), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "46V21605", "how": "as a parking bay, locker or ticket code (mã ô đỗ, mã tủ, mã vé), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

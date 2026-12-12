@@ -1,0 +1,107 @@
+{
+ "records": [
+  {
+   "key": "r0018",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0019",
+   "pii": [
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "38778361728705",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 372 820 223",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0020",
+   "pii": [
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "113.15.93.77",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "5167.4799.8810.7086",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "5167.4799",
+     "occurrence": 2,
+     "form": "split",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "8810.7086",
+     "occurrence": 2,
+     "form": "split",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "7086",
+     "occurrence": 3,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "card_expiry",
+     "surface": "11/28",
+     "occurrence": null
+    },
+    {
+     "kind": "cvv",
+     "surface": "859",
+     "occurrence": null
+    },
+    {
+     "kind": "otp",
+     "surface": "49908605",
+     "occurrence": null
+    }
+   ]
+  }
+ ]
+}

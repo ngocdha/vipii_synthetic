@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000212",
+      "persona_id": "p-01236",
+      "tagged_text": "HO VA TEN,SO HO CHIEU,NGAY SINH,MA THE BAO HIEM Y TE,THANH PHO TRAO DOI,LE PHI DU KIEN,NOI DUNG DE NGHI\n⟦PERSON|TRAN VAN NHAT QUY⟧,⟦PASSPORT|B2643740⟧,⟦DATE_OF_BIRTH|11/02/2007⟧,⟦HEALTH_INSURANCE|SV4969649206433⟧,⟦NEG:place_name|Osaka⟧,⟦NEG:amount|671.000d⟧,\"De nghi sinh vien doi chieu so ho chieu va ngay sinh tren phieu voi ho chieu goc, sau do gui lai phieu da xac nhan de Phong Hop tac quoc te lap ho so xin thi thuc cho hoc ky trao doi. Vui long kiem tra ca ma the bao hiem y te de nha truong lam thu tuc gia han the trong thoi gian sinh vien vang mat.\"",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000214",
+      "persona_id": "p-01146",
+      "tagged_text": "Phieu ho tro: ⟦NEG:ref_id|HD2026680134⟧\nDữ liệu đã gửi: ⟦LICENSE_PLATE|92-D9 126.00⟧ / ⟦DRIVER_LICENSE#a|4911 **** 7021⟧\nNội dung: Tôi đã điền thông tin định danh và nộp phạt qua cổng dịch vụ công. Kính đề nghị hướng dẫn thủ tục nhận lại giấy phép lái xe đang bị tạm giữ.\n⟦PERSON|Ton Ngoc Hue⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "491169397021"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000216",
+      "persona_id": null,
+      "tagged_text": "hey evening crew, the safe pin is ⟦SECRET:pin|3361⟧. use the register password from the handover note, it hasn't changed. when you close out the shift for ⟦NEG:non_dob_date|07/02/2026⟧, check that cash and card sales add up to ⟦NEG:amount|12,900,000 vnd⟧. leave the float in the drawer and bag the rest of the cash for the safe. also, that missing delivery turned up, so please attach waybill ⟦NEG:ref_id|0705879740⟧ to case ⟦NEG:ref_id|011195486410⟧ on the service portal before you log out. thanks!",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

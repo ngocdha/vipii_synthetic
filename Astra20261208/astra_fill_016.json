@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000080",
+      "persona_id": "p-00594",
+      "tagged_text": "{\"Yêu cầu\":\"Vui lòng kiểm tra sai sót về thuế trong dòng dữ liệu trích từ file Excel. Cột số tài khoản đã được lược bỏ.\",\"Kỳ lương\":\"⟦NEG:name_as_word|quý⟧ IV\",\"Họ và tên\":\"⟦PERSON|Dương Chí Quý⟧\",\"Mã số thuế\":\"⟦NATIONAL_ID+TAX_CODE|060-093-011-862⟧\",\"Mã số bảo hiểm xã hội\":\"⟦SOCIAL_INSURANCE|119-459-6991⟧\",\"Tổng lương trước thuế\":\"⟦FINANCIAL_INFO|58.740.000 đồng⟧\"}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000082",
+      "persona_id": "p-01884",
+      "tagged_text": "{\"Ket qua lap dat\":\"Da lap xong duong truyen. Khach da thu ket noi tai nha.\",\"Khach hang\":\"⟦PERSON|Vu Van Phu⟧\",\"Ngay hoan thanh\":\"⟦NEG:non_dob_date|28/07/2026⟧\",\"So se-ri ONT\":\"⟦DEVICE_ID|HWTC8B5C3E72⟧\",\"Dia chi MAC cua modem\":\"⟦DEVICE_ID|A4:7B:9D:38:C6:52⟧\",\"Dia chi IP duoc cap\":\"⟦IP_ADDRESS|123.174.221.205⟧\",\"Ten dang nhap PPPoE\":\"⟦USERNAME|phu_sg65⟧\",\"Mat khau PPPoE\":\"⟦SECRET:password|binhyen.4593⟧\"}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000084",
+      "persona_id": "p-01392",
+      "tagged_text": "Phiếu ⟦NEG:ref_id|DH2026661171⟧ | Cuộc gọi vào tổng đài ⟦NEG:hotline|1800652734⟧ | Báo mất thẻ\nLời khách: Chị ơi, e là ⟦PERSON|Huỳnh Thanh Cúc⟧, e sn ⟦DATE_OF_BIRTH|20/05/1999⟧, số e nè ⟦PHONE|+84 327 633 741⟧. I lost my debit card on the way home. E còn ảnh chụp thẻ, dãy trên mặt trước nè ⟦CARD_NUMBER|9704 2299 9590 0920⟧, hạn ⟦SECRET:card_expiry|03/30⟧. Trong tài khoản e còn gần ⟦FINANCIAL_INFO|8 triệu⟧ nên e khoong dám chờ, chị khóa ngay giúp e với ạ. Please email me at ⟦EMAIL|tcuc.huynh@yahoo.com⟧ once it’s blocked.\nGhi chú cuộc gọi: Đã dặn khách không cần đọc PIN nhưng khách vẫn đọc ⟦SECRET:pin|9445⟧.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8438111043, 8402631835. TAX_CODE, company: 3584505914, 0163682038. CARD_NUMBER: 9704322773169469 (domestic), 4544031730666963 (Visa).
+
+### Item ac-fill-test-000299
+Card:
+{
+ "axis_card_id": "ac-fill-test-000299",
+ "fmt": "multi_turn",
+ "domain": "gov",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "dashed",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PASSPORT",
+  "PHONE",
+  "DATE_OF_BIRTH",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "hotline",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Người dân hỏi cán bộ qua chat cách làm hộ chiếu mới vì hộ chiếu cũ sắp hết hạn, đọc số hộ chiếu cũ, số căn cước và ngày sinh để cán bộ kiểm tra"
+}
+Persona (use it exactly):
+{"persona_id": "p-00328", "name": "Tôn Kim Linh", "gender": "female", "birth_year": 2007, "birth_province_code": "079", "carrier": "mobifone", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000299",
+ "PASSPORT": "P1026621",
+ "PHONE": "+84709956594",
+ "DATE_OF_BIRTH": "2007-05-27",
+ "NATIONAL_ID": "079307851489",
+ "LOOKALIKES": {
+  "hotline": "19004308",
+  "non_dob_date": "09/03/2026"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "DATE_OF_BIRTH",
+   "kind": "non_dob_date",
+   "value": "09/02/2022",
+   "how": "as the issue date (ngày cấp) of the PASSPORT document, right after its number"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: citizen renewing passport."
+ ]
+}
+
+### Item ac-fill-test-000308
+Card:
+{
+ "axis_card_id": "ac-fill-test-000308",
+ "fmt": "support_ticket",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PERSON",
+  "PHONE",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "amount",
+  "ref_id"
+ ],
+ "secrets_required": [
+  "cvv",
+  "card_expiry"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Chị bị kẻ giả danh nhân viên ngân hàng dụ đọc số thẻ, ngày hết hạn, mã CVV và mã OTP, nay nhắn tổng đài xin khóa thẻ và tra soát giao dịch"
+}
+Persona (use it exactly):
+{"persona_id": "p-01474", "name": "Nguyễn Tuyết Thúy", "gender": "female", "birth_year": 1976, "birth_province_code": "031", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000308",
+ "CARD_NUMBER": "9704074857042118",
+ "PHONE": "+84397520555",
+ "EMAIL": "nguyen.thuy.76@icloud.com",
+ "LOOKALIKES": {
+  "amount": "450k",
+  "ref_id": "GD2026158221"
+ },
+ "SECRETS": {
+  "cvv": "941",
+  "card_expiry": "02/29"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0825063569",
+   "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the woman who was tricked."
+ ]
+}

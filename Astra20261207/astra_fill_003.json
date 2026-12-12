@@ -1,0 +1,28 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-testood-000003",
+      "persona_id": "p-00682",
+      "tagged_text": "chị ơi, em là ⟦PERSON|bùi văn vinh⟧, em nghỉ từ ⟦NEG:non_dob_date|23/07/2026⟧ rồi ạ. chị xem giúp em bên mình chốt sổ chưa nhé, em đang gom giấy tờ làm hồ sơ trợ cấp thất nghiệp. mã số bảo hiểm xã hội của em giờ là số định danh cá nhân, bốn số cuối là ⟦NATIONAL_ID+SOCIAL_INSURANCE#a|2957⟧. em gửi kèm biên lai chuyển trả ⟦NEG:amount|1.100.000 vnd⟧ tiền tạm ứng rồi, còn số tài khoản em gửi riêng sau nhé. khi nào chốt xong chị báo giúp em qua địa chỉ thư điện tử cá nhân ⟦EMAIL#b|vinh chấm bv a còng cokhiminhlong chấm com chấm vn⟧ với ạ",
+      "attrs": [
+        {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "030074912957"},
+        {"ref": "b", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "vinh.bv@cokhiminhlong.com.vn"}
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-testood-000004",
+      "persona_id": "p-00256",
+      "tagged_text": "import logging\n\nlog = logging.getLogger(\"HIS.giam_dinh\")\nnoi_nhan = \"⟦NEG:provider_org|Bao hiem xa hoi Viet Nam⟧\"\nma_yc = \"⟦NEG:ref_id|YC2026268187⟧\"\n\n# Cac luot kham duoi day thuoc cung mot lan gui du lieu len cong giam dinh.\nluot_bi_tu_choi = [\n    {\"MaBN\": \"⟦OTHER_ID|BN60990643⟧\", \"HoTen\": \"⟦PERSON|Duong Thi Dieu⟧\", \"BHYT\": \"⟦HEALTH_INSURANCE|DN4797915713260⟧\", \"TenDN\": \"⟦USERNAME|duongdieu.1982⟧\", \"Email\": \"⟦EMAIL|dieutduong1982@gmail.com⟧\"},\n    {\"MaBN\": \"⟦OTHER_ID|BN84275316⟧\", \"HoTen\": \"⟦PERSON|Nguyen Kieu Sen⟧\", \"BHYT\": \"⟦HEALTH_INSURANCE|GD4010152649308⟧\", \"TenDN\": \"⟦USERNAME|sen.nguyen03⟧\", \"Email\": \"⟦EMAIL|sennguyen04@yahoo.com⟧\"},\n    {\"MaBN\": \"⟦OTHER_ID|BN59268347⟧\", \"HoTen\": \"⟦PERSON|Pham Van Thuan⟧\", \"BHYT\": \"⟦HEALTH_INSURANCE|HC4686889764698⟧\", \"TenDN\": \"⟦USERNAME|thuan.pham14⟧\", \"Email\": \"⟦EMAIL|thuanvpham1966@gmail.com⟧\"},\n]\n\n# Ghi rieng tung luot de bo phan tiep nhan doi chieu voi ho so goc truoc khi gui lai.\nfor luot in luot_bi_tu_choi:\n    log.error(\"Dong bo that bai: thong tin the khong khop tai thoi diem tiep nhan\", extra={\"YC\": ma_yc, \"noi_nhan\": noi_nhan, **luot})",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-testood-000007",
+      "persona_id": "p-00635",
+      "tagged_text": "Phiếu tiếp NHẬN — Bồi thường TNDS\nĐã nhận biên bản tai nạn xe máy tại ⟦NEG:place_name|Thái Bình⟧.\nSupporting docurnent  |  page 02\n⟦DRIVER_LICENSE|010 145 717 545⟧\nMã sản phẩm: ⟦NEG:product_code|LH1521442⟧\nThe original was returned after scanning.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

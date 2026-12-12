@@ -1,0 +1,48 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8190200288, 8599990733. TAX_CODE, company: 4018488339, 3763294240. CARD_NUMBER: 9704182662599741 (domestic), 4085520612146941 (Visa).
+
+### Item ac-fill-test-000479
+Card:
+{
+ "axis_card_id": "ac-fill-test-000479",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "name_as_word",
+  "amount"
+ ],
+ "scenario": "Chủ shop online dán bảng khách hàng vào trợ lý AI nhờ chuẩn hóa số điện thoại, địa chỉ; có khách tên Hoa và cột ghi hoa hồng cộng tác viên, nick Facebook"
+}
+Persona (use it exactly):
+{"persona_id": "p-01101", "name": "Trương Thị Hoa", "gender": "female", "birth_year": 1965, "birth_province_code": "046", "carrier": "wintel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000479",
+ "PHONE": "+84558563900",
+ "ADDRESS": "tổ 18, 164 Đống Đa, phường Thuận Hóa, TP. Huế",
+ "LOOKALIKES": {
+  "amount": "840.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: Hoa, online shop customer."
+ ]
+}

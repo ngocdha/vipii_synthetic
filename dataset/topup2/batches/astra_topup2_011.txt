@@ -1,0 +1,193 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8516013857, 8774840839. TAX_CODE, company: 0542474715, 3584394418. CARD_NUMBER: 9704439065740334 (domestic), 4668626544136036 (Visa).
+
+### Item ac-topup2-test-000010
+Card:
+{
+ "axis_card_id": "ac-topup2-test-000010",
+ "fmt": "log",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "IP_ADDRESS",
+  "NATIONAL_ID",
+  "PHONE",
+  "USERNAME",
+  "OTHER_ID",
+  "BIOMETRIC",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Kiểm toán nội bộ phát hiện một nhân viên bán SIM dùng ảnh khuôn mặt và giấy tờ của người khác để kích hoạt hàng loạt, xuất danh sách nghi vấn"
+}
+Persona (use it exactly):
+{"persona_id": "p-00083", "name": "Trịnh Thị Gia Tươi", "gender": "female", "birth_year": 1992, "birth_province_code": "079", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-topup2-test-000010",
+ "IP_ADDRESS": "116.231.181.245",
+ "NATIONAL_ID": "079192627725",
+ "PHONE": "+84989507232",
+ "USERNAME": "tuoi_dn92",
+ "OTHER_ID": {
+  "kind": "mã khách hàng",
+  "value": "KH040532559"
+ },
+ "EMAIL": "tuoi.trinh@icloud.com",
+ "LOOKALIKES": {
+  "non_dob_date": "23/05/2026",
+  "ref_id": "YC2026621605"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trương Trọng Khải",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1983-03-02",
+   "IP_ADDRESS": "27.167.162.252",
+   "NATIONAL_ID": "079083972493",
+   "PHONE": "+84395656975",
+   "USERNAME": "khai8304",
+   "EMAIL": "khai.truong@gmail.com"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: person whose ID was misused.",
+  "Write these yourself, fitting the scenario: BIOMETRIC.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-topup2-test-000011
+Card:
+{
+ "axis_card_id": "ac-topup2-test-000011",
+ "fmt": "support_ticket",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "IP_ADDRESS"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE"
+ ],
+ "scenario": "Log hệ thống LMS ghi nhiều lần đăng nhập sai của một tài khoản sinh viên, có tên đăng nhập, mã sinh viên, địa chỉ IP và mã thiết bị"
+}
+Persona (use it exactly):
+{"persona_id": "p-01648", "name": "Ngô Minh Dung", "gender": "female", "birth_year": 2003, "birth_province_code": "091", "carrier": "gmobile", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-topup2-test-000011",
+ "IP_ADDRESS": "171.16.236.14",
+ "LOOKALIKES": {
+  "ref_id": "TK2026487959"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "HEALTH_INSURANCE",
+   "kind": "product_code",
+   "value": "GH4362053120891",
+   "how": "as a stock, lot, serial, shipping or record code this situation really holds (mã hàng, số lô, số seri, mã vận đơn, mã hồ sơ), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: student LMS account holder.",
+  "Make the CONFUSABLES codes part of what this message is about, each in a role this situation really has; do not set them apart as text pasted, attached or sent by mistake, or as lines to ignore."
+ ]
+}
+
+### Item ac-topup2-test-000012
+Card:
+{
+ "axis_card_id": "ac-topup2-test-000012",
+ "fmt": "table_csv",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "USERNAME",
+  "IP_ADDRESS",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "placeholder"
+ ],
+ "scenario": "Kiểm toán nội bộ rà log và phát hiện nhân viên tra cứu số dư của khách không thuộc phần việc của mình, xuất danh sách truy cập"
+}
+Persona (use it exactly):
+{"persona_id": "p-01731", "name": "Huỳnh Minh Trang", "gender": "female", "birth_year": 1954, "birth_province_code": "031", "carrier": "mobifone", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-topup2-test-000012",
+ "USERNAME": "trang.huynh46",
+ "IP_ADDRESS": "113.169.52.16",
+ "BANK_ACCOUNT": "53000804536820",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Phan Chí Long",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1975-12-20",
+   "USERNAME": "phanlong.1975",
+   "IP_ADDRESS": "171.93.28.104",
+   "BANK_ACCOUNT": "0756076354626",
+   "bank": "Vietcombank"
+  },
+  {
+   "relation": "other",
+   "name": "Quách Văn Hào",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1984-05-10",
+   "USERNAME": "hao_hn84",
+   "IP_ADDRESS": "115.57.99.78",
+   "BANK_ACCOUNT": "4317621414",
+   "bank": "VPBank"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: customer whose balance was looked up.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

@@ -1,0 +1,357 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8437072024, 8512121724. TAX_CODE, company: 3542828293, 4051331007. CARD_NUMBER: 9704374827475475 (domestic), 4729361104504830 (Visa).
+
+### Item ac-fill-test-000158
+Card:
+{
+ "axis_card_id": "ac-fill-test-000158",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial",
+  "masked"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE",
+  "SOCIAL_INSURANCE"
+ ],
+ "negatives_required": [
+  "hotline"
+ ],
+ "scenario": "Người dân phản ánh ứng dụng định danh điện tử không hiển thị thẻ BHYT khi đi khám, gửi kèm số định danh, mã số BHXH, mã thẻ BHYT và ảnh chụp màn hình lỗi"
+}
+Persona (use it exactly):
+{"persona_id": "p-01920", "name": "Trần Gia Hoa", "gender": "female", "birth_year": 1993, "birth_province_code": "058", "carrier": "vinaphone", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000158",
+ "HEALTH_INSURANCE": "DN4424229345324",
+ "SOCIAL_INSURANCE": "4229345324",
+ "LOOKALIKES": {
+  "hotline": "18006124"
+ },
+ "notes": [
+  "The persona's part in this scene: the citizen reporting the problem."
+ ]
+}
+
+### Item ac-fill-test-000161
+Card:
+{
+ "axis_card_id": "ac-fill-test-000161",
+ "fmt": "llm_output",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "LICENSE_PLATE",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Luật sư soạn đơn khiếu nại quyết định tạm giữ giấy phép lái xe cho thân chủ, nêu số giấy phép, biển số xe, số biên bản vi phạm và địa chỉ thân chủ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00690", "name": "Phạm Thị Yên", "gender": "female", "birth_year": 1956, "birth_province_code": "040", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000161",
+ "DRIVER_LICENSE": "401269228443",
+ "LICENSE_PLATE": "37C-061.37",
+ "LOOKALIKES": {
+  "non_dob_date": "24/11/2026",
+  "ref_id": "GD2026319640"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "095215574484",
+   "how": "as an order or contract number (mã đơn, số hợp đồng), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the lawyer's client."
+ ]
+}
+
+### Item ac-fill-test-000164
+Card:
+{
+ "axis_card_id": "ac-fill-test-000164",
+ "fmt": "json",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "placeholder",
+  "amount"
+ ],
+ "secrets_required": [
+  "api_key"
+ ],
+ "confusables_required": [
+  "LICENSE_PLATE",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Dòng log lỗi API báo timeout khi gọi dịch vụ tra cứu tỷ giá, kèm mã lỗi và thời gian, không chứa dữ liệu người dùng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "HD2026160435", "amount": "298k", "SECRETS": {"api_key": "tmx_prod_DVBwIPK5YvMcoSnI8cWzR34UEBK8QZBx"}, "CONFUSABLES": [{"shape": "LICENSE_PLATE", "kind": "product_code", "value": "25T35382", "how": "as a warehouse, shelf or part code (mã kho, mã linh kiện), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "9413876459946811", "how": "as a waybill number (mã vận đơn), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000165
+Card:
+{
+ "axis_card_id": "ac-fill-test-000165",
+ "fmt": "email",
+ "domain": "legal",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "LICENSE_PLATE",
+  "FINANCIAL_INFO",
+  "DRIVER_LICENSE"
+ ],
+ "negatives_required": [
+  "place_name",
+  "ref_id"
+ ],
+ "scenario": "Biên bản vụ tai nạn giao thông ở phường Thái Bình, tỉnh Hưng Yên ghi nạn nhân tên Thái bị thương, biển số xe, giấy phép lái xe, thẻ BHYT và số tiền bồi thường"
+}
+Persona (use it exactly):
+{"persona_id": "p-00301", "name": "Phạm Văn Thái", "gender": "male", "birth_year": 1958, "birth_province_code": "036", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000165",
+ "LICENSE_PLATE": "54E-257.23",
+ "DRIVER_LICENSE": "790203802294",
+ "LOOKALIKES": {
+  "ref_id": "YC2026902747"
+ },
+ "notes": [
+  "The persona's part in this scene: Thai, accident victim.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO."
+ ]
+}
+
+### Item ac-fill-test-000171
+Card:
+{
+ "axis_card_id": "ac-fill-test-000171",
+ "fmt": "chat_turn",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "secrets_required": [
+  "password"
+ ],
+ "confusables_required": [
+  "OLD_NATIONAL_ID",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Chủ khu trọ dán thông báo mật khẩu wifi mới của từng tầng, kèm lịch thu tiền điện nước tháng này"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "256.000đ", "non_dob_date": "28/11/2026", "SECRETS": {"password": "xinchao_072354"}, "CONFUSABLES": [{"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "177353327", "how": "as a receipt or form number (số phiếu, số biên lai), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "8994756410628655", "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"}], "notes": ["Keep this message very brief (10-25 words), like a real quick chat or SMS.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000174
+Card:
+{
+ "axis_card_id": "ac-fill-test-000174",
+ "fmt": "support_ticket",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "mixed",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "NATIONAL_ID",
+  "IP_ADDRESS",
+  "PERSON",
+  "EMAIL",
+  "USERNAME"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "secrets_required": [
+  "api_key"
+ ],
+ "scenario": "Kỹ sư vận hành xem log API tra cứu thông tin cư trú báo lỗi 500, log chứa số định danh công dân được tra, tài khoản cán bộ và địa chỉ IP nội bộ",
+ "disclosed_example": true
+}
+Persona (use it exactly):
+{"persona_id": "p-00172", "name": "Ngô Khánh Thơ", "gender": "female", "birth_year": 2006, "birth_province_code": "054", "carrier": "viettel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000174",
+ "NATIONAL_ID": "054306214971",
+ "IP_ADDRESS": "42.123.8.105",
+ "EMAIL": "thoo06@vnn.vn",
+ "USERNAME": "tho_hn06",
+ "LOOKALIKES": {
+  "non_dob_date": "13/06/2026",
+  "ref_id": "DH2026428268"
+ },
+ "SECRETS": {
+  "api_key": "nvk-EBjdXKR7Oop691qE5nYUe0if"
+ },
+ "notes": [
+  "The persona's part in this scene: citizen looked up in residence API.",
+  "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true."
+ ]
+}
+
+### Item ac-fill-test-000177
+Card:
+{
+ "axis_card_id": "ac-fill-test-000177",
+ "fmt": "multi_turn",
+ "domain": "realestate_utilities",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "LICENSE_PLATE"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Người thuê trọ nhắn chủ nhà gửi ảnh căn cước để làm hợp đồng thuê, kèm số điện thoại và biển số xe máy để đăng ký chỗ gửi xe trong khu trọ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01798", "name": "Bùi Thị Thêu", "gender": "female", "birth_year": 2008, "birth_province_code": "079", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000177",
+ "LICENSE_PLATE": "51-C1 958.79",
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0886428132",
+   "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: tenant of a boarding house."
+ ]
+}
+
+### Item ac-fill-test-000180
+Card:
+{
+ "axis_card_id": "ac-fill-test-000180",
+ "fmt": "sms_zalo",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "placeholder",
+  "product_code"
+ ],
+ "secrets_required": [
+  "pin",
+  "password"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "PASSPORT"
+ ],
+ "scenario": "Thông báo nội bộ gửi các phòng ban mật khẩu wifi dành cho khách và mã PIN dùng máy in chung, áp dụng từ đầu tháng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "15/04/2026", "product_code": "SP260", "SECRETS": {"pin": "5726", "password": "camon_223902"}, "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "079317147427", "how": "as an order or contract number (mã đơn, số hợp đồng), written bare, never as anyone's own identifier"}, {"shape": "PASSPORT", "kind": "product_code", "value": "N64681288", "how": "as a booking or voucher code (mã đặt chỗ, mã voucher), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

@@ -1,0 +1,280 @@
+{
+ "records": [
+  {
+   "key": "r171",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0395.268.797",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "9704 0598 5510 5538",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "card_expiry",
+     "surface": "11/30",
+     "occurrence": null
+    },
+    {
+     "kind": "cvv",
+     "surface": "382",
+     "occurrence": null
+    },
+    {
+     "kind": "otp",
+     "surface": "502458",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r172",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r173",
+   "pii": [
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "079 088 190 289",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r174",
+   "pii": [
+    {
+     "labels": [
+      "TAX_CODE"
+     ],
+     "surface": "8174595215",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r175",
+   "pii": [],
+   "secrets": [
+    {
+     "kind": "api_key",
+     "surface": "dpk_LGDGE6iU2nHB7hzuXrn6PMizfQhjrKMX4HgfLjae",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r176",
+   "pii": [
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "092.094.200.952",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r177",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r178",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "21/11/1986",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "HEALTH_INSURANCE"
+     ],
+     "surface": "DN4121276004950",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "tr***.phan@hotmail.com",
+     "occurrence": null,
+     "form": "masked",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r179",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "1961",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DRIVER_LICENSE"
+     ],
+     "surface": "960-166-921-215",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "LICENSE_PLATE"
+     ],
+     "surface": "69-V6-745.74",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r180",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r181",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 341 834 62o",
+     "occurrence": null,
+     "form": "obfuscated",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r182",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 555 289 556",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r183",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "21/11/1954",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "OLD_NATIONAL_ID"
+     ],
+     "surface": "256275617",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "001054844213",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "001084***654",
+     "occurrence": null,
+     "form": "masked",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r184",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r185",
+   "pii": [],
+   "secrets": []
+  }
+ ]
+}

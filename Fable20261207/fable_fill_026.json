@@ -1,0 +1,60 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-test-000254",
+    "persona_id": null,
+    "tagged_text": "Phiếu hỗ trợ nội bộ: webhook thanh toán bị từ chối, sai chữ ký\nMọi người kiểm tra giups em nhé. GD ⟦NEG:ref_id|DH2026862882⟧ (⟦NEG:amount|287k⟧) lúc 09:14 ⟦NEG:non_dob_date|05/04/2026⟧ trả lỗi 401 sai chữ ký. Khóa bí mật đang cấu hình: ⟦SECRET:api_key|tmx_prod_a2yEadK1CPnW9iGzPukbcUUuhmfO6Gc0⟧, khoong ai đổi từ hôm ký hợp đồng ⟦NEG:non_dob_date|15/08/2018⟧. Mã hồ sơ đối soát: ⟦NEG:ref_id|086041199713⟧ ạ.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000274",
+    "persona_id": "p-01065",
+    "tagged_text": "Dạ cho e hỏi thủ tục cấp lại hộ chiếu vs ạ\nE là ⟦PERSON|Bùi Hải Sen⟧ sn ⟦DATE_OF_BIRTH|17/09/1996⟧, hc cũ ⟦PASSPORT|E04302976⟧ làm năm 2016 còn ghi cm 9 số ⟦OLD_NATIONAL_ID|314042258⟧ á\nGiờ e xài căn cước r, có cần giấy j thêm hok ạ\nE tính ⟦NEG:non_dob_date|05/02/2026⟧ lên nộp đc k ạ",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000277",
+    "persona_id": null,
+    "tagged_text": "cả nhà ơi wifi đổi mk r nha, tầng 1 vs 2 xài mk mới ⟦SECRET:password|wifi.554945⟧, tầng 3 mai đổi sau. điện nc tháng này cô thu ⟦NEG:non_dob_date|12/03/2026⟧, ai ck thì ghi mã tham chiếu ⟦NEG:ref_id|8322595420729283⟧ giùm cô. phòng 204 tháng này ⟦NEG:amount|489.000đ⟧ nè. biên nhận tạm trú cô nộp r, số ⟦NEG:ref_id|011199822279⟧.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000280",
+    "persona_id": "p-01042",
+    "tagged_text": "2026-11-18 08:41:07 INFO [cskh-chat] ma_yc=⟦NEG:ref_id|TK2026359695⟧ ip=⟦IP_ADDRESS|27.39.236.84⟧ sdt=⟦PHONE|+84875247554⟧\n2026-11-18 08:41:52 INFO KH nhắn: \"Tôi ⟦PERSON|Lê Văn Khoa⟧, SĐT/CCCD ⟦PHONE|0875.247.554⟧/⟦NATIONAL_ID|040062429173⟧, không kích hoạt được Smart OTP, PIN vừa đặt ⟦SECRET:pin|777068⟧, OTP nhận được ⟦SECRET:otp|338200⟧\"\n2026-11-18 08:42:03 WARN KH lộ PIN/OTP trong tin nhắn, đã nhắc đổi PIN",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000283",
+    "persona_id": "p-01201",
+    "tagged_text": "em ơi anh gửi ảnh căn cước 2 mặt rồi đó, em check xem rõ chưa để làm hợp đồng thuê nhé. con wave đỏ ⟦LICENSE_PLATE|29b-305.40⟧ em đăng ký giúp anh một chỗ gửi trong khu trọ, anh hay đi làm về muộn nên cho anh xin chỗ gần cổng. phi gui xe thang nay anh chuyen cung tien phong luon nha. a anh co order cai tu vai tren mang, ma don ⟦NEG:ref_id|0902331681⟧, mai ho ship toi tro em nhan giup anh voi. tủ hết ⟦NEG:amount|575.000đ⟧ anh trả trước rồi nên em chỉ cần ký nhận thôi. còn liên lạc thì em cứ gọi số zalo này, thứ 6 anh đi ⟦NEG:place_name|đà nẵng⟧ mấy hôm nhưng vẫn nghe máy bình thường.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000286",
+    "persona_id": "p-00198",
+    "tagged_text": "Subject: Hợp đồng thuê căn hộ ký ⟦NEG:non_dob_date|22/05/2024⟧\n\nChào anh ⟦PERSON|Tài⟧,\nEm gửi lại file hợp đồng, anh check giúp dòng bên cho thuê: ⟦PERSON|Trần Văn Tài⟧, ⟦TAX_CODE|8909.749.263⟧. Phần em anh mới ghi đuôi ⟦TAX_CODE#a|3869⟧, em đã bổ sung đủ. Phí quản lý ⟦NEG:amount|833k⟧ em chuyển vào ⟦NEG:name_as_word|tài khoản⟧ anh.\nTrân trọng,\n⟦PERSON|Nguyễn Đình Lộc⟧",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "8202303869"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000289",
+    "persona_id": "p-00954",
+    "tagged_text": "Ticket #⟦NEG:ref_id|LMS-48213⟧ - Khong dang nhap duoc LMS\nNguoi gui: ⟦PERSON|Nguyen Ha Diep⟧ (sv ⟦ORGANIZATION|DH Thang Long⟧)\n\nAd oi cuu e voi a. Tu sang ⟦NEG:non_dob_date|21/04/2026⟧ e dang nhap LMS toan bao sai, nhap may lan lien la bi khoa luon. Nick e la ⟦USERNAME|diepnguyen_02⟧, ma sv cua e ne ⟦OTHER_ID|18643778⟧, mail e dang ky ⟦EMAIL|nguyen.diep.02@gmail.com⟧. Mk e van go dung ⟦SECRET:password|Phuongnam_38⟧ ma no cu bao sai, e bam quen mat khau thi co ma ⟦SECRET:otp|510177⟧ gui ve mail nhung nhap vao cung ko dc. E coi lich su thay ghi may lan dang nhap sai tu ⟦IP_ADDRESS|113.26.163.187⟧, dung la mang nha e, con may la dt e do, so may ⟦DEVICE_ID|865481680682636⟧. Ad mo khoa giup e som nha, toi nay e phai nop bai roi a. E cam on ad nhieu.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000292",
+    "persona_id": "p-01421",
+    "tagged_text": "⟦PERSON|Định⟧: chị ơi sổ bh e chưa đc chốt hả, I changed company từ t10 r mà\nHR: send chị full name vs số đi e\n⟦PERSON|Định⟧: ⟦PERSON|Lâm Văn Quang Định⟧, ⟦SOCIAL_INSURANCE|5148 279 360⟧ nha\nHR: noted. ⟦NEG:non_dob_date|04/11/2025⟧ chị bận sinh hoạt công đoàn, after that chị check, urgent thì call ⟦NEG:hotline|1900764949⟧ nhé",
+    "attrs": [],
+    "persona": null
+  }
+]}

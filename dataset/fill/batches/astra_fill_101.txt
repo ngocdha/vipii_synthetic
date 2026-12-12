@@ -1,0 +1,84 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8157047593, 8454128894. TAX_CODE, company: 0402447574, 3544051252. CARD_NUMBER: 9704187603623120 (domestic), 4585798515539827 (Visa).
+
+### Item ac-fill-test-000484
+Card:
+{
+ "axis_card_id": "ac-fill-test-000484",
+ "fmt": "support_ticket",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "EMAIL",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "secrets_required": [
+  "api_key"
+ ],
+ "scenario": "Cán bộ công nghệ thông tin gửi email đề nghị đơn vị phần mềm cấp lại khóa API kết nối cổng dịch vụ công, ghi họ tên, số điện thoại và khóa cũ cần thu hồi"
+}
+Persona (use it exactly):
+{"persona_id": "p-01699", "name": "Dương Ngọc Mỹ", "gender": "female", "birth_year": 1979, "birth_province_code": "079", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000484",
+ "EMAIL": "myy79@gmail.com",
+ "PHONE": "+84363445202",
+ "LOOKALIKES": {
+  "ref_id": "TK2026936478"
+ },
+ "SECRETS": {
+  "api_key": "zlx_YC5nMcB26b1QlSzip41E1iZ7bXni9p7S"
+ },
+ "notes": [
+  "The persona's part in this scene: the IT officer."
+ ]
+}
+
+### Item ac-fill-test-000487
+Card:
+{
+ "axis_card_id": "ac-fill-test-000487",
+ "fmt": "form",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "ref_id",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "OLD_NATIONAL_ID",
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Mẫu tờ khai thay đổi thông tin cư trú còn để trống các ô, chỉ in sẵn tên các mục cần điền và hướng dẫn ghi, dùng để phát cho người dân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "GD2026682541", "non_dob_date": "27/01/2026", "CONFUSABLES": [{"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "151774503", "how": "as a receipt or form number (số phiếu, số biên lai), written bare, never as anyone's own identifier"}, {"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "11/06/2026", "how": "as the date of a meeting or activity beside the word 'sinh hoạt' (sinh hoạt chi bộ, sinh hoạt tổ dân phố)"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

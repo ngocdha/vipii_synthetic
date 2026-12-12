@@ -1,0 +1,266 @@
+{
+ "records": [
+  {
+   "key": "r0572",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0573",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 922.032.125",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0574",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0575",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 360 145 820",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "116.5.73.249",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 900 000 001",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": false
+    },
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "10.0.0.15",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": false
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0576",
+   "pii": [
+    {
+     "labels": [
+      "TAX_CODE"
+     ],
+     "surface": "3622.357.699",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "org",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "TAX_CODE"
+     ],
+     "surface": "8496.189.497",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0577",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0578",
+   "pii": [
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "dao.nuong.87@gmail.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "11/12/1987",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "074 187 591 037",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "OLD_NATIONAL_ID"
+     ],
+     "surface": "136.763.292",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "074087758604",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "OLD_NATIONAL_ID"
+     ],
+     "surface": "295-702-662",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "phuc.nguyen63@outlook.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0579",
+   "pii": [
+    {
+     "labels": [
+      "LICENSE_PLATE"
+     ],
+     "surface": "865.10",
+     "occurrence": 1,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "LICENSE_PLATE"
+     ],
+     "surface": "49-P2 865.10",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DRIVER_LICENSE"
+     ],
+     "surface": "6801.****.6585",
+     "occurrence": null,
+     "form": "masked",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0580",
+   "pii": [
+    {
+     "labels": [
+      "PASSPORT"
+     ],
+     "surface": "M80237149",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0379.649.249",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0581",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "l0/O2/l973",
+     "occurrence": null,
+     "form": "obfuscated",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0582",
+   "pii": [],
+   "secrets": []
+  }
+ ]
+}

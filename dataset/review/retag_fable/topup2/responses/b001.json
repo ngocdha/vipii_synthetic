@@ -1,0 +1,277 @@
+{
+ "records": [
+  {
+   "key": "r001",
+   "pii": [
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "192.0.2.87",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": false
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r002",
+   "pii": [
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "27.167.162.252",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "079192627725",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0989.507.232",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "tuoi.trinh@icloud.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "116.231.181.245",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r003",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r004",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r005",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "26/04/1979",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 565 092 094",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "9704037662894072",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "cvv",
+     "surface": "947",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r006",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r007",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r008",
+   "pii": [
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "171.93.28.104",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "5300******6820",
+     "occurrence": null,
+     "form": "masked",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r009",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r010",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "08/07/1980",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "9704 4148 6573 0553",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "0553",
+     "occurrence": 2,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r011",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r012",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r013",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r014",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r015",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r016",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r017",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r018",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r019",
+   "pii": [],
+   "secrets": [
+    {
+     "kind": "pin",
+     "surface": "866374",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r020",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r021",
+   "pii": [
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "113.114.218.69",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000466",
+      "persona_id": "p-01718",
+      "tagged_text": "Ma luu tru,Co quan cap phieu,Loai tai lieu,Ngay cap,So chung minh nhan dan,Tinh trang ly lich,Trang thai scan,Ten file,Ghi chu kiem tra\n⟦NEG:ref_id|LLTP-2026-0418⟧,⟦NEG:provider_org|So Tu phap tinh An Giang⟧,Ban scan phieu ly lich tu phap so 1,⟦NEG:non_dob_date|11/07/2026⟧,⟦OLD_NATIONAL_ID|379-682-039⟧,Khong co an tich,Hoan tat,lltp_0418_ban_chinh.pdf,Da kiem tra chat luong file va doi chieu so chung minh nhan dan cu\n⟦NEG:ref_id|LLTP-2026-0418-P1⟧,So Tu phap tinh An Giang,To khai yeu cau cap phieu,⟦NEG:non_dob_date|08/07/2026⟧,Khong ghi nhan,Dang luu tru,Hoan tat,lltp_0418_to_khai.pdf,Ban sao luu dong bo he thong backup noi bo\n⟦NEG:ref_id|LLTP-2026-0418-P2⟧,So Tu phap tinh An Giang,Bien lai thu le phi cap phieu,08/07/2026,Khong ghi nhan,Da nop du,Hoan tat,lltp_0418_bien_lai.pdf,Da duyet upload len kho du lieu so\n⟦NEG:ref_id|LLTP-2026-0418-P3⟧,So Tu phap tinh An Giang,Phieu kiem tra ket qua xac minh,⟦NEG:non_dob_date|10/07/2026⟧,Khong ghi nhan,Khong co an tich,Hoan tat,lltp_0418_xac_minh.pdf,Xac nhan tinh trang ho so hop le truoc khi tra ket qua",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000469",
+      "persona_id": null,
+      "tagged_text": "Sự khác biệt cốt lõi giữa INNER JOIN và LEFT JOIN nằm ở cách giữ lại các dòng dữ liệu khi không có giá trị khớp giữa hai bảng:\n\n- INNER JOIN chỉ trả về những dòng có dữ liệu khớp ở cả hai bảng. Ví dụ khi ghép bảng `don_hang` (gồm các cột `ma_don`, `so_phieu`, `ngay_lap`, `ma_san_pham`) với bảng `san_pham` theo cột `ma_san_pham`, một dòng mang mã đơn ⟦NEG:ref_id|TK2026800273⟧, số phiếu ⟦NEG:ref_id|156644843⟧ lập ngày ⟦NEG:non_dob_date|05/01/2021⟧ với mã sản phẩm ⟦NEG:product_code|ST310⟧ sẽ chỉ xuất hiện nếu mã ⟦NEG:product_code|ST310⟧ có mặt trong bảng `san_pham`.\n\n- LEFT JOIN giữ lại toàn bộ các dòng của bảng bên trái (`don_hang`), kể cả khi bảng bên phải không có dòng tương ứng. Nếu `ma_san_pham` chưa tồn tại trong `san_pham`, kết quả vẫn giữ nguyên dòng đơn hàng và để trống các cột lấy từ bảng bên phải.\n\nCú pháp tổng quát để bạn thử trên cơ sở dữ liệu:\nSELECT ⟦NEG:placeholder|<danh_sách_cột>⟧ FROM don_hang LEFT JOIN san_pham ON ⟦NEG:placeholder|<điều_kiện_ghép>⟧;\n\nBạn có thể thay phần ⟦NEG:placeholder|<điều_kiện_ghép>⟧ bằng `don_hang.ma_san_pham = san_pham.ma_san_pham` để đối chiếu trực tiếp hai kết quả.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000471",
+      "persona_id": "p-00002",
+      "tagged_text": "Dưới đây là bản tổng hợp phiếu kết quả khám sức khỏe tổng quát đã được chuẩn hóa thông tin để bạn kiểm tra trước khi chuyển sang bản dịch tiếng Hàn:\n\nCơ sở khám chữa bệnh: ⟦NEG:provider_org|Bệnh viện Đa khoa Hoàn Mỹ Sài Gòn⟧\nMã phiếu khám: ⟦NEG:ref_id|DH2026011274⟧\nHọ và tên bệnh nhân: ⟦PERSON|Park Min-seo⟧\nNgày sinh: ⟦DATE_OF_BIRTH|04/08/1981⟧\nQuốc tịch: ⟦NATIONALITY|Hàn Quốc⟧\nSố hộ chiếu: ⟦PASSPORT|M83914549⟧, ngày cấp ⟦NEG:non_dob_date|18/08/2022⟧\n\nKết luận chuyên môn:\nBệnh nhân ⟦PERSON|Park Min-seo⟧ được chẩn đoán ⟦HEALTH|viêm niêm mạc dạ dày mạn tính mức độ nhẹ⟧. Bác sĩ khuyến nghị duy trì chế độ ăn uống thanh đạm, hạn chế đồ ăn cay nóng, tránh bỏ bữa và sắp xếp tái khám định kỳ sau sáu tháng.\n\nBạn vui lòng đối chiếu lại toàn bộ thông tin hành chính trên phiếu. Nếu đã chính xác, hãy cho tôi biết để tiếp tục xuất bản dịch tiếng Hàn hoàn chỉnh gửi cho bệnh nhân.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000474",
+      "persona_id": "p-01553",
+      "tagged_text": "tiêu đề: hợp đồng thuê căn hộ ⟦NEG:ref_id|dh2026413933⟧\n\nchào cháu ⟦PERSON|võ văn hào⟧, chú gửi mã số thuế của chú là ⟦TAX_CODE|8354150173⟧ cho hợp đồng ký ngày ⟦NEG:non_dob_date|10/06/2021⟧ nha. mã số thuế của cháu ⟦TAX_CODE|8444226204⟧ đúng rồi, tiền cọc gặp bàn sau dduowcj khoong.\n\nchú ⟦PERSON|hồ văn nhật⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000477",
+      "persona_id": "p-00941",
+      "tagged_text": "Gian hang oi, e dat ao khoac ⟦NEG:name_as_word|mua thu⟧ nhung nhan sai mau, so bien nhan ⟦NEG:ref_id|084069579912⟧ a.\nE la ⟦PERSON|Tran Hoai Thu⟧, doi giup e nha.\nAlo so nay ne ⟦PHONE|+84 567 727 814⟧, gui ve ⟦ADDRESS|so 210 pho Da Nang, phuong Ngo Quyen, TP. Hai Phong⟧ nhe.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000480",
+      "persona_id": "p-00660",
+      "tagged_text": "{\n  \"Tiêu đề báo cáo\": \"Danh sách đơn hàng xuất từ hệ thống quản trị gian hàng để in phiếu giao\",\n  \"Ngày xuất dữ liệu\": \"⟦NEG:non_dob_date|14/05/2026⟧\",\n  \"Tổng số đơn hàng\": 2,\n  \"Danh sách đơn hàng\": [\n    {\n      \"Mã đơn hàng\": \"⟦NEG:ref_id|TK2026018245⟧\",\n      \"Mã sản phẩm\": \"⟦NEG:product_code|SP433⟧\",\n      \"Họ và tên người nhận\": \"⟦PERSON|Trần Trung⟧\",\n      \"Số điện thoại\": \"⟦PHONE|0324 354 422⟧\",\n      \"Địa chỉ giao hàng\": \"⟦ADDRESS|số 225 đường Tô Hiệu, phường Tô Hiệu, tỉnh Sơn La⟧\",\n      \"Tên tài khoản\": \"⟦USERNAME|trantrung.1974⟧\",\n      \"Địa chỉ thư điện tử\": \"⟦EMAIL|trung.tran@yahoo.com⟧\",\n      \"Trạng thái\": \"Chờ in phiếu giao hàng\"\n    },\n    {\n      \"Mã đơn hàng\": \"⟦NEG:ref_id|TK2026018246⟧\",\n      \"Mã sản phẩm\": \"⟦NEG:product_code|SP438⟧\",\n      \"Họ và tên người nhận\": \"⟦PERSON|Trần Đình Phúc Nguyên⟧\",\n      \"Số điện thoại\": \"⟦PHONE|0770 966 292⟧\",\n      \"Địa chỉ giao hàng\": \"⟦ADDRESS|30 Hải Thượng Lãn Ông, phường Thành Sen, tỉnh Hà Tĩnh⟧\",\n      \"Tên tài khoản\": \"⟦USERNAME|nguyen.tran85⟧\",\n      \"Địa chỉ thư điện tử\": \"⟦EMAIL|trandpnguyen24@yahoo.com.vn⟧\",\n      \"Trạng thái\": \"Chờ in phiếu giao hàng\"\n    }\n  ]\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000483",
+      "persona_id": "p-00815",
+      "tagged_text": "khách: shop ơi máy lọc giao ⟦NEG:place_name|hải phòng⟧ móp r, i sent pics, đổi đc hok, mk ⟦PERSON|huỳnh ngọc viết hải⟧ nè, sđt/mã kh ⟦PHONE|+84914028782⟧/⟦OTHER_ID|kh33102995⟧\nshop: we'll exchange it, confirm đ/c cũ ⟦ADDRESS|246 phan trung, phường bửu long, thành phố biên hòa, tỉnh đồng nai⟧ hay mới ⟦ADDRESS|246 phan trung, phường trấn biên, tỉnh đồng nai⟧ nha",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000489",
+      "persona_id": "p-00607",
+      "tagged_text": "[⟦NEG:non_dob_date|2026-06-18 09:14:22⟧] INFO customer_name=\"⟦PERSON|Nguyễn văn Thành⟧\" contract_no=⟦NEG:ref_id|0865206496⟧ note=\"ghi nhan cuoc goi trao doi voi khach hang ve so hop dong ⟦NEG:ref_id|0865206496⟧, thong nhat phuong an tra gop hang thang\"\n[⟦NEG:non_dob_date|2026-06-18 09:16:05⟧] INFO contract_no=⟦NEG:ref_id|0865206496⟧ note=\"khách hàng hiện đang sinh sống ở ⟦NEG:place_name|thành phố Huế⟧, bày tỏ thiện chí hợp tác và cam kết ⟦NEG:name_as_word|hoàn thành⟧ đầy đủ nghĩa vụ thanh toán theo lộ trình đã thỏa thuận\"\n[⟦NEG:non_dob_date|2026-06-18 09:18:40⟧] WARN contract_no=⟦NEG:ref_id|0865206496⟧ note=\"Chua ghi nhan so dien thoai nguoi than lam tham chieu trong cuoc goi nay, bo phan thu hoi no yeu cau bo sung thong tin vao ky lien he tiep theo\"\n[⟦NEG:non_dob_date|2026-06-18 09:20:11⟧] INFO contract_no=⟦NEG:ref_id|0865206496⟧ note=\"Đã lưu trữ biên bản cuộc gọi vào hồ sơ pháp lý và chuyển bộ phận kiểm soát xem xét phê duyệt lịch thanh toán mới\"",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

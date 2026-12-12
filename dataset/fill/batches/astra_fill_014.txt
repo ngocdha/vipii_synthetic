@@ -1,0 +1,185 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8496017748, 8382501867. TAX_CODE, company: 0433520584, 0499786546. CARD_NUMBER: 9704157312995192 (domestic), 4020161219209853 (Visa).
+
+### Item ac-fill-dev-000068
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000068",
+ "fmt": "multi_turn",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PASSPORT",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "secrets_required": [
+  "cvv",
+  "card_expiry"
+ ],
+ "scenario": "Khách gọi đặt phòng khách sạn ở nước ngoài, lễ tân đề nghị đọc số thẻ, ngày hết hạn và mã CVV để giữ phòng cùng số hộ chiếu để đăng ký lưu trú, rồi gửi email xác nhận"
+}
+Persona (use it exactly):
+{"persona_id": "p-01675", "name": "Nguyễn Thị Nhi", "gender": "female", "birth_year": 1971, "birth_province_code": "001", "carrier": "mobifone", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000068",
+ "CARD_NUMBER": "9704183347068490",
+ "PASSPORT": "E06403343",
+ "PHONE": "+84890254954",
+ "LOOKALIKES": {
+  "non_dob_date": "02/10/2026"
+ },
+ "SECRETS": {
+  "cvv": "245",
+  "card_expiry": "02/28"
+ },
+ "notes": [
+  "The persona's part in this scene: the guest booking the room."
+ ]
+}
+
+### Item ac-fill-dev-000070
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000070",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PASSPORT"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Nhân viên đi công tác nhờ trợ lý AI viết email gửi lãnh sự quán báo mất hộ chiếu, nêu số hộ chiếu cũ, nơi bị mất, chức danh, số điện thoại và email"
+}
+Persona (use it exactly):
+{"persona_id": "p-01471", "name": "Nguyễn Khánh Bích", "gender": "female", "birth_year": 2003, "birth_province_code": "038", "carrier": "vinaphone", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000070",
+ "PASSPORT": "B0165828",
+ "LOOKALIKES": {
+  "non_dob_date": "11/11/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: employee who lost passport.",
+  "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+ ]
+}
+
+### Item ac-fill-dev-000072
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000072",
+ "fmt": "log",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "split"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "IP_ADDRESS",
+  "USERNAME",
+  "PHONE",
+  "EMAIL",
+  "PERSON",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "hotline",
+  "ref_id"
+ ],
+ "secrets_required": [
+  "pin",
+  "card_expiry"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Khách gọi tổng đài báo mất thẻ ghi nợ, đọc số thẻ và ngày hết hạn để khóa thẻ, rồi đọc luôn cả mã PIN dù tổng đài viên dặn không cần"
+}
+Persona (use it exactly):
+{"persona_id": "p-01030", "name": "Trần Trọng Chiến", "gender": "male", "birth_year": 1992, "birth_province_code": "052", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000072",
+ "CARD_NUMBER": "9704371860120273",
+ "IP_ADDRESS": "113.29.66.16",
+ "USERNAME": "chien9280",
+ "PHONE": "+84358230004",
+ "EMAIL": "chien.tran03@gmail.com",
+ "DATE_OF_BIRTH": "1992-06-26",
+ "LOOKALIKES": {
+  "hotline": "19003814",
+  "ref_id": "HD2026376389"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Hồng Sen",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2004-11-10",
+   "CARD_NUMBER": "4080680514410384",
+   "IP_ADDRESS": "42.146.105.55",
+   "USERNAME": "sennguyen_04",
+   "PHONE": "+84557405060",
+   "EMAIL": "hsen.nguyen@gmail.com",
+   "card": "visa",
+   "bank": "HDBank"
+  }
+ ],
+ "SECRETS": {
+  "pin": "2607",
+  "card_expiry": "12/28"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0552115744",
+   "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the cardholder who lost the card.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

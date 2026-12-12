@@ -1,0 +1,171 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8601965286, 8588614046. TAX_CODE, company: 3774215681, 3155775774. CARD_NUMBER: 9704153785418366 (domestic), 4005507842843188 (Visa).
+
+### Item ac-fill-testood-000164
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000164",
+ "fmt": "ocr",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "provider_org",
+  "ref_id",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "OLD_NATIONAL_ID",
+  "NATIONAL_ID"
+ ],
+ "scenario": "Hướng dẫn quy trình nộp hồ sơ hưởng chế độ BHXH một lần trong tài liệu scan của công ty, chỉ nêu các bước và cơ quan tiếp nhận"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "HD2026110275", "non_dob_date": "05/01/2026", "CONFUSABLES": [{"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "341495514", "how": "as a receipt or form number (số phiếu, số biên lai), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "082217153199", "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-testood-000167
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000167",
+ "fmt": "chat_turn",
+ "domain": "insurance",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "OTHER_ID",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "name_as_word",
+  "amount"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Công ty gửi tin nhắn nhắc phí tới quý khách Quý, nêu họ tên, số hợp đồng, số tiền cần đóng và hạn đóng; khách trả lời bằng ảnh biên lai"
+}
+Persona (use it exactly):
+{"persona_id": "p-00923", "name": "Nguyễn Anh Quý", "gender": "male", "birth_year": 2006, "birth_province_code": "080", "carrier": "viettel", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000167",
+ "PHONE": "+84869266343",
+ "OTHER_ID": {
+  "kind": "mã bên mua bảo hiểm",
+  "value": "PH84534722"
+ },
+ "LOOKALIKES": {
+  "amount": "2.200.000 VND"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "DATE_OF_BIRTH",
+   "kind": "non_dob_date",
+   "value": "26/05/2022",
+   "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: Quy, insurance customer.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO."
+ ]
+}
+
+### Item ac-fill-testood-000170
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000170",
+ "fmt": "code",
+ "domain": "realestate_utilities",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "ADDRESS",
+  "PHONE",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "confusables_required": [
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Lập trình viên phần mềm quản lý tòa nhà viết đoạn SQL nạp dữ liệu mẫu cư dân và hợp đồng thuê để test, mỗi dòng có tên, số điện thoại, căn cước, email và mã căn hộ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00743", "name": "Đặng Thị Sương", "gender": "female", "birth_year": 1973, "birth_province_code": "012", "carrier": "mobifone", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000170",
+ "ADDRESS": "257 Nguyễn Văn Linh, phường Tân Phong, tỉnh Lai Châu",
+ "PHONE": "+84897846180",
+ "NATIONAL_ID": "012173757025",
+ "LOOKALIKES": {
+  "ref_id": "DH2026494495"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Phạm Văn Lộc",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1969-05-21",
+   "PHONE": "+84330859345",
+   "NATIONAL_ID": "080069968435",
+   "ADDRESS": "số nhà 56, ấp Chánh, xã An Ninh, tỉnh Tây Ninh"
+  },
+  {
+   "relation": "other",
+   "name": "Kim Quốc Đại",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1992-08-09",
+   "PHONE": "+84393614435",
+   "NATIONAL_ID": "052092607291",
+   "ADDRESS": "số 100 ngách 60/40 phố Hoàng Văn Thái, phường Thanh Xuân, Hà Nội"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "LICENSE_PLATE",
+   "kind": "product_code",
+   "value": "62X9551",
+   "how": "as a warehouse, shelf or part code (mã kho, mã linh kiện), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: sample resident record.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

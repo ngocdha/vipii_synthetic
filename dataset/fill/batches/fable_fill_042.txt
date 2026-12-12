@@ -1,0 +1,95 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8552827474, 8740865666. TAX_CODE, company: 4024992632, 0354484100. CARD_NUMBER: 9704410556883354 (domestic), 4280089605714787 (Visa).
+
+### Item ac-fill-test-000345
+Card:
+{
+ "axis_card_id": "ac-fill-test-000345",
+ "fmt": "table_csv",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH",
+  "PHONE"
+ ],
+ "scenario": "Bảng niêm yết phí công chứng và thù lao công chứng theo giá trị tài sản của một văn phòng công chứng, chỉ có mức phí và tên dịch vụ"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "205.000đ", "product_code": "GOI825N", "CONFUSABLES": [{"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "28/06/2018", "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"}, {"shape": "PHONE", "kind": "ref_id", "value": "0386284781", "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000377
+Card:
+{
+ "axis_card_id": "ac-fill-test-000377",
+ "fmt": "email",
+ "domain": "legal",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OLD_NATIONAL_ID",
+  "FINANCIAL_INFO",
+  "EMAIL",
+  "NATIONAL_ID",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "scenario": "Công chứng viên đối chiếu sổ tiết kiệm mở năm 2010 đứng tên số chứng minh nhân dân cũ của người mất với căn cước của các con để làm thủ tục thừa kế"
+}
+Persona (use it exactly):
+{"persona_id": "p-00436", "name": "Nguyễn Thị Trúc", "gender": "female", "birth_year": 1947, "birth_province_code": "082", "carrier": "viettel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000377",
+ "OLD_NATIONAL_ID": "172396595",
+ "EMAIL": "nguyen.truc.47@gmail.com",
+ "NATIONAL_ID": "082147338729",
+ "LOOKALIKES": {
+  "non_dob_date": "05/10/2026",
+  "amount": "36.100.000 VND"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "child",
+   "name": "Trần Thị Hoa",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1971-02-26",
+   "OLD_NATIONAL_ID": "228517993",
+   "EMAIL": "hoattran1971@gmail.com",
+   "NATIONAL_ID": "082171956183"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the deceased account holder.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

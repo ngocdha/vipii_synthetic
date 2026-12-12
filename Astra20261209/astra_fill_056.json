@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000041",
+      "persona_id": "p-00954",
+      "tagged_text": "mã phiếu: ⟦NEG:ref_id|dh2026040779⟧\ntiêu đề: lms báo sai mật khẩu liên tục\nnội dung: ngày ⟦NEG:non_dob_date|24/10/2026⟧ em chỉ nhập mk ⟦SECRET:password|bienxanh#99⟧ một lần trên máy tính mà khoong vào được ạ. trên điện thoại em vẫn xem được lịch sử. there are three failed logins a few seconds apart, all from the same device. em chép lại dòng cuối nhé: tk ⟦USERNAME|diepnguyen_02⟧, msv ⟦OTHER_ID|21493651⟧, ip ⟦IP_ADDRESS|113.26.163.187⟧, mac ⟦DEVICE_ID|b6:7d:39:c4:8a:51⟧. could you check if my account is locked? tối nay em còn bài phải nộp ạ.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000045",
+      "persona_id": "p-00489",
+      "tagged_text": "Toi la ⟦PERSON|Pham Kim Truc⟧. May ATM o ⟦NEG:place_name|Quang Ngai⟧ vua nuot the cua toi. So the/SDT: ⟦CARD_NUMBER|9704 4151 5469 7155⟧/⟦PHONE|+84 843 974 676⟧. Hom qua toi moi doi PIN sang ⟦SECRET:pin|6527⟧. Nho anh chi check giup xem toi can den quay nao de nhan lai the.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000048",
+      "persona_id": "p-00973",
+      "tagged_text": "khóa thẻ gấp giúp em với ạ, em là ⟦PERSON|nguyễn hải phương thanh⟧, số e nè ⟦PHONE|+84 360 807 818⟧\nngười gọi từ số ⟦PHONE|+84 768 325 941⟧ xưng là anh ⟦PERSON|khánh⟧ bên ngân hàng, còn nhắn em từ tài khoản ⟦USERNAME|khanh.dv47⟧. họ bảo muốn được miễn phí thường niên thì đọc số trên thẻ ⟦CARD_NUMBER|9704 0382 1075 8306⟧, hạn ⟦SECRET:card_expiry|10/27⟧ với ba số mặt sau ⟦SECRET:cvv|671⟧. em tưởng thật nên đọc cả mã vừa gửi về máy luôn ạ\ngiờ máy báo thẻ ⟦CARD_NUMBER#a|9704 **** **** 8306⟧ bị trừ ⟦NEG:amount|15.000đ⟧. em vừa gửi yêu cầu tra soát trên ứng dụng, mã là ⟦NEG:ref_id|yc2026701351⟧. anh chị khóa thẻ giúp em trước nha, em sợ họ còn trừ tiếp",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "9704038210758306"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

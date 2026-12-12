@@ -1,0 +1,215 @@
+{
+ "records": [
+  {
+   "key": "r0518",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "090-555-0199",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": false
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0519",
+   "pii": [
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "7125-0514-2147-79",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0520",
+   "pii": [
+    {
+     "labels": [
+      "SOCIAL_INSURANCE"
+     ],
+     "surface": "4041 906 585",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0521",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "16/10/1997",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0522",
+   "pii": [
+    {
+     "labels": [
+      "HEALTH_INSURANCE"
+     ],
+     "surface": "dn4797937163595",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0523",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 356 208 614",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0524",
+   "pii": [],
+   "secrets": [
+    {
+     "kind": "otp",
+     "surface": "739152",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r0525",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0526",
+   "pii": [
+    {
+     "labels": [
+      "DRIVER_LICENSE"
+     ],
+     "surface": "791 191 478 671",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "2331 8042 3269 8739",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0966 430 826",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0527",
+   "pii": [
+    {
+     "labels": [
+      "LICENSE_PLATE"
+     ],
+     "surface": "54E-257.23",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "DRIVER_LICENSE"
+     ],
+     "surface": "790203802294",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0528",
+   "pii": [],
+   "secrets": [
+    {
+     "kind": "otp",
+     "surface": "044440",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r0529",
+   "pii": [
+    {
+     "labels": [
+      "SOCIAL_INSURANCE"
+     ],
+     "surface": "8091 419 788",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "SOCIAL_INSURANCE"
+     ],
+     "surface": "8086 851 627",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  }
+ ]
+}

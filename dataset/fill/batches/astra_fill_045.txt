@@ -1,0 +1,127 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8612076578, 8234665942. TAX_CODE, company: 0230602457, 3727745089. CARD_NUMBER: 9704496795732668 (domestic), 4667976367906457 (Visa).
+
+### Item ac-fill-dev-000254
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000254",
+ "fmt": "json",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "provider_org",
+  "place_name"
+ ],
+ "confusables_required": [
+  "OLD_NATIONAL_ID",
+  "PHONE"
+ ],
+ "scenario": "Sàn thương mại công bố bảng phí vận chuyển theo khu vực và trọng lượng kiện hàng, không kèm thông tin khách nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "10.200.000 VND", "product_code": "GOI482-A", "CONFUSABLES": [{"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "071898407", "how": "as a customer or member number (mã khách hàng, mã hội viên), written bare, never as anyone's own identifier"}, {"shape": "PHONE", "kind": "ref_id", "value": "0771038332", "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000256
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000256",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "heavy",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PASSPORT",
+  "DATE_OF_BIRTH",
+  "NATIONALITY",
+  "ADDRESS",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "place_name",
+  "ref_id"
+ ],
+ "scenario": "Du học sinh nhờ trợ lý AI điền biểu mẫu xin visa, cung cấp số hộ chiếu, ngày sinh, quốc tịch, địa chỉ thường trú và email để tự động điền"
+}
+Persona (use it exactly):
+{"persona_id": "p-01107", "name": "Nguyễn Thế Khắc Vinh", "gender": "male", "birth_year": 2001, "birth_province_code": "089", "carrier": "viettel", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000256",
+ "PASSPORT": "P9411691",
+ "DATE_OF_BIRTH": "2001-10-24",
+ "NATIONALITY": "Việt Nam",
+ "ADDRESS": "số 72 đường Vườn Cam, phường Nùng Trí Cao, tỉnh Cao Bằng",
+ "EMAIL": "vinhnguyen01@gmail.com",
+ "LOOKALIKES": {
+  "ref_id": "HD2026898509"
+ },
+ "notes": [
+  "The persona's part in this scene: international student applying for visa."
+ ]
+}
+
+### Item ac-fill-dev-000258
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000258",
+ "fmt": "email",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Học viên vừa thi sát hạch đạt hạng B nhắn trung tâm hỏi bao giờ nhận được giấy phép lái xe, kèm số giấy phép tra cứu được trên mạng, họ tên và ngày sinh"
+}
+Persona (use it exactly):
+{"persona_id": "p-00089", "name": "Nguyễn Hoài", "gender": "female", "birth_year": 1995, "birth_province_code": "075", "carrier": "vinaphone", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000258",
+ "DRIVER_LICENSE": "751247724956",
+ "LOOKALIKES": {
+  "amount": "535.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: the learner who just passed the driving test."
+ ]
+}

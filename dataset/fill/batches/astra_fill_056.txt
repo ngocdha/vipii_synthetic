@@ -1,0 +1,158 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8074891637, 8619472556. TAX_CODE, company: 3520115429, 0444952561. CARD_NUMBER: 9704413891326329 (domestic), 4701775886465104 (Visa).
+
+### Item ac-fill-test-000041
+Card:
+{
+ "axis_card_id": "ac-fill-test-000041",
+ "fmt": "support_ticket",
+ "domain": "education",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "USERNAME",
+  "IP_ADDRESS",
+  "OTHER_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "secrets_required": [
+  "password"
+ ],
+ "scenario": "Log hệ thống LMS ghi nhiều lần đăng nhập sai của một tài khoản sinh viên, có tên đăng nhập, mã sinh viên, địa chỉ IP và mã thiết bị"
+}
+Persona (use it exactly):
+{"persona_id": "p-00954", "name": "Nguyễn Hà Diệp", "gender": "female", "birth_year": 2002, "birth_province_code": "001", "carrier": "mobifone", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000041",
+ "USERNAME": "diepnguyen_02",
+ "IP_ADDRESS": "113.26.163.187",
+ "OTHER_ID": {
+  "kind": "mã sinh viên",
+  "value": "21493651"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "24/10/2026",
+  "ref_id": "DH2026040779"
+ },
+ "SECRETS": {
+  "password": "bienxanh#99"
+ },
+ "notes": [
+  "The persona's part in this scene: student LMS account holder."
+ ]
+}
+
+### Item ac-fill-test-000045
+Card:
+{
+ "axis_card_id": "ac-fill-test-000045",
+ "fmt": "chat_turn",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "secrets_required": [
+  "pin"
+ ],
+ "scenario": "Khách nhắn tổng đài vì máy ATM nuốt thẻ, đọc số thẻ, số điện thoại và kể là đã đổi sang mã PIN mới hôm trước"
+}
+Persona (use it exactly):
+{"persona_id": "p-00489", "name": "Phạm Kim Trúc", "gender": "female", "birth_year": 1980, "birth_province_code": "051", "carrier": "vinaphone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000045",
+ "CARD_NUMBER": "9704415154697155",
+ "PHONE": "+84843974676",
+ "SECRETS": {
+  "pin": "6527"
+ },
+ "notes": [
+  "The persona's part in this scene: the customer whose card was swallowed."
+ ]
+}
+
+### Item ac-fill-test-000048
+Card:
+{
+ "axis_card_id": "ac-fill-test-000048",
+ "fmt": "sms_zalo",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PHONE",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "secrets_required": [
+  "cvv",
+  "card_expiry"
+ ],
+ "scenario": "Chị bị kẻ giả danh nhân viên ngân hàng dụ đọc số thẻ, ngày hết hạn, mã CVV và mã OTP, nay nhắn tổng đài xin khóa thẻ và tra soát giao dịch"
+}
+Persona (use it exactly):
+{"persona_id": "p-00973", "name": "Nguyễn Hải Phương Thanh", "gender": "female", "birth_year": 1997, "birth_province_code": "089", "carrier": "viettel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000048",
+ "CARD_NUMBER": "9704038210758306",
+ "PHONE": "+84360807818",
+ "LOOKALIKES": {
+  "ref_id": "YC2026701351",
+  "amount": "15.000đ"
+ },
+ "SECRETS": {
+  "cvv": "671",
+  "card_expiry": "10/27"
+ },
+ "notes": [
+  "The persona's part in this scene: the woman who was tricked."
+ ]
+}

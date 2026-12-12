@@ -1,0 +1,40 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000170",
+      "persona_id": null,
+      "tagged_text": "Tiêu đề: Đổi mã mở tủ hóa chất từ ⟦NEG:non_dob_date|05/01/2026⟧\n\nThầy cô bộ môn ơi, PIN mới của tủ ⟦NEG:product_code|SP387-A⟧ ở phòng thí nghiệm là ⟦SECRET:pin|0943⟧ nhé. Lấy hóa chất xong nhớ ghi sổ, khóa tủ và đừng đưa mã cho học sinh ạ.\n\nSố hồ sơ: ⟦NEG:ref_id|299693582⟧ | Mã yêu cầu: ⟦NEG:ref_id|0764142020⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000173",
+      "persona_id": null,
+      "tagged_text": "người dùng: ly hôn thuận tình thì cần giấy tờ j với bao lâu xong z b? gửi bưu điện dduowcj k\ntrợ lý: đc nha, làm mấy bước này nè\n1. cả 2 cùng ký đơn, kèm bản chính giấy đăng ký kết hôn, bản sao căn cước với giấy khai sinh của con nếu có\n2. gửi tòa án nhân dân khu vực nơi 1 trong 2 bên cư trú hoặc làm việc\n3. nộp tạm ứng lệ phí theo thông báo r đến tòa hòa giải nha\nngười dùng: vd phiếu gửi ngày ⟦NEG:non_dob_date|09/04/2026⟧ ghi mã vận đơn ⟦NEG:ref_id|9039447568069465⟧, cước ⟦NEG:amount|63k⟧, mã giao dịch ⟦NEG:ref_id|020178208172⟧ thì tính từ hôm gửi lun hay gọi tổng đài ⟦NEG:hotline|1900858588⟧ hỏi ngày tòa nhận z?\ntrợ lý: khoong tính theo 2 mốc đó nha. thường thời hạn chuẩn bị xét đơn là 1 tháng kể từ ngày tòa thụ lý á. b xem điều 55 luật hôn nhân và gia đình với điều 366, 396, 397 bộ luật tố tụng dân sự nha",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000176",
+      "persona_id": "p-01385",
+      "tagged_text": "Chao ad, e la ⟦PERSON|Duong Dieu Ly⟧, sn ⟦DATE_OF_BIRTH|1995⟧, ⟦JOB_TITLE|chu ho kinh doanh⟧. E co lich len co quan thue ngay ⟦NEG:non_dob_date|17/12/2026⟧ de doi chieu khoan ban hang ⟦NEG:amount|32.300.000 VND⟧ theo hop dong so ⟦NEG:ref_id|0596973206⟧. E moi check lai to khai nam ⟦NEG:non_dob_date|2019⟧ thi thay van ghi ma thue ca nhan cu cua e la ⟦TAX_CODE|871-216-0858⟧, con so chung minh 9 so cua e tren ban chup bi che mat khuc giua, chi thay ⟦OLD_NATIONAL_ID#a|023-***-709⟧. Gio cc e duoi ⟦NATIONAL_ID#b|798-335⟧ thi e co phai sua lai to khai cu theo so dinh danh ko hay chi can cap nhat thong tin dang ky thue thoi a?",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "023467709"
+        },
+        {
+          "ref": "b",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "046195798335"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

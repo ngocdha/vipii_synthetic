@@ -1,0 +1,107 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8301114340, 8621725620. TAX_CODE, company: 3752674385, 3625224129. CARD_NUMBER: 9704075287850665 (domestic), 4905439365686276 (Visa).
+
+### Item ac-fill-test-000066
+Card:
+{
+ "axis_card_id": "ac-fill-test-000066",
+ "fmt": "form",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "upper",
+ "num_fmt": "mixed",
+ "ctx_kw": "none",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DRIVER_LICENSE",
+  "LICENSE_PLATE",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "scenario": "Tài xế xe khách nộp hồ sơ xin việc cho nhà xe, ghi giấy phép lái xe hạng D, ngày sinh, số điện thoại và biển số những xe từng lái"
+}
+Persona (use it exactly):
+{"persona_id": "p-01677", "name": "Vũ Trọng Hiển", "gender": "male", "birth_year": 2001, "birth_province_code": "001", "carrier": "mobifone", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000066",
+ "DRIVER_LICENSE": "012196378097",
+ "LICENSE_PLATE": "31-K3 621.46",
+ "PHONE": "+84777310179",
+ "ORG": {
+  "name": "Công ty CP Du lịch Tiến Thành Công",
+  "TAX_CODE": "0405579995",
+  "PHONE": "+842433499992",
+  "ADDRESS": "tổ 5, 184 Hiến Giang, phường Thục Phán, tỉnh Cao Bằng"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "24/04/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: the bus driver applying.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-fill-test-000078
+Card:
+{
+ "axis_card_id": "ac-fill-test-000078",
+ "fmt": "support_ticket",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "telex_leftover",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PASSPORT",
+  "EMAIL",
+  "NATIONAL_ID",
+  "OLD_NATIONAL_ID",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "scenario": "Người dân nhắn Phòng Quản lý xuất nhập cảnh hỏi thủ tục cấp lại hộ chiếu, vì hộ chiếu cũ cấp năm 2016 còn ghi số CMND 9 số, gửi kèm số hộ chiếu cũ, số căn cước và ngày sinh"
+}
+Persona (use it exactly):
+{"persona_id": "p-00153", "name": "Trần Như Bảo Vy", "gender": "female", "birth_year": 1998, "birth_province_code": "080", "carrier": "mobifone", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000078",
+ "PASSPORT": "B3802313",
+ "EMAIL": "trannbvy53@outlook.com",
+ "NATIONAL_ID": "080198426955",
+ "OLD_NATIONAL_ID": "283934218",
+ "DATE_OF_BIRTH": "1998-10-11",
+ "LOOKALIKES": {
+  "non_dob_date": "10/10/2026",
+  "amount": "909.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: the citizen renewing the passport."
+ ]
+}

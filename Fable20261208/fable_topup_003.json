@@ -1,0 +1,60 @@
+{"records": [
+  {
+    "axis_card_id": "ac-topup-dev-000013",
+    "persona_id": "p-01968",
+    "tagged_text": "Phụ huynh: Cô ơi, bé ⟦PERSON|Trương Minh Tú Sương⟧ sinh ngày ⟦DATE_OF_BIRTH|14/09/2018⟧, mã số bảo hiểm xã hội ⟦SOCIAL_INSURANCE|4530812577⟧, mã thẻ bảo hiểm y tế ⟦HEALTH_INSURANCE|HS4454530812577⟧ ạ. Cần gì cô gọi em số điện thoại ⟦PHONE|+84 368 866 947⟧ ạ.\nCô giáo: Cô nhận rồi, trường chốt danh sách ngày ⟦NEG:non_dob_date|03/11/2026⟧ nha bố.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000018",
+    "persona_id": "p-00219",
+    "tagged_text": "ad ơi e nộp phạt trên cổng dvc r nè, nhập ⟦LICENSE_PLATE|52-f5 514.81⟧ / ⟦DRIVER_LICENSE|7922 6125 7236⟧ / ⟦NATIONAL_ID|079 204 252 249⟧ đủ hết, nó báo thu ⟦NEG:amount|704.000đ⟧ mã ⟦NEG:ref_id|077302245106⟧ r. z giờ mún lấy lại bằng đang bị giữ thì lm s ạ, phải lên tận nơi hok",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000020",
+    "persona_id": "p-01047",
+    "tagged_text": "Anh ⟦PERSON|Hai⟧ oi, chi ⟦PERSON|Thuong⟧ ban xe day. Chi gui anh hinh giay dang ky xe cap nam ⟦NEG:non_dob_date|2014⟧ nhe, tren do van ghi ten ⟦PERSON|Phi Thi Thuong⟧, sinh nam ⟦DATE_OF_BIRTH|1971⟧, so chung minh nhan dan ⟦OLD_NATIONAL_ID|011 155 143⟧, bien so ⟦LICENSE_PLATE|32-X8 580.16⟧. Chung minh do het dung roi nen anh ghi giup chi so can cuoc cong dan hien tai la ⟦NATIONAL_ID|001171537793⟧ vao giay mua ban nha. Chi dat lich cong chung roi, ma dat cho ⟦NEG:product_code|LH5923110⟧, hen sang ⟦NEG:non_dob_date|13/08/2026⟧, phi chung thuc khoang ⟦NEG:amount|158.000d⟧ moi ben. Anh nho mang can cuoc ban goc, can gi goi chi theo so dien thoai ⟦PHONE|0357.427.662⟧ nha.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000021",
+    "persona_id": "p-01541",
+    "tagged_text": "hi shop, i just booked a car trên app, request ⟦NEG:ref_id|0768012024⟧, pick up ngày ⟦NEG:non_dob_date|27/03/2026⟧ nhé\nshop cần verify giấy tờ thì info của mình đây: ⟦DRIVER_LICENSE|220137466484⟧, contact me at ⟦PHONE|0399283612⟧ anytime\nok anh ⟦PERSON|an⟧, booking confirmed. xe của anh: ⟦LICENSE_PLATE|14-k8 967.83⟧, please check the car trước khi nhận ạ",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000022",
+    "persona_id": "p-01613",
+    "tagged_text": "Kính nhờ trợ lý điền giúp biểu mẫu đăng ký gói ⟦NEG:product_code|ST782N⟧ theo thông tin sau:\nHỌ TÊN CHỦ THẺ: ⟦PERSON|NGUYỄN CHÍ TÀI⟧\nSỐ THẺ: ⟦CARD_NUMBER|2385.9539.5937.7657⟧\nHSD: ⟦SECRET:card_expiry|09/31⟧\nCVV: ⟦SECRET:cvv|175⟧\nEMAIL: ⟦EMAIL|taii08@gmail.com⟧\nTHẺ LƯU TRÊN TK: ⟦CARD_NUMBER#a|2385.****.****.7657⟧\nĐ/C THANH TOÁN: bổ sung sau",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "2385953959377657"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000023",
+    "persona_id": "p-01291",
+    "tagged_text": "Em ơi chị là ⟦PERSON|Nguyễn Xuân Trang⟧, sinh ngày ⟦DATE_OF_BIRTH|19/03/1968⟧, đang nộp hồ sơ khai thuế trên ⟦NEG:name_as_word|trang web⟧ thuế điện tử mà quên mất mật khẩu nên khoong login được. Mã số thuế của chị là ⟦NATIONAL_ID+TAX_CODE|074 168 978 356⟧, tên đăng nhập ⟦USERNAME|betrang68⟧, email đăng ký ⟦EMAIL|trangxnguyen1968@gmail.com⟧. Chị bấm reset thì hệ thống gửi mã OTP ⟦SECRET:otp|307 521⟧ về số điện thoại ⟦PHONE|0771 414 678⟧ nhưng nhập vào cứ báo sai, thử mấy lần rồi vẫn chưa dduowcj. Em check giúp chị ⟦PERSON|Trang⟧ với nhé, sắp hết hạn nộp rồi, chị cảm ơn em nhiều.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000024",
+    "persona_id": "p-01977",
+    "tagged_text": "Phiếu hỗ trợ: Truy cap ho so ngoai gio\nƯu tiên: cao\nMô tả: mấy anh ơi, nhật ký kiểm toán báo có nhân viên mở hồ sơ vụ án ⟦NEG:ref_id|GD2026169945⟧ lúc gần 23h tối qua ạ. IP: ⟦IP_ADDRESS|123.86.58.162⟧, ko phai dai noi bo. Kiểm tra giúp em ai đăng nhập nhé.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-dev-000025",
+    "persona_id": "p-01741",
+    "tagged_text": "date,visitor_name,plate,phone,request_no,unit,time_in,time_out,note\n⟦NEG:non_dob_date|03/01/2026⟧,⟦PERSON|Bui Ngoc Kieu⟧,⟦LICENSE_PLATE|65M-211.67⟧,⟦PHONE|+84863526917⟧,⟦NEG:ref_id|0708217925⟧,B-1204,22:15,23:40,pre-registered by resident\n⟦NEG:non_dob_date|03/01/2026⟧,⟦PERSON|Thai Ngoc Hong⟧,,⟦PHONE|+84783534739⟧,,A-0907,23:05,23:50,walk-in guest on foot",
+    "attrs": [],
+    "persona": null
+  }
+]}

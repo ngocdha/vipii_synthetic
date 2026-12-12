@@ -1,0 +1,64 @@
+{"records": [
+  {
+    "axis_card_id": "ac-topup-test-000001",
+    "persona_id": "p-00546",
+    "tagged_text": "Em chào ban quản lý ạ, em đăng ký thẻ gửi xe tháng cho ô tô nhà em nha. Xe đứng tên em là ⟦PERSON|Đinh Thùy Mai⟧, ⟦LICENSE_PLATE|55H-39384⟧, em lấy ⟦NEG:product_code|GOI273⟧ loại có mái che. Lúc chiều anh bảo vệ chụp lại giấy đăng ký xe rồi, mà trên giấy vẫn ghi chỗ cũ của em là ⟦ADDRESS|133 hẻm 225 Nguyễn Thị Thập, phường Tân Hưng, TP. Hồ Chí Minh⟧ chứ chưa đổi qua chung cư, vậy có sao không ạ? phi lam the ⟦NEG:amount|236k⟧ e chuyen khoan hay dong tien mat cung duoc dung ko a. so lien lac voi ma can ho e nhan sau nha, ⟦NEG:name_as_word|mai⟧ e ghe quay le tan lay the luon duoc khong a",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000002",
+    "persona_id": "p-00814",
+    "tagged_text": "Khách: Payment failed again khi đặt cọc, can you help? Số hợp đồng ⟦NEG:ref_id|0373310046⟧, số điện thoại ⟦PHONE|0974.441.086⟧. Số giấy phép lái xe ⟦DRIVER_LICENSE|220233522643⟧, số thẻ tín dụng ⟦CARD_NUMBER|4465 0427 7511 1851⟧, hết hạn ⟦SECRET:card_expiry|05/29⟧, please hold the deposit.\nCSKH: Thanks anh, license verified rồi, deposit sẽ hold trên thẻ đuôi ⟦CARD_NUMBER#a|1851⟧ đến ⟦NEG:non_dob_date|13/05/2026⟧.",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "4465042775111851"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000003",
+    "persona_id": "p-01441",
+    "tagged_text": "From: ⟦EMAIL|tuyet.lam@dongaphat.com.vn⟧\nTo: ⟦EMAIL|thoa.dinh@dongaphat.com.vn⟧\nCc: ⟦EMAIL|hung.nguyen72@gmail.com⟧, ⟦EMAIL|nguyen.quy.06@gmail.com⟧\nSubject: danh sách đóng BHXH bắt buộc trước khi xuất cảnh Nhật Bản - đợt tháng 9\n\nKính gửi chị ⟦PERSON|Thoa⟧,\n\nPhòng Nhân sự gửi chị danh sách người lao động đi làm việc tại Nhật Bản cần hoàn tất đóng bảo hiểm xã hội bắt buộc trước ngày xuất cảnh dự kiến ⟦NEG:non_dob_date|23/09/2026⟧. Thông tin từng người em đã check với hồ sơ gốc, chi tiết trong file đính kèm và tóm tắt như sau:\n\n1. ⟦PERSON|NGUYỄN VĂN HƯNG⟧ – ⟦DATE_OF_BIRTH|26/06/1987⟧ – ⟦PASSPORT|C8119165⟧ – ⟦NATIONAL_ID+SOCIAL_INSURANCE|079 087 566 610⟧\n2. ⟦PERSON|nguyễn anh quý⟧ – ⟦DATE_OF_BIRTH|23/09/2006⟧ – ⟦PASSPORT|P1321400⟧ – ⟦SOCIAL_INSURANCE|8070 625 767⟧\n\nLệ phí dịch thuật, công chứng hồ sơ là ⟦NEG:amount|747k⟧/người, kính nhờ chị tạm ứng và confirm lại giúp em trước deadline thứ Sáu tuần này để kịp nộp cho cơ quan bảo hiểm.\n\nTrân trọng,\n⟦PERSON|Lâm Thị Ánh Tuyết⟧\n⟦JOB_TITLE|Chuyên viên nhân sự⟧ – ⟦ORGANIZATION|Công ty TNHH MTV Bao bì Đông Á Phát⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000004",
+    "persona_id": "p-01708",
+    "tagged_text": "{\n  \"ma_yc\": \"⟦NEG:ref_id|yc2026350293⟧\",\n  \"loai_yc\": \"hoàn tiền đơn hủy\",\n  \"ma_vd\": \"⟦NEG:ref_id|3530051768587462⟧\",\n  \"the_atm\": \"⟦CARD_NUMBER|9704034235988598⟧\",\n  \"trang_thai\": \"chờ kế toán duyệt\",\n  \"ghi_chu\": \"khách hủy đơn do giao trễ, hoàn về thẻ nội địa trong 5-7 ngày làm việc\"\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000005",
+    "persona_id": "p-00155",
+    "tagged_text": "[Ticket ⟦NEG:ref_id|HD2026944614⟧] API tra cuu cu tru tra loi 500\nNguoi tao: ⟦PERSON|Do Quang Vinh⟧\nNgay tao: ⟦NEG:non_dob_date|22/06/2026⟧\nMuc do: cao\n\nAnh em oi, sang nay endpoint tra cuu cu tru tra 500 lien tuc nha. Minh check log thi thay request cua acc ⟦USERNAME|giaoxinh449⟧ tu ⟦IP_ADDRESS|118.23.44.69⟧ tra cuu cho ban ⟦PERSON|Nguyen Thu Giao⟧, cc ban nay ne ⟦NATIONAL_ID|079-301-800-227⟧, bi timeout o buoc goi sang CSDL dan cu roi vang 500 luon. Retry 3 lan van y vay.\n\nTe hon la log dang in nguyen key ra: ⟦SECRET:api_key|zlx_nMXA6AGZmYAuFQvm40XmmsiMGAimNnPr⟧. Ai ranh rotate key giup minh voi, xong mask lai field nay trong log nha.\n\nUpdate: thu lai bang tay voi cc duoi ⟦NATIONAL_ID#a|0227⟧ van loi, chac do service ben kia chu ko phai do data cua ban ⟦PERSON|Giao⟧.",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "079301800227"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000006",
+    "persona_id": "p-01292",
+    "tagged_text": "Here is a unit test for calc_shipping_fee, based on the order you pasted. Please note that the fixture below still contains live customer data from production; I recommend replacing it with synthetic values before the test is committed.\n\n```python\ndef test_shipping_fee_standard_in_city():\n    order = {\n        \"order_id\": \"⟦NEG:ref_id|DH2026945519⟧\",\n        \"invoice_no\": \"⟦NEG:ref_id|0367605635⟧\",\n        \"customer_name\": \"⟦PERSON|Huynh Van Luan⟧\",\n        \"phone\": \"⟦PHONE|+84 938 388 325⟧\",\n        \"shipping_address\": \"⟦ADDRESS|so 273 duong Cach Mang Thang Tam, phuong Phu An, TP. Ho Chi Minh⟧\",\n        \"client_ip\": \"⟦IP_ADDRESS|113.234.102.209⟧\",\n        \"subtotal\": ⟦NEG:amount|447000⟧,\n    }\n    assert calc_shipping_fee(order) == 22000\n```\n\nBecause the subtotal of ⟦NEG:amount|447k⟧ is below the free-shipping threshold, the test expects the standard in-city fee for the order placed by Mr. ⟦PERSON|Luan⟧. Should the function waive the fee above a certain amount, a second case with a larger subtotal ought to be added.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000007",
+    "persona_id": "p-01488",
+    "tagged_text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\n\nĐƠN TỐ GIÁC TỘI PHẠM\n\nKính gửi: Cơ quan Cảnh sát điều tra Công an tỉnh Cao Bằng.\n\nTôi là ⟦PERSON|NGÔ THỊ LÝ⟧, sinh năm ⟦DATE_OF_BIRTH|1964⟧, số điện thoại ⟦PHONE|0320.608.537⟧, tên tài khoản mạng xã hội ⟦USERNAME|bely64⟧.\n\nNgày ⟦NEG:non_dob_date|14/10/2026⟧, tài khoản mạng xã hội ⟦USERNAME|lai6795⟧ mời tôi đầu tư theo hợp đồng số ⟦NEG:ref_id|HD2026685339⟧. Người này xưng là ⟦PERSON|THÁI THỊ LÀI⟧, số điện thoại ⟦PHONE|0883.255.923⟧. Tôi đã chuyển ⟦NEG:amount|23.400.000 VND⟧ từ số tài khoản ⟦BANK_ACCOUNT|9003.0129.442⟧ tại TPBank đến số tài khoản ⟦BANK_ACCOUNT|6291.0027.0186⟧ tại VietinBank. Sau nhiều lần nộp thêm, tôi mất toàn bộ khoản tiết kiệm ⟦FINANCIAL_INFO|412 triệu đồng⟧ và hiện còn nợ người thân ⟦FINANCIAL_INFO|150 triệu đồng⟧.\n\nNhật ký đăng nhập ghi nhận địa chỉ IP của đối tượng là ⟦IP_ADDRESS|123.82.222.77⟧, địa chỉ IP thiết bị của tôi là ⟦IP_ADDRESS|222.214.91.196⟧. Biên nhận chuyển tiền chỉ hiển thị số tài khoản nguồn ⟦BANK_ACCOUNT#a|9003.****.442⟧.\n\nKính đề nghị Quý cơ quan điều tra, xử lý theo quy định.\n\nNGƯỜI TỐ GIÁC\n⟦PERSON|NGÔ THỊ LÝ⟧",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "90030129442"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000008",
+    "persona_id": "p-01425",
+    "tagged_text": "2026-11-03 09:14:07 info seed_than_chu: thêm thân chủ \"⟦PERSON|vũ văn dũng⟧\" mst=\"⟦TAX_CODE|8943 425 935⟧\" cccd=⟦NEG:placeholder|***⟧ sđt=⟦NEG:placeholder|09xxxxxxxx⟧ ip=⟦IP_ADDRESS|113.4.190.22⟧\n2026-11-03 09:14:08 warn seed_than_chu: bỏ qua thân chủ \"⟦PERSON|nguyễn thị xuân⟧\" mst=\"⟦TAX_CODE|8822 363 755⟧\" do thiếu cccd\n2026-11-03 09:14:08 info seed_than_chu: hoàn tất, đã ghi 1 dòng vào bảng than_chu",
+    "attrs": [],
+    "persona": null
+  }
+]}

@@ -1,0 +1,169 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8246525266, 8084004683. TAX_CODE, company: 0124765386, 0281195947. CARD_NUMBER: 9704432986849912 (domestic), 4511725184346357 (Visa).
+
+### Item ac-fill-testood-000044
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000044",
+ "fmt": "ocr",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "ref_id",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH",
+  "PHONE"
+ ],
+ "scenario": "Mẫu tờ khai thay đổi thông tin cư trú còn để trống các ô, chỉ in sẵn tên các mục cần điền và hướng dẫn ghi, dùng để phát cho người dân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "DH2026031112", "non_dob_date": "28/04/2026", "CONFUSABLES": [{"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "11/09/2025", "how": "as the date of a meeting or activity beside the word 'sinh hoạt' (sinh hoạt chi bộ, sinh hoạt tổ dân phố)"}, {"shape": "PHONE", "kind": "ref_id", "value": "0581044683", "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-testood-000047
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000047",
+ "fmt": "support_ticket",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Nhân viên chăm sóc khách hàng ghi ticket hoàn tiền đơn hủy về thẻ của khách, ticket có số thẻ che phần giữa, ngày hết hạn, mã giao dịch và email khách"
+}
+Persona (use it exactly):
+{"persona_id": "p-00796", "name": "Lê Xuân Linh", "gender": "female", "birth_year": 1974, "birth_province_code": "079", "carrier": "mobifone", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000047",
+ "CARD_NUMBER": "9704182121107847",
+ "EMAIL": "linhle74@gmail.com",
+ "LOOKALIKES": {
+  "amount": "715k"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "DATE_OF_BIRTH",
+   "kind": "non_dob_date",
+   "value": "27/05/2019",
+   "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the customer getting the refund."
+ ]
+}
+
+### Item ac-fill-testood-000050
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000050",
+ "fmt": "code",
+ "domain": "healthcare",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "DATE_OF_BIRTH",
+  "GENDER",
+  "OTHER_ID",
+  "EMAIL",
+  "USERNAME"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Khoa khám bệnh xuất danh sách CSV bệnh nhân hẹn tái khám ngày mai gửi các phòng, gồm họ tên, số điện thoại, ngày sinh và mã bệnh nhân",
+ "disclosed_example": true
+}
+Persona (use it exactly):
+{"persona_id": "p-01889", "name": "Nguyễn Viết Hoàng", "gender": "male", "birth_year": 1988, "birth_province_code": "062", "carrier": "mobifone", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000050",
+ "PHONE": "+84935318457",
+ "DATE_OF_BIRTH": "1988-02-20",
+ "GENDER": "Nam",
+ "OTHER_ID": {
+  "kind": "mã bệnh nhân",
+  "value": "BN49580990"
+ },
+ "EMAIL": "hoangg88@gmail.com",
+ "USERNAME": "hoang.nguyen66",
+ "LOOKALIKES": {
+  "ref_id": "GD2026833218",
+  "non_dob_date": "14/05/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Dương Thị Hiên",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2002-11-23",
+   "PHONE": "+84376387644",
+   "EMAIL": "hien.duong77@icloud.com",
+   "USERNAME": "hien.duong39"
+  },
+  {
+   "relation": "other",
+   "name": "Võ Bích Phương Hạnh",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2000-12-01",
+   "PHONE": "+84861688826",
+   "EMAIL": "hanhvo00@yahoo.com",
+   "USERNAME": "hanhvo_00"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: patient in return-visit list.",
+  "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

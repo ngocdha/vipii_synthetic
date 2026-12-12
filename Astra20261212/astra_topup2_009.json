@@ -1,0 +1,41 @@
+{
+ "records": [
+  {
+   "axis_card_id": "ac-topup2-test-000003",
+   "persona_id": "p-00420",
+   "tagged_text": "Tieu de: Dat tour Han Quoc ngay ⟦NEG:non_dob_date|11/10/2026⟧\nMa ho so: ⟦NEG:product_code|VT2969068351857⟧\nToi la ⟦PERSON|Ho Tien Cong⟧. Please book the tour and hotel for me. Toi se gui thong tin ho chieu rieng de lam thi thuc. Please charge the deposit to ⟦CARD_NUMBER|4712194696188715⟧.",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-topup2-test-000006",
+   "persona_id": "p-00368",
+   "tagged_text": "{\n  \"document\": \"Declaration of joint assets in divorce proceedings\",\n  \"declarant\": \"⟦PERSON|Ngô Kiều Khuê⟧\",\n  \"status\": \"⟦MARITAL_STATUS|Married⟧\",\n  \"institution\": \"⟦NEG:provider_org|MSB⟧\",\n  \"entry\": \"⟦BANK_ACCOUNT|2247 3554 1860 90⟧/⟦CARD_NUMBER#a|5585 **** **** 8617⟧\",\n  \"jointSavingsPassbookValue\": \"⟦FINANCIAL_INFO|VND 485,000,000⟧\"\n}",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "masked",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "5585245691968617"
+    }
+   ],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-topup2-test-000007",
+   "persona_id": "p-01003",
+   "tagged_text": "chủ đề: đặt cọc ca mổ\n\nchị ơi, em gửi lại thông tin trên phiếu ủy quyền nhé:\n⟦PERSON|lê phúc thịnh⟧ | ⟦DATE_OF_BIRTH|08/07/1980⟧ | ⟦CARD_NUMBER|9704 4148 6573 0553⟧\nhạn với mã bảo mật em điền trên phiếu rồi. chị xem giúp em bên mình đã trừ ⟦NEG:amount|30.800.000 vnd⟧ ở đuôi ⟦CARD_NUMBER#a|0553⟧ chưa ạ?",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "partial",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "9704414865730553"
+    }
+   ],
+   "persona": null
+  }
+ ]
+}

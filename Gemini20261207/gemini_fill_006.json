@@ -1,0 +1,99 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000109",
+      "persona_id": "p-01897",
+      "tagged_text": "bạn xem giúp mình nhật ký lỗi đăng nhập trên ứng dụng di động này với, khách khoong vào dduowcj từ máy mã ⟦NEG:product_code|mx460⟧ nha. hệ thống ghi địa chỉ ip ⟦IP_ADDRESS|14.145.235.213⟧ cùng mã khóa truy cập ⟦SECRET:api_key|nvk-gvcMH7lR3VZtxR4Kz6UM6Wl7orXb2ar6⟧ bị từ chối xác thực, tìm nguyên nhân giúp mình nhé",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000113",
+      "persona_id": "p-00337",
+      "tagged_text": "Shop ơi check gấp giúp mik ⟦NEG:ref_id|YC2026923868⟧ tổng ⟦NEG:amount|35.500.000 VND⟧ với nha\nNãy mik đặt order trên web mà bấm thanh toán nó cứ xoay xoay rùi báo lỗi hok qua đc á bít bị j ko z shop\n⟦CARD_NUMBER|9704 2227 8984 8603⟧\nHạn ⟦SECRET:card_expiry|07/31⟧ với 3 số mặt sau ⟦SECRET:cvv|546⟧ nè còn tin nhắn xác thực chưa thấy báo về máy luôn á\nMik là ⟦PERSON|Nguyễn Văn Lợi⟧ nha năm nay ⟦AGE|20⟧ tuổi đang là ⟦JOB_TITLE|sinh viên⟧ bên ⟦ORGANIZATION|Đại học Công nghiệp Hà Nội⟧ trên web mik vào bằng ⟦USERNAME|loinguyen06⟧ á\nCó j shop gọi hay nhắn liền cho mik qua ⟦PHONE|+84 842 091 226⟧ nha nhờ cả bạn ⟦PERSON|Phạm Minh Quân⟧ canh ship giùm mà sợ bị cancel đơn quá\nBên shop vừa check rùi nè bạn ⟦PERSON|Lợi⟧ ơi hệ thống có ghi nhận giao dịch khớp đuôi ⟦CARD_NUMBER#a|8603⟧ nhưng chưa trừ tiền nha bạn thử thanh toán lại sau 5 phút giúp shop nè",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "9704222789848603"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000117",
+      "persona_id": "p-00684",
+      "tagged_text": "Em ơi hỗ trợ chị mở lại ví điện tử với, nãy thanh toán mã đơn ⟦NEG:ref_id|087073422003⟧ hết ⟦NEG:amount|385.000đ⟧ mà nhập sai mã PIN mấy lần nên bị khóa rồi. SĐT ⟦PHONE|0367180274⟧, ten ⟦PERSON|Le Thi Tuyet⟧, ma PIN cu hay dung la ⟦SECRET:pin|445925⟧ nha em, giup chi dat lai voi.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000121",
+      "persona_id": null,
+      "tagged_text": "{\n  \"yeu_cau_ho_tro\": \"Kinh nho tro ly kiem tra va khac phuc loi xac thuc khi he thong ket noi cong gui tin nhan thuong hieu. Khi gui yeu cau thu nghiem, may chu lien tuc tra ve ma loi tu choi quyen truy cap du cac thong so dich vu da duoc cap nhat day du.\",\n  \"Cau_Hinh_Dich_Vu\": {\n    \"ten_dich_vu\": \"He Thong Gui Tin Nhan Thuong Hieu\",\n    \"ma_goi_dich_vu\": \"⟦NEG:product_code|MX500-A⟧\",\n    \"ma_kho_linh_kien\": \"⟦NEG:product_code|28U1384⟧\",\n    \"khoa_xac_thuc\": \"⟦SECRET:api_key|qhx_srfG1lPnM591W9bxWYY4Digo⟧\",\n    \"MK_tai_khoan_dich_vu\": \"⟦SECRET:password|P2V6HYegppgz!3⟧\",\n    \"tong_dai_CSKH\": \"⟦NEG:hotline|1900 7890⟧\"\n  },\n  \"du_lieu_thu_nghiem\": {\n    \"so_nguoi_nhan\": \"⟦NEG:placeholder|{{so_dien_thoai}}⟧\",\n    \"ma_tra_cuu_hoa_don\": \"⟦NEG:ref_id|9704607503071206⟧\",\n    \"noi_dung_mau\": \"Quy khach vui long giu ⟦NEG:placeholder|<ma_xac_nhan>⟧ de doi chieu va lien he tong dai ⟦NEG:hotline|1900 7890⟧ khi can ho tro.\"\n  },\n  \"ghi_chu_ky_thuat\": \"de nghi phan tich nguyen nhan tu choi xac thuc va huong dan dieu chinh cau truc goi tin cho phu hop voi quy dinh ky thuat.\"\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000125",
+      "persona_id": "p-00674",
+      "tagged_text": "ref_id,stage,full_name,old_id_and_national_id,residential_address,officer_name\n⟦NEG:ref_id|gd2026347012⟧,intake,⟦PERSON|bùi hoài dung⟧,⟦OLD_NATIONAL_ID#a|026 *** 591⟧/⟦NATIONAL_ID#b|5376⟧,\"⟦ADDRESS|269 nguyễn trãi, phường phạm ngũ lão, quận 1, tp. hồ chí minh⟧\",⟦PERSON|lê phúc hào⟧\n⟦NEG:ref_id|gd2026347012⟧,verified,⟦PERSON|bùi hoài dung⟧,⟦OLD_NATIONAL_ID|026 101 591⟧/⟦NATIONAL_ID|075 170 205 376⟧,\"⟦ADDRESS|269 nguyễn trãi, phường phạm ngũ lão, quận 1, tp. hồ chí minh⟧\",⟦PERSON|lê phúc hào⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "026101591"
+        },
+        {
+          "ref": "b",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "075170205376"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000133",
+      "persona_id": "p-01944",
+      "tagged_text": "Phieu yeu cau ho tro khach hang\nMa phieu: ⟦NEG:ref_id|HT-2026-41892⟧\nNgay tiep nhan: ⟦NEG:non_dob_date|14/05/2026⟧\nNgan hang tiep nhan: ⟦NEG:provider_org|VIB⟧\nPhan loai: Thay doi so dien thoai nhan ma xac thuc va dang ky thiet bi moi\n\nThong tin khach hang:\n- Ho va ten: Ba ⟦PERSON|Doan Thi Tien⟧\n- So can cuoc cong dan: ⟦NATIONAL_ID|010163271143⟧\n- So dien thoai moi: ⟦PHONE|0356.103.001⟧\n- So the ghi no: ⟦CARD_NUMBER#a|9704 41** **** 6697⟧\n\nNoi dung yeu cau:\nKinh gui bo phan dich vu khach hang, do bi mat sim cu nen toi khong nhan duoc ma xac thuc giao dich. Toi de nghi cap nhat sang so dien thoai moi neu tren va dang ky lai ung dung tren dien thoai moi. Toi da nhap day du so the ⟦CARD_NUMBER|9704 4189 9134 6697⟧ cung ma xac thuc mot lan ⟦SECRET:otp|916899⟧ de doi chieu. Neu can xac minh them, kinh mong ngan hang huong dan qua tong dai ⟦NEG:hotline|1900135418⟧.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "9704418991346697"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000141",
+      "persona_id": "p-00662",
+      "tagged_text": "PHIẾU THÔNG TIN ỨNG VIÊN\nĐơn vị tiếp nhận: ⟦NEG:provider_org|CÔNG TY VẬN TẢI PHƯƠNG TRANG⟧\nHọ tên: ⟦PERSON|NGUYỄN VĂN TRUNG⟧\nGPLX hạng C (6 số đầu): ⟦DRIVER_LICENSE#a|012.258⟧ - (6 số cuối): ⟦DRIVER_LICENSE#a|347.737⟧\nBHXH/CCCD: ⟦NATIONAL_ID+SOCIAL_INSURANCE|001.201.473.507⟧\nĐ/c thư điện tử: ⟦EMAIL|trung.nv@truyenthongthaison.com.vn⟧\nGhi chú: SĐT và ngày sinh bổ sung khi phỏng vấn.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "012258347737"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000149",
+      "persona_id": "p-00362",
+      "tagged_text": "Từ: ⟦PERSON|Nguyễn Kim Thêu⟧ <⟦EMAIL|nguyenktheu66@outlook.com⟧>\nĐến: ⟦PERSON|Lê Đức Đông⟧ <⟦EMAIL|le.dong.06@icloud.com⟧>\nTiêu đề: Rà soát thông tin đi trao đổi học kỳ tại ⟦NEG:place_name|Nhật Bản⟧\n\nChào em ⟦PERSON|Đông⟧ nha,\n\nChúc mừng em trúng tuyển đi trao đổi một học kỳ ở ⟦NEG:place_name|Nhật Bản⟧ nhé. Bên ⟦ORGANIZATION|Phòng Hợp tác Quốc tế⟧ đang gom hồ sơ xin thị thực cho cả đoàn luôn, lệ phí tầm ⟦NEG:amount|3.200.000 VND⟧ á. Em kiểm tra giúp chị mấy thông tin dưới đây xem chuẩn chưa để trường gia hạn bảo hiểm lúc em đi vắng nha:\n\n- Họ và tên: ⟦PERSON|Lê Đức Đông⟧\n- Ngày sinh: ⟦DATE_OF_BIRTH|24/08/2006⟧\n- Số hộ chiếu: ⟦PASSPORT|C4599312⟧\n- Mã thẻ bảo hiểm y tế: ⟦HEALTH_INSURANCE|SV4010199957344⟧\n- Địa chỉ thư điện tử: ⟦EMAIL|le.dong.06@icloud.com⟧\n\nChị gửi kèm thông tin của chị để em điền chung tờ khai nhé: họ và tên ⟦PERSON|Nguyễn Kim Thêu⟧, ngày sinh ⟦DATE_OF_BIRTH|16/11/2001⟧, số hộ chiếu ⟦PASSPORT|C9619056⟧, mã thẻ bảo hiểm y tế ⟦HEALTH_INSURANCE|DN4010144026728⟧. Có gì sai nhắn lại sớm cho chị nha!\n\nThân,\nChị ⟦PERSON|Thêu⟧",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

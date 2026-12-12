@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000080",
+      "persona_id": null,
+      "tagged_text": "mn oi nhat ky tong dai sms hom ⟦NEG:non_dob_date|14/03/2026⟧ dong nao cung in khoa ⟦SECRET:api_key|tmx_prod_8LKT0uNtuFFVa42je6ZgYpR70431EUby⟧ ke ben loi xac thuc ⟦NEG:other|401⟧ khi goi api doi tac :(( phieu ⟦NEG:ref_id|dh2026776603⟧ cua ho so ⟦NEG:ref_id|080306423747⟧ ma don ⟦NEG:ref_id|0581533640⟧ ne, goi ⟦NEG:hotline|18001259⟧ nho coi dc ko z",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000085",
+      "persona_id": "p-01715",
+      "tagged_text": "HỌ TÊN,NG. SINH,SỐ HC,MS BHXH,HẠN NỘP,NGÂN HÀNG THU HỘ,GHI CHÚ HỒ SƠ,HANDOVER NOTE\n⟦PERSON|TRUONG GIA THACH⟧,⟦DATE_OF_BIRTH|16/08/1994⟧,⟦PASSPORT|P086 6906⟧,⟦SOCIAL_INSURANCE|893 643 8732⟧,⟦NEG:non_dob_date|20/09/2026⟧,⟦NEG:provider_org|BIDV⟧,Đã đối chiếu hộ chiếu gốc. Đề nghị hoàn tất khoản đóng BHXH bắt buộc trước khi người lao động xuất cảnh sang ⟦NEG:place_name|Nhật Bản⟧ làm việc.,Please keep the bank receipt with the departure documents. Mark this row as paid only after the insurance office confirms receipt.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000088",
+      "persona_id": "p-00126",
+      "tagged_text": "Phiếu ủy quyền thanh toán tiền đặt cọc phẫu thuật\nMã booking: ⟦NEG:ref_id|DH2026726945⟧\nMã khách hàng của bệnh viện tại đơn vị xử lý thanh toán: ⟦NEG:ref_id|362666497⟧\nTôi đồng ý để bệnh viện trích tiền từ thẻ của tôi để đặt cọc cho ca phẫu thuật theo phiếu này.\nSố tiền đặt cọc hiển thị trên cổng thanh toán: ⟦NEG:amount|368k⟧\nSố thẻ thanh toán: ⟦CARD_NUMBER|9704221684916408⟧\nNgày hết hạn của thẻ: ⟦SECRET:card_expiry|03/28⟧\nMã bảo mật (CVV): ⟦SECRET:cvv|623⟧\nỦy quyền này chỉ có giá trị cho một lần thanh toán. Nếu lịch phẫu thuật thay đổi, đề nghị bệnh viện liên hệ với tôi trước khi trích tiền.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

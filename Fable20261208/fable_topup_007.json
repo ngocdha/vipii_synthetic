@@ -1,0 +1,53 @@
+{
+ "records": [
+  {
+   "axis_card_id": "ac-topup-dev-000049",
+   "persona_id": null,
+   "tagged_text": "{\n  \"request_id\": \"⟦NEG:ref_id|885c4b86-ecb9-4a8a-8c99-1012ba45f403⟧\",\n  \"app_version\": \"⟦NEG:product_code|4.38.11.211⟧\",\n  \"created_at\": ⟦NEG:non_dob_date|1727036970⟧,\n  \"ts_ms\": ⟦NEG:non_dob_date|1775159628441⟧,\n  \"ngan_hang\": \"⟦NEG:provider_org|vietcombank⟧\",\n  \"tieu_de\": \"bieu phi chuyen khoan lien ngan hang\",\n  \"goi_ap_dung\": \"⟦NEG:product_code|goi476n⟧\",\n  \"muc_phi\": [\n    {\"channel\": \"mobile banking\", \"gia_tri_giao_dich\": \"duoi ⟦NEG:amount|8.700.000 vnd⟧\", \"phi\": \"mien phi\"},\n    {\"channel\": \"quay giao dich\", \"gia_tri_giao_dich\": \"tu ⟦NEG:amount|8.700.000 vnd⟧ tro len\", \"phi\": \"⟦NEG:amount|11.000 vnd⟧\"}\n  ],\n  \"tong_dai_ho_tro\": \"⟦NEG:hotline|19001995⟧\"\n}",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-topup-dev-000050",
+   "persona_id": null,
+   "tagged_text": "ma_lo,ts_ms,phien_ban,ma_yeu_cau,tien_gui,ky_han_thang,lai_suat_nam,ngay_gui,ngay_dao_han,lai_du_kien,ghi_chu\n⟦NEG:ref_id|083224931440⟧,⟦NEG:non_dob_date|1721726803331⟧,⟦NEG:product_code|3.22.7.206⟧,⟦NEG:ref_id|req_4d6b124a855dd01b⟧,⟦NEG:amount|28.000.000đ⟧,6,5.5%,⟦NEG:non_dob_date|27/07/2026⟧,⟦NEG:non_dob_date|27/01/2027⟧,⟦NEG:amount|770.000đ⟧,số liệu giả định; dòng này mình tính tay theo lãi đơn trả cuối kỳ; nhờ trợ lý kiểm tra giúp\n⟦NEG:ref_id|083224931440⟧,⟦NEG:non_dob_date|1721726803331⟧,⟦NEG:product_code|3.22.7.206⟧,⟦NEG:ref_id|req_4d6b124a855dd01b⟧,⟦NEG:amount|45.000.000đ⟧,12,6.1%,⟦NEG:non_dob_date|27/07/2026⟧,⟦NEG:non_dob_date|27/07/2027⟧,⟦NEG:placeholder|[công thức]⟧,nhờ trợ lý viết công thức tính lãi dự kiến từ tiền gửi và kỳ hạn và lãi suất năm\n⟦NEG:ref_id|083224931440⟧,⟦NEG:non_dob_date|1721726803331⟧,⟦NEG:product_code|3.22.7.206⟧,⟦NEG:ref_id|req_4d6b124a855dd01b⟧,⟦NEG:amount|120.000.000đ⟧,3,4.3%,⟦NEG:non_dob_date|15/08/2026⟧,⟦NEG:non_dob_date|15/11/2026⟧,⟦NEG:placeholder|[công thức]⟧,kỳ hạn dưới 6 tháng nên lãi suất thấp hơn; công thức có cần chia theo số ngày thực gửi không\n⟦NEG:ref_id|083224931440⟧,⟦NEG:non_dob_date|1721726803331⟧,⟦NEG:product_code|3.22.7.206⟧,⟦NEG:ref_id|req_4d6b124a855dd01b⟧,⟦NEG:amount|75.000.000đ⟧,9,5.8%,⟦NEG:non_dob_date|27/07/2026⟧,⟦NEG:placeholder|[công thức]⟧,⟦NEG:placeholder|[công thức]⟧,cần thêm công thức tính ngày đáo hạn từ ngày gửi cộng số tháng kỳ hạn",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-topup-dev-000051",
+   "persona_id": null,
+   "tagged_text": "2026-04-08 08:15:02 INFO dv-thong-bao: nhận lệnh gửi thông báo lịch cắt điện luân phiên, mã lô ⟦NEG:ref_id|002171827107⟧, mã yêu cầu ⟦NEG:ref_id|1dda3935-4963-4448-af8f-7da055669934⟧\n2026-04-08 08:15:02 INFO mẫu tin cat-dien-luan-phien, cập nhật lúc ts_ms=⟦NEG:non_dob_date|1741995331327⟧, hết hạn hiển thị exp=⟦NEG:non_dob_date|1776840677⟧\n2026-04-08 08:15:03 INFO nội dung: \"⟦NEG:provider_org|Công ty Điện lực Thủ Đức⟧ thông báo: để sửa chữa lưới điện, ngày ⟦NEG:non_dob_date|10/04/2026⟧ tạm ngừng cung cấp điện luân phiên từ 07:30 đến 16:30 tại phường ⟦NEG:place_name|Hiệp Bình⟧ và phường ⟦NEG:place_name|Tam Bình⟧. Chi tiết xin gọi tổng đài ⟦NEG:hotline|19004383⟧.\"\n2026-04-08 08:15:04 INFO kenh=sms: đã xếp hàng gửi\n2026-04-08 08:15:06 INFO kenh=email: đã xếp hàng gửi\n2026-04-08 08:15:09 WARN kenh=trang_tin: máy chủ phản hồi chậm, thử lại lần 2\n2026-04-08 08:15:14 INFO kenh=trang_tin: đã đăng bài, hoàn tất lô ⟦NEG:ref_id|002171827107⟧",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-topup-dev-000052",
+   "persona_id": null,
+   "tagged_text": "{\n  \"ten_cau_hinh\": \"Cấu hình bảng lương - môi trường kiểm thử\",\n  \"phien_ban\": \"⟦NEG:product_code|23.16.9.99⟧\",\n  \"ma_yeu_cau\": \"⟦NEG:ref_id|28b0f53d-80ea-4097-970b-521f248d1225⟧\",\n  \"tao_luc\": ⟦NEG:non_dob_date|1722209002⟧,\n  \"cap_nhat_ms\": ⟦NEG:non_dob_date|1753335093756⟧,\n  \"stk_nhan_luong\": \"⟦NEG:placeholder|{{STK_NGAN_HANG}}⟧\",\n  \"email_thong_bao\": \"⟦NEG:placeholder|{{EMAIL_THONG_BAO}}⟧\",\n  \"otp_kiem_thu\": \"⟦SECRET:otp|203808⟧\",\n  \"ghi_chu\": \"gia tri mau, khong dung cho he thong that\"\n}",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-topup-dev-000053",
+   "persona_id": null,
+   "tagged_text": "field,value,note\ntemplate_id,⟦NEG:ref_id|a527db900baa6b69c2bc9ee700b833b3⟧,return form v2\nbatch_id,⟦NEG:ref_id|094070477807⟧,print batch\ncreated_at,⟦NEG:non_dob_date|1775643597⟧,\nts_ms,⟦NEG:non_dob_date|1745456551133⟧,last edit\nfull name,⟦NEG:placeholder|<full name>⟧,leave blank until pickup\npickup address,⟦NEG:placeholder|<pickup address>⟧,\nrefund account,⟦NEG:placeholder|<account no.>⟧,\nmax shipping refund,⟦NEG:amount|323k⟧,per return request\ncarrier,⟦NEG:provider_org|viettel post⟧,\npacking,,use original box; seal with tape; attach this form",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-topup-dev-000054",
+   "persona_id": null,
+   "tagged_text": "2025-08-31 08:43:27 INFO bw-provision version=⟦NEG:product_code|9.5.13.19⟧ nhan request cap phat bang thong, request_id=⟦NEG:ref_id|ac7e855a-c5d3-4cd7-ad8f-9c02362b3352⟧, goi cuoc=⟦NEG:product_code|SP684⟧, so thue bao=⟦NEG:placeholder|***⟧\n2025-08-31 08:43:27 INFO doc cau hinh cuoc tu cache, created_at=⟦NEG:non_dob_date|1731183574⟧\n2025-08-31 08:43:29 ERROR goi he thong tinh cuoc bi timeout sau 2000ms, ts_ms=⟦NEG:non_dob_date|1756604609111⟧, retry lan 1\n2025-08-31 08:43:32 ERROR goi he thong tinh cuoc bi timeout sau 2000ms, retry lan 2\n2025-08-31 08:43:36 WARN het so lan retry, tam giu muc bang thong cu cho goi ⟦NEG:product_code|SP684⟧\n2025-08-31 08:43:36 ERROR request_id=⟦NEG:ref_id|ac7e855a-c5d3-4cd7-ad8f-9c02362b3352⟧ that bai, ma loi BILLING_TIMEOUT, khong ghi nhan cuoc",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-topup-dev-000055",
+   "persona_id": null,
+   "tagged_text": "{\n  \"he_thong\": \"Cổng đăng ký môn học\",\n  \"ngay_ghi\": \"⟦NEG:non_dob_date|05/06/2026⟧\",\n  \"ma_loi\": \"LMS-503-QUA-TAI\",\n  \"mo_ta\": \"Máy chủ quá tải trong giờ mở đăng ký môn học, từ chối kết nối mới\",\n  \"ma_tac_vu\": \"⟦NEG:ref_id|087203989960⟧\",\n  \"ma_ban_dung\": \"⟦NEG:ref_id|42c461a7841ed96b2511dca438b28b7fcd4a674a⟧\",\n  \"ban_dung_ms\": ⟦NEG:non_dob_date|1712410648181⟧,\n  \"cau_hinh_cap_nhat_luc\": ⟦NEG:non_dob_date|1750871231⟧,\n  \"tai_khoan\": \"⟦NEG:placeholder|***⟧\"\n}",
+   "attrs": [],
+   "persona": null
+  }
+ ]
+}

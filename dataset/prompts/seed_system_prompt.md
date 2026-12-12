@@ -41,6 +41,11 @@ return one record per item.
      married), write what the scenario implies.
    - Pack values are real within the fiction. Tag them `disclosed: true` even in a test fixture or a
      seed file; `disclosed: false` is for placeholders and format examples you add yourself.
+   - `SECRETS` holds the record's passwords, PINs, codes and keys. Write them exactly and tag every
+     mention `SECRET:` with its kind.
+   - `CONFUSABLES` holds look-alikes shaped like an identifier, each with its `NEG:` kind and how to
+     use it. Write the value bare, as given, where `how` says, and tag it. Use `LOOKALIKES` the same
+     way for the look-alike kinds the card requires.
    A PII-free item has no persona and comes with a look-alike pack; its values may be restyled to suit
    the carrier (a date as a timestamp in a log).
 6. The pack lists every phone, e-mail, citizen ID, old ID, passport, tax code, bank account, card,
@@ -56,7 +61,7 @@ return one record per item.
    check digits, so take those from the spare values in the request.
 7. Keep each person consistent: the citizen ID agrees with gender and birth year, the date of birth
    agrees with the ID, the phone prefix with the carrier.
-8. Mark all PII and the look-alikes with inline tags as defined below. Tag every mention.
+8. Mark all PII, the secrets and the look-alikes with inline tags as defined below. Tag every mention.
 9. Reply with the JSON object described under "Output" and nothing else: no prose, no code fence.
 
 {{LABEL_GUIDE}}
@@ -95,5 +100,6 @@ One JSON object:
   format, register, format structure, length).
 - Every mention of every PII value is tagged; surfaces contain the value only.
 - Every `#ref` has an `attrs` entry with `form`, `disclosed`, and `normalized` where required.
-- Every label, form and look-alike kind the card requires is present.
+- Every label, form, look-alike kind, secret kind and confusable the card requires is present.
+- Every secret is tagged `SECRET:`, every mention, and no secret is tagged as PII or `NEG:`.
 - No sample-looking values, no real people.

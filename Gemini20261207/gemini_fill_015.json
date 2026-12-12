@@ -1,0 +1,54 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000203",
+      "persona_id": null,
+      "tagged_text": "Ticket ID: ⟦NEG:ref_id|LMS-2026-4819⟧\nSubject: Không nhận được mã xác thực đăng nhập LMS / Login OTP issue\nCreated Date: ⟦NEG:non_dob_date|25/04/2026⟧\nInvoice Date: ⟦NEG:non_dob_date|24/04/2026⟧\nCategory: Account Login & OTP\nPriority: Normal\nStatus: On Hold - Scheduled Maintenance\n\nDescription:\nChào team support ơi, I just renewed the online course package ⟦NEG:product_code|ENG-B2-6M⟧ với giá ⟦NEG:amount|1.250.000đ⟧ hôm qua ngày ⟦NEG:non_dob_date|24/04/2026⟧ nhưng tối nay đăng nhập mãi không vào được lớp ạ. Check giúp mình với nhé, I already paid in full và đã có mã đơn hàng ⟦NEG:ref_id|0327763426⟧ cùng mã tra cứu hóa đơn ⟦NEG:ref_id|9571191050091805⟧ trên cổng thanh toán rồi nha.\n\nEarlier around 7:55 PM, lúc mình bấm đăng nhập trên web thì hệ thống có gửi về mã OTP ⟦SECRET:otp|753164⟧, but when I typed ⟦SECRET:otp|753164⟧ in right around 8:00 PM, the screen just kept spinning and threw a timeout error luôn á. Sau đó bấm gửi lại mã xác thực đăng nhập mấy lần liền mà chờ gần hai mươi phút vẫn không thấy tin nhắn mới nào về hết. Is the login gateway down right now, hay tài khoản học của mình đang bị kẹt kích hoạt vậy ad? Mình cần vào tải slide bài giảng cho buổi học đầu tuần nên hơi gấp xíu ạ.\n\nSupport Response (⟦NEG:non_dob_date|25/04/2026⟧):\nChào bạn nha, thanks a lot for reaching out to ⟦NEG:provider_org|SkillBridge LMS⟧! Bên mình vừa kiểm tra lại giao dịch ngày ⟦NEG:non_dob_date|24/04/2026⟧ theo mã đơn hàng ⟦NEG:ref_id|0327763426⟧ và mã tra cứu hóa đơn ⟦NEG:ref_id|9571191050091805⟧ thì thấy thanh toán gói ⟦NEG:product_code|ENG-B2-6M⟧ đã ghi nhận thành công hoàn toàn rồi ạ, you don't need to worry about the activation status nhé.\n\nActually, hệ thống LMS đang thực hiện bảo trì định kỳ tối thứ bảy ngày ⟦NEG:non_dob_date|25/04/2026⟧ từ 20:00 đến 23:30 để nâng cấp máy chủ và vá lỗi đường truyền xác thực. Because of this scheduled maintenance, dịch vụ gửi mã xác thực đăng nhập hiện tạm ngưng hoạt động, nên cái mã ⟦SECRET:otp|753164⟧ gửi lúc trước cũng bị vô hiệu hóa khi phiên bảo trì bắt đầu nha bạn. Any user who hasn't received the login verification code yet chỉ cần đợi đến khi hệ thống mở lại là thử đăng nhập lại được bình thường ạ.\n\nWe expect everything to be back online right after 23:30 tối nay, hoặc sáng chủ nhật ⟦NEG:non_dob_date|26/04/2026⟧ bạn vào tải tài liệu cho mượt nhé. If the login page still fails to send a new OTP after maintenance ends, bạn gọi trực tiếp hotline ⟦NEG:hotline|19004761⟧ và đọc mã phiếu hỗ trợ ⟦NEG:ref_id|LMS-2026-4819⟧ để kỹ thuật ưu tiên xử lý ngay nha.\n\nRequester Follow-up (⟦NEG:non_dob_date|25/04/2026⟧):\nỒ ra là hệ thống bảo trì tối thứ bảy, thảo nào nãy giờ mình cứ F5 liên tục mà không nhận được mã mới! Got it, thank you team nhiều nhé. Vậy để lát nữa sau khi hệ thống mở lại mình thử đăng nhập lại sau, if anything still acts up sáng chủ nhật mình sẽ gọi hotline ⟦NEG:hotline|19004761⟧ nhờ các bạn hỗ trợ tiếp ạ.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000247",
+      "persona_id": "p-01862",
+      "tagged_text": "MEDICAL HISTORY REVIEW AND ARCHIVED RECORD SUMMARY\n\nDocument Date: ⟦NEG:non_dob_date|12/07/2026⟧\nService Portal Record Number: ⟦NEG:ref_id|067200258045⟧\nDocument Type: Outpatient History Review Summary\nSubmission Channel: Zalo photograph of 2018 medical examination booklet\n\n1. Purpose and Background\nThis summary records information transcribed from a photograph of the front page of an old outpatient medical examination booklet issued in 2018 for patient ⟦PERSON|Do Thi Huong⟧. On ⟦NEG:non_dob_date|12/07/2026⟧, her daughter, ⟦PERSON|Ngo Thi Huyen⟧, sent the photographed cover page via Zalo to Dr. ⟦PERSON|Pham Quang Dung⟧ at ⟦ORGANIZATION|An Binh Medical Clinic⟧ in ⟦NEG:place_name|Bac Ninh⟧ to ask about her mother's past clinical history prior to an upcoming follow-up appointment. Because the physical booklet predates the clinic's current digital system, the cover page still lists the patient's legacy 9-digit national identity number, health insurance card code, and date of birth.\n\n2. Transcribed 2018 Medical Booklet Cover Details\n- Patient Full Name: ⟦PERSON|Do Thi Huong⟧\n- Gender: ⟦GENDER|Female⟧\n- Date of Birth: ⟦DATE_OF_BIRTH|22/05/1958⟧\n- Age at Booklet Issue: ⟦AGE|60⟧ years (Current Age: ⟦AGE|68⟧ years)\n- Nationality: ⟦NATIONALITY|Vietnamese⟧\n- Old National ID No.: ⟦OLD_NATIONAL_ID|255.067.147⟧\n- Health Insurance Card No.: ⟦HEALTH_INSURANCE|HT3272796632821⟧\n- Phone: ⟦PHONE|0358.213.130⟧\n- Booklet Issue Date: ⟦NEG:non_dob_date|14/06/2018⟧\n- Province of Registration: ⟦NEG:place_name|Bac Ninh⟧\n\n3. Clinical History Notes and Family Inquiry\nAccording to the archived outpatient records matched against the 2018 cover page, ⟦PERSON|Do Thi Huong⟧ was followed regularly for ⟦HEALTH|stage 1 essential hypertension⟧, ⟦HEALTH|mild dyslipidemia⟧, and ⟦HEALTH|bilateral knee osteoarthritis⟧. A clinic note dated ⟦NEG:non_dob_date|19/08/2018⟧ also documented an episode of ⟦HEALTH|chronic gastritis⟧ accompanied by ⟦HEALTH|epigastric discomfort⟧, which resolved after short-term therapy. Previously prescribed routine medications included ⟦HEALTH|amlodipine 5 mg⟧ once daily and ⟦HEALTH|atorvastatin 10 mg⟧ each evening, with a baseline blood pressure reading of ⟦HEALTH|145/90 mmHg⟧ recorded during a consultation in ⟦NEG:place_name|Bac Ninh⟧ and a specialist checkup in ⟦NEG:place_name|Ha Noi⟧ on ⟦NEG:non_dob_date|06/11/2019⟧.\n\nIn her Zalo message, ⟦PERSON|Ngo Thi Huyen⟧ asked the clinic to confirm whether the 2018 record noted any drug sensitivities and whether earlier laboratory trends support keeping her mother's current long-term regimen unchanged. No medication allergies were recorded on the photographed front page, and a full clinical review will be completed during the scheduled in-person visit.\n\n4. Submitting Representative and Portal Verification\n- Submitting Family Member (Daughter): ⟦PERSON|Ngo Thi Huyen⟧\n- DOB: ⟦DATE_OF_BIRTH|20/11/1990⟧\n- Old National ID No.: ⟦OLD_NATIONAL_ID|271.824.047⟧\n- Phone: ⟦PHONE|0790.649.763⟧\n- Reviewed By: Dr. ⟦PERSON|Pham Quang Dung⟧, ⟦JOB_TITLE|Internal Medicine Specialist⟧, ⟦ORGANIZATION|An Binh Medical Clinic⟧\n- Service Portal Record Number: ⟦NEG:ref_id|067200258045⟧\n\nFor privacy-safe portal tracking and internal receipt logging, the automated patient portal displays the masked summary as follows: Patient Name ⟦PERSON#a|Do T. H.⟧, Old National ID No. ⟦OLD_NATIONAL_ID#b|255.***.147⟧, Health Insurance Card No. ⟦HEALTH_INSURANCE#c|HT327******2821⟧, Phone ⟦PHONE#d|0358.***.130⟧, and Representative Phone ⟦PHONE#e|0790.***.763⟧. Please quote service portal record number ⟦NEG:ref_id|067200258045⟧ when requesting certified copies of the archived charts.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": null
+        },
+        {
+          "ref": "b",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "255067147"
+        },
+        {
+          "ref": "c",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "HT3272796632821"
+        },
+        {
+          "ref": "d",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84358213130"
+        },
+        {
+          "ref": "e",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84790649763"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

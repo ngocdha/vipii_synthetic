@@ -1,0 +1,84 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000183",
+      "persona_id": null,
+      "tagged_text": "mn oi cong tu phuc vu nhan su bao tri cuoi tuan den sang ⟦NEG:non_dob_date|01/12/2026⟧ r nha ko vao dc dau\nai dinh doi ma xac thuc hay nop don tu j thi doi mo lai hang lam cho do loi ne\nua hnay mik vua gui yeu cau cap lai the ra vao so bien nhan ⟦NEG:ref_id|094165005538⟧ ko bit co bi treo hok z\nko sao dau don nao gui truoc gio bao tri van luu bth ma ho so cu giu nguyen a\ncon bo tai lieu huong dan ben nhan su gui chuyen phat nhanh co ma van don ⟦NEG:ref_id|3150033853997136⟧ thi cu theo doi bth nha ko anh huong j\nnay mik lo nhan ma xac thuc ⟦SECRET:otp|497390⟧ ma nhap mai hok dc hoa ra he thong sap dong r\ndung r do dung thu nhiu lan keo khoa tai khoan lun can gap j thi goi tong dai ho tro noi bo ⟦NEG:hotline|1900832575⟧ hoi cho le nha mn",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000187",
+      "persona_id": "p-01313",
+      "tagged_text": "f1,f2,f3,f4,f5,f6\n⟦PERSON|Vũ Ngọc Đình Lợi⟧,⟦PASSPORT|C3458358⟧,⟦HEALTH_INSURANCE#a|SV41414****7461⟧,⟦EMAIL|vu.loi.06@outlook.com⟧,đã nộp phí ⟦NEG:amount|890k⟧ làm visa kỳ trao đổi,mã đặt chỗ ⟦NEG:product_code|LH4400749⟧ đã check\n⟦PERSON|bùi hồng chi⟧,,,,chờ bổ sung hồ sơ exchange trước deadline tuần này,chưa xác nhận gia hạn và mã voucher",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "SV4141477577461"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000191",
+      "persona_id": "p-01279",
+      "tagged_text": "Ma phieu ho tro: ⟦NEG:ref_id|TK2026685395⟧\nTieu de: Su co ngat ket noi kham tu xa\nTrang thai: Dang xu ly\nBN: ⟦PERSON|Nguyen Gia Linh⟧\nTK: ⟦USERNAME|linh.nguyen69⟧\nDC IP: ⟦IP_ADDRESS|113.75.133.131⟧\nThu DT: ⟦EMAIL#a|linh******57@hotmail.com⟧\n\nKính chuyển bộ phận kỹ thuật,\n\nTrong phiên tư vấn sáng nay, cuộc gọi hình ảnh của bệnh nhân ⟦PERSON|Nguyễn Gia Lĩnh⟧ bị ngắt kết nối đột ngột. Nhật ký hệ thống ghi nhận đối chiếu ⟦BIOMETRIC|dữ liệu nhận diện khuôn mặt⟧ đã hợp lệ trước khi đường truyền gián đoạn, riêng mã thiết bị chưa kịp đồng bộ về máy chủ.\n\nNgười bệnh đã nhập mã xác thực ⟦SECRET:otp|271932⟧ để kết nối lại nhưng hệ thống báo lỗi. Qua rà soát, khóa kết nối ⟦SECRET:api_key|vtk_live_Zzzkw8ihnNCHNHWJX15dSZhDy72oSBTV⟧ phản hồi quá hạn. Đề nghị quý bộ phận sớm xử lý, cấp lại khóa mới và thông báo kết quả.\n\nTrân trọng.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "linhnguyen57@hotmail.com"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000195",
+      "persona_id": null,
+      "tagged_text": "Nhờ tối ưu giúp mình đoạn code Python gọi API gửi email giao dịch gói ⟦NEG:product_code|KM267⟧ cho mã yêu cầu ⟦NEG:ref_id|0998130321⟧ ngày ⟦NEG:non_dob_date|14/06/2023⟧ với nha, chạy mãi khoong dduowcj mượt lắm:\napi_key = \"⟦SECRET:api_key|sgw_nzl22xbUpMwXwiBYQzVcWLOr3VCwbuON⟧\"\nsmtp_pass = \"⟦SECRET:password|Saigon#32⟧\"\nsend_mail(\"⟦NEG:placeholder|{{email}}⟧\", api_key, smtp_pass)",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000199",
+      "persona_id": "p-00212",
+      "tagged_text": "bn: alo tong dai oi cho mik dat lich tai kham ⟦HEALTH|viem da day⟧ voi nha\nnv: da b cho mk xin ten sn voi ma bhyt de ktra dung tuyen nha\nbn: mk la ⟦PERSON|pham van thong⟧ ⟦AGE|23⟧ tuoi sn ⟦DATE_OF_BIRTH|26/10/2003⟧ the bhyt ⟦HEALTH_INSURANCE|gd4686862191877⟧ ma bhxh in tren the la ⟦SOCIAL_INSURANCE|6862191877⟧ ne\nnv: dc r b oi cho mk xin them sdt lien he nua nha\nbn: sdt mk la ⟦PHONE|+84 965 248 901⟧ a ma lan kham truoc hoi ⟦NEG:non_dob_date|01/02/2024⟧ mk kham bs ⟦PERSON|le anh tuan⟧ ko bit gio con lich ko z\nnv: b yen tam mk thay ho so r nha dung tuyen lun hen b sang ⟦NEG:non_dob_date|18/12/2026⟧ den quay lam thu tuc nhe\nbn: z hok can mang giay chuyen tuyen dung ko a\nnv: ko can dau chi mang cccd voi the di thoi co doi lich hay hoi j thi cu goi tong dai ⟦NEG:hotline|18000666⟧ nha",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000207",
+      "persona_id": null,
+      "tagged_text": "Mình gửi lại đoạn mã giả tính phí vận chuyển theo cân nặng và vùng giao để bạn đối chiếu trước khi đưa lên hệ thống nhé:\n\nHàm tính_phí(cân_nặng, vùng_giao):\n- Nếu vùng_giao là \"nội thành\": phí cơ bản ⟦NEG:amount|20.000đ⟧, vượt quá 2 kg cộng thêm ⟦NEG:amount|5.000đ⟧ mỗi kg.\n- Nếu vùng_giao là \"ngoại tỉnh\": phí cơ bản ⟦NEG:amount|35.000đ⟧, vượt quá 2 kg cộng thêm ⟦NEG:amount|8.000đ⟧ mỗi kg.\n\nMột vài ca kiểm thử với dữ liệu giả định:\n1. Người nhận ⟦NEG:placeholder|<họ tên người nhận>⟧, nơi giao ⟦NEG:placeholder|[vùng giao]⟧, mã sản phẩm ⟦NEG:product_code|SP4936871⟧, mã hàng phụ ⟦NEG:product_code|MX826N⟧, tổng tiền hàng và phí giao ⟦NEG:amount|251.000đ⟧.\n2. Mã tham chiếu thanh toán ⟦NEG:ref_id|6539019387334793⟧, số liên hệ ⟦NEG:placeholder|[SĐT]⟧, cân nặng 3 kg giao ngoại tỉnh thì phí là ⟦NEG:amount|43.000đ⟧.\n\nBạn xem thử công thức đã khớp với bảng giá mới chưa, cần chỉnh gì thì nhắn lại mình sửa ngay nhé.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000211",
+      "persona_id": "p-00210",
+      "tagged_text": "{\n  \"khách_hàng\": \"⟦PERSON|Võ Cẩm Nguyệt⟧\",\n  \"số_giấy_phép_lái_xe\": \"⟦DRIVER_LICENSE|681246899846⟧\",\n  \"biển_số_xe\": \"⟦LICENSE_PLATE|49-B8 779.25⟧\",\n  \"người_lái_phụ\": \"⟦PERSON|Võ Hải Diệp⟧\",\n  \"bốn_số_cuối_giấy_phép_lái_xe\": \"⟦DRIVER_LICENSE#a|1256⟧\",\n  \"mã_hàng\": \"⟦NEG:product_code|95X86574⟧\",\n  \"tiền_cọc\": \"⟦NEG:amount|5.500.000 VND⟧\",\n  \"ghi_chú\": \"Quý khách vui lòng xuất trình căn cước và số điện thoại khi nhận xe.\"\n}",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "751122361256"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000219",
+      "persona_id": "p-01591",
+      "tagged_text": "Dưới đây là mẫu đơn đề nghị cấp lại thông báo mã số thuế dành cho hộ kinh doanh theo thông tin quý khách đã cung cấp:\n\nKính gửi: Chi cục Thuế địa phương\n\nChủ hộ kinh doanh: ⟦PERSON|Trương Lĩnh⟧\nCMND: ⟦OLD_NATIONAL_ID|071 564 812⟧\nMST: ⟦TAX_CODE|8966 721 384⟧\nTên cơ sở: ⟦ORGANIZATION|Cửa hàng điện nước Tân Tiến⟧\nĐ/c: ⟦ADDRESS|tổ 20, 294 Trần Phú, phường Quyết Tiến, thành phố Lai Châu, tỉnh Lai Châu⟧\n\nKính đề nghị Quý cơ quan xem xét cấp lại thông báo MST theo mã hồ sơ ⟦NEG:ref_id|DH2026113140⟧ do bản gốc bị thất lạc. Tôi cam kết thông tin kê khai là chính xác.\nNgày lập đơn: ⟦NEG:non_dob_date|28/09/2026⟧.\n\nPhan tom tat khong dau de quy khach dien nhanh tren cong khai bao truc tuyen:\nChu ho: ⟦PERSON|Truong Linh⟧ - CMND: ⟦OLD_NATIONAL_ID|071 564 812⟧ - MST: ⟦TAX_CODE|8966 721 384⟧ - Ma ho so: ⟦NEG:ref_id|DH2026113140⟧.\n\nQuý khách vui lòng rà soát lại thông tin trước khi ký nộp.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

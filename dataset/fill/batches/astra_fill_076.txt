@@ -1,0 +1,141 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8992635533, 8046800719. TAX_CODE, company: 0196177584, 0221438810. CARD_NUMBER: 9704167917431642 (domestic), 4575968731793522 (Visa).
+
+### Item ac-fill-test-000238
+Card:
+{
+ "axis_card_id": "ac-fill-test-000238",
+ "fmt": "support_ticket",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "hotline"
+ ],
+ "secrets_required": [
+  "otp",
+  "cvv",
+  "card_expiry"
+ ],
+ "scenario": "Chị bị kẻ giả danh nhân viên ngân hàng dụ đọc số thẻ, ngày hết hạn, mã CVV và mã OTP, nay nhắn tổng đài xin khóa thẻ và tra soát giao dịch"
+}
+Persona (use it exactly):
+{"persona_id": "p-01445", "name": "Nguyễn Thị Hạnh", "gender": "female", "birth_year": 1967, "birth_province_code": "079", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000238",
+ "CARD_NUMBER": "5248049863011803",
+ "LOOKALIKES": {
+  "hotline": "18006197"
+ },
+ "SECRETS": {
+  "otp": "705852",
+  "cvv": "596",
+  "card_expiry": "09/30"
+ },
+ "notes": [
+  "The persona's part in this scene: the woman who was tricked.",
+  "CARD_NUMBER is an international Mastercard card."
+ ]
+}
+
+### Item ac-fill-test-000241
+Card:
+{
+ "axis_card_id": "ac-fill-test-000241",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "LICENSE_PLATE",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Shipper đăng ký giao hàng cho sàn thương mại điện tử, nộp ảnh giấy phép lái xe, biển số xe máy, số căn cước và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-00431", "name": "Nguyễn Thị Nga", "gender": "female", "birth_year": 1994, "birth_province_code": "022", "carrier": "vinaphone", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000241",
+ "DRIVER_LICENSE": "221129710296",
+ "LICENSE_PLATE": "14-D6 772.55",
+ "PHONE": "+84880659638",
+ "LOOKALIKES": {
+  "ref_id": "GD2026986977"
+ },
+ "notes": [
+  "The persona's part in this scene: the delivery rider signing up."
+ ]
+}
+
+### Item ac-fill-test-000244
+Card:
+{
+ "axis_card_id": "ac-fill-test-000244",
+ "fmt": "json",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "ref_id"
+ ],
+ "scenario": "Hồ sơ vay mua nhà gửi ngân hàng gồm họ tên hai vợ chồng đồng sở hữu, tình trạng hôn nhân, nơi làm việc, chức vụ, thu nhập và số căn cước của từng người"
+}
+Persona (use it exactly):
+{"persona_id": "p-00767", "name": "Trần Văn Đức", "gender": "male", "birth_year": 1970, "birth_province_code": "094", "carrier": "mobifone", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000244",
+ "TAX_CODE": "094070852582",
+ "LOOKALIKES": {
+  "ref_id": "TK2026095586"
+ },
+ "notes": [
+  "The persona's part in this scene: co-owner spouse applying for home loan.",
+  "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+ ]
+}

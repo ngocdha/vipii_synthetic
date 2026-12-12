@@ -1,0 +1,146 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8148319995, 8431296765. TAX_CODE, company: 4027135668, 3192613108. CARD_NUMBER: 9704189259676014 (domestic), 4763757623793605 (Visa).
+
+### Item ac-fill-test-000100
+Card:
+{
+ "axis_card_id": "ac-fill-test-000100",
+ "fmt": "sms_zalo",
+ "domain": "healthcare",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE",
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "place_name",
+  "amount"
+ ],
+ "scenario": "Người bệnh nhắn phòng khám tư hỏi khám ngoài giờ có được dùng thẻ BHYT không, đọc mã thẻ, nơi đăng ký khám ban đầu và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-01588", "name": "Trương Bích Như", "gender": "female", "birth_year": 1997, "birth_province_code": "001", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000100",
+ "HEALTH_INSURANCE": "DN4010194311762",
+ "PHONE": "+84331736799",
+ "LOOKALIKES": {
+  "amount": "826.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: the patient asking."
+ ]
+}
+
+### Item ac-fill-test-000103
+Card:
+{
+ "axis_card_id": "ac-fill-test-000103",
+ "fmt": "json",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "secrets_required": [
+  "card_expiry"
+ ],
+ "scenario": "Nhân viên chăm sóc khách hàng ghi ticket hoàn tiền đơn hủy về thẻ của khách, ticket có số thẻ che phần giữa, ngày hết hạn, mã giao dịch và email khách"
+}
+Persona (use it exactly):
+{"persona_id": "p-00688", "name": "Viên Văn Bách", "gender": "male", "birth_year": 1962, "birth_province_code": "017", "carrier": "vinaphone", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000103",
+ "CARD_NUMBER": "9704033676768873",
+ "LOOKALIKES": {
+  "ref_id": "TK2026500596"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trần Trọng Thế Sơn",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1996-01-24",
+   "CARD_NUMBER": "4321435316194796",
+   "card": "visa",
+   "bank": "LPBank"
+  }
+ ],
+ "SECRETS": {
+  "card_expiry": "07/27"
+ },
+ "notes": [
+  "The persona's part in this scene: the customer getting the refund.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000107
+Card:
+{
+ "axis_card_id": "ac-fill-test-000107",
+ "fmt": "chat_turn",
+ "domain": "realestate_utilities",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "scenario": "Anh Phú muốn cho khách nước ngoài thuê biệt thự ở Phú Quốc, gửi email cho công ty quản lý kèm giấy tờ chủ sở hữu, mã số thuế và tài khoản nhận tiền"
+}
+Persona (use it exactly):
+{"persona_id": "p-00307", "name": "Nguyễn Văn Phú", "gender": "male", "birth_year": 1975, "birth_province_code": "033", "carrier": "vinaphone", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000107",
+ "TAX_CODE": "8268683918",
+ "BANK_ACCOUNT": "98385017977381",
+ "notes": [
+  "The persona's part in this scene: Phu, man renting out a villa."
+ ]
+}

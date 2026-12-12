@@ -1,0 +1,190 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8313034957, 8979999612. TAX_CODE, company: 3540878877, 3768395764. CARD_NUMBER: 9704234225786743 (domestic), 4436531108568858 (Visa).
+
+### Item ac-fill-dev-000104
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000104",
+ "fmt": "document",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE",
+  "ORGANIZATION",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "ref_id"
+ ],
+ "scenario": "Luật sư đại diện thương hiệu gửi thư cảnh báo một gian hàng bán hàng giả, thư nêu tên chủ gian hàng, địa chỉ, căn cước và email liên hệ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01239", "name": "Nguyễn Thành Quý", "gender": "male", "birth_year": 1968, "birth_province_code": "079", "carrier": "mobifone", "bank": "Techcombank", "occupation": "kế toán", "employer": "Công ty TNHH MTV Dịch vụ Bình Minh Xanh"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000104",
+ "TAX_CODE": "079068566269",
+ "ORGANIZATION": "Công ty TNHH MTV Dịch vụ Bình Minh Xanh",
+ "PHONE": "+84764968281",
+ "LOOKALIKES": {
+  "ref_id": "HD2026624564"
+ },
+ "notes": [
+  "The persona's part in this scene: shop owner selling fakes.",
+  "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+ ]
+}
+
+### Item ac-fill-dev-000106
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000106",
+ "fmt": "log",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "IP_ADDRESS",
+  "PERSON",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "hotline",
+  "ref_id"
+ ],
+ "secrets_required": [
+  "pin",
+  "card_expiry"
+ ],
+ "scenario": "Khách gọi tổng đài báo mất thẻ ghi nợ, đọc số thẻ và ngày hết hạn để khóa thẻ, rồi đọc luôn cả mã PIN dù tổng đài viên dặn không cần"
+}
+Persona (use it exactly):
+{"persona_id": "p-01359", "name": "Vũ Kiều Liên", "gender": "female", "birth_year": 1971, "birth_province_code": "094", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000106",
+ "CARD_NUMBER": "9704261640873798",
+ "IP_ADDRESS": "27.161.160.173",
+ "EMAIL": "vuklien55@gmail.com",
+ "LOOKALIKES": {
+  "hotline": "1900231611",
+  "ref_id": "DH2026159200"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Đàm Gia Nhi",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1995-05-14",
+   "CARD_NUMBER": "4066136567661728",
+   "IP_ADDRESS": "27.185.229.74",
+   "EMAIL": "nhigdam1995@icloud.com",
+   "card": "visa",
+   "bank": "VIB"
+  }
+ ],
+ "SECRETS": {
+  "pin": "4068",
+  "card_expiry": "02/27"
+ },
+ "notes": [
+  "The persona's part in this scene: the cardholder who lost the card.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-dev-000108
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000108",
+ "fmt": "email",
+ "domain": "realestate_utilities",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE",
+  "ADDRESS",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "amount",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Chủ nhà cho thuê xuất hóa đơn tiền thuê nhà cho khách là cá nhân kinh doanh, hóa đơn ghi mã số thuế, họ tên, địa chỉ, số tiền thuê và tài khoản nhận"
+}
+Persona (use it exactly):
+{"persona_id": "p-00450", "name": "Nguyễn Bích Thơ", "gender": "female", "birth_year": 2008, "birth_province_code": "002", "carrier": "mobifone", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000108",
+ "TAX_CODE": "8558400142",
+ "ADDRESS": "57/24/9 Lê Văn Lương, phường Tân Mỹ, TP. Hồ Chí Minh",
+ "BANK_ACCOUNT": "7282388696",
+ "LOOKALIKES": {
+  "amount": "23.300.000 VND",
+  "ref_id": "DH2026288981"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Ngô Tiến Lâm",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1997-01-09",
+   "TAX_CODE": "8842541195",
+   "BANK_ACCOUNT": "9902145780758",
+   "bank": "OCB",
+   "ADDRESS": "tổ 1, 309 Nguyễn Lương Bằng, phường Việt Hòa, TP. Hải Phòng"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "DATE_OF_BIRTH",
+   "kind": "non_dob_date",
+   "value": "19/01/2019",
+   "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: self-employed tenant billed for rent.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

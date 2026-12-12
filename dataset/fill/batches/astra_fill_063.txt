@@ -1,0 +1,175 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8927733509, 8623228938. TAX_CODE, company: 0442486178, 3793163622. CARD_NUMBER: 9704433223755136 (domestic), 4590218335053308 (Visa).
+
+### Item ac-fill-test-000110
+Card:
+{
+ "axis_card_id": "ac-fill-test-000110",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "LICENSE_PLATE",
+  "DRIVER_LICENSE"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Tài xế dán thông báo phạt nguội vào trợ lý AI nhờ giải thích lỗi và mức phạt, thông báo có biển số xe, số giấy phép lái xe và họ tên chủ xe"
+}
+Persona (use it exactly):
+{"persona_id": "p-00485", "name": "Bùi Ngọc Mạnh", "gender": "male", "birth_year": 2000, "birth_province_code": "010", "carrier": "vinaphone", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000110",
+ "LICENSE_PLATE": "24-E9 472.43",
+ "DRIVER_LICENSE": "102251112962",
+ "LOOKALIKES": {
+  "amount": "18.600.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: the driver who got the fine."
+ ]
+}
+
+### Item ac-fill-test-000114
+Card:
+{
+ "axis_card_id": "ac-fill-test-000114",
+ "fmt": "multi_turn",
+ "domain": "healthcare",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE",
+  "PHONE",
+  "DATE_OF_BIRTH",
+  "LICENSE_PLATE",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "hotline",
+  "place_name"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Người nhà nạn nhân tai nạn giao thông nhắn phòng cấp cứu mã thẻ BHYT và ngày sinh của nạn nhân để làm thủ tục nhập viện, kèm biển số chiếc xe máy của nạn nhân đang bị công an tạm giữ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01002", "name": "Nguyễn Thị Thảo", "gender": "female", "birth_year": 2005, "birth_province_code": "001", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000114",
+ "HEALTH_INSURANCE": "DN4010144518871",
+ "PHONE": "+84327097616",
+ "DATE_OF_BIRTH": "2005-12-12",
+ "LICENSE_PLATE": "33-L2 365.10",
+ "LOOKALIKES": {
+  "hotline": "18004923"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "relative",
+   "name": "Nguyễn Văn Bách",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1975-12-08",
+   "HEALTH_INSURANCE": "DN4121290192959",
+   "PHONE": "+84870602242",
+   "LICENSE_PLATE": "25E-284.19"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0888207732",
+   "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the injured person.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000117
+Card:
+{
+ "axis_card_id": "ac-fill-test-000117",
+ "fmt": "form",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE",
+  "SOCIAL_INSURANCE",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "provider_org"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Người dân phản ánh ứng dụng định danh điện tử không hiển thị thẻ BHYT khi đi khám, gửi kèm số định danh, mã số BHXH, mã thẻ BHYT và ảnh chụp màn hình lỗi"
+}
+Persona (use it exactly):
+{"persona_id": "p-00452", "name": "Nguyễn Viết Thuận", "gender": "male", "birth_year": 2003, "birth_province_code": "030", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000117",
+ "HEALTH_INSURANCE": "DN4303002896389",
+ "SOCIAL_INSURANCE": "3002896389",
+ "NATIONAL_ID": "030203652192",
+ "ORG": {
+  "name": "Công ty TNHH MTV Thiết bị Y tế Nam Hà",
+  "TAX_CODE": "0208816823",
+  "PHONE": "+842433355026",
+  "ADDRESS": "số 5 ngách 11/30 phố Đại Cồ Việt, phường Bạch Mai, Hà Nội"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "038317005125",
+   "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the citizen reporting the problem.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

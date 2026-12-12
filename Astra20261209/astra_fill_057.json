@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000051",
+      "persona_id": "p-00423",
+      "tagged_text": "Card number: ⟦CARD_NUMBER|9704 4156 4180 5155⟧\nSau khi đối chiếu các dòng ghi nợ với các dòng hoàn tiền trong file sao kê, tôi tóm tắt chi tiêu ròng theo nhóm như sau:\n- Mua sắm: chỉ có một khoản thanh toán tiền đồ gia dụng. Biên lai ngày ⟦NEG:non_dob_date|02/04/2026⟧ ghi số tiền ⟦NEG:amount|11.500.000 VND⟧, mã giao dịch ⟦NEG:ref_id|066212811156⟧. Đây cũng là toàn bộ chi tiêu ròng của tháng.\n- Ăn uống: hai khoản có diễn giải “thanh toan an uong” đều đã được hoàn đủ trong kỳ, nên chi tiêu ròng của nhóm này bằng không.\nTôi không cộng các dòng số dư vì đó không phải là khoản thanh toán.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000054",
+      "persona_id": "p-00445",
+      "tagged_text": "{\n  \"nghiệp vụ\": \"đăng ký thanh toán cước tự động\",\n  \"nhà mạng\": \"⟦NEG:provider_org|vinaphone⟧\",\n  \"thuê bao trả sau\": {\n    \"mã kh\": \"⟦OTHER_ID|kh7m481953⟧\",\n    \"họ tên\": \"⟦PERSON|nguyễn yên⟧\",\n    \"sđt\": \"⟦PHONE|0914.638.844⟧\",\n    \"thư điện tử\": \"⟦EMAIL|yennguyen64@yahoo.com⟧\",\n    \"tên đăng nhập\": \"⟦USERNAME|beyen64⟧\"\n  },\n  \"thẻ tín dụng\": {\n    \"số thẻ\": \"⟦CARD_NUMBER|4526.3923.9978.1150⟧\",\n    \"hết hạn\": \"⟦SECRET:card_expiry|05/30⟧\",\n    \"cvv\": \"⟦SECRET:cvv|932⟧\"\n  },\n  \"cước kỳ này\": \"⟦NEG:amount|55k⟧\",\n  \"xác thực otp\": \"đã nhập mã và xác nhận thành công\",\n  \"thông báo\": \"cước kỳ này sẽ được thanh toán bằng thẻ đã liên kết vào ngày đến hạn. quý khách có thể tắt thanh toán tự động trong mục quản lý cước.\"\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000058",
+      "persona_id": "p-01928",
+      "tagged_text": "Phiếu hỗ trợ: ⟦NEG:ref_id|TK2026809942⟧\nChủ đề: Hồ sơ đăng ký giao hàng vẫn báo thiếu ảnh\nNgười gửi: ⟦PERSON|Nguyễn Văn Hiển⟧\nKính gửi bộ phận hỗ trợ ⟦NEG:provider_org|Shopee⟧,\nTôi đã tải lên ảnh hai mặt giấy phép lái xe và ảnh biển số xe máy. Trên phiếu đăng ký, mục “Số căn cước công dân/Số giấy phép lái xe” ghi ⟦NATIONAL_ID|049086977618⟧/⟦DRIVER_LICENSE|490142603108⟧, biển số xe là ⟦LICENSE_PLATE|92-M4 780.80⟧. Số điện thoại tôi đã kê khai là ⟦PHONE|0320065955⟧; bản xác nhận hiển thị ⟦PHONE#a|0320***955⟧.\nTôi gửi kèm biên lai nộp tiền ký quỹ, mã giao dịch ⟦NEG:ref_id|002208618095⟧. Kính đề nghị bộ phận hỗ trợ đối chiếu hồ sơ và cho biết cụ thể ảnh nào cần nộp lại.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84320065955"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

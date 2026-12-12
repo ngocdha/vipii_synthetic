@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000120",
+      "persona_id": "p-01063",
+      "tagged_text": "Em ơi, đặt hộ chị cái máy pha cà phê mã ⟦NEG:product_code|SP094⟧ trên trang nước ngoài hôm trước chị gửi nhé. Chị lấy màu bạc nha, em check giúp chị xem giá ⟦NEG:amount|21.500.000 VND⟧ đã gồm phí ship chưa. Nếu không mất thêm phí thì em đặt luôn cho chị. Chị gửi TT thẻ qua Zalo đây: ⟦CARD_NUMBER|4819 8117 2450 4306⟧, HSD ⟦SECRET:card_expiry|05/27⟧, CVV ⟦SECRET:cvv|198⟧. Lúc nào đến bước nhập OTP thì bảo chị, ngân hàng nhắn về chị đọc cho em luôn nhé.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000123",
+      "persona_id": "p-00583",
+      "tagged_text": "tieu de: den quay kham moi thay ung dung dinh danh khong hien the bao hiem y te\nnoi dung: em la ⟦PERSON|duong van phuc⟧. hom truoc em mo van thay the, ma sang nay vao muc giay to thi trang tron a. em goi ⟦NEG:hotline|18005228⟧, ben ⟦NEG:provider_org|bao hiem xa hoi viet nam⟧ bao em gui kem anh man hinh. em gui lai cac dong theo dung thu tu em da nhap nhe:\n⟦NATIONAL_ID|001.083.755.573⟧\n⟦SOCIAL_INSURANCE|0177.361.528⟧\n⟦HEALTH_INSURANCE|gd4010177361528⟧\ntrong anh dinh kem dong dau chi hien bon so cuoi la ⟦NATIONAL_ID#a|5573⟧. neu can em mo lai ung dung thi nhan em qua ⟦EMAIL|phucc83@gmail.com⟧ hoac goi ⟦PHONE|0896.665.215⟧ nhe, em van dang doi o quay a.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "001083755573"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000127",
+      "persona_id": "p-00947",
+      "tagged_text": "{\n  \"Yêu cầu\": \"Viết giúp tôi câu lệnh SQL chèn bản ghi thuê bao này vào bảng thử nghiệm. Tách mã khách hàng và địa chỉ IP thành hai cột.\",\n  \"Dữ liệu\": {\n    \"Họ và tên\": \"⟦PERSON|Vũ Phúc Thuận⟧\",\n    \"Mã khách hàng/địa chỉ IP\": \"⟦OTHER_ID|KH854859130⟧/⟦IP_ADDRESS|113.75.86.216⟧\",\n    \"Mã đơn hàng\": \"⟦NEG:ref_id|DH2026773848⟧\"\n  }\n}",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

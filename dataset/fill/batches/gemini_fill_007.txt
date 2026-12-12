@@ -1,0 +1,358 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8097691641, 8431730090. TAX_CODE, company: 0259546276, 3174149250. CARD_NUMBER: 9704324094726001 (domestic), 4875923228111677 (Visa).
+
+### Item ac-fill-dev-000145
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000145",
+ "fmt": "multi_turn",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount",
+  "hotline"
+ ],
+ "secrets_required": [
+  "pin"
+ ],
+ "scenario": "Khách quên mã PIN ví điện tử sau nhiều lần nhập sai, nhắn bộ phận hỗ trợ kèm số điện thoại đăng ký, mã PIN cũ hay dùng và mã OTP để đặt lại"
+}
+Persona (use it exactly):
+{"persona_id": "p-00959", "name": "Giang Tuấn Nhật", "gender": "male", "birth_year": 1999, "birth_province_code": "042", "carrier": "viettel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000145",
+ "PHONE": "+84987331074",
+ "LOOKALIKES": {
+  "amount": "896.000đ",
+  "hotline": "1900724245"
+ },
+ "SECRETS": {
+  "pin": "587252"
+ },
+ "notes": [
+  "The persona's part in this scene: the e-wallet user."
+ ]
+}
+
+### Item ac-fill-dev-000152
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000152",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "USERNAME",
+  "IP_ADDRESS"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "secrets_required": [
+  "otp",
+  "api_key"
+ ],
+ "scenario": "Lập trình viên dán log lỗi đăng nhập của ứng dụng di động vào trợ lý AI nhờ tìm nguyên nhân, log có tên đăng nhập, địa chỉ IP, IMEI và email"
+}
+Persona (use it exactly):
+{"persona_id": "p-01304", "name": "Nguyễn Xuân Trung", "gender": "male", "birth_year": 1983, "birth_province_code": "001", "carrier": "mobifone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000152",
+ "USERNAME": "trung.nguyen51",
+ "IP_ADDRESS": "118.99.240.81",
+ "LOOKALIKES": {
+  "ref_id": "YC2026878363"
+ },
+ "SECRETS": {
+  "otp": "361356",
+  "api_key": "nvk-tvFgZgs56RbrRVFUeGAupVjBCt3uWvds"
+ },
+ "notes": [
+  "The persona's part in this scene: mobile app user."
+ ]
+}
+
+### Item ac-fill-dev-000155
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000155",
+ "fmt": "chat_turn",
+ "domain": "healthcare",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "intl",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE",
+  "OLD_NATIONAL_ID",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "scenario": "Con gái chụp trang đầu sổ khám bệnh cũ năm 2018 của mẹ gửi bác sĩ qua Zalo để hỏi lại tiền sử bệnh, trang này còn ghi số CMND 9 số, mã thẻ BHYT và ngày sinh của mẹ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00316", "name": "Lâm Quỳnh Yến", "gender": "female", "birth_year": 1954, "birth_province_code": "014", "carrier": "viettel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000155",
+ "HEALTH_INSURANCE": "HT3141466762837",
+ "OLD_NATIONAL_ID": "036485146",
+ "PHONE": "+84376765111",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "child",
+   "name": "Bùi Hoài Chi",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1979-02-19",
+   "HEALTH_INSURANCE": "DN4141444621854",
+   "OLD_NATIONAL_ID": "053313551",
+   "PHONE": "+84561157735"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the mother whose old medical record is shown.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-dev-000159
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000159",
+ "fmt": "json",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "product_code",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER",
+  "PHONE"
+ ],
+ "scenario": "Log hệ thống cổng dịch vụ công báo lỗi hết thời gian chờ khi kết nối cổng thanh toán lệ phí, chỉ có mã giao dịch hệ thống và thời gian, không có dữ liệu người dùng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "GD2026268323", "product_code": "ST423-A", "non_dob_date": "11/09/2026", "CONFUSABLES": [{"shape": "CARD_NUMBER", "kind": "ref_id", "value": "7560229685096464", "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"}, {"shape": "PHONE", "kind": "ref_id", "value": "0583347388", "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000163
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000163",
+ "fmt": "log",
+ "domain": "realestate_utilities",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "split"
+ ],
+ "labels_required": [
+  "PERSON",
+  "LICENSE_PLATE",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Bảo vệ tòa nhà ghi sổ khách ra vào ban đêm, mỗi dòng gồm tên khách, biển số xe, số điện thoại, mã căn hộ cần đến và giờ vào ra"
+}
+Persona (use it exactly):
+{"persona_id": "p-01686", "name": "Hà Kiều Ánh", "gender": "female", "birth_year": 2004, "birth_province_code": "051", "carrier": "mobifone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000163",
+ "LICENSE_PLATE": "43E-758.60",
+ "PHONE": "+84794846625",
+ "LOOKALIKES": {
+  "ref_id": "DH2026641615"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Lê Ngọc Giang",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2004-06-11",
+   "LICENSE_PLATE": "27E-472.93",
+   "PHONE": "+84335496945"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: night visitor in guest log.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-dev-000167
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000167",
+ "fmt": "document",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "upper",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "DRIVER_LICENSE",
+  "SOCIAL_INSURANCE",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "non_dob_date"
+ ],
+ "scenario": "Ứng viên lái xe tải gửi hồ sơ xin việc cho công ty vận tải, gồm số giấy phép lái xe hạng C, mã số BHXH ở công ty cũ để nối quá trình đóng, ngày sinh và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-00590", "name": "Nguyễn Văn Việt", "gender": "male", "birth_year": 1979, "birth_province_code": "001", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000167",
+ "DRIVER_LICENSE": "010190263404",
+ "SOCIAL_INSURANCE": "001079386399",
+ "PHONE": "+84984897108",
+ "ORG": {
+  "name": "Công ty CP Giải pháp Dữ liệu Tân Phong",
+  "TAX_CODE": "3574229045",
+  "PHONE": "+842462512938",
+  "ADDRESS": "số 69 phố Tôn Đức Thắng, phường Ô Chợ Dừa, Hà Nội"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "20/09/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: the truck driver applying for the job.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "The social insurance number is the citizen ID number, as it has been since 1 August 2025: tag it NATIONAL_ID+SOCIAL_INSURANCE."
+ ]
+}
+
+### Item ac-fill-dev-000171
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000171",
+ "fmt": "sms_zalo",
+ "domain": "realestate_utilities",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline"
+ ],
+ "secrets_required": [
+  "pin"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH",
+  "OLD_NATIONAL_ID"
+ ],
+ "scenario": "Ban quản lý chung cư nhắn nhóm cư dân mã PIN mới của cửa phòng sinh hoạt chung, kèm lịch vệ sinh khu vực trong tuần"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "08/11/2026", "hotline": "18006131", "SECRETS": {"pin": "9237"}, "CONFUSABLES": [{"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "28/09/2023", "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"}, {"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "313046669", "how": "as a customer or member number (mã khách hàng, mã hội viên), written bare, never as anyone's own identifier"}], "notes": ["Keep this message very brief (10-25 words), like a real quick chat or SMS.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000175
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000175",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "place_name",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI chung chung rằng đăng ký khai sinh cần những giấy tờ gì và nộp ở đâu, trợ lý trả lời theo danh sách thủ tục"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "25.600.000 VND", "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "022317580169", "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"}, {"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "20/01/2026", "how": "as the date of a meeting or activity beside the word 'sinh hoạt' (sinh hoạt chi bộ, sinh hoạt tổ dân phố)"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

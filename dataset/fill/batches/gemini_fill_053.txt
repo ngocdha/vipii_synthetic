@@ -1,0 +1,71 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8992269742, 8766727727. TAX_CODE, company: 3674941841, 3677542806. CARD_NUMBER: 9704495817305263 (domestic), 4892492281913550 (Visa).
+
+### Item ac-fill-testood-000115
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000115",
+ "fmt": "multi_turn",
+ "domain": "insurance",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "place_name",
+  "ref_id"
+ ],
+ "scenario": "Ông An ở An Giang gửi ticket cho công ty bảo hiểm hỏi về hợp đồng bảo hiểm sức khỏe của vợ, đọc số hợp đồng, mã thẻ BHYT và số điện thoại liên hệ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01904", "name": "Châu Sỹ An", "gender": "male", "birth_year": 1992, "birth_province_code": "096", "carrier": "viettel", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000115",
+ "LOOKALIKES": {
+  "ref_id": "GD2026425123"
+ }
+}
+
+### Item ac-fill-testood-000156
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000156",
+ "fmt": "ocr",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "provider_org",
+  "ref_id",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER",
+  "NATIONAL_ID"
+ ],
+ "scenario": "Hướng dẫn quy trình nộp hồ sơ hưởng chế độ BHXH một lần trong tài liệu scan của công ty, chỉ nêu các bước và cơ quan tiếp nhận"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "HD2026988526", "non_dob_date": "04/07/2026", "CONFUSABLES": [{"shape": "CARD_NUMBER", "kind": "ref_id", "value": "2652504875545093", "how": "as a waybill number (mã vận đơn), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "072316627867", "how": "as an order or contract number (mã đơn, số hợp đồng), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

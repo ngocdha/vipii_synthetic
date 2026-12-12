@@ -1,0 +1,155 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8882834818, 8662907570. TAX_CODE, company: 0106591514, 0325994308. CARD_NUMBER: 9704163425774417 (domestic), 4963042617078083 (Visa).
+
+### Item ac-fill-test-000091
+Card:
+{
+ "axis_card_id": "ac-fill-test-000091",
+ "fmt": "log",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PHONE",
+  "IP_ADDRESS",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "placeholder"
+ ],
+ "secrets_required": [
+  "api_key"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Lập trình viên ví điện tử dán payload API chứa dữ liệu thật vào trợ lý AI và nhờ sửa lỗi code xử lý chuyển tiền"
+}
+Persona (use it exactly):
+{"persona_id": "p-01820", "name": "Nguyễn Văn Vinh", "gender": "male", "birth_year": 1975, "birth_province_code": "082", "carrier": "mobifone", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000091",
+ "PHONE": "+84760931118",
+ "IP_ADDRESS": "14.107.97.244",
+ "BANK_ACCOUNT": "0760931118",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trần Kiều Mai",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1994-08-08",
+   "PHONE": "+84370829848",
+   "IP_ADDRESS": "113.113.197.56",
+   "BANK_ACCOUNT": "46515399777981",
+   "bank": "MSB"
+  }
+ ],
+ "SECRETS": {
+  "api_key": "sgw_Dvs85StcAMzugVVUs8vLo0rS"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "DATE_OF_BIRTH",
+   "kind": "non_dob_date",
+   "value": "28/05/2024",
+   "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: e-wallet user in payload.",
+  "BANK_ACCOUNT is the person's phone number used as the account number: tag it BANK_ACCOUNT+PHONE where it is introduced as an account.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000094
+Card:
+{
+ "axis_card_id": "ac-fill-test-000094",
+ "fmt": "email",
+ "domain": "education",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "product_code"
+ ],
+ "secrets_required": [
+  "pin"
+ ],
+ "confusables_required": [
+  "PASSPORT",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Nhà trường thông báo mã PIN mở tủ hóa chất của phòng thí nghiệm và nội quy sử dụng cho giáo viên bộ môn"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "24/03/2026", "product_code": "GOI462-A", "SECRETS": {"pin": "616407"}, "CONFUSABLES": [{"shape": "PASSPORT", "kind": "product_code", "value": "HH3184092", "how": "as a product, model or batch code (mã sản phẩm, mã lô), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "4526365242915958", "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000097
+Card:
+{
+ "axis_card_id": "ac-fill-test-000097",
+ "fmt": "llm_output",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "TAX_CODE",
+  "OLD_NATIONAL_ID",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "hotline",
+  "amount"
+ ],
+ "scenario": "Chủ hộ kinh doanh hỏi chatbot của cơ quan thuế vì tờ khai năm 2019 còn ghi mã số thuế cá nhân cũ và số CMND 9 số, nay muốn biết có phải cập nhật theo số định danh hay không"
+}
+Persona (use it exactly):
+{"persona_id": "p-01159", "name": "Trương Minh Lan", "gender": "female", "birth_year": 1961, "birth_province_code": "079", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000097",
+ "TAX_CODE": "8763446936",
+ "OLD_NATIONAL_ID": "347878802",
+ "LOOKALIKES": {
+  "hotline": "1900452182",
+  "amount": "659k"
+ },
+ "notes": [
+  "The persona's part in this scene: the household business owner."
+ ]
+}

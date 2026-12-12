@@ -1,0 +1,109 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8843218413, 8429236215. TAX_CODE, company: 3641328559, 0193294402. CARD_NUMBER: 9704052090121725 (domestic), 4494218011721936 (Visa).
+
+### Item ac-fill-dev-000260
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000260",
+ "fmt": "support_ticket",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OLD_NATIONAL_ID",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Khách hàng lâu năm ra quầy cập nhật giấy tờ vì ngân hàng vẫn lưu số chứng minh nhân dân 9 số, giao dịch viên đối chiếu với số căn cước mới",
+ "disclosed_example": true
+}
+Persona (use it exactly):
+{"persona_id": "p-00608", "name": "Vũ Mỹ Ánh", "gender": "female", "birth_year": 1979, "birth_province_code": "011", "carrier": "viettel", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000260",
+ "OLD_NATIONAL_ID": "256320304",
+ "LOOKALIKES": {
+  "non_dob_date": "18/08/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: the long-time customer.",
+  "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true."
+ ]
+}
+
+### Item ac-fill-dev-000262
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000262",
+ "fmt": "llm_output",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "name_as_word",
+  "non_dob_date",
+  "hotline"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "PASSPORT"
+ ],
+ "scenario": "Trợ lý AI giải thích cách quy đổi điểm 10 sang thang điểm 4 và cách xếp loại tốt nghiệp, trả lời chung cho học sinh"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "01/11/2026", "hotline": "19007298", "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "020155778358", "how": "as an order or contract number (mã đơn, số hợp đồng), written bare, never as anyone's own identifier"}, {"shape": "PASSPORT", "kind": "product_code", "value": "C7422625", "how": "as a booking or voucher code (mã đặt chỗ, mã voucher), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000264
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000264",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "mixed",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "hotline",
+  "place_name",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "PASSPORT",
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Thông báo của UBND phường về lệ phí cấp thẻ căn cước và thời gian trả kết quả tại bộ phận một cửa, gửi cho người dân qua loa phường, Zalo và email"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "439k", "hotline": "1800736599", "non_dob_date": "23/10/2026", "CONFUSABLES": [{"shape": "PASSPORT", "kind": "product_code", "value": "C1169530", "how": "as a product, model or batch code (mã sản phẩm, mã lô), written bare, never as anyone's own identifier"}, {"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "09/09/2026", "how": "as the date of a meeting or activity beside the word 'sinh hoạt' (sinh hoạt chi bộ, sinh hoạt tổ dân phố)"}], "notes": ["Keep this message very brief (10-25 words), like a real quick chat or SMS.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

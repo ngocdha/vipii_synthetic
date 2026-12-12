@@ -1,0 +1,140 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8228586989, 8789789293. TAX_CODE, company: 0220065690, 3782761684. CARD_NUMBER: 9704231796748391 (domestic), 4171479701476146 (Visa).
+
+### Item ac-fill-dev-000170
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000170",
+ "fmt": "chat_turn",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Phòng hợp tác quốc tế gửi email cho sinh viên được chọn đi trao đổi một học kỳ ở nước ngoài, đề nghị nộp số hộ chiếu và ngày sinh để làm visa, kèm mã thẻ BHYT để nhà trường gia hạn BHYT học sinh sinh viên trong thời gian vắng mặt"
+}
+Persona (use it exactly):
+{"persona_id": "p-01258", "name": "Nguyễn Hồng Sen", "gender": "female", "birth_year": 2004, "birth_province_code": "091", "carrier": "wintel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000170",
+ "HEALTH_INSURANCE": "SV4919184163194",
+ "LOOKALIKES": {
+  "non_dob_date": "19/08/2026"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "DATE_OF_BIRTH",
+   "kind": "non_dob_date",
+   "value": "15/04/2015",
+   "how": "as a date beside the word 'sinh viên' that is not a birth date (enrolment, graduation, a deadline)"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: a student going on the exchange.",
+  "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+ ]
+}
+
+### Item ac-fill-dev-000172
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000172",
+ "fmt": "form",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "product_code",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Ticket nội bộ báo lỗi giao diện: nút nộp hồ sơ trực tuyến không hiện trên điện thoại Android, kèm các bước tái hiện và ảnh chụp, không có dữ liệu người dùng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "DH2026099980", "product_code": "KM589-A", "non_dob_date": "09/04/2026", "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "031137174189", "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"}, {"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "08/03/2026", "how": "as the date of a meeting or activity beside the word 'sinh hoạt' (sinh hoạt chi bộ, sinh hoạt tổ dân phố)"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000174
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000174",
+ "fmt": "chat_turn",
+ "domain": "hr",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "SOCIAL_INSURANCE"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Ứng viên lái xe tải gửi hồ sơ xin việc cho công ty vận tải, gồm số giấy phép lái xe hạng C, mã số BHXH ở công ty cũ để nối quá trình đóng, ngày sinh và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-00892", "name": "Nguyễn Thị Huệ", "gender": "female", "birth_year": 1977, "birth_province_code": "074", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000174",
+ "DRIVER_LICENSE": "741219971032",
+ "SOCIAL_INSURANCE": "074177924008",
+ "LOOKALIKES": {
+  "non_dob_date": "04/04/2026"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0558784293",
+   "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the truck driver applying for the job.",
+  "The social insurance number is the citizen ID number, as it has been since 1 August 2025: tag it NATIONAL_ID+SOCIAL_INSURANCE."
+ ]
+}

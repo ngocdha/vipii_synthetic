@@ -1,0 +1,119 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8292975220, 8082385627. TAX_CODE, company: 0501304802, 3636762168. CARD_NUMBER: 9704188595624217 (domestic), 4110437842273719 (Visa).
+
+### Item ac-fill-dev-000278
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000278",
+ "fmt": "sms_zalo",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "hotline",
+  "non_dob_date",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER",
+  "NATIONAL_ID"
+ ],
+ "scenario": "Ứng dụng định danh điện tử thông báo bảo trì hệ thống vào đêm cuối tuần, người dùng sẽ không đăng nhập được trong khoảng ba tiếng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"hotline": "18001494", "non_dob_date": "04/09/2026", "CONFUSABLES": [{"shape": "CARD_NUMBER", "kind": "ref_id", "value": "5360312207646878", "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "052184379170", "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"}], "notes": ["Keep this message very brief (10-25 words), like a real quick chat or SMS.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000280
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000280",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OLD_NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Người dùng dán bản án sơ thẩm cũ của mình vào trợ lý AI hỏi có ảnh hưởng gì khi xin việc không; bản án nêu họ tên, ngày sinh, căn cước và án tích"
+}
+Persona (use it exactly):
+{"persona_id": "p-01138", "name": "Tăng Khánh Thơ", "gender": "female", "birth_year": 1977, "birth_province_code": "020", "carrier": "mobifone", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000280",
+ "OLD_NATIONAL_ID": "387246730",
+ "LOOKALIKES": {
+  "non_dob_date": "22/01/2026",
+  "ref_id": "GD2026334217"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "049035061644",
+   "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: user with old verdict."
+ ]
+}
+
+### Item ac-fill-dev-000282
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000282",
+ "fmt": "json",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date",
+  "placeholder"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "PASSPORT"
+ ],
+ "scenario": "Log LMS ghi lỗi quá tải máy chủ trong giờ mở đăng ký môn học, chỉ có mã lỗi và thời gian, không có tài khoản người dùng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "DH2026216380", "non_dob_date": "26/12/2026", "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "051223841591", "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"}, {"shape": "PASSPORT", "kind": "product_code", "value": "TB5661583", "how": "as a booking or voucher code (mã đặt chỗ, mã voucher), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

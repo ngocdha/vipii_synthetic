@@ -1,0 +1,101 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8438959482, 8615716307. TAX_CODE, company: 0279484490, 0180867293. CARD_NUMBER: 9704263890163888 (domestic), 4289719717704265 (Visa).
+
+### Item ac-topup2-dev-000013
+Card:
+{
+ "axis_card_id": "ac-topup2-dev-000013",
+ "fmt": "multi_turn",
+ "domain": "education",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "name_as_word",
+  "non_dob_date",
+  "hotline"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE",
+  "TAX_CODE",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Trợ lý AI giải thích cách quy đổi điểm 10 sang thang điểm 4 và cách xếp loại tốt nghiệp, trả lời chung cho học sinh"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "07/06/2026", "hotline": "1800925715", "CONFUSABLES": [{"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "GH3838041845963", "how": "as a product, lot or serial code in a stock list (mã hàng, số lô, số seri), written bare, never as anyone's own identifier"}, {"shape": "TAX_CODE", "kind": "ref_id", "value": "8795558978", "how": "as a record or application number (số hồ sơ, mã hồ sơ), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "88U6776", "how": "as a product SKU (mã hàng), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-topup2-dev-000014
+Card:
+{
+ "axis_card_id": "ac-topup2-dev-000014",
+ "fmt": "table_csv",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "provider_org",
+  "hotline"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE",
+  "TAX_CODE",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Ngân hàng công bố biểu phí chuyển khoản liên ngân hàng theo từng mức giá trị và kênh giao dịch, không có thông tin khách hàng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "22.700.000 VND", "product_code": "MX194", "hotline": "1900046192", "CONFUSABLES": [{"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "VT2009955242232", "how": "as a product, lot or serial code in a stock list (mã hàng, số lô, số seri), written bare, never as anyone's own identifier"}, {"shape": "TAX_CODE", "kind": "ref_id", "value": "1302789054", "how": "as an order, contract or customer number (mã đơn hàng, số hợp đồng, mã khách hàng), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "30G6188", "how": "as a product SKU (mã hàng), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-topup2-dev-000015
+Card:
+{
+ "axis_card_id": "ac-topup2-dev-000015",
+ "fmt": "sms_zalo",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "dashed",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "product_code",
+  "amount",
+  "non_dob_date",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE",
+  "TAX_CODE",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Thông báo chương trình giảm giá ngày đôi trên sàn, nêu khung giờ săn mã, điều kiện áp dụng và cách dùng voucher"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "MX026K", "amount": "369k", "non_dob_date": "03/10/2026", "CONFUSABLES": [{"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "PX4263737079863", "how": "as a shipping or waybill code (mã vận đơn), written bare, never as anyone's own identifier"}, {"shape": "TAX_CODE", "kind": "ref_id", "value": "8779520310", "how": "as an e-invoice lookup code or receipt number (mã tra cứu hóa đơn, số biên lai), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "94F4253", "how": "as a parking bay, locker or ticket code (mã ô đỗ, mã tủ, mã vé), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

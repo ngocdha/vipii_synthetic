@@ -1,0 +1,66 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-test-000351",
+    "persona_id": "p-00363",
+    "tagged_text": "Ad ơi vneid ko hiện thẻ BHYT ⟦HEALTH_INSURANCE|DN4010191215726⟧, bhxh đuôi ⟦SOCIAL_INSURANCE#a|5726⟧, goi ⟦NEG:hotline|19006957⟧ hoai k dc, sdt e ⟦PHONE|+84346560380⟧ nha",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "0191215726"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000354",
+    "persona_id": "p-01602",
+    "tagged_text": "Online vehicle inspection booking\nBooking ref: ⟦NEG:ref_id|TK2026208534⟧\nOwner name: ⟦PERSON|Phạm Hoài Diệu⟧\nPlate series: ⟦LICENSE_PLATE#a|29A⟧\nPlate number: ⟦LICENSE_PLATE#a|195.55⟧\nAddress: ⟦ADDRESS|Số 35 phố Duy Tân, phường Dịch Vọng, quận Cầu Giấy, Hà Nội⟧\nPhone / Customer no.: ⟦PHONE|096-772-3762⟧ / ⟦NEG:ref_id|0831497333⟧\nSMS reminder: Yes",
+    "attrs": [
+      {"ref": "a", "form": "split", "disclosed": true, "owner": "person", "normalized": "29A-195.55"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000356",
+    "persona_id": "p-01526",
+    "tagged_text": "ticket #⟦NEG:ref_id|48213⟧\nngười gửi: ⟦PERSON|lương nhật phú⟧\nnội dung: anh ⟦PERSON|phú⟧ đây, anh muốn cho khách nước ngoài thuê căn villa ở ⟦NEG:place_name|phú quốc⟧. giấy tờ chủ sở hữu anh đính kèm rồi, mã số thuế ⟦TAX_CODE|8011914828⟧, tai khoan nhan tien anh gui sau. ben em check giup anh nha.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000359",
+    "persona_id": "p-00112",
+    "tagged_text": "Khách: Ad ơi cho e hỏi, e tích hợp bằng lái vs đăng ký xe r mà mở ⟦NEG:provider_org|VNeID⟧ hok thấy hiện j hết á, gọi ⟦NEG:hotline|1900037409⟧ mấy lần ko ai nghe máy lun\nTổng đài: Dạ bạn cho mình xin tên, số bằng lái vs biển xe để mình ktra nha\nKhách: E tên ⟦PERSON|Trần Cẩm Hà Hoa⟧ nè, bằng lái e số ⟦DRIVER_LICENSE|3032 5960 8426⟧ cấp ⟦NEG:non_dob_date|02/06/2019⟧, xe e biển ⟦LICENSE_PLATE|34E-208.00⟧ ạ\nTổng đài: Dạ mình thấy r nha ⟦PERSON|Hoa⟧, bằng đuôi ⟦DRIVER_LICENSE#a|8426⟧ đang chờ đồng bộ dữ liệu, chắc 1-2 ngày nữa mới hiện á. Bạn để lại số để bên mình báo lại nha\nKhách: Dạ alo e số này nha ⟦PHONE|0354 812 858⟧, có j nt zalo e cũng đc. Mà số định danh e có cần gửi ko ad\nTổng đài: Dạ ko cần đâu bạn, có j mình nhắn bạn liền nha",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "303259608426"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000362",
+    "persona_id": null,
+    "tagged_text": "Chị ơi em trích xong Điều 624 ddeens 630 (di chúc) với Điều 650, 651 (theo pháp luật) BLDS trên ⟦NEG:provider_org|Thư Viện Pháp Luật⟧ cho tài liệu nội bộ rooif nha. Mã hồ sơ ⟦NEG:ref_id|067308649868⟧ nộp ⟦NEG:non_dob_date|02/12/2026⟧, hđ ⟦NEG:ref_id|HD2026958972⟧, mã tra cứu hóa đơn ⟦NEG:ref_id|9704741330271633⟧ em ghi ở phụ lục nhé.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000365",
+    "persona_id": "p-01130",
+    "tagged_text": "SCHOOL HEALTH MONITORING RECORD\nRecord no.: ⟦NEG:ref_id|TK2026893504⟧\nDate of check: ⟦NEG:non_dob_date|05/12/2026⟧\n\n1. STUDENT\nFull name: ⟦PERSON|TRAN HAI NUONG⟧\nDOB: ⟦DATE_OF_BIRTH|08/01/2009⟧ - Age: ⟦AGE|17⟧ - Gender: ⟦GENDER|Female⟧\nSchool: ⟦ORGANIZATION|HO THI KY UPPER SECONDARY SCHOOL⟧, class 12A3\nHealth insurance card no. (15 characters, e.g. ⟦HEALTH_INSURANCE#x|HS4010123456789⟧): ⟦HEALTH_INSURANCE|HS4969635669152⟧\n\n2. PARENT / GUARDIAN\nMother: ⟦PERSON|HUYNH THUY HIEN⟧, DOB ⟦DATE_OF_BIRTH|18/08/1988⟧, health insurance card no. ⟦HEALTH_INSURANCE|GD4969617564639⟧\n\n3. MEASUREMENTS\nHeight: 158 cm. Weight: 47 kg. BMI: 18.8.\n\n4. CHRONIC CONDITIONS\nThe student has ⟦HEALTH|bronchial asthma⟧, diagnosed in 2019, and carries a ⟦HEALTH|salbutamol inhaler⟧ at school. Vision: ⟦HEALTH|mild myopia in both eyes⟧. No known drug allergy.\n\n5. NOTE\nFit for physical education with light exertion only. Next check is due in the second semester.\n\nRecorded by: ⟦PERSON|DINH THI KIM OANH⟧, ⟦JOB_TITLE|school nurse⟧",
+    "attrs": [
+      {"ref": "x", "form": "complete", "disclosed": false, "owner": "person", "normalized": null}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000368",
+    "persona_id": "p-01622",
+    "tagged_text": "⟦PERSON|nguyễn phương thảo⟧ làm bằng lái quốc tế, số giấy phép lái xe ⟦DRIVER_LICENSE|081224362129⟧, số hộ chiếu ⟦PASSPORT|p2611261⟧, lệ phí ⟦NEG:amount|542.000đ⟧ phải không ạ",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000371",
+    "persona_id": null,
+    "tagged_text": "Cho minh hoi chut, cong chung hop dong mua ban nha thi thuong can nhung giay to gi vay?\nMinh nghe noi can so do ban goc, giay to tuy than 2 ben, giay xac nhan tinh trang hon nhan, dung khong?\nHop dong dat coc ky ⟦NEG:non_dob_date|03/02/2023⟧ thi co can mang theo khong hay chi can ban du thao hop dong mua ban thoi?\nPhi cong chung minh chuyen khoan truoc roi, ma GD ⟦NEG:ref_id|091315602257⟧, con phi sao y ⟦NEG:amount|119k⟧ thi tra tien mat tai cho duoc khong?\nTrong mau don co o ⟦NEG:placeholder|[so CCCD]⟧ voi ⟦NEG:placeholder|[SDT]⟧ cua hai ben, minh de trong den noi moi dien co sao khong?\nGoi tong dai ⟦NEG:hotline|18001426⟧ cua van phong cong chung hoai khong ai nghe may nen hoi ban truoc nha",
+    "attrs": [],
+    "persona": null
+  }
+]}

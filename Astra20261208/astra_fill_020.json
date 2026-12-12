@@ -1,0 +1,25 @@
+{
+ "records": [
+  {
+   "axis_card_id": "ac-fill-dev-000104",
+   "persona_id": "p-01239",
+   "tagged_text": "Thư yêu cầu ngừng chào bán hàng giả\n\nKính gửi ông ⟦PERSON|Nguyễn Thành Quý⟧,\n\nTrích hồ sơ đăng ký thuế do ông cung cấp khi mở gian hàng trên ⟦NEG:provider_org|Shopee⟧:\n⟦PERSON|Nguyen Thanh Quy⟧ | ⟦NATIONAL_ID+TAX_CODE|079068566269⟧ | ⟦PHONE|+84 764 968 281⟧\nĐơn vị công tác: ⟦ORGANIZATION|Công ty TNHH MTV Dịch vụ Bình Minh Xanh⟧\n\nTheo ủy quyền của chủ sở hữu nhãn hiệu, chúng tôi thông báo kết quả kiểm tra mẫu ví da mua từ gian hàng của ông theo đơn ⟦NEG:ref_id|HD2026624564⟧. Mẫu ví mang nhãn hiệu của bên ủy quyền nhưng không phải do bên này sản xuất hoặc cho phép sản xuất. Ảnh đối chiếu được gửi kèm thư này.\n\nĐề nghị ông ngừng chào bán mẫu ví nêu trên và tạm dừng giao các đơn chưa xuất kho. Trong vòng ba ngày làm việc kể từ khi nhận thư, đề nghị ông phản hồi bằng văn bản, kèm chứng từ về nguồn gốc lô hàng.",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-fill-dev-000106",
+   "persona_id": "p-01359",
+   "tagged_text": "INFO call.accepted hotline=⟦NEG:hotline|1900231611⟧ case_ref=⟦NEG:ref_id|DH2026159200⟧ note=\"Customer reports a missing debit card and requests an immediate block.\"\nINFO session.linked customer_name=\"⟦PERSON|Vũ Kiều Liên⟧\" client_ip=⟦IP_ADDRESS|27.161.160.173⟧ note=\"Call linked to the mobile banking session where the customer opened the support request.\"\nINFO card.selected card_number=\"⟦CARD_NUMBER|9704 2616 4087 3798⟧\" expiry=\"⟦SECRET:card_expiry|02/27⟧\" note=\"Caller read the number and expiry from her saved card details.\"\nWARN transcript.excerpt speaker=customer text=\"I know you said you don't need it, but my PIN is ⟦SECRET:pin|4068⟧.\"\nINFO block.confirmed notification_email=⟦EMAIL|vuklien55@gmail.com⟧ note=\"Card blocked. Confirmation sent to the customer's registered email address.\"",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-fill-dev-000108",
+   "persona_id": "p-00450",
+   "tagged_text": "Chủ đề: Hóa đơn tiền thuê mặt bằng và thông tin thanh toán\n\nKính gửi chị ⟦PERSON|Nguyễn Bích Thơ⟧,\n\nTôi gửi chị file PDF hóa đơn tiền thuê mặt bằng kỳ này. Chị vui lòng kiểm tra thông tin của bên thuê trên phiếu đối chiếu kèm theo:\nMST/STK bên thuê: ⟦TAX_CODE|8558400142⟧/⟦BANK_ACCOUNT|7282388696⟧\nĐ/c xuất hóa đơn: ⟦ADDRESS|57/24/9 Lê Văn Lương, phường Tân Mỹ, TP. Hồ Chí Minh⟧\n\nSố tiền cần thanh toán theo hóa đơn là ⟦NEG:amount|23.300.000 VND⟧. Đề nghị chị chuyển vào STK ⟦BANK_ACCOUNT|9902145780758⟧ tại ⟦NEG:provider_org|OCB⟧ và ghi mã ⟦NEG:ref_id|DH2026288981⟧ ở phần nội dung chuyển khoản.\n\nTheo đề nghị của chị, tôi gửi kèm bản scan biên bản bàn giao mặt bằng của chủ đầu tư ngày ⟦NEG:non_dob_date|19/01/2019⟧ để chị lưu cùng hồ sơ thuê.\n\nTrân trọng.",
+   "attrs": [],
+   "persona": null
+  }
+ ]
+}

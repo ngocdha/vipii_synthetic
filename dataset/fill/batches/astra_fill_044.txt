@@ -1,0 +1,207 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8674103221, 8766262849. TAX_CODE, company: 3134773857, 3658113946. CARD_NUMBER: 9704262698220775 (domestic), 4621861393951146 (Visa).
+
+### Item ac-fill-dev-000248
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000248",
+ "fmt": "table_csv",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OLD_NATIONAL_ID",
+  "NATIONAL_ID",
+  "ADDRESS",
+  "DATE_OF_BIRTH",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Đợt đổi CMND 9 số sang thẻ căn cước, tổ công tác xuất danh sách đối chiếu số CMND cũ với số định danh mới của từng người trong khu phố"
+}
+Persona (use it exactly):
+{"persona_id": "p-01981", "name": "Nguyễn Văn Nghĩa", "gender": "male", "birth_year": 1975, "birth_province_code": "079", "carrier": "vinaphone", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000248",
+ "OLD_NATIONAL_ID": "175402807",
+ "NATIONAL_ID": "079075188546",
+ "ADDRESS": "292 Âu Cơ, phường Tân Hòa, TP. Hồ Chí Minh",
+ "DATE_OF_BIRTH": "1975-03-20",
+ "EMAIL": "vnghia.nguyen@hotmail.com",
+ "ORG": {
+  "name": "Công ty TNHH Dược phẩm Việt Tín Thành",
+  "TAX_CODE": "3636546449",
+  "PHONE": "+842838232300",
+  "ADDRESS": "số 179 đường Mạc Cửu, phường Vĩnh Thông, tỉnh An Giang"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "21/01/2026",
+  "ref_id": "HD2026322616"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Văn Phúc",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1957-09-01",
+   "OLD_NATIONAL_ID": "172769967",
+   "NATIONAL_ID": "048057647976",
+   "EMAIL": "phucvnguyen1957@hotmail.com",
+   "ADDRESS": "kiệt 159, 8 Nguyễn Tất Thành, phường Thanh Khê, TP. Đà Nẵng"
+  },
+  {
+   "relation": "other",
+   "name": "Nguyễn Quỳnh Mai",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1997-05-26",
+   "OLD_NATIONAL_ID": "128832837",
+   "NATIONAL_ID": "030197253113",
+   "EMAIL": "maiqnguyen1997@gmail.com",
+   "ADDRESS": "tổ 24, 34 Bạch Đằng, phường Việt Hòa, TP. Hải Phòng"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0706137557",
+   "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: resident on ID conversion list.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-dev-000250
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000250",
+ "fmt": "multi_turn",
+ "domain": "healthcare",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE",
+  "OLD_NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "confusables_required": [
+  "OLD_NATIONAL_ID"
+ ],
+ "scenario": "Con gái chụp trang đầu sổ khám bệnh cũ năm 2018 của mẹ gửi bác sĩ qua Zalo để hỏi lại tiền sử bệnh, trang này còn ghi số CMND 9 số, mã thẻ BHYT và ngày sinh của mẹ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01780", "name": "Nguyễn Thị Hân", "gender": "female", "birth_year": 1975, "birth_province_code": "031", "carrier": "mobifone", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000250",
+ "HEALTH_INSURANCE": "GD4313139947820",
+ "OLD_NATIONAL_ID": "172938240",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "child",
+   "name": "Trịnh Thị Hạnh",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2004-02-04",
+   "HEALTH_INSURANCE": "DN4313153287117"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "OLD_NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "371686336",
+   "how": "as a customer or member number (mã khách hàng, mã hội viên), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the mother whose old medical record is shown.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-dev-000252
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000252",
+ "fmt": "sms_zalo",
+ "domain": "healthcare",
+ "register": "teencode_heavy",
+ "diacritics": "telex_leftover",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Bệnh nhân gọi tổng đài bệnh viện đặt lịch tái khám, đọc mã thẻ BHYT, mã số BHXH in trên thẻ, ngày sinh và số điện thoại để nhân viên kiểm tra đúng tuyến"
+}
+Persona (use it exactly):
+{"persona_id": "p-01714", "name": "Nguyễn Thu Xuyến", "gender": "female", "birth_year": 1995, "birth_province_code": "084", "carrier": "vinaphone", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000252",
+ "HEALTH_INSURANCE": "GD4898471327746",
+ "LOOKALIKES": {
+  "non_dob_date": "09/03/2026"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "091205500412",
+   "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the patient booking a follow-up visit.",
+  "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+ ]
+}

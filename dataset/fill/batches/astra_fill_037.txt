@@ -1,0 +1,173 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8837158364, 8632914193. TAX_CODE, company: 3697744053, 0261824971. CARD_NUMBER: 9704056205221866 (domestic), 4468195051888142 (Visa).
+
+### Item ac-fill-dev-000206
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000206",
+ "fmt": "document",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "upper",
+ "num_fmt": "spaced",
+ "ctx_kw": "english",
+ "code_switch": "heavy",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PASSPORT",
+  "NATIONAL_ID",
+  "NATIONALITY",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "place_name",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER"
+ ],
+ "scenario": "Phòng công chứng ở Hà Nội soạn giấy ủy quyền cho bà Hà đang định cư nước ngoài, ghi hộ chiếu, quốc tịch và địa chỉ của hai bên",
+ "disclosed_example": true
+}
+Persona (use it exactly):
+{"persona_id": "p-00466", "name": "Nguyễn Thị Hà", "gender": "female", "birth_year": 1974, "birth_province_code": "062", "carrier": "viettel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000206",
+ "PASSPORT": "C7070151",
+ "NATIONAL_ID": "062174069164",
+ "NATIONALITY": "Úc",
+ "ADDRESS": "tổ 18, 44 Pác Bó, phường Sông Bằng, thành phố Cao Bằng, tỉnh Cao Bằng",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Kim Thắm",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2007-09-26",
+   "PASSPORT": "E74386579",
+   "NATIONAL_ID": "031307872269",
+   "ADDRESS": "P.204 tòa C4, số 236 Chợ Hàng, phường An Dương, quận Lê Chân, TP. Hải Phòng"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "CARD_NUMBER",
+   "kind": "ref_id",
+   "value": "3114058044021420",
+   "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: Ha, woman living abroad granting authorization.",
+  "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-dev-000208
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000208",
+ "fmt": "chat_turn",
+ "domain": "realestate_utilities",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date",
+  "hotline",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "PASSPORT",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Ban quản lý thông báo lịch thu phí quản lý và phí gửi xe hằng tháng, hạn nộp và các kênh thanh toán, gửi chung cho toàn bộ cư dân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "520k", "non_dob_date": "16/03/2026", "hotline": "19008952", "CONFUSABLES": [{"shape": "PASSPORT", "kind": "product_code", "value": "N29351349", "how": "as a product, model or batch code (mã sản phẩm, mã lô), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "9704650383803155", "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"}], "notes": ["Keep this message very brief (10-25 words), like a real quick chat or SMS.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000210
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000210",
+ "fmt": "log",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "split"
+ ],
+ "labels_required": [
+  "PERSON",
+  "LICENSE_PLATE",
+  "OTHER_ID",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "placeholder"
+ ],
+ "confusables_required": [
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Bảo vệ tòa nhà ghi sổ khách ra vào ban đêm, mỗi dòng gồm tên khách, biển số xe, số điện thoại, mã căn hộ cần đến và giờ vào ra"
+}
+Persona (use it exactly):
+{"persona_id": "p-01458", "name": "Nguyễn Văn Thắng", "gender": "male", "birth_year": 1973, "birth_province_code": "079", "carrier": "viettel", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000210",
+ "LICENSE_PLATE": "41L-733.55",
+ "OTHER_ID": {
+  "kind": "mã khách hàng EVN",
+  "value": "PK40949139922"
+ },
+ "PHONE": "+84355183495",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Hoàng Văn Hiển",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1962-05-14",
+   "LICENSE_PLATE": "12-L3 350.80",
+   "PHONE": "+84382714050"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "LICENSE_PLATE",
+   "kind": "product_code",
+   "value": "15G1952",
+   "how": "as a product SKU (mã hàng), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: night visitor in guest log.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

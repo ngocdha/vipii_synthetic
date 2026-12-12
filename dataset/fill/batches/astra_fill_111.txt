@@ -1,0 +1,153 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8362617479, 8633448731. TAX_CODE, company: 3739801563, 3789282881. CARD_NUMBER: 9704234657648973 (domestic), 4912582302486150 (Visa).
+
+### Item ac-fill-testood-000087
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000087",
+ "fmt": "email",
+ "domain": "insurance",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "HEALTH",
+  "OTHER_ID",
+  "HEALTH_INSURANCE",
+  "EMAIL",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "amount"
+ ],
+ "scenario": "Hồ sơ yêu cầu bồi thường bảo hiểm sức khỏe sau phẫu thuật gồm bệnh án, hóa đơn viện phí, mã thẻ BHYT, số hợp đồng và tài khoản nhận tiền bồi thường"
+}
+Persona (use it exactly):
+{"persona_id": "p-01804", "name": "Võ Thúy Thi", "gender": "female", "birth_year": 1991, "birth_province_code": "079", "carrier": "vinaphone", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000087",
+ "OTHER_ID": {
+  "kind": "mã bên mua bảo hiểm",
+  "value": "PH36779229"
+ },
+ "HEALTH_INSURANCE": "DN4797939392652",
+ "EMAIL": "thitvo1991@gmail.com",
+ "BANK_ACCOUNT": "570345900",
+ "ORG": {
+  "name": "Công ty TNHH MTV Logistics Phúc Khang Gia",
+  "TAX_CODE": "3599326717",
+  "PHONE": "+842876951223",
+  "ADDRESS": "tổ 21, 252 Lý Thường Kiệt, phường Thới Sơn, tỉnh Đồng Tháp"
+ },
+ "LOOKALIKES": {
+  "amount": "7.600.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: patient claiming health insurance.",
+  "Write these yourself, fitting the scenario: HEALTH.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-fill-testood-000090
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000090",
+ "fmt": "email",
+ "domain": "insurance",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "SOCIAL_INSURANCE"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "confusables_required": [
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Chị nhân viên làm thủ tục trợ cấp thai sản, nộp mã số BHXH, họ tên, ngày sinh, nơi làm việc và tài khoản nhận trợ cấp qua email phòng nhân sự"
+}
+Persona (use it exactly):
+{"persona_id": "p-00571", "name": "Lê Thị Nga", "gender": "female", "birth_year": 1988, "birth_province_code": "079", "carrier": "viettel", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000090",
+ "SOCIAL_INSURANCE": "7936863742",
+ "ORG": {
+  "name": "Công ty Luật TNHH Minh Chính",
+  "TAX_CODE": "0288542540",
+  "PHONE": "+842835957684",
+  "ADDRESS": "315 Quang Trung, phường Hạnh Thông, TP. Hồ Chí Minh"
+ },
+ "LOOKALIKES": {
+  "amount": "526k"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "LICENSE_PLATE",
+   "kind": "product_code",
+   "value": "44S41314",
+   "how": "as a warehouse, shelf or part code (mã kho, mã linh kiện), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: female employee on maternity leave.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-fill-testood-000093
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000093",
+ "fmt": "ocr",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "OLD_NATIONAL_ID"
+ ],
+ "scenario": "Trích đoạn nội quy tòa nhà chung cư về giờ giấc sinh hoạt, quy định gửi xe và nuôi thú cưng, được dán vào để trợ lý AI giải thích"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "193k", "non_dob_date": "23/08/2026", "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "089049164737", "how": "as an order or contract number (mã đơn, số hợp đồng), written bare, never as anyone's own identifier"}, {"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "314538014", "how": "as a customer or member number (mã khách hàng, mã hội viên), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

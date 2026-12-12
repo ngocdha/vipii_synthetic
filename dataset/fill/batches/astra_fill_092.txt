@@ -1,0 +1,200 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8880997239, 8296205367. TAX_CODE, company: 4081521534, 0515126324. CARD_NUMBER: 9704370204138579 (domestic), 4700576862504176 (Visa).
+
+### Item ac-fill-test-000396
+Card:
+{
+ "axis_card_id": "ac-fill-test-000396",
+ "fmt": "multi_turn",
+ "domain": "healthcare",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE",
+  "LICENSE_PLATE",
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "hotline"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Người nhà nạn nhân tai nạn giao thông nhắn phòng cấp cứu mã thẻ BHYT và ngày sinh của nạn nhân để làm thủ tục nhập viện, kèm biển số chiếc xe máy của nạn nhân đang bị công an tạm giữ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00257", "name": "Bùi Cẩm Lệ", "gender": "female", "birth_year": 2007, "birth_province_code": "079", "carrier": "vinaphone", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000396",
+ "HEALTH_INSURANCE": "GD4797944260016",
+ "LICENSE_PLATE": "58-M5 719.50",
+ "PHONE": "+84855729027",
+ "LOOKALIKES": {
+  "hotline": "19006829"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "relative",
+   "name": "Bùi Ngọc Kiều",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1965-02-17",
+   "HEALTH_INSURANCE": "HC4929254226093",
+   "LICENSE_PLATE": "65M-211.67",
+   "PHONE": "+84863526917"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0967183765",
+   "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the injured person.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000399
+Card:
+{
+ "axis_card_id": "ac-fill-test-000399",
+ "fmt": "support_ticket",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "SOCIAL_INSURANCE"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Nhân viên đã nghỉ việc gửi email nhờ công ty chốt sổ BHXH để làm hồ sơ trợ cấp thất nghiệp, ghi mã số BHXH nay là số định danh, số tài khoản và email cá nhân"
+}
+Persona (use it exactly):
+{"persona_id": "p-01640", "name": "Lương Chí Quân", "gender": "male", "birth_year": 1994, "birth_province_code": "092", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000399",
+ "SOCIAL_INSURANCE": "092094200952",
+ "ORG": {
+  "name": "Công ty CP Giải pháp Số An Phát",
+  "TAX_CODE": "0187558086",
+  "PHONE": "+842879234855",
+  "ADDRESS": "285 Hoàng Văn Thụ, phường Đức Nhuận, TP. Hồ Chí Minh"
+ },
+ "LOOKALIKES": {
+  "amount": "644.000đ"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "082204443852",
+   "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the former employee.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "The social insurance number is the citizen ID number, as it has been since 1 August 2025: tag it NATIONAL_ID+SOCIAL_INSURANCE."
+ ]
+}
+
+### Item ac-fill-test-000402
+Card:
+{
+ "axis_card_id": "ac-fill-test-000402",
+ "fmt": "document",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "intl",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "LICENSE_PLATE",
+  "DRIVER_LICENSE",
+  "PERSON",
+  "ADDRESS",
+  "PHONE",
+  "LOCATION"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Cảnh sát giao thông gửi thông báo phạt nguội cho chủ xe qua VNeID và đường bưu điện, nêu biển số, thời gian, vị trí camera ghi nhận và số giấy phép lái xe cần đối chiếu"
+}
+Persona (use it exactly):
+{"persona_id": "p-01193", "name": "Tăng Văn Hải", "gender": "male", "birth_year": 1974, "birth_province_code": "033", "carrier": "viettel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000402",
+ "LICENSE_PLATE": "77-H3 886.52",
+ "DRIVER_LICENSE": "520181642526",
+ "ADDRESS": "142 Nguyễn Tất Thành, phường Quy Nhơn Tây, tỉnh Gia Lai",
+ "PHONE": "+84966181328",
+ "ORG": {
+  "name": "Công ty TNHH MTV Xây dựng Hoàng Gia Phát",
+  "TAX_CODE": "3517245587",
+  "PHONE": "+842366221615",
+  "ADDRESS": "số 62 đường Quang Trung, xã Tịnh Khê, tỉnh Quảng Ngãi"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "23/08/2026",
+  "amount": "124.000đ"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "024034789352",
+   "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: vehicle owner fined by camera.",
+  "Write these yourself, fitting the scenario: LOCATION.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

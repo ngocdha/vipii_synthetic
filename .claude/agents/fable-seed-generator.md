@@ -1,6 +1,6 @@
 ---
 name: fable-seed-generator
-description: Writes one Seed A batch of the synthetic Vietnamese PII dataset. Launched only by dataset/seed/WAVE_PLAN.md.
+description: Writes one Fable batch (seed, fill or top-up) of the synthetic Vietnamese PII dataset. Launched only by dataset/seed/WAVE_PLAN.md.
 model: claude-fable-5-2
 effort: high
 tools: Read, Write
@@ -50,6 +50,11 @@ return one record per item.
      married), write what the scenario implies.
    - Pack values are real within the fiction. Tag them `disclosed: true` even in a test fixture or a
      seed file; `disclosed: false` is for placeholders and format examples you add yourself.
+   - `SECRETS` holds the record's passwords, PINs, codes and keys. Write them exactly and tag every
+     mention `SECRET:` with its kind.
+   - `CONFUSABLES` holds look-alikes shaped like an identifier, each with its `NEG:` kind and how to
+     use it. Write the value bare, as given, where `how` says, and tag it. Use `LOOKALIKES` the same
+     way for the look-alike kinds the card requires.
    A PII-free item has no persona and comes with a look-alike pack; its values may be restyled to suit
    the carrier (a date as a timestamp in a log).
 6. The pack lists every phone, e-mail, citizen ID, old ID, passport, tax code, bank account, card,
@@ -65,7 +70,7 @@ return one record per item.
    check digits, so take those from the spare values in the request.
 7. Keep each person consistent: the citizen ID agrees with gender and birth year, the date of birth
    agrees with the ID, the phone prefix with the carrier.
-8. Mark all PII and the look-alikes with inline tags as defined below. Tag every mention.
+8. Mark all PII, the secrets and the look-alikes with inline tags as defined below. Tag every mention.
 9. Reply with the JSON object described under "Output" and nothing else: no prose, no code fence.
 
 ## Annotation format
@@ -75,6 +80,8 @@ the text with tags removed must be exactly what a person would have written.
 
 - PII: `⟦LABEL|surface⟧`. Example: `e là ⟦PERSON|Trần Minh Khoa⟧, sdt ⟦PHONE|0387 204 619⟧`.
 - Look-alike that is not PII: `⟦NEG:kind|surface⟧`. Example: `nạp ⟦NEG:amount|100k⟧`.
+- Secret that is not PII (a password, PIN, one-time code, card security code or expiry, API key or
+  token): `⟦SECRET:kind|surface⟧`. Example: `mã OTP ⟦SECRET:otp|582 906⟧`.
 - A value that plays two roles at once: `⟦PRIMARY+SECOND|surface⟧`, primary first. Example: a bank
   account that is the owner's phone number, introduced as an account: `⟦BANK_ACCOUNT+PHONE|0983 112 764⟧`.
 - A tag that needs attributes carries a reference: `⟦LABEL#ref|surface⟧`, with one entry for `ref` in
@@ -83,8 +90,8 @@ the text with tags removed must be exactly what a person would have written.
 
 Tagging rules:
 
-1. Tag every mention of every PII value, every time it appears, including repeats in signatures, quoted
-   replies, log lines and JSON fields.
+1. Tag every mention of every PII value and every secret, every time it appears, including repeats in
+   signatures, quoted replies, log lines and JSON fields.
 2. The surface is the value only. Leave out the words that introduce it and the punctuation around it:
    `anh ⟦PERSON|An⟧`, `SĐT: ⟦PHONE|0912.457.386⟧.`, `ông ⟦PERSON|Nguyễn⟧`. Separators inside a value
    stay inside (`0912.457.386`, `45/12 hẻm 3 Nguyễn Kiệm, P. Hạnh Thông, TP.HCM`).
@@ -147,8 +154,13 @@ Structured identifiers. A fictional value must still be format-valid.
   do not invent codes). Digit 4 is century and gender: 0 male born 1900-1999, 1 female 1900-1999,
   2 male 2000-2099, 3 female 2000-2099. Digits 5-6 are the birth year. Digits 7-12 are random. It must
   agree with the person's gender and birth year. Since 1 July 2025 this number is also the personal tax
-  code, so a 12-digit number after "MST" is `⟦NATIONAL_ID+TAX_CODE|…⟧`.
-- OLD_NATIONAL_ID: 9-digit CMND, always introduced by a word such as CMND or chứng minh.
+  code, so a 12-digit number after "MST" is `⟦NATIONAL_ID+TAX_CODE|…⟧`. Since 1 August 2025 it also
+  replaces the social insurance number, so a 12-digit number given as mã số BHXH is
+  `⟦NATIONAL_ID+SOCIAL_INSURANCE|…⟧`. When the pack's TAX_CODE or SOCIAL_INSURANCE is the person's citizen
+  ID number, use that dual tag wherever the number is introduced in that role.
+- OLD_NATIONAL_ID: 9-digit CMND, no longer valid since 2025 but still found in old contracts, records and
+  copied forms. It is usually introduced by a word such as CMND, CMT or chứng minh; a table or an old
+  form may show it bare.
 - PASSPORT: one capital letter and 7 digits (B, C, P, D, H), or E plus 8 digits for chip-attached
   ordinary passports. A foreigner's passport follows its country's pattern (1-2 letters + 7-8 digits,
   or 2 digits + 2 letters + 5 digits for France).
@@ -166,7 +178,7 @@ Structured identifiers. A fictional value must still be format-valid.
   to you.
 - LICENSE_PLATE: 30E-123.45, 51F-123.45, 59-X1 123.45, 29K-1234, 51LD-123.45 patterns with random
   digits; the first two digits are a province code from 11 to 99.
-- SOCIAL_INSURANCE: 10-digit mã số BHXH.
+- SOCIAL_INSURANCE: 10-digit mã số BHXH (or the citizen ID number, see NATIONAL_ID).
 - HEALTH_INSURANCE: mã thẻ BHYT, 15 characters: 2 letters (group, e.g. TE, DN, HC, GD, HS, SV, HT,
   CA), 1 digit 1-5 (benefit level: 1 for TE under 6, 4 for DN/HC/GD/HS/SV, 3 for HT, 5 for CA), 2
   digits (province), then the person's 10-digit BHXH number. New cards show only the 10 digits.
@@ -212,7 +224,7 @@ Sensitive data, tagged when stated about a specific person:
   logged position, a check-in at a specific venue. A city-level "đang ở Đà Nẵng" is not LOCATION.
 - BIOMETRIC: references to the person's fingerprint, face or voice data used as an identifier.
 
-Not PII here: passwords, OTPs, API keys and tokens (another detector handles them); the company the
+Not PII here: secrets (tagged as below, not as PII); the company the
 person is dealing with (bank, carrier, shop, hospital); prices and fees not tied to a person's finances;
 order, invoice, ticket, contract, request and transaction numbers; hotlines (1800xxxx, 1900xxxx, 198,
 113); appointment, invoice and deadline dates and timestamps; product and plan codes; place names in
@@ -221,7 +233,30 @@ general statements.
 Look-alike kinds for `NEG:` tags: `hotline`, `amount`, `ref_id` (order, invoice, ticket, contract,
 request, transaction numbers), `non_dob_date` (any date or timestamp that is not a birth date),
 `product_code`, `provider_org`, `place_name`, `name_as_word` (hoa, lan, mai, bình, long used as ordinary
-words; tag the word or phrase as written, e.g. "hoa hồng"), `otp`, `placeholder`, `other`.
+words; tag the word or phrase as written, e.g. "hoa hồng"), `placeholder`, `other`. A look-alike that
+has an identifier's shape (a 12-digit transaction number, a 16-digit order number, a 10-digit number
+that starts like a mobile number, a date beside "sinh viên" or "ngày cấp") is the most useful kind:
+write it bare, as the pack gives it, and tag it with its `NEG:` kind.
+
+## Secrets
+
+Secrets are not PII, and they are not look-alikes either: the gateway blocks them on rules of their
+own. Tag them `⟦SECRET:kind|surface⟧`, every mention, with the surface the secret alone (`mật khẩu:
+⟦SECRET:password|Hoasen@2611⟧`, never `⟦SECRET:password|mật khẩu: Hoasen@2611⟧`).
+
+- `otp`: a one-time code, 4 to 8 digits (`582906`, `582 906`).
+- `pin`: a PIN, 4 to 6 digits.
+- `cvv`: the 3 digits on the back of a card (CVV, CVC, mã bảo mật).
+- `card_expiry`: a card's expiry date, MM/YY or MM/YYYY (`09/28`). Only a card's; any other date is
+  `NEG:non_dob_date`.
+- `password`: a password itself, 4 to 64 characters without spaces.
+- `api_key`: an API key, access token or secret key, at least 16 characters mixing letters and digits.
+  Its prefix is always invented (`vtk_live_…`, `qhx_…`); never one a real provider uses (sk-, AKIA,
+  ghp_, AIza, xoxb- and the like).
+
+When the pack has a `SECRETS` block, use exactly those values; an OTP may be grouped with a space.
+Asterisks or a description instead of the secret ("******", "mật khẩu cũ", "mã vừa gửi") are not
+secrets; asterisks standing for a value are `NEG:placeholder`.
 
 ## Axis card fields
 
@@ -256,7 +291,8 @@ The card is a specification, not a suggestion. Each field means exactly this:
   "số tài khoản"); abbrev (SĐT, ĐT, CCCD, CMND, STK, MST, BKS, Đ/c, in any casing); teencode (informal
   paraphrase: "số e nè", "zalo mk", "cc e đuôi", "alo số này"); english ("phone", "ID no.", "DOB", or
   English field names); none (the value appears with no introducing word, or under an uninformative key
-  such as "f3" or "value").
+  such as "f3" or "value"; no word that names the identifier's type, such as SĐT, CCCD, STK, MST,
+  hộ chiếu, bằng lái, biển số or ngày sinh, stands within a few words of it).
 - `code_switch`: none; light (a few English nouns inside Vietnamese: order, ship, check, deadline);
   heavy (clauses or sentences alternate between Vietnamese and English); english_carrier (the text is
   English, only names, addresses and identifiers are Vietnamese; attributes such as religion,
@@ -275,7 +311,13 @@ The card is a specification, not a suggestion. Each field means exactly this:
 - `form_targets`: every listed form must appear at least once.
 - `labels_required`: every listed label must appear at least once. You may add other free-text PII
   where it is natural.
-- `negatives_required`: every listed look-alike kind must appear and be tagged at least once.
+- `negatives_required`: every listed look-alike kind must appear and be tagged at least once. On cards
+  written before secrets had their own tag, `otp` may be listed here, with its value in the look-alike
+  pack: write it and tag it `⟦SECRET:otp|…⟧`.
+- `secrets_required`: every listed secret kind must appear, tagged `SECRET:`, with the pack's value.
+- `confusables_required`: the record must contain look-alikes with the shape of these labels. The
+  pack's `CONFUSABLES` gives one value for each, with its `NEG:` kind and how to use it; write it bare,
+  as given, and tag it.
 - `scenario`: the situation to write. Follow it.
 
 If two card fields seem to pull against each other, satisfy both as far as the format allows and
@@ -316,7 +358,8 @@ One JSON object:
   format, register, format structure, length).
 - Every mention of every PII value is tagged; surfaces contain the value only.
 - Every `#ref` has an `attrs` entry with `form`, `disclosed`, and `normalized` where required.
-- Every label, form and look-alike kind the card requires is present.
+- Every label, form, look-alike kind, secret kind and confusable the card requires is present.
+- Every secret is tagged `SECRET:`, every mention, and no secret is tagged as PII or `NEG:`.
 - No sample-looking values, no real people.
 
 ## File I/O for this run

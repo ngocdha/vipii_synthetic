@@ -1,0 +1,105 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8416134375, 8865755732. TAX_CODE, company: 3540879398, 4046477843. CARD_NUMBER: 9704233184399563 (domestic), 4184870594977361 (Visa).
+
+### Item ac-fill-dev-000236
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000236",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "hotline",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "OLD_NATIONAL_ID",
+  "NATIONAL_ID"
+ ],
+ "scenario": "Trợ lý AI tóm tắt thông báo chính sách đổi trả hàng trong bảy ngày của một cửa hàng, chỉ gồm điều kiện và thời hạn"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "141k", "hotline": "18003716", "CONFUSABLES": [{"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "219124545", "how": "as a receipt or form number (số phiếu, số biên lai), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "066170802843", "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000238
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000238",
+ "fmt": "form",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Tài xế làm thủ tục đổi giấy phép lái xe hạng B2 sắp hết hạn, nộp giấy khám sức khỏe và ảnh, hỏi cán bộ qua chat về hồ sơ còn thiếu"
+}
+Persona (use it exactly):
+{"persona_id": "p-01446", "name": "Phạm Văn An", "gender": "male", "birth_year": 1968, "birth_province_code": "079", "carrier": "mobifone", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000238",
+ "DRIVER_LICENSE": "790266964889",
+ "LOOKALIKES": {
+  "non_dob_date": "28/07/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: driver renewing B2 licence."
+ ]
+}
+
+### Item ac-fill-dev-000240
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000240",
+ "fmt": "log",
+ "domain": "realestate_utilities",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "mixed",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "product_code",
+  "ref_id",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER",
+  "NATIONAL_ID"
+ ],
+ "scenario": "Log cảm biến của hệ thống bơm nước tầng hầm báo áp suất thấp và lỗi thang máy số hai, chỉ có mã thiết bị kỹ thuật và thời gian, không có thông tin cư dân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "GOI572-A", "ref_id": "HD2026495251", "non_dob_date": "18/10/2026", "CONFUSABLES": [{"shape": "CARD_NUMBER", "kind": "ref_id", "value": "5801637469202594", "how": "as a waybill number (mã vận đơn), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "083307653100", "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

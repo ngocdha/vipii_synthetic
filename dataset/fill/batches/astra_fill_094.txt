@@ -1,0 +1,139 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8110486517, 8758319393. TAX_CODE, company: 3141149209, 3180339179. CARD_NUMBER: 9704430725528680 (domestic), 4587435680624377 (Visa).
+
+### Item ac-fill-test-000416
+Card:
+{
+ "axis_card_id": "ac-fill-test-000416",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE"
+ ],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Tài xế dán thông báo phạt nguội vào trợ lý AI nhờ giải thích lỗi và mức phạt, thông báo có biển số xe, số giấy phép lái xe và họ tên chủ xe"
+}
+Persona (use it exactly):
+{"persona_id": "p-01077", "name": "Nguyễn Tú Thảo", "gender": "female", "birth_year": 1983, "birth_province_code": "022", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000416",
+ "DRIVER_LICENSE": "141236631975",
+ "LOOKALIKES": {
+  "amount": "819.000đ",
+  "non_dob_date": "23/04/2026"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0846127210",
+   "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the driver who got the fine."
+ ]
+}
+
+### Item ac-fill-test-000419
+Card:
+{
+ "axis_card_id": "ac-fill-test-000419",
+ "fmt": "log",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date",
+  "product_code"
+ ],
+ "confusables_required": [
+  "PHONE",
+  "NATIONAL_ID"
+ ],
+ "scenario": "Log hệ thống chấm công báo máy chủ khởi động lại, đồng bộ trễ mười phút, không chứa mã nhân viên hay dữ liệu sinh trắc"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "YC2026431844", "non_dob_date": "17/07/2026", "product_code": "GOI953K", "CONFUSABLES": [{"shape": "PHONE", "kind": "ref_id", "value": "0346258640", "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "058148425781", "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000422
+Card:
+{
+ "axis_card_id": "ac-fill-test-000422",
+ "fmt": "email",
+ "domain": "realestate_utilities",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Anh Phú muốn cho khách nước ngoài thuê biệt thự ở Phú Quốc, gửi email cho công ty quản lý kèm giấy tờ chủ sở hữu, mã số thuế và tài khoản nhận tiền"
+}
+Persona (use it exactly):
+{"persona_id": "p-01373", "name": "Nguyễn Văn Phú", "gender": "male", "birth_year": 1990, "birth_province_code": "001", "carrier": "viettel", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000422",
+ "TAX_CODE": "8305859915",
+ "BANK_ACCOUNT": "5845209169",
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0844714668",
+   "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: Phu, man renting out a villa."
+ ]
+}

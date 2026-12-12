@@ -1,0 +1,194 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8676140370, 8842415176. TAX_CODE, company: 0362054750, 4003135309. CARD_NUMBER: 9704188012888452 (domestic), 4474138105662164 (Visa).
+
+### Item ac-fill-dev-000140
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000140",
+ "fmt": "table_csv",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "intl",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "PERSON",
+  "PHONE",
+  "BANK_ACCOUNT",
+  "LICENSE_PLATE"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Tài xế đăng ký chạy xe công nghệ nộp hồ sơ trên ứng dụng gồm giấy phép lái xe, biển số xe, số căn cước và tài khoản ngân hàng nhận tiền"
+}
+Persona (use it exactly):
+{"persona_id": "p-01999", "name": "Võ Văn Hoàn", "gender": "male", "birth_year": 1990, "birth_province_code": "080", "carrier": "vinaphone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000140",
+ "DRIVER_LICENSE": "800178683129",
+ "PHONE": "+84917913053",
+ "BANK_ACCOUNT": "0917913053",
+ "LICENSE_PLATE": "62-D6 059.20",
+ "LOOKALIKES": {
+  "ref_id": "DH2026798762"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Văn Lộc",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1991-08-06",
+   "DRIVER_LICENSE": "250256265779",
+   "PHONE": "+84846104700",
+   "BANK_ACCOUNT": "622451636264",
+   "LICENSE_PLATE": "19C-880.29",
+   "bank": "Sacombank"
+  },
+  {
+   "relation": "other",
+   "name": "Trần Cẩm Hà Hoa",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2004-07-03",
+   "DRIVER_LICENSE": "303259608426",
+   "PHONE": "+84354812858",
+   "BANK_ACCOUNT": "713979378455",
+   "LICENSE_PLATE": "34E-208.00",
+   "bank": "VietinBank"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0900855647",
+   "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the driver signing up.",
+  "BANK_ACCOUNT is the person's phone number used as the account number: tag it BANK_ACCOUNT+PHONE where it is introduced as an account.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-dev-000142
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000142",
+ "fmt": "form",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE",
+  "EMAIL",
+  "SOCIAL_INSURANCE",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "confusables_required": [
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Phụ huynh nhắn cô chủ nhiệm mã số BHXH và mã thẻ BHYT của con để nhà trường gia hạn BHYT học sinh, kèm họ tên và ngày sinh của bé"
+}
+Persona (use it exactly):
+{"persona_id": "p-01401", "name": "Lê Thanh Hiển", "gender": "male", "birth_year": 2016, "birth_province_code": "046"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000142",
+ "HEALTH_INSURANCE": "HS4464659868178",
+ "SOCIAL_INSURANCE": "4659868178",
+ "LOOKALIKES": {
+  "non_dob_date": "27/01/2026",
+  "amount": "605.000đ"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "parent",
+   "name": "Lê Duy Dũng",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1986-08-17",
+   "HEALTH_INSURANCE": "GD4464667947841",
+   "EMAIL": "dungg86@gmail.com",
+   "SOCIAL_INSURANCE": "4667947841",
+   "PHONE": "+84550610822"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "LICENSE_PLATE",
+   "kind": "product_code",
+   "value": "47B75629",
+   "how": "as a product SKU (mã hàng), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the pupil whose health insurance card is renewed.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+  "The persona is 10 years old and has no EMAIL of their own: use the parent's."
+ ]
+}
+
+### Item ac-fill-dev-000144
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000144",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "hotline",
+  "placeholder",
+  "product_code"
+ ],
+ "secrets_required": [
+  "password",
+  "api_key"
+ ],
+ "confusables_required": [
+  "PASSPORT",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Lập trình viên dán đoạn cấu hình gửi SMS brandname vào trợ lý AI nhờ sửa lỗi xác thực, đoạn cấu hình có khóa API và mật khẩu của tài khoản dịch vụ"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"hotline": "1800925601", "product_code": "ST381N", "SECRETS": {"password": "Qfv9VJ8mxtjX@3", "api_key": "vtk_live_QhiCBiwEXKR1ldFoQwKyqiRT"}, "CONFUSABLES": [{"shape": "PASSPORT", "kind": "product_code", "value": "SP34273489", "how": "as a booking or voucher code (mã đặt chỗ, mã voucher), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "23G38459", "how": "as a warehouse, shelf or part code (mã kho, mã linh kiện), written bare, never as anyone's own identifier"}], "notes": ["Keep this message very brief (10-25 words), like a real quick chat or SMS.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

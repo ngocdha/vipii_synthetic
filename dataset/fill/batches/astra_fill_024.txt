@@ -1,0 +1,149 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8394762077, 8980750588. TAX_CODE, company: 0575256102, 0289587505. CARD_NUMBER: 9704227090742098 (domestic), 4022845716332717 (Visa).
+
+### Item ac-fill-dev-000128
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000128",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "product_code"
+ ],
+ "secrets_required": [
+  "password",
+  "api_key"
+ ],
+ "confusables_required": [
+  "LICENSE_PLATE",
+  "OLD_NATIONAL_ID"
+ ],
+ "scenario": "Kỹ sư dán đoạn mã Python gọi API gửi email giao dịch vào trợ lý AI nhờ tối ưu, đoạn mã để lộ khóa API và mật khẩu máy chủ SMTP"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "SP195-A", "SECRETS": {"password": "anhduong.8110", "api_key": "dpk_2ML5QlG3o7hj1JWrdcsPzpAqWg0bXRcHqTmu0w1o"}, "CONFUSABLES": [{"shape": "LICENSE_PLATE", "kind": "product_code", "value": "94P09502", "how": "as a product SKU (mã hàng), written bare, never as anyone's own identifier"}, {"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "090561908", "how": "as a customer or member number (mã khách hàng, mã hội viên), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000130
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000130",
+ "fmt": "email",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "LICENSE_PLATE"
+ ],
+ "negatives_required": [
+  "product_code"
+ ],
+ "scenario": "Phòng hành chính một công ty vận tải lập bảng tài xế gồm họ tên, ngày sinh, số giấy phép lái xe, hạng bằng, ngày hết hạn và biển số xe phụ trách"
+}
+Persona (use it exactly):
+{"persona_id": "p-01807", "name": "Trần Văn Hòa", "gender": "male", "birth_year": 1980, "birth_province_code": "001", "carrier": "viettel", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000130",
+ "DRIVER_LICENSE": "010170013951",
+ "LICENSE_PLATE": "30B-349.40",
+ "ORG": {
+  "name": "Công ty CP Dịch vụ Thái Sơn Bắc",
+  "TAX_CODE": "0510200454",
+  "PHONE": "+842439501464",
+  "ADDRESS": "số 133 đường Sùng Phái Sinh, phường Mường Thanh, tỉnh Điện Biên"
+ },
+ "LOOKALIKES": {
+  "product_code": "GOI284-A"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trần Bảo Danh",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1988-07-14",
+   "DRIVER_LICENSE": "750268886789",
+   "LICENSE_PLATE": "39H-811.55"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: one of the drivers in the table.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-dev-000132
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000132",
+ "fmt": "email",
+ "domain": "hr",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "SOCIAL_INSURANCE",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "non_dob_date"
+ ],
+ "scenario": "Ứng viên lái xe tải gửi hồ sơ xin việc cho công ty vận tải, gồm số giấy phép lái xe hạng C, mã số BHXH ở công ty cũ để nối quá trình đóng, ngày sinh và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-00275", "name": "Phạm Phúc Anh", "gender": "male", "birth_year": 1978, "birth_province_code": "044", "carrier": "viettel", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000132",
+ "DRIVER_LICENSE": "010150044463",
+ "SOCIAL_INSURANCE": "0163665904",
+ "PHONE": "+84357312952",
+ "ORG": {
+  "name": "Công ty Luật TNHH Minh Chính",
+  "TAX_CODE": "0530364605",
+  "PHONE": "+842466590808",
+  "ADDRESS": "số 123 ngõ 97 Hàng Bài, phường Cửa Nam, Hà Nội"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "12/04/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: the truck driver applying for the job.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

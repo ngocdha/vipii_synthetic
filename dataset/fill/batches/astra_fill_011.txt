@@ -1,0 +1,182 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8902579541, 8613975088. TAX_CODE, company: 4022548125, 4099100801. CARD_NUMBER: 9704263004288688 (domestic), 4940866781735104 (Visa).
+
+### Item ac-fill-dev-000050
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000050",
+ "fmt": "table_csv",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete",
+  "partial",
+  "split"
+ ],
+ "labels_required": [
+  "PERSON",
+  "LICENSE_PLATE",
+  "ADDRESS",
+  "DRIVER_LICENSE"
+ ],
+ "negatives_required": [
+  "place_name",
+  "amount"
+ ],
+ "confusables_required": [
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Anh Long mua xe về từ Long An, làm thủ tục đăng ký xe tại công an phường nơi cư trú và đổi giấy phép lái xe; hồ sơ ghi biển số, số GPLX, số căn cước và địa chỉ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00192", "name": "Đỗ Công Long", "gender": "male", "birth_year": 1982, "birth_province_code": "068", "carrier": "mobifone", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000050",
+ "LICENSE_PLATE": "49-L7 443.31",
+ "ADDRESS": "172 Bùi Thị Xuân, phường Lâm Viên - Đà Lạt, tỉnh Lâm Đồng",
+ "DRIVER_LICENSE": "680155587722",
+ "ORG": {
+  "name": "Công ty CP Bảo hiểm Sông Hồng Việt",
+  "TAX_CODE": "0274184119",
+  "PHONE": "+842343487241",
+  "ADDRESS": "139 Bùi Thị Xuân, phường Xuân Hương - Đà Lạt, tỉnh Lâm Đồng"
+ },
+ "LOOKALIKES": {
+  "amount": "932.000đ"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Thân Thị Hoa",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2002-09-03",
+   "LICENSE_PLATE": "75-H3 876.38",
+   "DRIVER_LICENSE": "463200511045",
+   "ADDRESS": "236 Lê Lợi, phường Phú Xuân, TP. Huế"
+  },
+  {
+   "relation": "other",
+   "name": "Đàm Hồng Thư",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1978-12-01",
+   "LICENSE_PLATE": "75E-529.81",
+   "DRIVER_LICENSE": "461219165998",
+   "ADDRESS": "tổ 14, 78 Trần Hưng Đạo, phường Vỹ Dạ, TP. Huế"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "LICENSE_PLATE",
+   "kind": "product_code",
+   "value": "18H74958",
+   "how": "as a product SKU (mã hàng), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: Anh Long registering vehicle.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-dev-000052
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000052",
+ "fmt": "log",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "IP_ADDRESS"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "secrets_required": [
+  "pin",
+  "card_expiry"
+ ],
+ "confusables_required": [
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Khách gọi tổng đài báo mất thẻ ghi nợ, đọc số thẻ và ngày hết hạn để khóa thẻ, rồi đọc luôn cả mã PIN dù tổng đài viên dặn không cần"
+}
+Persona (use it exactly):
+{"persona_id": "p-01243", "name": "Nguyễn Viết Duy", "gender": "male", "birth_year": 2003, "birth_province_code": "001", "carrier": "viettel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000052",
+ "IP_ADDRESS": "113.117.14.27",
+ "LOOKALIKES": {
+  "ref_id": "TK2026324990"
+ },
+ "SECRETS": {
+  "pin": "6807",
+  "card_expiry": "10/31"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "LICENSE_PLATE",
+   "kind": "product_code",
+   "value": "48H9138",
+   "how": "as a warehouse, shelf or part code (mã kho, mã linh kiện), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the cardholder who lost the card."
+ ]
+}
+
+### Item ac-fill-dev-000054
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000054",
+ "fmt": "email",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "hotline"
+ ],
+ "secrets_required": [
+  "pin"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "OLD_NATIONAL_ID"
+ ],
+ "scenario": "Ban quản lý chung cư nhắn nhóm cư dân mã PIN mới của cửa phòng sinh hoạt chung, kèm lịch vệ sinh khu vực trong tuần"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "13/02/2026", "hotline": "18007317", "SECRETS": {"pin": "7351"}, "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "011219993944", "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"}, {"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "134806047", "how": "as an internal file number (số hồ sơ), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

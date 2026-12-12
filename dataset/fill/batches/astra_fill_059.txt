@@ -1,0 +1,124 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8033159833, 8784816218. TAX_CODE, company: 0179751223, 0314660399. CARD_NUMBER: 9704233000954708 (domestic), 4834488491848355 (Visa).
+
+### Item ac-fill-test-000071
+Card:
+{
+ "axis_card_id": "ac-fill-test-000071",
+ "fmt": "multi_turn",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "product_code",
+  "amount",
+  "hotline"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Giải đáp chung về điều kiện mở thẻ tín dụng, độ tuổi tối thiểu, hạn mức và giấy tờ cần chuẩn bị, theo kiểu hỏi đáp"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "GOI866-A", "amount": "289.000đ", "hotline": "1800809529", "CONFUSABLES": [{"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "07/11/2024", "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "8814720178825629", "how": "as an invoice lookup code (mã tra cứu hóa đơn), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000074
+Card:
+{
+ "axis_card_id": "ac-fill-test-000074",
+ "fmt": "support_ticket",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "telex_leftover",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "LICENSE_PLATE"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Shipper đăng ký giao hàng cho sàn thương mại điện tử, nộp ảnh giấy phép lái xe, biển số xe máy, số căn cước và số điện thoại"
+}
+Persona (use it exactly):
+{"persona_id": "p-00161", "name": "Nguyễn Văn Hải", "gender": "male", "birth_year": 1991, "birth_province_code": "045", "carrier": "mobifone", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000074",
+ "DRIVER_LICENSE": "220221444785",
+ "LICENSE_PLATE": "14-U7 857.08",
+ "LOOKALIKES": {
+  "ref_id": "HD2026469052"
+ },
+ "notes": [
+  "The persona's part in this scene: the delivery rider signing up."
+ ]
+}
+
+### Item ac-fill-test-000077
+Card:
+{
+ "axis_card_id": "ac-fill-test-000077",
+ "fmt": "chat_turn",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "LICENSE_PLATE",
+  "DATE_OF_BIRTH",
+  "PERSON",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "scenario": "Tài xế xe khách nộp hồ sơ xin việc cho nhà xe, ghi giấy phép lái xe hạng D, ngày sinh, số điện thoại và biển số những xe từng lái"
+}
+Persona (use it exactly):
+{"persona_id": "p-00480", "name": "Mai Quốc Huy", "gender": "male", "birth_year": 1975, "birth_province_code": "066", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000077",
+ "DRIVER_LICENSE": "660177249035",
+ "LICENSE_PLATE": "47-F6 455.69",
+ "DATE_OF_BIRTH": "1975-12-02",
+ "PHONE": "+84977114531",
+ "LOOKALIKES": {
+  "non_dob_date": "23/11/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: the bus driver applying."
+ ]
+}

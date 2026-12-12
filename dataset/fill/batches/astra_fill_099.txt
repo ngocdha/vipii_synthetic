@@ -1,0 +1,132 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8485290801, 8282773761. TAX_CODE, company: 0205501536, 3500409935. CARD_NUMBER: 9704169685130224 (domestic), 4357040109859535 (Visa).
+
+### Item ac-fill-test-000465
+Card:
+{
+ "axis_card_id": "ac-fill-test-000465",
+ "fmt": "support_ticket",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH",
+  "PASSPORT"
+ ],
+ "scenario": "Bảng niêm yết phí công chứng và thù lao công chứng theo giá trị tài sản của một văn phòng công chứng, chỉ có mức phí và tên dịch vụ"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "602.000đ", "product_code": "KM924-A", "CONFUSABLES": [{"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "25/03/2020", "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"}, {"shape": "PASSPORT", "kind": "product_code", "value": "N0165601", "how": "as a booking or voucher code (mã đặt chỗ, mã voucher), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000468
+Card:
+{
+ "axis_card_id": "ac-fill-test-000468",
+ "fmt": "multi_turn",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "secrets_required": [
+  "card_expiry"
+ ],
+ "scenario": "Chị nhờ bạn mua hộ hàng trên trang nước ngoài, gửi qua Zalo số thẻ, ngày hết hạn, mã CVV rồi đọc tiếp mã OTP ngân hàng gửi về"
+}
+Persona (use it exactly):
+{"persona_id": "p-00858", "name": "Nguyễn Hường", "gender": "female", "birth_year": 1992, "birth_province_code": "045", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000468",
+ "CARD_NUMBER": "9704360164779728",
+ "LOOKALIKES": {
+  "amount": "767k"
+ },
+ "SECRETS": {
+  "card_expiry": "02/28"
+ },
+ "notes": [
+  "The persona's part in this scene: the woman asking a friend to buy for her."
+ ]
+}
+
+### Item ac-fill-test-000472
+Card:
+{
+ "axis_card_id": "ac-fill-test-000472",
+ "fmt": "document",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PASSPORT",
+  "NATIONALITY",
+  "PERSON",
+  "OTHER_ID",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "non_dob_date"
+ ],
+ "scenario": "Lưu học sinh Lào nộp hồ sơ nhập học, nhà trường nhập hộ chiếu, visa, quốc tịch, ngày sinh và mã sinh viên"
+}
+Persona (use it exactly):
+{"persona_id": "p-00011", "name": "Chanthaly Sengsavang", "gender": "female", "nationality": "Lào", "birth_year": 2004, "carrier": "vinaphone", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000472",
+ "PASSPORT": "P2553292",
+ "NATIONALITY": "Lào",
+ "OTHER_ID": {
+  "kind": "mã sinh viên",
+  "value": "22266451"
+ },
+ "DATE_OF_BIRTH": "2004-11-19",
+ "LOOKALIKES": {
+  "non_dob_date": "17/05/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: Lao international student."
+ ]
+}

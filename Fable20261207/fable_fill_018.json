@@ -1,0 +1,63 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-test-000043",
+    "persona_id": "p-01566",
+    "tagged_text": "chào anh chị, tôi là ⟦PERSON|nguyễn văn phước⟧, ⟦JOB_TITLE|chủ hộ kinh doanh⟧ ⟦ORGANIZATION|tạp hóa phước lộc⟧. hôm qua tôi soạn lại giấy tờ thì thấy tờ khai năm 2019 của hộ vẫn ghi ⟦TAX_CODE|8000920241⟧ và ⟦OLD_NATIONAL_ID|136811899⟧, cả hai đều là số cũ từ hồi tôi chưa đổi thẻ. thẻ gắn chip bây giờ của tôi là ⟦NATIONAL_ID|066078413580⟧. em ⟦PERSON|hạnh⟧ làm ⟦JOB_TITLE|kế toán⟧ cho tôi bảo từ giữa năm 2025 cá nhân chuyển sang dùng số định danh thay cho mã số thuế, nên tôi chưa rõ mình có phải tự làm thủ tục cập nhật thông tin đăng ký thuế không hay hệ thống tự chuyển. hộ tôi doanh thu khoảng ⟦FINANCIAL_INFO|420 triệu⟧ một năm, vẫn kê khai theo quý. lần gần nhất là ngày ⟦NEG:non_dob_date|03/04/2026⟧ tôi nộp trễ nên bị tính tiền chậm nộp ⟦NEG:amount|246k⟧, trên giấy nộp tiền vẫn hiện số cũ. nhờ anh chị hướng dẫn giúp, tôi cảm ơn.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000057",
+    "persona_id": "p-01738",
+    "tagged_text": "Hồi sáng e lên ⟦NEG:place_name|tân phú⟧ nộp hs xe mới r, cán bộ ktra xong cấp lun ⟦LICENSE_PLATE|54T876417⟧, Mn coi đẹp hok z",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000060",
+    "persona_id": "p-00733",
+    "tagged_text": "Người nhà: E gửi thẻ bhyt vs bs xe của bé ⟦PERSON|Khuê⟧ nè c: ⟦HEALTH_INSURANCE|DN4010189708410⟧/⟦LICENSE_PLATE|29-U6 878.58⟧, xe bị ca giữ r\nCấp cứu: Ok e, sn bn j, zalo nào gọi dc z\nNgười nhà: Sn ⟦DATE_OF_BIRTH|14/9/2007⟧, alo số này nha ⟦PHONE|+84349409826⟧\nCấp cứu: Dc r, cần j gọi tổng đài ⟦NEG:hotline|19004884⟧ nha",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000069",
+    "persona_id": "p-01179",
+    "tagged_text": "em ơi chị là ⟦PERSON|nguyễn thị trân⟧, hôm qua mua trả góp cái điện thoại bên shop mình, bạn ⟦PERSON|duy⟧ tư vấn làm hồ sơ cho chị đó. sáng nay bên ⟦NEG:provider_org|home credit⟧ báo từ chối vì số chứng minh nhân dân cũ trong hồ sơ là ⟦OLD_NATIONAL_ID|274009660⟧ không khớp với căn cước. chị kiểm tra rồi, số căn cước công dân của chị là ⟦NATIONAL_ID|074172205067⟧, ngày sinh ⟦DATE_OF_BIRTH|18/06/1972⟧, chắc lúc nhập bị nhầm chỗ nào đó. shop bảo bổ sung giấy phép lái xe thì chị gửi luôn nha, số giấy phép lái xe ⟦DRIVER_LICENSE|741172710239⟧, hạng a1. chị đã đặt cọc ⟦NEG:amount|540.000đ⟧ rồi, máy nghe nói đang giữ ở mã kho ⟦NEG:product_code|23C48588⟧, em giữ giùm chị đừng bán cho người khác nha. cần gì thì gọi chị theo số điện thoại ⟦PHONE|0823158465⟧, chị nghe máy cả ngày.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000072",
+    "persona_id": "p-01680",
+    "tagged_text": "{\n  \"event\": \"rider_onboarding.submitted\",\n  \"ref\": \"⟦NEG:ref_id|054057856301⟧\",\n  \"platform\": \"⟦NEG:provider_org|Lazada⟧\",\n  \"rider\": \"⟦PERSON|Ngô Minh Hà Bích⟧\",\n  \"fields\": {\"f1\": \"⟦PHONE|0385.777.036⟧\", \"f2\": \"⟦DRIVER_LICENSE#a|0112****5539⟧\", \"f3\": \"⟦LICENSE_PLATE|40-F7 640.59⟧\"},\n  \"attachments\": 3,\n  \"note\": \"Photos uploaded by rider, pending manual review\"\n}",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "011243075539"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000075",
+    "persona_id": "p-00766",
+    "tagged_text": "Subject: GPLX va dang ky xe da tich hop nhung khong hien tren app\n\nChao anh chi tong dai,\n\nMinh la ⟦PERSON|Dinh Thi Thuong⟧. Thang truoc minh da lam tich hop giay phep lai xe va giay dang ky xe vao VNeID, ben ⟦NEG:provider_org|Cuc CSGT⟧ bao xong roi, co so phieu tiep nhan ⟦NEG:ref_id|055608352⟧ dang hoang. Vay ma toi gio login vao app, vo muc giay to van trong tron, update ban moi nhat roi cung vay.\n\nThong tin cua minh day a: ⟦DRIVER_LICENSE|9412 4473 7286⟧, xe may ⟦LICENSE_PLATE|83-M2 518.55⟧. Con so dinh danh thi tai khoan minh da len muc 2 roi, anh chi can thi minh gui sau.\n\nMinh goi ⟦NEG:hotline|18001647⟧ may lan ma toan bao ban nen danh viet mail. Minh chay xe giao hang cho ⟦ORGANIZATION|Cong ty TNHH MTV Logistics Hoang Gia Phat⟧, ra duong ma giay to khong hien tren app thi ngai lam. Anh chi check giup minh som nha.\n\nCam on anh chi nhieu,\n⟦PERSON|Thuong⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000081",
+    "persona_id": "p-00698",
+    "tagged_text": "Ad ơi máy ATM ở ⟦NEG:place_name|Vinh⟧ vừa nuốt thẻ của em rồi ạ\nThẻ ATM: ⟦CARD_NUMBER|9704 4186 7598 1298⟧, hôm qua em mới đổi PIN sang ⟦SECRET:pin|7812⟧ mà nay nhập vẫn báo sai\nLúc đó em đang đóng tiền điện, mã tra cứu HĐ ⟦NEG:ref_id|5604118669199713⟧, ad kiểm tra giúp em với nhé",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000084",
+    "persona_id": "p-00990",
+    "tagged_text": "THÔNG BÁO RÀ SOÁT HỒ SƠ NHÂN SỰ\n\nKính gửi: bà ⟦PERSON|Nguyễn Thị Lệ⟧\n\nTrong đợt check hồ sơ người lao động có thâm niên trên 15 năm, Phòng Nhân sự thấy hồ sơ gốc của bà vẫn ghi theo giấy chứng minh nhân dân loại 9 số, nay đã hết hiệu lực. Phòng đã update lại trên phần mềm HRM theo biểu mẫu ⟦NEG:product_code|KM848⟧, căn cứ thẻ căn cước bà nộp bổ sung, đồng thời đối chiếu với dữ liệu bảo hiểm xã hội. Kết quả lần lượt như sau:\n\n1. Ghi trong hồ sơ gốc: ⟦OLD_NATIONAL_ID|173.249.123⟧\n2. Ghi mới, áp dụng từ ngày ⟦NEG:non_dob_date|05/07/2026⟧: ⟦NATIONAL_ID|094.173.002.036⟧\n3. Tra trên cổng dịch vụ công: ⟦SOCIAL_INSURANCE#a|9425***320⟧, trùng khớp với hồ sơ đang lưu.\n\nĐề nghị bà kiểm tra lại. Nếu dãy số ở mục 2 (đuôi ⟦NATIONAL_ID#b|2036⟧) chưa đúng, bà báo cho Phòng trước deadline cuối tháng để kịp chốt danh sách tham gia bảo hiểm.\n\nPhòng Nhân sự",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "9425718320"},
+      {"ref": "b", "form": "partial", "disclosed": true, "owner": "person", "normalized": "094173002036"}
+    ],
+    "persona": null
+  }
+]}

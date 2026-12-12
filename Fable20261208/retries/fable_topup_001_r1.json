@@ -1,0 +1,14 @@
+{"records": [
+{
+"axis_card_id": "ac-topup-dev-000007",
+"persona_id": "p-01360",
+"tagged_text": "STT,NGÀY,HỌ VÀ TÊN KHÁCH,BIỂN SỐ XE (SERI),BIỂN SỐ XE (SỐ),SỐ ĐIỆN THOẠI,MÃ CĂN HỘ,GIỜ VÀO,GIỜ RA,GHI CHÚ\n1,⟦NEG:non_dob_date|14/10/2026⟧,⟦PERSON|TRAN THI LAI⟧,⟦LICENSE_PLATE#a|16-E3⟧,⟦LICENSE_PLATE#a|528.18⟧,⟦PHONE|0860 328 650⟧,B2-1407,22:15,23:40,Thăm người nhà; đã đối chiếu giấy tờ tại chốt bảo vệ sảnh B\n2,⟦NEG:non_dob_date|14/10/2026⟧,⟦PERSON|TRAN THANH NHAN⟧,⟦LICENSE_PLATE#b|64-Z8⟧,⟦LICENSE_PLATE#b|615.21⟧,⟦NEG:placeholder|09xx xxx xxx⟧,A1-0912,23:05,00:20,Khách không cung cấp số; chủ hộ xuống sảnh đón và ký xác nhận\n3,⟦NEG:non_dob_date|15/10/2026⟧,⟦PERSON|TRAN THI LAI⟧,⟦LICENSE_PLATE#c|16-E3⟧,⟦LICENSE_PLATE#c|528.18⟧,⟦PHONE|0860 328 650⟧,B2-1407,00:50,01:10,Bà ⟦PERSON|LÀI⟧ quay lại lấy đồ để quên; bảo vệ ca đêm đã báo chủ hộ qua bộ đàm\n4,⟦NEG:non_dob_date|15/10/2026⟧,⟦PERSON|TRAN THANH NHAN⟧,⟦LICENSE_PLATE#d|64-Z8⟧,⟦LICENSE_PLATE#d|615.21⟧,⟦NEG:placeholder|09xx xxx xxx⟧,A1-0912,02:30,02:45,Giao đồ cho chủ hộ rồi về ngay; không gửi xe dưới hầm",
+"attrs": [
+{"ref": "a", "form": "split", "disclosed": true, "owner": "person", "normalized": "16-E3 528.18"},
+{"ref": "b", "form": "split", "disclosed": true, "owner": "person", "normalized": "64-Z8 615.21"},
+{"ref": "c", "form": "split", "disclosed": true, "owner": "person", "normalized": "16-E3 528.18"},
+{"ref": "d", "form": "split", "disclosed": true, "owner": "person", "normalized": "64-Z8 615.21"}
+],
+"persona": null
+}
+]}

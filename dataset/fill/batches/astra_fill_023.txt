@@ -1,0 +1,153 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8630201609, 8021813346. TAX_CODE, company: 0454862518, 3178671651. CARD_NUMBER: 9704430781694335 (domestic), 4674895854087624 (Visa).
+
+### Item ac-fill-dev-000122
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000122",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "secrets_required": [
+  "pin",
+  "password"
+ ],
+ "confusables_required": [
+  "LICENSE_PLATE",
+  "NATIONAL_ID"
+ ],
+ "scenario": "Chủ cửa hàng tiện lợi nhắn nhóm nhân viên ca tối mã PIN két tiền, mật khẩu máy tính tiền và cách chốt doanh thu cuối ngày"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "752k", "non_dob_date": "26/03/2026", "SECRETS": {"pin": "593238", "password": "Halong_3129"}, "CONFUSABLES": [{"shape": "LICENSE_PLATE", "kind": "product_code", "value": "65K04546", "how": "as a warehouse, shelf or part code (mã kho, mã linh kiện), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "045087643442", "how": "as an order or contract number (mã đơn, số hợp đồng), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000124
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000124",
+ "fmt": "support_ticket",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "SOCIAL_INSURANCE",
+  "DATE_OF_BIRTH",
+  "ORGANIZATION",
+  "HEALTH",
+  "EMAIL",
+  "HEALTH_INSURANCE"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "amount"
+ ],
+ "scenario": "Nhân viên xin nghỉ ốm dài ngày vì phẫu thuật, đính kèm giấy ra viện, nhập mã số BHXH để công ty làm hồ sơ chế độ ốm đau",
+ "disclosed_example": true
+}
+Persona (use it exactly):
+{"persona_id": "p-01467", "name": "Nguyễn Thành Lực", "gender": "male", "birth_year": 2001, "birth_province_code": "012", "carrier": "viettel", "bank": "LPBank", "occupation": "điều dưỡng", "employer": "Bệnh viện Đa khoa Tâm Đức"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000124",
+ "SOCIAL_INSURANCE": "1216786962",
+ "DATE_OF_BIRTH": "2001-03-02",
+ "ORGANIZATION": "Bệnh viện Đa khoa Tâm Đức",
+ "EMAIL": "luc.nguyen97@gmail.com",
+ "HEALTH_INSURANCE": "HC4121216786962",
+ "LOOKALIKES": {
+  "non_dob_date": "18/09/2026",
+  "amount": "53k"
+ },
+ "notes": [
+  "The persona's part in this scene: employee on sick leave.",
+  "Write these yourself, fitting the scenario: HEALTH.",
+  "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true."
+ ]
+}
+
+### Item ac-fill-dev-000126
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000126",
+ "fmt": "multi_turn",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "PHONE",
+  "NATIONAL_ID",
+  "LICENSE_PLATE",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "product_code",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Khách thuê xe ô tô tự lái qua ứng dụng, cửa hàng yêu cầu gửi giấy phép lái xe, số căn cước và số điện thoại, rồi nhắn lại biển số chiếc xe được giao"
+}
+Persona (use it exactly):
+{"persona_id": "p-00888", "name": "Trần Bá Hiếu", "gender": "male", "birth_year": 1997, "birth_province_code": "056", "carrier": "viettel", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000126",
+ "DRIVER_LICENSE": "560218727017",
+ "PHONE": "+84974954555",
+ "NATIONAL_ID": "056097392050",
+ "LICENSE_PLATE": "79F-819.11",
+ "LOOKALIKES": {
+  "product_code": "KM511K",
+  "non_dob_date": "25/10/2026"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "036226695992",
+   "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the customer renting the car."
+ ]
+}

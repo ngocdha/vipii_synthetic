@@ -1,0 +1,91 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000185",
+      "persona_id": "p-00017",
+      "tagged_text": "MÃ HỒ SƠ,MÃ YÊU CẦU,HỌ VÀ TÊN KHÁCH LƯU TRÚ,SỐ HỘ CHIẾU,THỜI HẠN THỊ THỰC HOẶC TẠM TRÚ,THÀNH PHỐ LƯU TRÚ,NGÀY NHẬN PHÒNG,TRẠNG THÁI KHAI BÁO,GHI CHÚ TIẾP NHẬN\n⟦NEG:ref_id|060099984705⟧,⟦NEG:ref_id|YC2026275937⟧,⟦PERSON|JASON PRUITT⟧,⟦PASSPORT|A77345778⟧,⟦NEG:non_dob_date|31/12/2026⟧,⟦NEG:place_name|Thành phố Hồ Chí Minh⟧,⟦NEG:non_dob_date|01/04/2026⟧,Đã tiếp nhận khai báo lưu trú trên hệ thống quản lý của cơ quan công an,Chủ nhà đã đối chiếu bản gốc hộ chiếu và thị thực còn hiệu lực khi bàn giao căn hộ cho thuê\n⟦NEG:ref_id|HS2026041892⟧,⟦NEG:ref_id|YC2026275984⟧,⟦PERSON|KHƯƠNG TƯỜNG LINH⟧,⟦PASSPORT|B7789672⟧,⟦NEG:non_dob_date|15/11/2026⟧,⟦NEG:place_name|Thành phố Đà Nẵng⟧,⟦NEG:non_dob_date|05/04/2026⟧,Đang chờ cán bộ công an phường xác nhận thông tin khai báo,Chủ căn hộ cho thuê đã tải đầy đủ bản chụp trang nhân thân hộ chiếu lên cổng dịch vụ công trực tuyến",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000211",
+      "persona_id": null,
+      "tagged_text": "bạn ơi vị trí nhân viên kinh doanh ở ⟦NEG:place_name|hà nội⟧ hạn nộp tới ⟦NEG:non_dob_date|15/05/2026⟧ có phụ cấp ⟦NEG:amount|964.000đ⟧ hok z, mik xem số hợp đồng mẫu ⟦NEG:ref_id|060035481078⟧ và mã tham chiếu ⟦NEG:ref_id|3059955308033885⟧ r mà chưa bít hỏi ai, gọi tổng đài ⟦NEG:hotline|18006750⟧ đc ko nè",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000214",
+      "persona_id": null,
+      "tagged_text": "Mã yêu cầu: ⟦NEG:ref_id|0379133029⟧\nTiêu đề: Lỗi timeout tra cứu tỷ giá\nTeam ơi check gấp nha, FX rate API timed out at ⟦NEG:non_dob_date|10:15 04/05/2026⟧ (err 504)! Giao dịch ⟦NEG:ref_id|GD2026107156⟧, mã tham chiếu ⟦NEG:ref_id|4430354053266011⟧ quy đổi ⟦NEG:amount|856.000đ⟧ bị treo, log chỉ ghi ⟦NEG:placeholder|{{customer_id}}⟧ ạ. We retried with key ⟦SECRET:api_key|qhx_IbsYsZeJ4APgFY0WyLV8Ob11⟧ but still failed.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000217",
+      "persona_id": "p-01464",
+      "tagged_text": "Người dân: Chú ơi cho e hỏi làm thẻ CCCD lần đầu cần mang j ak, e gửi thông tin trc nha:\nTen: ⟦PERSON|Phan Gia Vinh⟧\nNS: ⟦DATE_OF_BIRTH|06/11/2011⟧\nD/c: ⟦ADDRESS|so 262 ngach 83/38 pho Trang Thi, phuong Phan Chu Trinh, quan Hoan Kiem, Ha Noi⟧\nSDT: ⟦PHONE|0773.814.939⟧\nCMND cũ bố e thì e chỉ nhớ 4 số cuối ⟦OLD_NATIONAL_ID#a|5913⟧ thui, có cần ghi đủ ko chú, vs có chỗ bảo thu ⟦NEG:amount|765.000đ⟧ có đúng hok ak\n\nCông an phường: Chào cháu, làm CCCD lần đầu đc miễn phí nha, ko mất ⟦NEG:amount|765.000đ⟧ đâu. Cháu gửi đủ số CMND bố để chú tra hộ khẩu trc, rồi chú gọi SĐT ⟦PHONE|0773 814 939⟧ báo lịch. Cần hỏi gì cứ gọi tổng đài ⟦NEG:hotline|1800310878⟧ nha.\n\nNgười dân: Da e moi hoi bo r ak, may ma chu bao chu ko e hok bit z, CMND bo e la ⟦OLD_NATIONAL_ID|032435913⟧ nha chu. E cam on chu nhiu lun ak",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "032435913"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000220",
+      "persona_id": "p-01912",
+      "tagged_text": "Chao anh chi, em muon book lich dang kiem o to tren app cho xe BKS ⟦LICENSE_PLATE|68-C8 513.44⟧ ngay ⟦NEG:non_dob_date|08/10/2026⟧. Nho ben minh check giup xem buoi sang con slot khong a, thong tin chu xe voi so nhan tin nhac lich em se dien o buoc sau.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000223",
+      "persona_id": "p-01672",
+      "tagged_text": "to: legal review desk\nfrom: administrative litigation team\ndate: ⟦NEG:non_dob_date|14/04/2026⟧\nsubject: draft complaint regarding traffic administrative sanction\n\ndear colleagues,\n\nplease find below the summary for the formal administrative complaint contesting the temporary credential retention decision issued on ⟦NEG:non_dob_date|10/04/2026⟧ under violation record ⟦NEG:ref_id|dh2026513853⟧. the disputed fine assessed in the notice is ⟦NEG:amount|821k⟧, and our filing was logged under request number ⟦NEG:ref_id|0937223002⟧.\n\nour client ⟦PERSON|nguyễn hoài huệ⟧ has instructed us to submit the appeal within the statutory period and requested that residential details remain on the separate notarized authorization rather than in this email. kindly cross-check the following two entries against the scanned annex before final dispatch:\n\n- entry 1: ⟦DRIVER_LICENSE|0112-0143-0932⟧\n- entry 2: ⟦LICENSE_PLATE|31d-649.61⟧\n\nplease advise once the partner sign-off is complete so we may lodge the formal dossier tomorrow morning.\n\nbest regards,\nadministrative litigation team",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000228",
+      "persona_id": "p-01647",
+      "tagged_text": "{\n  \"audit_date\": \"⟦NEG:non_dob_date|01/11/2026⟧\",\n  \"hr_plan_code\": \"⟦NEG:product_code|KM391K⟧\",\n  \"employer\": {\n    \"company_name\": \"⟦ORGANIZATION|Công ty TNHH MTV Du lịch Hoàng Gia Phát⟧\",\n    \"tax_code\": \"⟦TAX_CODE#a|0378 312 703⟧\",\n    \"office_phone\": \"⟦PHONE#b|0234 358 9452⟧\"\n  },\n  \"employees\": [\n    {\n      \"full_name\": \"⟦PERSON|Nguyen Thi Duyen⟧\",\n      \"dob\": \"⟦DATE_OF_BIRTH|25/02/1972⟧\",\n      \"old_id_no\": \"⟦OLD_NATIONAL_ID|083 341 372⟧\",\n      \"citizen_id\": \"⟦NATIONAL_ID|042 172 797 349⟧\",\n      \"social_insurance_no\": \"⟦SOCIAL_INSURANCE|4296 221 830⟧\",\n      \"email\": \"⟦EMAIL|duyenn72@yahoo.com.vn⟧\",\n      \"username\": \"⟦USERNAME|duyen.nguyen32⟧\",\n      \"note\": \"Đã rà soát hồ sơ nhân sự lâu năm, hoàn tất update số căn cước mới và đối chiếu dữ liệu BHXH trên system.\"\n    },\n    {\n      \"full_name\": \"⟦PERSON|Trần Mai Chi⟧\",\n      \"dob\": \"⟦DATE_OF_BIRTH|28/12/1982⟧\",\n      \"old_id_no\": \"⟦OLD_NATIONAL_ID|367 589 569⟧\",\n      \"citizen_id\": \"⟦NATIONAL_ID|036 182 102 717⟧\",\n      \"social_insurance_no\": \"⟦SOCIAL_INSURANCE|7935 839 225⟧\",\n      \"email\": \"⟦EMAIL|tranmchi25@gmail.com⟧\",\n      \"username\": \"⟦USERNAME|chi8259⟧\",\n      \"note\": \"Ho so con luu chung minh nhan dan 9 so, phong nhan su dang check de sync lai ma so BHXH theo quy dinh.\"\n    }\n  ]\n}",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        },
+        {
+          "ref": "b",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000231",
+      "persona_id": "p-00179",
+      "tagged_text": "bạn ơi mua hộ mình món mã ⟦NEG:product_code|sp791n⟧ giá ⟦NEG:amount|272k⟧ trên trang mua sắm nước ngoài với nha, nay mình bận họp ở ⟦ORGANIZATION|công ty nội thất minh an⟧ nên không tự đặt kịp\nbạn vào bằng tài khoản ⟦USERNAME|thukim2k5⟧ của tui nha, nếu trang hỏi chủ đơn thì điền ⟦PERSON|ngô kim thư⟧, sn tui ⟦DATE_OF_BIRTH|14/09/2005⟧ nè\nthẻ vietcombank tui nè ⟦CARD_NUMBER|9704.3640.7707.5687⟧, hạn tới ⟦SECRET:card_expiry|11/27⟧, ba số bảo mật sau mặt thẻ là ⟦SECRET:cvv|921⟧, lúc nào ngân hàng gửi mã xác nhận về thì mình đọc liền nha\nmình vừa thử thẻ đuôi ⟦CARD_NUMBER#a|5687⟧ rồi mà trang báo lỗi không trừ tiền được bạn ơi\nvậy cậu quẹt giúp tui thẻ shb anh ⟦PERSON|nguyễn đình quang cường⟧ nè ⟦CARD_NUMBER|9704.4315.0055.1681⟧, sn ảnh là ⟦DATE_OF_BIRTH|28/05/1997⟧ nhé, thanh toán xong cậu ghi kèm số hồ sơ ⟦NEG:ref_id|362180285⟧ vô phần ghi chú đơn hộ mình nha",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "9704364077075687"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

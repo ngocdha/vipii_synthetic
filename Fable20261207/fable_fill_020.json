@@ -1,0 +1,64 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-test-000096",
+    "persona_id": "p-00798",
+    "tagged_text": "chị ơi e là ⟦PERSON|việt⟧, em anh ⟦PERSON|lê hồng hoàng⟧ mới vô cấp cứu vụ tai nạn ở ⟦NEG:place_name|tân an⟧. info nhập viện nè: thẻ bh của ảnh ⟦HEALTH_INSURANCE|gd 4 31 3156412320⟧, sinh ⟦DATE_OF_BIRTH|17/3/1999⟧. xe máy công an đang giữ, biển số e gửi sau. alo số e ⟦PHONE|0768 832 243⟧ nha chị",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000113",
+    "persona_id": "p-00317",
+    "tagged_text": "Chào chị ⟦PERSON|Nguyễn Thị Trang⟧, tôi xin trả lời câu hỏi của chị như sau:\n\n1. Tờ khai năm 2019 của hộ kinh doanh ghi mã số thuế ⟦TAX_CODE|8470-316-292⟧ và số chứng minh nhân dân ⟦OLD_NATIONAL_ID|212-323-330⟧ ở ⟦NEG:name_as_word|trang⟧ đầu. Tờ khai này đã nộp đúng theo thông tin tại thời điểm đó nên chị không phải khai lại.\n\n2. Từ ngày ⟦NEG:non_dob_date|01/7/2025⟧, cơ quan thuế quản lý cá nhân và hộ kinh doanh theo số định danh cá nhân. Chị chỉ cần cập nhật thông tin đăng ký thuế để hồ sơ khớp với số căn cước công dân ⟦NATIONAL_ID|048-188-129-492⟧ của chị; việc này làm được trên ứng dụng eTax Mobile hoặc tại bộ phận một cửa và không mất lệ phí.\n\n3. Khoản ⟦NEG:amount|410k⟧ chị đã nộp ngày ⟦NEG:non_dob_date|05/02/2026⟧ theo mã số thuế cũ vẫn được ghi nhận, chị không cần nộp lại.\n\nSau khi cập nhật, các tờ khai mới chị ghi theo số định danh cá nhân.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000116",
+    "persona_id": "p-00942",
+    "tagged_text": "{\n  \"request_id\": \"⟦NEG:ref_id|YC2026896591⟧\",\n  \"Type\": \"payroll_export\",\n  \"period\": \"2026-11\",\n  \"STATUS\": \"completed\",\n  \"row\": {\"f1\": \"active\", \"f2\": \"full-time\", \"f3\": \"⟦SOCIAL_INSURANCE|7966 875 326⟧\", \"f4\": \"verified\"},\n  \"note\": \"Monthly payroll line exported for review. Net pay and bank details are withheld in this view.\"\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000119",
+    "persona_id": null,
+    "tagged_text": "Thong bao cho mn o tro nha: wifi tang 3 vs tang 4 da doi pass r, new password la ⟦SECRET:password|xinchao@7649⟧, mn dung share cho ng ngoai nha. Tang 1 2 van xai pass cu, next week mk moi doi. Please don't touch the router, ai reset la mk ko fix kip dau. Net tang 2 dang lag, I already sent a request to the provider, ma YC ⟦NEG:ref_id|0890704292⟧, ho hen 1 2 ngay nua qua check. Ai goi tong dai bao hong thi doc ma KH ⟦NEG:ref_id|119171543⟧ la dc. Tien dien nuoc thang nay mk di thu ngay ⟦NEG:non_dob_date|12/11/2026⟧, after 7pm nha. Nuoc + rac fixed ⟦NEG:amount|382k⟧/phong, dien tinh theo so cong to, chot so xong mk gui hinh len group. Ai ko o nha thi chuyen khoan cx dc, just text me truoc. Thanks mn, co j thac mac thi inbox mk ne.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000122",
+    "persona_id": "p-01978",
+    "tagged_text": "Mã ticket: ⟦NEG:ref_id|TS-2612-08417⟧\nKênh: Chat trên app\nKhách hàng: ⟦PERSON|Vương Như Đan⟧\nSố điện thoại: ⟦PHONE|+84 878 466 927⟧\nEmail: ⟦EMAIL|danvuong87@icloud.com⟧\nChủ đề: Khóa thẻ khẩn và tra soát giao dịch\n\nNội dung khách gửi:\nEm ơi khóa thẻ giúp chị gấp với. Sáng nay có người gọi xưng là nhân viên ⟦NEG:provider_org|VIB⟧, bảo thẻ chị bị lỗi cần xác minh, chị lỡ đọc hết số thẻ ⟦CARD_NUMBER|9704 4181 8750 4844⟧, ngày hết hạn ⟦SECRET:card_expiry|12/31⟧, mã CVV ⟦SECRET:cvv|379⟧, rồi nó kêu đọc luôn mã OTP ⟦SECRET:otp|149496⟧ vừa về máy. Xong thẻ bị trừ ⟦NEG:amount|21.900.000 VND⟧, tin nhắn ghi thanh toán mã sản phẩm ⟦NEG:product_code|N89917082⟧ mà chị có order gì đâu. Chị gọi tổng đài ⟦NEG:hotline|1800622943⟧ mãi không được nên nhắn vào đây, em check rồi tra soát giúp chị nha.\n\nGhi chú xử lý: Đã xác minh chủ thẻ, khóa tạm thẻ đuôi ⟦CARD_NUMBER#a|4844⟧ (⟦CARD_NUMBER#b|9704 41** **** 4844⟧). Đã lập yêu cầu tra soát, kết quả gửi qua email ⟦EMAIL|danvuong87@icloud.com⟧.",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "9704418187504844"},
+      {"ref": "b", "form": "masked", "disclosed": true, "owner": "person", "normalized": "9704418187504844"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000125",
+    "persona_id": "p-00673",
+    "tagged_text": "bạn viết giúp mình script sql insert mấy dòng này vào bảng test_customers nhé, data khách thật mình chưa che:\nname=⟦PERSON|la van tai⟧, dob=⟦DATE_OF_BIRTH|1963-09-14⟧, last_ip=⟦IP_ADDRESS|27.32.209.88⟧, contract_no=⟦NEG:ref_id|hd2026477189⟧, txn_id=⟦NEG:ref_id|077225316914⟧\ncột txn_id để varchar giùm mình, đừng ép kiểu số kẻo mất số 0 đầu.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000128",
+    "persona_id": "p-01134",
+    "tagged_text": "STT,CHỦ XE,CCCD,BKS (SERI),BKS (SỐ),MÃ LOẠI XE,GHI CHÚ\n1,⟦PERSON|NGUYỄN THỊ MINH⟧,⟦NATIONAL_ID|084 188 535 795⟧,⟦LICENSE_PLATE#a|16A⟧,⟦LICENSE_PLATE#a|750.65⟧,⟦NEG:product_code|MX571⟧,ĐỐI CHIẾU ⟦NATIONAL_ID#b|5795⟧/⟦LICENSE_PLATE|16A-750.65⟧ ĐẠT - ĐÃ TRẢ BIỂN\n2,⟦PERSON|NGUYỄN THANH HOA⟧,⟦NATIONAL_ID|056 302 381 105⟧,,,⟦NEG:product_code|MX571⟧,CHỜ BẤM BIỂN",
+    "attrs": [
+      {"ref": "a", "form": "split", "disclosed": true, "owner": "person", "normalized": "16A-750.65"},
+      {"ref": "b", "form": "partial", "disclosed": true, "owner": "person", "normalized": "084188535795"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000134",
+    "persona_id": "p-00440",
+    "tagged_text": "atm nuốt thẻ của tôi, số thẻ ⟦CARD_NUMBER|9704.2261.2041.4397⟧, mã khách hàng ⟦NEG:ref_id|0358703929⟧. hôm qua mới đổi mã pin ⟦SECRET:pin|0272⟧, gọi ⟦NEG:hotline|1900391602⟧ không được.",
+    "attrs": [],
+    "persona": null
+  }
+]}

@@ -1,0 +1,175 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8630556898, 8197434447. TAX_CODE, company: 0398263469, 0550580114. CARD_NUMBER: 9704262873396994 (domestic), 4618021648828202 (Visa).
+
+### Item ac-fill-dev-000230
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000230",
+ "fmt": "document",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER"
+ ],
+ "scenario": "Luật sư đại diện thương hiệu gửi thư cảnh báo một gian hàng bán hàng giả, thư nêu tên chủ gian hàng, địa chỉ, căn cước và email liên hệ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01894", "name": "Phạm Bích Hiền", "gender": "female", "birth_year": 1988, "birth_province_code": "045", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000230",
+ "TAX_CODE": "045188079810",
+ "NATIONAL_ID": "045188079810",
+ "LOOKALIKES": {
+  "non_dob_date": "27/06/2026"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "CARD_NUMBER",
+   "kind": "ref_id",
+   "value": "5875109684338706",
+   "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: shop owner selling fakes.",
+  "The personal tax code is the citizen ID number: tag it NATIONAL_ID+TAX_CODE."
+ ]
+}
+
+### Item ac-fill-dev-000232
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000232",
+ "fmt": "sms_zalo",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "LICENSE_PLATE",
+  "OLD_NATIONAL_ID",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Người bán xe máy cũ nhắn người mua ảnh giấy đăng ký xe cấp năm 2014 còn ghi số CMND 9 số, kèm biển số và số căn cước hiện tại để hai bên đi làm thủ tục sang tên"
+}
+Persona (use it exactly):
+{"persona_id": "p-00101", "name": "Vũ Tường Giang", "gender": "female", "birth_year": 1994, "birth_province_code": "001", "carrier": "mobifone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000232",
+ "LICENSE_PLATE": "30H-688.61",
+ "OLD_NATIONAL_ID": "212253326",
+ "NATIONAL_ID": "001194905362",
+ "LOOKALIKES": {
+  "non_dob_date": "04/07/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Mai Giao",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2007-01-10",
+   "LICENSE_PLATE": "26-X5 819.21",
+   "NATIONAL_ID": "014307853307"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the seller of the used motorbike.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-dev-000234
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000234",
+ "fmt": "email",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "EMAIL",
+  "PHONE",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "ref_id"
+ ],
+ "secrets_required": [
+  "api_key"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Đối tác vận chuyển gửi email bàn giao thông tin tích hợp cho shop, gồm mã cửa hàng, khóa API, số điện thoại và email của kỹ thuật viên phụ trách"
+}
+Persona (use it exactly):
+{"persona_id": "p-01454", "name": "Võ Gia Quốc", "gender": "male", "birth_year": 1994, "birth_province_code": "074", "carrier": "itel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000234",
+ "EMAIL": "quoc.vo33@gmail.com",
+ "PHONE": "+84873923856",
+ "LOOKALIKES": {
+  "ref_id": "YC2026393643"
+ },
+ "SECRETS": {
+  "api_key": "dpk_SXvdORKDIsOsfxSYi9Py12xQ"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0831050092",
+   "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the partner's technician named in the e-mail."
+ ]
+}

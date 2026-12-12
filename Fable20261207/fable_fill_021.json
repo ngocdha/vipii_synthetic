@@ -1,0 +1,60 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-test-000137",
+    "persona_id": "p-01426",
+    "tagged_text": "2026-11-30 17:02:08 INFO payroll-export: bắt đầu xuất bảng lương kỳ 11/2026 ra tệp bangluong_2026_11.csv, lô chi ⟦NEG:ref_id|GD2026945583⟧\n2026-11-30 17:02:09 INFO dòng 1 | ⟦OTHER_ID|HR-28363⟧ | ⟦PERSON|Diệp Thị Lam⟧ | ⟦TAX_CODE|8546 107 291⟧ | ⟦BANK_ACCOUNT|0181 9256 5573 574⟧ | ⟦FINANCIAL_INFO|18.450.000đ⟧ | ⟦NATIONAL_ID+SOCIAL_INSURANCE|011 186 106 168⟧\n2026-11-30 17:02:09 INFO dòng 2 | ⟦OTHER_ID|HR-28417⟧ | ⟦PERSON|Nguyễn Trọng Thành⟧ | ⟦TAX_CODE|8840 806 872⟧ | ⟦BANK_ACCOUNT|0345 1931 1381 47⟧ | ⟦FINANCIAL_INFO|23.900.000đ⟧ | ⟦SOCIAL_INSURANCE|4531 152 920⟧\n2026-11-30 17:02:10 WARN dòng 1: bản ghi kiểm toán lưu cột 4 ở dạng che ⟦BANK_ACCOUNT#a|0181 **** **** 574⟧, cần đối chiếu trước khi chi\n2026-11-30 17:02:11 INFO gửi phiếu lương điện tử: ⟦USERNAME|dieplam.1986⟧ -> ⟦EMAIL|lamm86@gmail.com⟧; ⟦USERNAME|thanh.nguyen15⟧ -> ⟦EMAIL|nguyen.thanh.80@hotmail.com⟧\n2026-11-30 17:02:12 INFO phí chuyển lô ⟦NEG:amount|262k⟧; phiếu lương bản giấy gửi chi nhánh theo mã vận đơn ⟦NEG:ref_id|8693435028396093⟧\n2026-11-30 17:02:12 INFO hoàn tất: 2 dòng, 0 lỗi",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "018192565573574"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000139",
+    "persona_id": "p-00290",
+    "tagged_text": "Tôi đã soạn lại phần thông tin các bên theo yêu cầu ⟦NEG:ref_id|YC2026149901⟧. Please review each field carefully before both parties sign:\n\nBên cho thuê (Bên A): Ông ⟦PERSON|Trương Trọng Khải⟧. The landlord's mã số thuế was not in your message, nên tôi để trống dòng này.\n\nBên thuê (Bên B): Bà ⟦PERSON|Nguyễn Thị Lý⟧, số căn cước công dân ⟦NATIONAL_ID|048192623380⟧, mã số thuế cá nhân ⟦TAX_CODE|8863.137.554⟧.\n\nĐịa chỉ căn hộ cho thuê: ⟦ADDRESS|tổ 19, 250 Nguyễn Tất Thành, phường Nguyễn Văn Cừ, thành phố Quy Nhơn, tỉnh Bình Định⟧.\n\nTiền đặt cọc tương đương hai tháng tiền thuê and is refundable within 15 days after handover. Phí quản lý ⟦NEG:amount|296k⟧ mỗi tháng do Bên B thanh toán riêng. The monthly rent will be transferred to Bên A's bank account, nhưng số tài khoản chưa được cung cấp, so that clause is still open.\n\nLet me know if you would like an early-termination clause, hoặc tôi có thể dịch toàn bộ hợp đồng sang tiếng Anh.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000142",
+    "persona_id": null,
+    "tagged_text": "BO GIAO DUC VA DAO TAO\nTRUONG DAI HOC ⟦NEG:placeholder|[TEN TRUONG]⟧\nSo phieu: ⟦NEG:ref_id|288475623⟧\n\nCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\n\nĐƠN XIN XÁC NHẬN SINH VIÊN\n\nKính gửi: Phòng Công tác sinh viên\n\nHọ và tên sinh viên: ⟦NEG:placeholder|........................⟧\nMã số sinh viên: ⟦NEG:placeholder|............⟧ Ngày sinh: ⟦NEG:placeholder|..../..../........⟧\nLớp: ............ Khoa: ............\nLý do xin xác nhận: ........................\n\nHƯỚNG DẪN NỘP ĐƠN\n1. Sinh viên điền đầy đủ các ô để trống ở trên bằng chữ in hoa, không tẩy xóa.\n2. Nộp lệ phí xác nhận tại cổng thanh toán của trường, chọn mã dịch vụ ⟦NEG:product_code|KM492⟧; ghi mã giao dịch trên biên lai (dạng ⟦NEG:ref_id|GD2026200629⟧) vào góc phải đơn.\n3. Nộp đơn tại bộ phận một cửa, nhận kết quả sau 03 ngày làm việc.\n\nGHI CHU: MAU DON IN THEO HOP DONG SO ⟦NEG:ref_id|036205758921⟧, KHONG PHO TO LAI.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000145",
+    "persona_id": null,
+    "tagged_text": "user: ad ơi ly hôn thuận tình mấy tháng xong ạ?\nai: tòa thụ lý, hòa giải, sau 7 ngày ra quyết định, khoảng 2-3 tháng (điều 397 blttds) nha\nuser: em ship hồ sơ ⟦NEG:non_dob_date|23/01/2026⟧, mã vận đơn ⟦NEG:ref_id|4371659240891731⟧, phí dịch vụ ⟦NEG:amount|19.600.000 vnd⟧, mã hđ ⟦NEG:ref_id|0814793871⟧\nai: ok, cần check tiến độ gọi ⟦NEG:hotline|19004374⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000148",
+    "persona_id": "p-00881",
+    "tagged_text": "[Yêu cầu #⟦NEG:ref_id|48213⟧] Cấp lại hộ chiếu\nChào phòng, cuốn cũ của tôi cấp 2016 còn ghi CMND 9 số, giờ có căn cước rồi thì làm lại cần gì ạ, nộp trên mạng dduowcj không? Tôi là ⟦PERSON|Bùi Thu Minh⟧, ⟦DATE_OF_BIRTH|14/06/1973⟧, cuốn cũ ⟦PASSPORT|P8332099⟧. Bên dịch vụ báo trọn gói ⟦NEG:amount|897.000đ⟧, đúng khoong ạ?",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000151",
+    "persona_id": null,
+    "tagged_text": "Anh ơi, tổng đài SMS báo lỗi xác thực 401 từ ⟦NEG:non_dob_date|09/01/2026⟧ khi gọi API đối tác, khóa đang dùng ⟦SECRET:api_key|nvk-7dTogB7hDlQ6EuTd6e6xrN0eh4LJOHGA⟧. Đơn ⟦NEG:ref_id|DH2026323262⟧, mã tra cứu HĐ ⟦NEG:ref_id|6855745279353635⟧, cổng SMS thuộc mã kho ⟦NEG:product_code|86G66329⟧. Em gọi ⟦NEG:hotline|1800902860⟧ chưa ai nghe, anh xem giúp em nhé.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000154",
+    "persona_id": "p-00908",
+    "tagged_text": "Phiếu đăng ký thanh toán học phí du học bằng thẻ tín dụng\nKính gửi: Văn phòng Tuyển sinh\nChương trình: Dự bị đại học, kỳ nhập học tháng 02/2027\nNơi học: ⟦NEG:place_name|Melbourne⟧\nNgười thanh toán: Phụ huynh học sinh\nGiấy tờ người thanh toán: Hộ chiếu\nSố HC: ⟦PASSPORT|C3993027⟧\nKhoản thanh toán: Học phí học kỳ 1\nPhí xử lý giao dịch: ⟦NEG:amount|524k⟧\nLoại thẻ: Visa\nSố thẻ: ⟦NEG:placeholder|**** **** **** ****⟧ (phụ huynh nhập trực tiếp tại cổng thanh toán)\nHạn thẻ: ⟦SECRET:card_expiry|08/31⟧\nCVV: ⟦SECRET:cvv|548⟧\nHình thức nhận biên lai: Bản giấy tại văn phòng ⟦NEG:place_name|Hà Nội⟧\nCam kết: Tôi xác nhận các thông tin trên là chính xác và đồng ý để nhà trường trừ tiền học phí từ thẻ nêu trên.\nNgày lập phiếu: ⟦NEG:non_dob_date|07/12/2026⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000160",
+    "persona_id": null,
+    "tagged_text": "TB phòng thí nghiệm: từ ⟦NEG:non_dob_date|27/12/2026⟧ tủ hóa chất đổi sang khóa ⟦NEG:product_code|ST786⟧, mã PIN mới ⟦SECRET:pin|8127⟧. Thầy cô bộ môn không share PIN cho học sinh nhé.\nLô hóa chất mới nhập theo HĐ ⟦NEG:ref_id|064308883225⟧, GV lấy thì ký phiếu xuất số ⟦NEG:ref_id|058443807⟧, dùng xong khóa tủ, check lại nhãn.",
+    "attrs": [],
+    "persona": null
+  }
+]}

@@ -1,0 +1,147 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8323988790, 8000048140. TAX_CODE, company: 0276709770, 0141380844. CARD_NUMBER: 9704057057891251 (domestic), 4981053790580165 (Visa).
+
+### Item ac-fill-test-000199
+Card:
+{
+ "axis_card_id": "ac-fill-test-000199",
+ "fmt": "chat_turn",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "ORGANIZATION",
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Luật sư dán bản thảo đơn khởi kiện vào trợ lý AI nhờ rà lỗi chính tả và bố cục, đơn nêu tên công ty, mã số thuế, địa chỉ trụ sở và người đại diện"
+}
+Persona (use it exactly):
+{"persona_id": "p-01362", "name": "Lê Thị Ly", "gender": "female", "birth_year": 1962, "birth_province_code": "020", "carrier": "viettel", "bank": "Techcombank", "occupation": "bác sĩ", "employer": "Bệnh viện Đa khoa Tâm Đức"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000199",
+ "ORGANIZATION": "Bệnh viện Đa khoa Tâm Đức",
+ "TAX_CODE": "8666642124",
+ "LOOKALIKES": {
+  "ref_id": "GD2026862979"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0707353716",
+   "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: company legal representative."
+ ]
+}
+
+### Item ac-fill-test-000202
+Card:
+{
+ "axis_card_id": "ac-fill-test-000202",
+ "fmt": "support_ticket",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "placeholder",
+  "amount"
+ ],
+ "secrets_required": [
+  "api_key"
+ ],
+ "confusables_required": [
+  "PHONE",
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Dòng log lỗi API báo timeout khi gọi dịch vụ tra cứu tỷ giá, kèm mã lỗi và thời gian, không chứa dữ liệu người dùng",
+ "disclosed_example": true
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "DH2026895759", "amount": "146k", "SECRETS": {"api_key": "dpk_t4AjjzI4VytYo82mm7FhdLOP6A8PNaX0PahwcCyx"}, "CONFUSABLES": [{"shape": "PHONE", "kind": "ref_id", "value": "0390982607", "how": "as an order or invoice number (mã đơn hàng, mã hóa đơn), written bare, never as anyone's own identifier"}, {"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "27/01/2024", "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"}], "notes": ["Include 1-2 format-example or sample-data PII-shaped values tagged disclosed: false (no disclosed PII).", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000205
+Card:
+{
+ "axis_card_id": "ac-fill-test-000205",
+ "fmt": "document",
+ "domain": "healthcare",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "HEALTH_INSURANCE"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Bác sĩ chuyển tuyến lập giấy chuyển viện cho bệnh nhân lên bệnh viện tuyến trên, ghi họ tên, ngày sinh, thẻ BHYT, chẩn đoán và chức danh người ký",
+ "disclosed_example": true
+}
+Persona (use it exactly):
+{"persona_id": "p-00845", "name": "Tôn Thất Thị Thắm", "gender": "female", "birth_year": 1980, "birth_province_code": "001", "carrier": "viettel", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000205",
+ "HEALTH_INSURANCE": "HC4010178438358",
+ "LOOKALIKES": {
+  "ref_id": "DH2026999665",
+  "non_dob_date": "24/07/2026"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "010204448446",
+   "how": "as an order or contract number (mã đơn, số hợp đồng), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: patient being transferred.",
+  "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true."
+ ]
+}

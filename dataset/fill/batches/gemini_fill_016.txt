@@ -1,0 +1,56 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8340813092, 8623298413. TAX_CODE, company: 0317973311, 0504045793. CARD_NUMBER: 9704490358448705 (domestic), 4004650518076146 (Visa).
+
+### Item ac-fill-dev-000283
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000283",
+ "fmt": "email",
+ "domain": "hr",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "SOCIAL_INSURANCE",
+  "HEALTH_INSURANCE",
+  "PERSON",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "scenario": "Nhân viên mới điền phiếu thông tin để phòng nhân sự đăng ký bảo hiểm, ghi mã số BHXH, mã thẻ BHYT cũ, nơi khám bệnh ban đầu và số căn cước"
+}
+Persona (use it exactly):
+{"persona_id": "p-00279", "name": "Phạm Kim Nhi", "gender": "female", "birth_year": 1981, "birth_province_code": "010", "carrier": "mobifone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000283",
+ "SOCIAL_INSURANCE": "0137371960",
+ "HEALTH_INSURANCE": "DN4010137371960",
+ "DATE_OF_BIRTH": "1981-01-28",
+ "ORG": {
+  "name": "Công ty TNHH Công nghệ Hoàng Gia Phát",
+  "TAX_CODE": "4064717914",
+  "PHONE": "+842471910413",
+  "ADDRESS": "số 244 ngách 90/16 phố Nguyễn Trãi, phường Thanh Xuân, Hà Nội"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "26/04/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: the new employee.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

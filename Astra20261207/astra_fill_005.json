@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000014",
+      "persona_id": "p-00831",
+      "tagged_text": "Dòng của ⟦PERSON|Tạ Khánh Hường⟧ có sáu giá trị, trong khi lệnh INSERT chỉ liệt kê năm cột. Sau ô IP còn thừa mã đơn ⟦NEG:ref_id|DH2026214521⟧. Bạn bỏ mã đơn khỏi dòng đó nhé. Nếu chưa biết IP và cột cho phép để trống, hãy dùng NULL thay cho chuỗi '⟦NEG:placeholder|[IP]⟧'.\n\nDòng có CCCD đuôi ⟦NATIONAL_ID#a|5861⟧ đã khớp với thứ tự các cột, bạn có thể giữ nguyên:\n('⟦PERSON|Trịnh Thị Lan⟧', '⟦EMAIL|trinhtlan97@gmail.com⟧', '⟦NATIONAL_ID|048190215861⟧', '⟦DATE_OF_BIRTH|1990-01-04⟧', '⟦IP_ADDRESS|113.129.35.41⟧')\n\nNên lưu CCCD ở kiểu chuỗi để không mất số 0 ở đầu.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "048190215861"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000016",
+      "persona_id": "p-01058",
+      "tagged_text": "xem giúp em sao không đăng nhập được ạ, log: tên đăng nhập=⟦USERNAME|nhanxinh726⟧ địa chỉ ip=⟦IP_ADDRESS|171.149.226.172⟧ imei=⟦NEG:placeholder|***⟧ email=⟦NEG:placeholder|***⟧ key=⟦SECRET:api_key|sgw_tHK4myFD2nZu7dGlBLWFUocq2ayVacSs⟧ mã yêu cầu=⟦NEG:ref_id|YC2026570212⟧ lỗi=401",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000018",
+      "persona_id": "p-00056",
+      "tagged_text": "Tiêu đề: Hỏi lịch nhận GPLX hạng B\n\nAnh chị ơi, em vừa thi đạt hạng B, tra trên mạng đã thấy số GPLX ⟦DRIVER_LICENSE|110.149.052.820⟧ rồi. Em cũng đóng ⟦NEG:amount|320.000đ⟧ rồi ạ. Khoảng bao lâu nữa em mới nhận dduowcj bằng ạ?",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

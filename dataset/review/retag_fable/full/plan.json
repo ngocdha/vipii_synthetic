@@ -1,0 +1,2292 @@
+{
+ "run": "full",
+ "tagger": "fable",
+ "created": "2026-12-12T19:38:42.961446+07:00",
+ "seed": 1,
+ "n": 220,
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "writers": [
+  "gpt-6.2-astra",
+  "gpt-6.3-astra"
+ ],
+ "prompt": "dataset/prompts/retag_prompt.md",
+ "prompt_sha256": "910c303fc758d315b7cbd5ddaf2a520a6924322fdba5b7aada75b4229e5a16fe",
+ "batch_words": 1500,
+ "records": [
+  {
+   "key": "r001",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000390",
+   "axis_card_id": "ac-fill-test-000390",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 50
+  },
+  {
+   "key": "r002",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000027",
+   "axis_card_id": "ac-fill-testood-000027",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 87
+  },
+  {
+   "key": "r003",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000077",
+   "axis_card_id": "ac-fill-test-000077",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 96
+  },
+  {
+   "key": "r004",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000071",
+   "axis_card_id": "ac-fill-test-000071",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 56
+  },
+  {
+   "key": "r005",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000472",
+   "axis_card_id": "ac-fill-test-000472",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 122
+  },
+  {
+   "key": "r006",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000162",
+   "axis_card_id": "ac-fill-test-000162",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 101
+  },
+  {
+   "key": "r007",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000218",
+   "axis_card_id": "ac-fill-test-000218",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 124
+  },
+  {
+   "key": "r008",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000024",
+   "axis_card_id": "ac-fill-testood-000024",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 25
+  },
+  {
+   "key": "r009",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000067",
+   "axis_card_id": "ac-fill-testood-000067",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 48
+  },
+  {
+   "key": "r010",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000074",
+   "axis_card_id": "ac-fill-test-000074",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 49
+  },
+  {
+   "key": "r011",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000088",
+   "axis_card_id": "ac-fill-test-000088",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 106
+  },
+  {
+   "key": "r012",
+   "id": "vipii-seed-gpt-6.2-astra-fill-testood-000003",
+   "axis_card_id": "ac-fill-testood-000003",
+   "writer": "gpt-6.2-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 105
+  },
+  {
+   "key": "r013",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000413",
+   "axis_card_id": "ac-fill-test-000413",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 58
+  },
+  {
+   "key": "r014",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000021",
+   "axis_card_id": "ac-fill-testood-000021",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 46
+  },
+  {
+   "key": "r015",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000061",
+   "axis_card_id": "ac-fill-testood-000061",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 51
+  },
+  {
+   "key": "r016",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000006",
+   "axis_card_id": "ac-fill-test-000006",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 11
+  },
+  {
+   "key": "r017",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000468",
+   "axis_card_id": "ac-fill-test-000468",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 54
+  },
+  {
+   "key": "r018",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000288",
+   "axis_card_id": "ac-fill-test-000288",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 54
+  },
+  {
+   "key": "r019",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000402",
+   "axis_card_id": "ac-fill-test-000402",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 143
+  },
+  {
+   "key": "r020",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000080",
+   "axis_card_id": "ac-fill-test-000080",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 44
+  },
+  {
+   "key": "r021",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000059",
+   "axis_card_id": "ac-fill-testood-000059",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 29
+  },
+  {
+   "key": "r022",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000056",
+   "axis_card_id": "ac-fill-testood-000056",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 33
+  },
+  {
+   "key": "r023",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000097",
+   "axis_card_id": "ac-fill-test-000097",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 139
+  },
+  {
+   "key": "r024",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000176",
+   "axis_card_id": "ac-fill-test-000176",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 106
+  },
+  {
+   "key": "r025",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000249",
+   "axis_card_id": "ac-fill-test-000249",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 147
+  },
+  {
+   "key": "r026",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000229",
+   "axis_card_id": "ac-fill-test-000229",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 109
+  },
+  {
+   "key": "r027",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000435",
+   "axis_card_id": "ac-fill-test-000435",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 133
+  },
+  {
+   "key": "r028",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000090",
+   "axis_card_id": "ac-fill-testood-000090",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 57
+  },
+  {
+   "key": "r029",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000346",
+   "axis_card_id": "ac-fill-test-000346",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 53
+  },
+  {
+   "key": "r030",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000009",
+   "axis_card_id": "ac-fill-test-000009",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 19
+  },
+  {
+   "key": "r031",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000396",
+   "axis_card_id": "ac-fill-test-000396",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 57
+  },
+  {
+   "key": "r032",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000124",
+   "axis_card_id": "ac-fill-testood-000124",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 139
+  },
+  {
+   "key": "r033",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000018",
+   "axis_card_id": "ac-fill-test-000018",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 90
+  },
+  {
+   "key": "r034",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000153",
+   "axis_card_id": "ac-fill-test-000153",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 38
+  },
+  {
+   "key": "r035",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000215",
+   "axis_card_id": "ac-fill-test-000215",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 37
+  },
+  {
+   "key": "r036",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000475",
+   "axis_card_id": "ac-fill-test-000475",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 107
+  },
+  {
+   "key": "r037",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000058",
+   "axis_card_id": "ac-fill-test-000058",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 116
+  },
+  {
+   "key": "r038",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000021",
+   "axis_card_id": "ac-fill-test-000021",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 43
+  },
+  {
+   "key": "r039",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000297",
+   "axis_card_id": "ac-fill-test-000297",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 51
+  },
+  {
+   "key": "r040",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000481",
+   "axis_card_id": "ac-fill-test-000481",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 75
+  },
+  {
+   "key": "r041",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000326",
+   "axis_card_id": "ac-fill-test-000326",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 53
+  },
+  {
+   "key": "r042",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000205",
+   "axis_card_id": "ac-fill-test-000205",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 141
+  },
+  {
+   "key": "r043",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000065",
+   "axis_card_id": "ac-fill-test-000065",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 56
+  },
+  {
+   "key": "r044",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000258",
+   "axis_card_id": "ac-fill-test-000258",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 25
+  },
+  {
+   "key": "r045",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000360",
+   "axis_card_id": "ac-fill-test-000360",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 25
+  },
+  {
+   "key": "r046",
+   "id": "vipii-seed-gpt-6.2-astra-astra-train-000052",
+   "axis_card_id": "ac-astra-train-000052",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 54
+  },
+  {
+   "key": "r047",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000078",
+   "axis_card_id": "ac-fill-testood-000078",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 38
+  },
+  {
+   "key": "r048",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000015",
+   "axis_card_id": "ac-fill-test-000015",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 117
+  },
+  {
+   "key": "r049",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000353",
+   "axis_card_id": "ac-fill-test-000353",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 49
+  },
+  {
+   "key": "r050",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000255",
+   "axis_card_id": "ac-fill-test-000255",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 109
+  },
+  {
+   "key": "r051",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000036",
+   "axis_card_id": "ac-fill-testood-000036",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 25
+  },
+  {
+   "key": "r052",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000307",
+   "axis_card_id": "ac-fill-test-000307",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 88
+  },
+  {
+   "key": "r053",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000241",
+   "axis_card_id": "ac-fill-test-000241",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 45
+  },
+  {
+   "key": "r054",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000238",
+   "axis_card_id": "ac-fill-test-000238",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 50
+  },
+  {
+   "key": "r055",
+   "id": "vipii-seed-gpt-6.2-astra-fill-testood-000004",
+   "axis_card_id": "ac-fill-testood-000004",
+   "writer": "gpt-6.2-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 116
+  },
+  {
+   "key": "r056",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000012",
+   "axis_card_id": "ac-fill-test-000012",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 132
+  },
+  {
+   "key": "r057",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000143",
+   "axis_card_id": "ac-fill-test-000143",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 45
+  },
+  {
+   "key": "r058",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000458",
+   "axis_card_id": "ac-fill-test-000458",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 46
+  },
+  {
+   "key": "r059",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000167",
+   "axis_card_id": "ac-fill-testood-000167",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 105
+  },
+  {
+   "key": "r060",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000048",
+   "axis_card_id": "ac-fill-test-000048",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 118
+  },
+  {
+   "key": "r061",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000096",
+   "axis_card_id": "ac-fill-testood-000096",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 111
+  },
+  {
+   "key": "r062",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000144",
+   "axis_card_id": "ac-fill-testood-000144",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 55
+  },
+  {
+   "key": "r063",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000013",
+   "axis_card_id": "ac-fill-testood-000013",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 151
+  },
+  {
+   "key": "r064",
+   "id": "vipii-seed-gpt-6.2-astra-astra-train-000051",
+   "axis_card_id": "ac-astra-train-000051",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 76
+  },
+  {
+   "key": "r065",
+   "id": "vipii-seed-gpt-6.2-astra-astra-train-000022",
+   "axis_card_id": "ac-astra-train-000022",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 57
+  },
+  {
+   "key": "r066",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000061",
+   "axis_card_id": "ac-fill-test-000061",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 102
+  },
+  {
+   "key": "r067",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000445",
+   "axis_card_id": "ac-fill-test-000445",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 44
+  },
+  {
+   "key": "r068",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000032",
+   "axis_card_id": "ac-fill-test-000032",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 48
+  },
+  {
+   "key": "r069",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000064",
+   "axis_card_id": "ac-fill-testood-000064",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 101
+  },
+  {
+   "key": "r070",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000121",
+   "axis_card_id": "ac-fill-testood-000121",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 38
+  },
+  {
+   "key": "r071",
+   "id": "vipii-seed-gpt-6.2-astra-astra-train-000020",
+   "axis_card_id": "ac-astra-train-000020",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 49
+  },
+  {
+   "key": "r072",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000291",
+   "axis_card_id": "ac-fill-test-000291",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 87
+  },
+  {
+   "key": "r073",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000094",
+   "axis_card_id": "ac-fill-test-000094",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 38
+  },
+  {
+   "key": "r074",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000320",
+   "axis_card_id": "ac-fill-test-000320",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 46
+  },
+  {
+   "key": "r075",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000093",
+   "axis_card_id": "ac-fill-testood-000093",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 150
+  },
+  {
+   "key": "r076",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000271",
+   "axis_card_id": "ac-fill-test-000271",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 175
+  },
+  {
+   "key": "r077",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000300",
+   "axis_card_id": "ac-fill-test-000300",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 53
+  },
+  {
+   "key": "r078",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000127",
+   "axis_card_id": "ac-fill-testood-000127",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 57
+  },
+  {
+   "key": "r079",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000425",
+   "axis_card_id": "ac-fill-test-000425",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 20
+  },
+  {
+   "key": "r080",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000428",
+   "axis_card_id": "ac-fill-test-000428",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 128
+  },
+  {
+   "key": "r081",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000127",
+   "axis_card_id": "ac-fill-test-000127",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 51
+  },
+  {
+   "key": "r082",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000337",
+   "axis_card_id": "ac-fill-test-000337",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 112
+  },
+  {
+   "key": "r083",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000405",
+   "axis_card_id": "ac-fill-test-000405",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 81
+  },
+  {
+   "key": "r084",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000116",
+   "axis_card_id": "ac-fill-testood-000116",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 110
+  },
+  {
+   "key": "r085",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000084",
+   "axis_card_id": "ac-fill-testood-000084",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 51
+  },
+  {
+   "key": "r086",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000107",
+   "axis_card_id": "ac-fill-test-000107",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 55
+  },
+  {
+   "key": "r087",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000156",
+   "axis_card_id": "ac-fill-test-000156",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 114
+  },
+  {
+   "key": "r088",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000442",
+   "axis_card_id": "ac-fill-test-000442",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 72
+  },
+  {
+   "key": "r089",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000133",
+   "axis_card_id": "ac-fill-test-000133",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 50
+  },
+  {
+   "key": "r090",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000081",
+   "axis_card_id": "ac-fill-testood-000081",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 91
+  },
+  {
+   "key": "r091",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000189",
+   "axis_card_id": "ac-fill-test-000189",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 150
+  },
+  {
+   "key": "r092",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000173",
+   "axis_card_id": "ac-fill-test-000173",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 172
+  },
+  {
+   "key": "r093",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000155",
+   "axis_card_id": "ac-fill-testood-000155",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 96
+  },
+  {
+   "key": "r094",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000487",
+   "axis_card_id": "ac-fill-test-000487",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 51
+  },
+  {
+   "key": "r095",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000386",
+   "axis_card_id": "ac-fill-test-000386",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 131
+  },
+  {
+   "key": "r096",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000117",
+   "axis_card_id": "ac-fill-test-000117",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 58
+  },
+  {
+   "key": "r097",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000107",
+   "axis_card_id": "ac-fill-testood-000107",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 133
+  },
+  {
+   "key": "r098",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000416",
+   "axis_card_id": "ac-fill-test-000416",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 103
+  },
+  {
+   "key": "r099",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000455",
+   "axis_card_id": "ac-fill-test-000455",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 110
+  },
+  {
+   "key": "r100",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000314",
+   "axis_card_id": "ac-fill-test-000314",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 51
+  },
+  {
+   "key": "r101",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000232",
+   "axis_card_id": "ac-fill-test-000232",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 96
+  },
+  {
+   "key": "r102",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000170",
+   "axis_card_id": "ac-fill-testood-000170",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 53
+  },
+  {
+   "key": "r103",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000087",
+   "axis_card_id": "ac-fill-testood-000087",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 89
+  },
+  {
+   "key": "r104",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000103",
+   "axis_card_id": "ac-fill-test-000103",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 44
+  },
+  {
+   "key": "r105",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000196",
+   "axis_card_id": "ac-fill-test-000196",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 52
+  },
+  {
+   "key": "r106",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000033",
+   "axis_card_id": "ac-fill-testood-000033",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 99
+  },
+  {
+   "key": "r107",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000153",
+   "axis_card_id": "ac-fill-testood-000153",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 99
+  },
+  {
+   "key": "r108",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000123",
+   "axis_card_id": "ac-fill-test-000123",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 112
+  },
+  {
+   "key": "r109",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000141",
+   "axis_card_id": "ac-fill-testood-000141",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 144
+  },
+  {
+   "key": "r110",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000186",
+   "axis_card_id": "ac-fill-test-000186",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 99
+  },
+  {
+   "key": "r111",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000113",
+   "axis_card_id": "ac-fill-testood-000113",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 54
+  },
+  {
+   "key": "r112",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000182",
+   "axis_card_id": "ac-fill-test-000182",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 43
+  },
+  {
+   "key": "r113",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000484",
+   "axis_card_id": "ac-fill-test-000484",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 50
+  },
+  {
+   "key": "r114",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000278",
+   "axis_card_id": "ac-fill-test-000278",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 86
+  },
+  {
+   "key": "r115",
+   "id": "vipii-seed-gpt-6.2-astra-astra-train-000007",
+   "axis_card_id": "ac-astra-train-000007",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 52
+  },
+  {
+   "key": "r116",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000051",
+   "axis_card_id": "ac-fill-test-000051",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 112
+  },
+  {
+   "key": "r117",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000167",
+   "axis_card_id": "ac-fill-test-000167",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 47
+  },
+  {
+   "key": "r118",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000343",
+   "axis_card_id": "ac-fill-test-000343",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 185
+  },
+  {
+   "key": "r119",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000025",
+   "axis_card_id": "ac-fill-test-000025",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 138
+  },
+  {
+   "key": "r120",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000225",
+   "axis_card_id": "ac-fill-test-000225",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 37
+  },
+  {
+   "key": "r121",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000120",
+   "axis_card_id": "ac-fill-test-000120",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 84
+  },
+  {
+   "key": "r122",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000016",
+   "axis_card_id": "ac-fill-testood-000016",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 145
+  },
+  {
+   "key": "r123",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000478",
+   "axis_card_id": "ac-fill-test-000478",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 44
+  },
+  {
+   "key": "r124",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000212",
+   "axis_card_id": "ac-fill-test-000212",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 90
+  },
+  {
+   "key": "r125",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000110",
+   "axis_card_id": "ac-fill-testood-000110",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 39
+  },
+  {
+   "key": "r126",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000252",
+   "axis_card_id": "ac-fill-test-000252",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 53
+  },
+  {
+   "key": "r127",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000085",
+   "axis_card_id": "ac-fill-test-000085",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 65
+  },
+  {
+   "key": "r128",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000003",
+   "axis_card_id": "ac-fill-test-000003",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 109
+  },
+  {
+   "key": "r129",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000138",
+   "axis_card_id": "ac-fill-testood-000138",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 41
+  },
+  {
+   "key": "r130",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000047",
+   "axis_card_id": "ac-fill-testood-000047",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 44
+  },
+  {
+   "key": "r131",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000366",
+   "axis_card_id": "ac-fill-test-000366",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 97
+  },
+  {
+   "key": "r132",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000264",
+   "axis_card_id": "ac-fill-test-000264",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 51
+  },
+  {
+   "key": "r133",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000439",
+   "axis_card_id": "ac-fill-test-000439",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 45
+  },
+  {
+   "key": "r134",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000393",
+   "axis_card_id": "ac-fill-test-000393",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 81
+  },
+  {
+   "key": "r135",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000091",
+   "axis_card_id": "ac-fill-test-000091",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 33
+  },
+  {
+   "key": "r136",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000045",
+   "axis_card_id": "ac-fill-test-000045",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 47
+  },
+  {
+   "key": "r137",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000383",
+   "axis_card_id": "ac-fill-test-000383",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 58
+  },
+  {
+   "key": "r138",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000039",
+   "axis_card_id": "ac-fill-testood-000039",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 100
+  },
+  {
+   "key": "r139",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000028",
+   "axis_card_id": "ac-fill-test-000028",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 50
+  },
+  {
+   "key": "r140",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000268",
+   "axis_card_id": "ac-fill-test-000268",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 41
+  },
+  {
+   "key": "r141",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000261",
+   "axis_card_id": "ac-fill-test-000261",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 44
+  },
+  {
+   "key": "r142",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000100",
+   "axis_card_id": "ac-fill-test-000100",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 89
+  },
+  {
+   "key": "r143",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000010",
+   "axis_card_id": "ac-fill-testood-000010",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 25
+  },
+  {
+   "key": "r144",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000294",
+   "axis_card_id": "ac-fill-test-000294",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 125
+  },
+  {
+   "key": "r145",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000159",
+   "axis_card_id": "ac-fill-test-000159",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 39
+  },
+  {
+   "key": "r146",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000357",
+   "axis_card_id": "ac-fill-test-000357",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 101
+  },
+  {
+   "key": "r147",
+   "id": "vipii-seed-gpt-6.2-astra-astra-train-000048",
+   "axis_card_id": "ac-astra-train-000048",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 25
+  },
+  {
+   "key": "r148",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000284",
+   "axis_card_id": "ac-fill-test-000284",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 103
+  },
+  {
+   "key": "r149",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000461",
+   "axis_card_id": "ac-fill-test-000461",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 45
+  },
+  {
+   "key": "r150",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000373",
+   "axis_card_id": "ac-fill-test-000373",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 134
+  },
+  {
+   "key": "r151",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000448",
+   "axis_card_id": "ac-fill-test-000448",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 25
+  },
+  {
+   "key": "r152",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000193",
+   "axis_card_id": "ac-fill-test-000193",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 57
+  },
+  {
+   "key": "r153",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000209",
+   "axis_card_id": "ac-fill-test-000209",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 47
+  },
+  {
+   "key": "r154",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000114",
+   "axis_card_id": "ac-fill-test-000114",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 132
+  },
+  {
+   "key": "r155",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000379",
+   "axis_card_id": "ac-fill-test-000379",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 132
+  },
+  {
+   "key": "r156",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000050",
+   "axis_card_id": "ac-fill-testood-000050",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 125
+  },
+  {
+   "key": "r157",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000376",
+   "axis_card_id": "ac-fill-test-000376",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 41
+  },
+  {
+   "key": "r158",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000235",
+   "axis_card_id": "ac-fill-test-000235",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 150
+  },
+  {
+   "key": "r159",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000150",
+   "axis_card_id": "ac-fill-testood-000150",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 50
+  },
+  {
+   "key": "r160",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000202",
+   "axis_card_id": "ac-fill-test-000202",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 117
+  },
+  {
+   "key": "r161",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000110",
+   "axis_card_id": "ac-fill-test-000110",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 55
+  },
+  {
+   "key": "r162",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000038",
+   "axis_card_id": "ac-fill-test-000038",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 57
+  },
+  {
+   "key": "r163",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000422",
+   "axis_card_id": "ac-fill-test-000422",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 55
+  },
+  {
+   "key": "r164",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000304",
+   "axis_card_id": "ac-fill-test-000304",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 50
+  },
+  {
+   "key": "r165",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000073",
+   "axis_card_id": "ac-fill-testood-000073",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 47
+  },
+  {
+   "key": "r166",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000199",
+   "axis_card_id": "ac-fill-test-000199",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 51
+  },
+  {
+   "key": "r167",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000340",
+   "axis_card_id": "ac-fill-test-000340",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 148
+  },
+  {
+   "key": "r168",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000041",
+   "axis_card_id": "ac-fill-testood-000041",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 55
+  },
+  {
+   "key": "r169",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000030",
+   "axis_card_id": "ac-fill-testood-000030",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 37
+  },
+  {
+   "key": "r170",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000244",
+   "axis_card_id": "ac-fill-test-000244",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 95
+  },
+  {
+   "key": "r171",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000150",
+   "axis_card_id": "ac-fill-test-000150",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 111
+  },
+  {
+   "key": "r172",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000419",
+   "axis_card_id": "ac-fill-test-000419",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 46
+  },
+  {
+   "key": "r173",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000147",
+   "axis_card_id": "ac-fill-testood-000147",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 22
+  },
+  {
+   "key": "r174",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000323",
+   "axis_card_id": "ac-fill-test-000323",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 122
+  },
+  {
+   "key": "r175",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000140",
+   "axis_card_id": "ac-fill-test-000140",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 48
+  },
+  {
+   "key": "r176",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000399",
+   "axis_card_id": "ac-fill-test-000399",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 58
+  },
+  {
+   "key": "r177",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000076",
+   "axis_card_id": "ac-fill-testood-000076",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 143
+  },
+  {
+   "key": "r178",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000311",
+   "axis_card_id": "ac-fill-test-000311",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 99
+  },
+  {
+   "key": "r179",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000136",
+   "axis_card_id": "ac-fill-test-000136",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 188
+  },
+  {
+   "key": "r180",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000044",
+   "axis_card_id": "ac-fill-testood-000044",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 133
+  },
+  {
+   "key": "r181",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000133",
+   "axis_card_id": "ac-fill-testood-000133",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 55
+  },
+  {
+   "key": "r182",
+   "id": "vipii-seed-gpt-6.2-astra-astra-train-000011",
+   "axis_card_id": "ac-astra-train-000011",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 51
+  },
+  {
+   "key": "r183",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000408",
+   "axis_card_id": "ac-fill-test-000408",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 134
+  },
+  {
+   "key": "r184",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000135",
+   "axis_card_id": "ac-fill-testood-000135",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 118
+  },
+  {
+   "key": "r185",
+   "id": "vipii-seed-gpt-6.2-astra-astra-train-000041",
+   "axis_card_id": "ac-astra-train-000041",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 111
+  },
+  {
+   "key": "r186",
+   "id": "vipii-seed-gpt-6.2-astra-astra-train-000028",
+   "axis_card_id": "ac-astra-train-000028",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 125
+  },
+  {
+   "key": "r187",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000164",
+   "axis_card_id": "ac-fill-testood-000164",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 48
+  },
+  {
+   "key": "r188",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000222",
+   "axis_card_id": "ac-fill-test-000222",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 59
+  },
+  {
+   "key": "r189",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000041",
+   "axis_card_id": "ac-fill-test-000041",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 84
+  },
+  {
+   "key": "r190",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000452",
+   "axis_card_id": "ac-fill-test-000452",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 93
+  },
+  {
+   "key": "r191",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000147",
+   "axis_card_id": "ac-fill-test-000147",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 51
+  },
+  {
+   "key": "r192",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000070",
+   "axis_card_id": "ac-fill-testood-000070",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 113
+  },
+  {
+   "key": "r193",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000179",
+   "axis_card_id": "ac-fill-test-000179",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 46
+  },
+  {
+   "key": "r194",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000331",
+   "axis_card_id": "ac-fill-test-000331",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 130
+  },
+  {
+   "key": "r195",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000053",
+   "axis_card_id": "ac-fill-testood-000053",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 120
+  },
+  {
+   "key": "r196",
+   "id": "vipii-seed-gpt-6.2-astra-astra-train-000005",
+   "axis_card_id": "ac-astra-train-000005",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 96
+  },
+  {
+   "key": "r197",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000104",
+   "axis_card_id": "ac-fill-testood-000104",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 117
+  },
+  {
+   "key": "r198",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000158",
+   "axis_card_id": "ac-fill-testood-000158",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 54
+  },
+  {
+   "key": "r199",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000465",
+   "axis_card_id": "ac-fill-test-000465",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 130
+  },
+  {
+   "key": "r200",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000317",
+   "axis_card_id": "ac-fill-test-000317",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 115
+  },
+  {
+   "key": "r201",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000281",
+   "axis_card_id": "ac-fill-test-000281",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 46
+  },
+  {
+   "key": "r202",
+   "id": "vipii-seed-gpt-6.2-astra-astra-train-000042",
+   "axis_card_id": "ac-astra-train-000042",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 43
+  },
+  {
+   "key": "r203",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000363",
+   "axis_card_id": "ac-fill-test-000363",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 48
+  },
+  {
+   "key": "r204",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000035",
+   "axis_card_id": "ac-fill-test-000035",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 25
+  },
+  {
+   "key": "r205",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000130",
+   "axis_card_id": "ac-fill-test-000130",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 125
+  },
+  {
+   "key": "r206",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000118",
+   "axis_card_id": "ac-fill-testood-000118",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 50
+  },
+  {
+   "key": "r207",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000275",
+   "axis_card_id": "ac-fill-test-000275",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 53
+  },
+  {
+   "key": "r208",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000019",
+   "axis_card_id": "ac-fill-testood-000019",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 50
+  },
+  {
+   "key": "r209",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000350",
+   "axis_card_id": "ac-fill-test-000350",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 52
+  },
+  {
+   "key": "r210",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000334",
+   "axis_card_id": "ac-fill-test-000334",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 46
+  },
+  {
+   "key": "r211",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000098",
+   "axis_card_id": "ac-fill-testood-000098",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 27
+  },
+  {
+   "key": "r212",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000370",
+   "axis_card_id": "ac-fill-test-000370",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 47
+  },
+  {
+   "key": "r213",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000054",
+   "axis_card_id": "ac-fill-test-000054",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 97
+  },
+  {
+   "key": "r214",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000170",
+   "axis_card_id": "ac-fill-test-000170",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 53
+  },
+  {
+   "key": "r215",
+   "id": "vipii-seed-gpt-6.2-astra-fill-testood-000007",
+   "axis_card_id": "ac-fill-testood-000007",
+   "writer": "gpt-6.2-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 37
+  },
+  {
+   "key": "r216",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000101",
+   "axis_card_id": "ac-fill-testood-000101",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 151
+  },
+  {
+   "key": "r217",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000130",
+   "axis_card_id": "ac-fill-testood-000130",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "medium",
+   "words": 171
+  },
+  {
+   "key": "r218",
+   "id": "vipii-seed-gpt-6.3-astra-fill-testood-000161",
+   "axis_card_id": "ac-fill-testood-000161",
+   "writer": "gpt-6.3-astra",
+   "split": "test_ood",
+   "length": "short",
+   "words": 33
+  },
+  {
+   "key": "r219",
+   "id": "vipii-seed-gpt-6.3-astra-fill-test-000432",
+   "axis_card_id": "ac-fill-test-000432",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 49
+  },
+  {
+   "key": "r220",
+   "id": "vipii-seed-gpt-6.2-astra-fill-test-000068",
+   "axis_card_id": "ac-fill-test-000068",
+   "writer": "gpt-6.2-astra",
+   "split": "test",
+   "length": "short",
+   "words": 58
+  }
+ ],
+ "batches": [
+  {
+   "name": "b001",
+   "keys": [
+    "r001",
+    "r002",
+    "r003",
+    "r004",
+    "r005",
+    "r006",
+    "r007",
+    "r008",
+    "r009",
+    "r010",
+    "r011",
+    "r012",
+    "r013",
+    "r014",
+    "r015",
+    "r016",
+    "r017",
+    "r018",
+    "r019",
+    "r020",
+    "r021",
+    "r022"
+   ],
+   "words": 1492
+  },
+  {
+   "name": "b002",
+   "keys": [
+    "r023",
+    "r024",
+    "r025",
+    "r026",
+    "r027",
+    "r028",
+    "r029",
+    "r030",
+    "r031",
+    "r032",
+    "r033",
+    "r034",
+    "r035",
+    "r036",
+    "r037",
+    "r038",
+    "r039"
+   ],
+   "words": 1441
+  },
+  {
+   "name": "b003",
+   "keys": [
+    "r040",
+    "r041",
+    "r042",
+    "r043",
+    "r044",
+    "r045",
+    "r046",
+    "r047",
+    "r048",
+    "r049",
+    "r050",
+    "r051",
+    "r052",
+    "r053",
+    "r054",
+    "r055",
+    "r056",
+    "r057",
+    "r058",
+    "r059"
+   ],
+   "words": 1394
+  },
+  {
+   "name": "b004",
+   "keys": [
+    "r060",
+    "r061",
+    "r062",
+    "r063",
+    "r064",
+    "r065",
+    "r066",
+    "r067",
+    "r068",
+    "r069",
+    "r070",
+    "r071",
+    "r072",
+    "r073",
+    "r074",
+    "r075",
+    "r076",
+    "r077"
+   ],
+   "words": 1499
+  },
+  {
+   "name": "b005",
+   "keys": [
+    "r078",
+    "r079",
+    "r080",
+    "r081",
+    "r082",
+    "r083",
+    "r084",
+    "r085",
+    "r086",
+    "r087",
+    "r088",
+    "r089",
+    "r090",
+    "r091",
+    "r092",
+    "r093",
+    "r094"
+   ],
+   "words": 1461
+  },
+  {
+   "name": "b006",
+   "keys": [
+    "r095",
+    "r096",
+    "r097",
+    "r098",
+    "r099",
+    "r100",
+    "r101",
+    "r102",
+    "r103",
+    "r104",
+    "r105",
+    "r106",
+    "r107",
+    "r108",
+    "r109",
+    "r110"
+   ],
+   "words": 1473
+  },
+  {
+   "name": "b007",
+   "keys": [
+    "r111",
+    "r112",
+    "r113",
+    "r114",
+    "r115",
+    "r116",
+    "r117",
+    "r118",
+    "r119",
+    "r120",
+    "r121",
+    "r122",
+    "r123",
+    "r124",
+    "r125",
+    "r126",
+    "r127",
+    "r128",
+    "r129"
+   ],
+   "words": 1474
+  },
+  {
+   "name": "b008",
+   "keys": [
+    "r130",
+    "r131",
+    "r132",
+    "r133",
+    "r134",
+    "r135",
+    "r136",
+    "r137",
+    "r138",
+    "r139",
+    "r140",
+    "r141",
+    "r142",
+    "r143",
+    "r144",
+    "r145",
+    "r146",
+    "r147",
+    "r148",
+    "r149",
+    "r150",
+    "r151",
+    "r152"
+   ],
+   "words": 1459
+  },
+  {
+   "name": "b009",
+   "keys": [
+    "r153",
+    "r154",
+    "r155",
+    "r156",
+    "r157",
+    "r158",
+    "r159",
+    "r160",
+    "r161",
+    "r162",
+    "r163",
+    "r164",
+    "r165",
+    "r166",
+    "r167",
+    "r168",
+    "r169",
+    "r170"
+   ],
+   "words": 1444
+  },
+  {
+   "name": "b010",
+   "keys": [
+    "r171",
+    "r172",
+    "r173",
+    "r174",
+    "r175",
+    "r176",
+    "r177",
+    "r178",
+    "r179",
+    "r180",
+    "r181",
+    "r182",
+    "r183",
+    "r184",
+    "r185"
+   ],
+   "words": 1439
+  },
+  {
+   "name": "b011",
+   "keys": [
+    "r186",
+    "r187",
+    "r188",
+    "r189",
+    "r190",
+    "r191",
+    "r192",
+    "r193",
+    "r194",
+    "r195",
+    "r196",
+    "r197",
+    "r198",
+    "r199",
+    "r200",
+    "r201",
+    "r202"
+   ],
+   "words": 1470
+  },
+  {
+   "name": "b012",
+   "keys": [
+    "r203",
+    "r204",
+    "r205",
+    "r206",
+    "r207",
+    "r208",
+    "r209",
+    "r210",
+    "r211",
+    "r212",
+    "r213",
+    "r214",
+    "r215",
+    "r216",
+    "r217",
+    "r218",
+    "r219",
+    "r220"
+   ],
+   "words": 1172
+  }
+ ]
+}

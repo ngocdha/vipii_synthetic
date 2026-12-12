@@ -1,0 +1,29 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000091",
+      "persona_id": "p-01820",
+      "tagged_text": "⟦NEG:non_dob_date|28/05/2024⟧ ví.chuyển_tiền đầu_vào={\"từ\":\"⟦BANK_ACCOUNT+PHONE|0760931118⟧\",\"đến\":\"⟦BANK_ACCOUNT|46515399777981⟧\",\"f3\":\"⟦IP_ADDRESS|14.107.97.244⟧\",\"f4\":\"⟦SECRET:api_key|sgw_Dvs85StcAMzugVVUs8vLo0rS⟧\"}\nví.đối_chiếu đuôi_đích=⟦BANK_ACCOUNT#a|7981⟧ giá_trị_gửi=\"⟦NEG:placeholder|{{đích}}⟧\" kết_quả=\"bị từ chối\"\ntrợ_lý.nhận nội_dung=\"Tôi dán hai dòng trên để nhờ sửa hàm chuyển tiền. Đầu vào đúng mà sao lúc gửi lại còn nguyên tên biến?\"",
+      "attrs": [
+        {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "46515399777981"}
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000094",
+      "persona_id": null,
+      "tagged_text": "To: Science faculty\nSubject: Chemical cabinet access\n\nEffective ⟦NEG:non_dob_date|24/03/2026⟧, use PIN ⟦SECRET:pin|616407⟧ to open cabinet model ⟦NEG:product_code|GOI462-A⟧. Record each withdrawal and relock the cabinet immediately. When reconciling the invoice for reagent batch ⟦NEG:product_code|HH3184092⟧, please cite payment reference ⟦NEG:ref_id|4526365242915958⟧.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000097",
+      "persona_id": "p-01159",
+      "tagged_text": "Kính gửi bà ⟦PERSON|Trương Minh Lan⟧,\n\nTrên bản scan tờ khai năm ⟦NEG:non_dob_date|2019⟧ bà gửi, dòng mang tên “⟦PERSON|trương minh lan⟧” ghi ⟦TAX_CODE|8763.446.936⟧ ở ô thứ nhất; dãy ở ô kế bên có đuôi ⟦OLD_NATIONAL_ID#a|878.802⟧. Bà không cần nộp lại tờ khai cũ chỉ vì giấy tờ tùy thân đã thay đổi.\n\nTừ ngày ⟦NEG:non_dob_date|01/07/2025⟧, nếu thông tin đăng ký thuế của bà đã khớp với dữ liệu dân cư, bà dùng số định danh cá nhân khi kê khai. Nếu hệ thống báo chưa khớp, bà cần cập nhật hồ sơ đăng ký thuế hiện tại, không sửa trực tiếp trên bản khai đã nộp.\n\nBà có thể gọi tổng đài ⟦NEG:hotline|1900452182⟧ để hỏi về kết quả đối chiếu. Nếu nhận được tin nhắn yêu cầu chuyển “⟦NEG:amount|659k⟧” để đồng bộ hồ sơ, bà không nên chuyển tiền.",
+      "attrs": [
+        {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "347878802"}
+      ],
+      "persona": null
+    }
+  ]
+}

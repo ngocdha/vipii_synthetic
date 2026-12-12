@@ -1,0 +1,184 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8299698336, 8816889003. TAX_CODE, company: 0276239758, 0268983152. CARD_NUMBER: 9704053155550006 (domestic), 4906333324241019 (Visa).
+
+### Item ac-fill-testood-000053
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000053",
+ "fmt": "llm_output",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete",
+  "masked",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "IP_ADDRESS",
+  "PHONE",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "amount",
+  "ref_id"
+ ],
+ "scenario": "Lập trình viên dán một đơn hàng JSON lấy từ môi trường thật vào trợ lý AI và nhờ viết unit test cho hàm tính phí vận chuyển"
+}
+Persona (use it exactly):
+{"persona_id": "p-00643", "name": "Trần Quang Nghĩa", "gender": "male", "birth_year": 1992, "birth_province_code": "031", "carrier": "viettel", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000053",
+ "IP_ADDRESS": "27.177.78.80",
+ "PHONE": "+84338559088",
+ "ADDRESS": "số 104 phố Lạch Tray, phường Ngô Quyền, TP. Hải Phòng",
+ "LOOKALIKES": {
+  "amount": "566k",
+  "ref_id": "YC2026891932"
+ },
+ "notes": [
+  "The persona's part in this scene: customer in order JSON."
+ ]
+}
+
+### Item ac-fill-testood-000056
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000056",
+ "fmt": "table_csv",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "heavy",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "CARD_NUMBER",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "scenario": "Bản kê khai tài sản chung trong vụ ly hôn liệt kê tài khoản ngân hàng, thẻ tín dụng, sổ tiết kiệm của hai vợ chồng và giá trị từng khoản"
+}
+Persona (use it exactly):
+{"persona_id": "p-00745", "name": "Nguyễn Hữu Tài", "gender": "male", "birth_year": 1986, "birth_province_code": "092", "carrier": "mobifone", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000056",
+ "CARD_NUMBER": "5484021507703205",
+ "BANK_ACCOUNT": "40512680454292",
+ "LOOKALIKES": {
+  "ref_id": "TK2026673986"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "spouse",
+   "name": "Nguyễn Mai Khuê",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1985-11-09",
+   "CARD_NUMBER": "4071598561502518",
+   "BANK_ACCOUNT": "59828698513233",
+   "card": "visa",
+   "bank": "MSB"
+  },
+  {
+   "relation": "other",
+   "name": "Nguyễn Thị Hường",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1986-01-15",
+   "CARD_NUMBER": "3537158413273451",
+   "BANK_ACCOUNT": "585662108",
+   "card": "jcb",
+   "bank": "VIB"
+  },
+  {
+   "relation": "other",
+   "name": "Nguyễn Thị Thi",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1998-08-14",
+   "CARD_NUMBER": "4592480512459736",
+   "BANK_ACCOUNT": "79387156",
+   "card": "visa",
+   "bank": "ACB"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: spouse in divorce asset declaration.",
+  "CARD_NUMBER is an international Mastercard card.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-testood-000059
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000059",
+ "fmt": "code",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "IP_ADDRESS"
+ ],
+ "negatives_required": [
+  "placeholder"
+ ],
+ "secrets_required": [
+  "otp"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Hệ thống gửi OTP xác thực đổi SIM ghi lại dòng log gồm số thuê bao, mã IMEI của máy đang dùng và địa chỉ IP của yêu cầu"
+}
+Persona (use it exactly):
+{"persona_id": "p-00312", "name": "Ngô Văn Định", "gender": "male", "birth_year": 1981, "birth_province_code": "014", "carrier": "viettel", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000059",
+ "IP_ADDRESS": "14.159.72.61",
+ "SECRETS": {
+  "otp": "104296"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0786800945",
+   "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: SIM owner."
+ ]
+}

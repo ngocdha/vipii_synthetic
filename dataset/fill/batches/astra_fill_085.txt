@@ -1,0 +1,137 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8508144013, 8412423665. TAX_CODE, company: 0141226352, 0339171287. CARD_NUMBER: 9704157946100003 (domestic), 4183672824029992 (Visa).
+
+### Item ac-fill-test-000326
+Card:
+{
+ "axis_card_id": "ac-fill-test-000326",
+ "fmt": "support_ticket",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "scenario": "Anh Phú muốn cho khách nước ngoài thuê biệt thự ở Phú Quốc, gửi email cho công ty quản lý kèm giấy tờ chủ sở hữu, mã số thuế và tài khoản nhận tiền"
+}
+Persona (use it exactly):
+{"persona_id": "p-00907", "name": "Nguyễn Văn Phú", "gender": "male", "birth_year": 1985, "birth_province_code": "079", "carrier": "viettel", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000326",
+ "TAX_CODE": "8651298197",
+ "notes": [
+  "The persona's part in this scene: Phu, man renting out a villa."
+ ]
+}
+
+### Item ac-fill-test-000331
+Card:
+{
+ "axis_card_id": "ac-fill-test-000331",
+ "fmt": "document",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PASSPORT",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "place_name",
+  "amount"
+ ],
+ "secrets_required": [
+  "cvv"
+ ],
+ "scenario": "Phụ huynh đóng học phí cho con đi du học bằng thẻ tín dụng, gửi email cho văn phòng tuyển sinh kèm số thẻ, ngày hết hạn, mã CVV, họ tên và số hộ chiếu của học sinh"
+}
+Persona (use it exactly):
+{"persona_id": "p-01167", "name": "Nguyễn Thị Diệp", "gender": "female", "birth_year": 1971, "birth_province_code": "010", "carrier": "mobifone", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000331",
+ "CARD_NUMBER": "4020166827618536",
+ "PASSPORT": "E62937829",
+ "LOOKALIKES": {
+  "amount": "494.000đ"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "child",
+   "name": "Lê Thanh Tâm",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2005-02-14",
+   "CARD_NUMBER": "4943230032808276",
+   "PASSPORT": "E65932469",
+   "card": "visa",
+   "bank": "Sacombank"
+  }
+ ],
+ "SECRETS": {
+  "cvv": "589"
+ },
+ "notes": [
+  "The persona's part in this scene: the parent paying the tuition.",
+  "CARD_NUMBER is an international Visa card.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000334
+Card:
+{
+ "axis_card_id": "ac-fill-test-000334",
+ "fmt": "table_csv",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "provider_org",
+  "ref_id",
+  "amount"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH",
+  "NATIONAL_ID"
+ ],
+ "scenario": "Mẫu hợp đồng thuê bao trả sau còn trống các ô họ tên, số giấy tờ và địa chỉ, in sẵn điều khoản và quyền lợi của khách"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "DH2026353066", "amount": "606.000đ", "CONFUSABLES": [{"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "17/11/2018", "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "093316807036", "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

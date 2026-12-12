@@ -1,0 +1,185 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8988054575, 8796761764. TAX_CODE, company: 3754277538, 3555973763. CARD_NUMBER: 9704262543165266 (domestic), 4062909253865959 (Visa).
+
+### Item ac-fill-testood-000155
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000155",
+ "fmt": "table_csv",
+ "domain": "insurance",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "LICENSE_PLATE",
+  "PERSON",
+  "ADDRESS",
+  "EMAIL",
+  "OTHER_ID",
+  "DEVICE_ID"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "product_code"
+ ],
+ "confusables_required": [
+  "OLD_NATIONAL_ID"
+ ],
+ "scenario": "Giấy chứng nhận bảo hiểm trách nhiệm dân sự bắt buộc của xe được in ra và quét lại, ghi biển số, số khung, số máy, tên và địa chỉ chủ xe"
+}
+Persona (use it exactly):
+{"persona_id": "p-00498", "name": "Bạch Thị Lụa", "gender": "female", "birth_year": 1961, "birth_province_code": "004", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000155",
+ "LICENSE_PLATE": "11-G2 482.52",
+ "ADDRESS": "số 164 đường Xuân Trường, phường Thục Phán, tỉnh Cao Bằng",
+ "EMAIL": "bach.lua.61@yahoo.com",
+ "OTHER_ID": {
+  "kind": "mã bên mua bảo hiểm",
+  "value": "PH00794950"
+ },
+ "DEVICE_ID": "868766954265614",
+ "LOOKALIKES": {
+  "ref_id": "TK2026448750",
+  "product_code": "GOI616K"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Viên Văn Bách",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1962-05-21",
+   "LICENSE_PLATE": "11H-997.11",
+   "EMAIL": "vbach.vien@yahoo.com",
+   "DEVICE_ID": "863815452861070",
+   "ADDRESS": "tổ 11, 57 Hoàng Văn Thụ, phường Tân Giang, tỉnh Cao Bằng"
+  },
+  {
+   "relation": "other",
+   "name": "Trần Anh Lợi",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1999-05-21",
+   "LICENSE_PLATE": "11-P6 359.52",
+   "EMAIL": "loitran99@proton.me",
+   "DEVICE_ID": "864750953066722",
+   "ADDRESS": "tổ 23, 65 Kim Đồng, phường Thục Phán, tỉnh Cao Bằng"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "OLD_NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "046071873",
+   "how": "as a receipt or form number (số phiếu, số biên lai), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: vehicle owner.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-testood-000158
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000158",
+ "fmt": "code",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PHONE",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "name_as_word"
+ ],
+ "scenario": "Chủ shop online dán bảng khách hàng vào trợ lý AI nhờ chuẩn hóa số điện thoại, địa chỉ; có khách tên Hoa và cột ghi hoa hồng cộng tác viên, nick Facebook",
+ "disclosed_example": true
+}
+Persona (use it exactly):
+{"persona_id": "p-00451", "name": "Trần Kiều Hoa", "gender": "female", "birth_year": 2001, "birth_province_code": "030", "carrier": "mobifone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000158",
+ "PHONE": "+84897018073",
+ "EMAIL": "hoaktran2001@gmail.com",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Hứa Thị Diệu",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1966-01-03",
+   "PHONE": "+84341418016",
+   "EMAIL": "tdieu.hua@gmail.com"
+  },
+  {
+   "relation": "other",
+   "name": "Nguyễn Hoàng Đức Sơn",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1993-06-04",
+   "PHONE": "+84550875712",
+   "EMAIL": "hdson.nguyen@gmail.com"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: Hoa, online shop customer.",
+  "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-testood-000161
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000161",
+ "fmt": "code",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date",
+  "product_code"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Log hệ thống chấm công báo máy chủ khởi động lại, đồng bộ trễ mười phút, không chứa mã nhân viên hay dữ liệu sinh trắc"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "GD2026351282", "non_dob_date": "01/11/2026", "product_code": "ST968K", "CONFUSABLES": [{"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "14/03/2025", "how": "as the date of a meeting or activity beside the word 'sinh hoạt' (sinh hoạt chi bộ, sinh hoạt tổ dân phố)"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "4302842430672898", "how": "as a waybill number (mã vận đơn), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

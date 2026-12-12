@@ -1,0 +1,144 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8322538076, 8922410688. TAX_CODE, company: 4013932328, 4016344211. CARD_NUMBER: 9704265263795154 (domestic), 4952695749098726 (Visa).
+
+### Item ac-fill-test-000106
+Card:
+{
+ "axis_card_id": "ac-fill-test-000106",
+ "fmt": "form",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "long",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "ORGANIZATION",
+  "TAX_CODE",
+  "PERSON",
+  "EMAIL",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "amount",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "PHONE"
+ ],
+ "scenario": "Công ty đặt mua thiết bị văn phòng và yêu cầu xuất hóa đơn VAT, kế toán gửi tên pháp nhân, mã số thuế, địa chỉ và email nhận hóa đơn"
+}
+Persona (use it exactly):
+{"persona_id": "p-01927", "name": "Trần Văn Bá Việt", "gender": "male", "birth_year": 2003, "birth_province_code": "001", "carrier": "viettel", "bank": "LPBank", "occupation": "đầu bếp", "employer": "Công ty TNHH MTV Logistics Bình Minh Xanh"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000106",
+ "ORGANIZATION": "Công ty TNHH MTV Logistics Bình Minh Xanh",
+ "TAX_CODE": "001203779137",
+ "EMAIL": "vbviet.tran@yahoo.com.vn",
+ "ADDRESS": "số 296 ngõ 53 Trần Khát Chân, phường Thanh Nhàn, quận Hai Bà Trưng, Hà Nội",
+ "ORG": {
+  "name": "Công ty TNHH MTV Logistics Bình Minh Xanh",
+  "TAX_CODE": "0587762777",
+  "PHONE": "+842431054294",
+  "ADDRESS": "249 Minh Cầu, phường Gia Sàng, thành phố Thái Nguyên, tỉnh Thái Nguyên"
+ },
+ "LOOKALIKES": {
+  "amount": "337.000đ",
+  "ref_id": "GD2026615983"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "PHONE",
+   "kind": "ref_id",
+   "value": "0876163408",
+   "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: company accountant ordering equipment.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+ ]
+}
+
+### Item ac-fill-test-000115
+Card:
+{
+ "axis_card_id": "ac-fill-test-000115",
+ "fmt": "log",
+ "domain": "banking",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PHONE",
+  "IP_ADDRESS",
+  "NATIONAL_ID",
+  "EMAIL",
+  "PERSON",
+  "USERNAME"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "hotline"
+ ],
+ "secrets_required": [
+  "otp",
+  "pin"
+ ],
+ "scenario": "Khách mở tài khoản trên ứng dụng ngân hàng không kích hoạt được Smart OTP, nhắn tổng đài kèm số điện thoại, số căn cước và mã PIN Smart OTP vừa đặt"
+}
+Persona (use it exactly):
+{"persona_id": "p-00046", "name": "Vũ Xuân Bình", "gender": "male", "birth_year": 2006, "birth_province_code": "019", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000115",
+ "PHONE": "+84389869148",
+ "IP_ADDRESS": "118.50.151.203",
+ "NATIONAL_ID": "019206607308",
+ "EMAIL": "vu.binh.06@gmail.com",
+ "USERNAME": "vubinh.2006",
+ "LOOKALIKES": {
+  "ref_id": "GD2026004706",
+  "hotline": "1900307510"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Trần Văn Bá Việt",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2003-06-24",
+   "PHONE": "+84982257022",
+   "IP_ADDRESS": "116.42.127.131",
+   "NATIONAL_ID": "001203779137",
+   "EMAIL": "vbviet.tran@yahoo.com.vn",
+   "USERNAME": "vietpro886"
+  }
+ ],
+ "SECRETS": {
+  "otp": "61351540",
+  "pin": "662646"
+ },
+ "notes": [
+  "The persona's part in this scene: the new customer.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

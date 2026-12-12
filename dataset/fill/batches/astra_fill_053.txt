@@ -1,0 +1,156 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8874399495, 8853114702. TAX_CODE, company: 0413841156, 3136761127. CARD_NUMBER: 9704169192860701 (domestic), 4177315890405179 (Visa).
+
+### Item ac-fill-test-000012
+Card:
+{
+ "axis_card_id": "ac-fill-test-000012",
+ "fmt": "chat_turn",
+ "domain": "education",
+ "register": "teencode_heavy",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "teencode",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date",
+  "provider_org",
+  "hotline"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Trích quy chế đào tạo giải thích điều kiện xét học bổng khuyến khích học tập và cách tính điểm rèn luyện, nêu chung không cá nhân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "240.000đ", "non_dob_date": "16/08/2026", "hotline": "19008287", "CONFUSABLES": [{"shape": "CARD_NUMBER", "kind": "ref_id", "value": "3500758192046539", "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "50B2778", "how": "as a warehouse, shelf or part code (mã kho, mã linh kiện), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000015
+Card:
+{
+ "axis_card_id": "ac-fill-test-000015",
+ "fmt": "email",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "USERNAME",
+  "IP_ADDRESS",
+  "DEVICE_ID",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "secrets_required": [
+  "otp",
+  "password"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Khách báo tài khoản sàn thương mại bị người lạ đăng nhập, gửi email kèm tên đăng nhập, địa chỉ IP lạ và mã thiết bị trong thông báo bảo mật"
+}
+Persona (use it exactly):
+{"persona_id": "p-01758", "name": "Phan Thị Hậu", "gender": "female", "birth_year": 1980, "birth_province_code": "058", "carrier": "vietnamobile", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000015",
+ "USERNAME": "hau_dn80",
+ "IP_ADDRESS": "123.93.30.47",
+ "DEVICE_ID": "868367349306096",
+ "PHONE": "+84584095875",
+ "LOOKALIKES": {
+  "ref_id": "HD2026431872"
+ },
+ "SECRETS": {
+  "otp": "239027",
+  "password": "bienxanh*5286"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "052303438382",
+   "how": "as a transaction number on a receipt or bank notice (mã giao dịch), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: marketplace account owner."
+ ]
+}
+
+### Item ac-fill-test-000018
+Card:
+{
+ "axis_card_id": "ac-fill-test-000018",
+ "fmt": "llm_output",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "BANK_ACCOUNT",
+  "CARD_NUMBER",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "amount",
+  "ref_id"
+ ],
+ "scenario": "Người dùng dán bảng sao kê vào trợ lý AI và nhờ tóm tắt tổng chi tiêu theo nhóm trong tháng, sao kê có số tài khoản, số thẻ và số dư",
+ "disclosed_example": true
+}
+Persona (use it exactly):
+{"persona_id": "p-00712", "name": "Trần Thanh Bình", "gender": "male", "birth_year": 1985, "birth_province_code": "004", "carrier": "viettel", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000018",
+ "BANK_ACCOUNT": "408758894",
+ "CARD_NUMBER": "4587643239842321",
+ "ORG": {
+  "name": "Công ty TNHH Thương mại Bảo Tín Minh",
+  "TAX_CODE": "0531466328",
+  "PHONE": "+842473370410",
+  "ADDRESS": "tổ 30, 300 Tô Hiệu, phường Chiềng An, tỉnh Sơn La"
+ },
+ "LOOKALIKES": {
+  "amount": "913.000đ",
+  "ref_id": "HD2026043875"
+ },
+ "notes": [
+  "The persona's part in this scene: account holder in statement.",
+  "CARD_NUMBER is an international Visa card.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true."
+ ]
+}

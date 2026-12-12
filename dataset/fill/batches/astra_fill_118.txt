@@ -1,0 +1,151 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8392641831, 8947047000. TAX_CODE, company: 3730611913, 3532092014. CARD_NUMBER: 9704151255726383 (domestic), 4550003409730926 (Visa).
+
+### Item ac-fill-testood-000147
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000147",
+ "fmt": "log",
+ "domain": "insurance",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "BIOMETRIC",
+  "NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "product_code"
+ ],
+ "scenario": "Ứng dụng bồi thường yêu cầu khách xác thực khuôn mặt qua video trước khi giải ngân; log ghi số căn cước, mã so khớp sinh trắc, mã thiết bị và mã hồ sơ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01776", "name": "Phạm Văn Phát", "gender": "male", "birth_year": 1988, "birth_province_code": "079", "carrier": "vinaphone", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000147",
+ "NATIONAL_ID": "079088190289",
+ "LOOKALIKES": {
+  "product_code": "GOI909-A"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Vũ Xuân Bình",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2006-09-23",
+   "NATIONAL_ID": "019206607308"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: claimant verifying face.",
+  "Write these yourself, fitting the scenario: BIOMETRIC.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-testood-000150
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000150",
+ "fmt": "support_ticket",
+ "domain": "legal",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "PERSON",
+  "FINANCIAL_INFO",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Bị hại gửi đơn tố giác bị lừa đảo đầu tư qua mạng, kèm tên tài khoản mạng xã hội kẻ lừa đảo, số điện thoại, tài khoản nhận tiền và IP trong nhật ký"
+}
+Persona (use it exactly):
+{"persona_id": "p-00880", "name": "Cao Xuân Minh", "gender": "female", "birth_year": 2008, "birth_province_code": "001", "carrier": "viettel", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000150",
+ "PHONE": "+84395813328",
+ "LOOKALIKES": {
+  "amount": "20.600.000 VND"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Châu Hải Thảo",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1990-09-21",
+   "PHONE": "+84768831781"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: online investment fraud victim.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-testood-000153
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000153",
+ "fmt": "ocr",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "ref_id"
+ ],
+ "scenario": "Sinh viên nam làm đơn xin hoãn nghĩa vụ quân sự vì đang học đại học, trường xác nhận họ tên, mã sinh viên, khoa và ngày sinh"
+}
+Persona (use it exactly):
+{"persona_id": "p-01482", "name": "Hồ Khắc Viết Hoàng", "gender": "male", "birth_year": 2008, "birth_province_code": "079", "carrier": "viettel", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000153",
+ "DATE_OF_BIRTH": "2008-05-05",
+ "LOOKALIKES": {
+  "non_dob_date": "25/12/2026",
+  "ref_id": "DH2026260863"
+ },
+ "notes": [
+  "The persona's part in this scene: male student deferring military service."
+ ]
+}

@@ -1,0 +1,101 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8516013857, 8774840839. TAX_CODE, company: 0542474715, 3584394418. CARD_NUMBER: 9704439065740334 (domestic), 4668626544136036 (Visa).
+
+### Item ac-topup2-dev-000010
+Card:
+{
+ "axis_card_id": "ac-topup2-dev-000010",
+ "fmt": "chat_turn",
+ "domain": "banking",
+ "register": "teencode_heavy",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "non_dob_date",
+  "product_code"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE",
+  "TAX_CODE",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI một câu chung về lãi kép và lãi đơn khác nhau thế nào khi gửi tiết kiệm dài hạn"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "21.100.000 VND", "non_dob_date": "08/09/2026", "product_code": "ST282-A", "CONFUSABLES": [{"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "NK1849618318811", "how": "as a product, lot or serial code in a stock list (mã hàng, số lô, số seri), written bare, never as anyone's own identifier"}, {"shape": "TAX_CODE", "kind": "ref_id", "value": "2291784663", "how": "as an e-invoice lookup code or receipt number (mã tra cứu hóa đơn, số biên lai), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "70Y07874", "how": "as a parking bay, locker or ticket code (mã ô đỗ, mã tủ, mã vé), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-topup2-dev-000011
+Card:
+{
+ "axis_card_id": "ac-topup2-dev-000011",
+ "fmt": "log",
+ "domain": "education",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "hotline",
+  "non_dob_date"
+ ],
+ "secrets_required": [
+  "otp"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE",
+  "TAX_CODE",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Thông báo bảo trì hệ thống LMS tối thứ bảy, người dùng chưa nhận mã xác thực đăng nhập sẽ thử lại sau khi hệ thống mở lại"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"hotline": "19006358", "non_dob_date": "22/11/2026", "SECRETS": {"otp": "674390"}, "CONFUSABLES": [{"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "NK5253235775945", "how": "as a product, lot or serial code in a stock list (mã hàng, số lô, số seri), written bare, never as anyone's own identifier"}, {"shape": "TAX_CODE", "kind": "ref_id", "value": "1428303378", "how": "as an e-invoice lookup code or receipt number (mã tra cứu hóa đơn, số biên lai), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "39L3053", "how": "as a parking bay, locker or ticket code (mã ô đỗ, mã tủ, mã vé), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-topup2-dev-000012
+Card:
+{
+ "axis_card_id": "ac-topup2-dev-000012",
+ "fmt": "document",
+ "domain": "healthcare",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "provider_org",
+  "ref_id",
+  "hotline"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE",
+  "TAX_CODE",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Trích đoạn chính sách bảo mật dữ liệu người bệnh của bệnh viện: thời hạn lưu hồ sơ, quyền yêu cầu sao lục và đầu mối liên hệ chung"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "HD2026351497", "hotline": "1800470574", "CONFUSABLES": [{"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "NK5969513261974", "how": "as a clinic's medical record or lab sample code (mã hồ sơ bệnh án, mã mẫu xét nghiệm), a field that is plainly not a health insurance card, written bare, never as anyone's own identifier"}, {"shape": "TAX_CODE", "kind": "ref_id", "value": "7250998217", "how": "as an e-invoice lookup code or receipt number (mã tra cứu hóa đơn, số biên lai), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "69S1269", "how": "as a product SKU (mã hàng), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

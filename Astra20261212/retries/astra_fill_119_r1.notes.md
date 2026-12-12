@@ -1,0 +1,1 @@
+Two W PACK warnings on ac-fill-testood-000155 identified a chassis number and an engine number added to Lụa’s insurance scan. The original session cleared the unsupported values, keeping the packed scanning device ID. The six-field CSV still has five data rows. All three records passed without warnings.

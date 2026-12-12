@@ -1,0 +1,397 @@
+{
+ "records": [
+  {
+   "key": "r111",
+   "pii": [
+    {
+     "labels": [
+      "OLD_NATIONAL_ID"
+     ],
+     "surface": "083106313",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "001090662657",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r112",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r113",
+   "pii": [
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "myy79@gmail.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0363 445 202",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "202",
+     "occurrence": 3,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "api_key",
+     "surface": "zlx_YC5nMcB26b1QlSzip41E1iZ7bXni9p7S",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r114",
+   "pii": [
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "14.5.192.224",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "password",
+     "surface": "Bienxanh!22",
+     "occurrence": null
+    },
+    {
+     "kind": "otp",
+     "surface": "595866",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r115",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r116",
+   "pii": [
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "9704 4156 4180 5155",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r117",
+   "pii": [
+    {
+     "labels": [
+      "LICENSE_PLATE"
+     ],
+     "surface": "22g35628",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r118",
+   "pii": [
+    {
+     "labels": [
+      "TAX_CODE"
+     ],
+     "surface": "010-613-4500",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "org",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "vynguyen1992@gmail.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "TAX_CODE"
+     ],
+     "surface": "856-190-2015",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r119",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r120",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r121",
+   "pii": [
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "4819 8117 2450 4306",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "card_expiry",
+     "surface": "05/27",
+     "occurrence": null
+    },
+    {
+     "kind": "cvv",
+     "surface": "198",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r122",
+   "pii": [
+    {
+     "labels": [
+      "NATIONAL_ID",
+      "TAX_CODE"
+     ],
+     "surface": "037.072.670.777",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "SOCIAL_INSURANCE"
+     ],
+     "surface": "893.48O.1946",
+     "occurrence": null,
+     "form": "obfuscated",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r123",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r124",
+   "pii": [],
+   "secrets": [
+    {
+     "kind": "password",
+     "surface": "wifi4886",
+     "occurrence": null
+    },
+    {
+     "kind": "pin",
+     "surface": "4337",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r125",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r126",
+   "pii": [],
+   "secrets": [
+    {
+     "kind": "api_key",
+     "surface": "qhx_nE7uZw0u32JmrN8TFq9Lc3qbnV1MQWrXKotBPqL0",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r127",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "16/08/1994",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PASSPORT"
+     ],
+     "surface": "P086 6906",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "SOCIAL_INSURANCE"
+     ],
+     "surface": "893 643 8732",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r128",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "081-538-5879",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "040-068-506-048",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "manhddinh1968@gmail.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "171.159.79.115",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "otp",
+     "surface": "579186",
+     "occurrence": null
+    },
+    {
+     "kind": "pin",
+     "surface": "458525",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r129",
+   "pii": [
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "014087438026",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0771.687.140",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  }
+ ]
+}

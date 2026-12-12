@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000038",
+      "persona_id": "p-01850",
+      "tagged_text": "Toi la ⟦PERSON|Do van Nhan⟧. Toi thanh toan don ⟦NEG:ref_id|YC2026506782⟧ bang the tren trang ban hang nhung trang bao loi.\nSo dien thoai/so the: ⟦PHONE|0972.691.435⟧/⟦CARD_NUMBER|9704 1891 5465 9982⟧. Ngay het han: ⟦SECRET:card_expiry|07/27⟧, ma CVV: ⟦SECRET:cvv|023⟧. Toi vua nhan duoc ma xac thuc, nho cua hang kiem tra giup.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000040",
+      "persona_id": "p-00305",
+      "tagged_text": "Anh chị ơi e là ⟦PERSON|Hoàng Thị Mỹ Trang⟧ nè, e vô ⟦NEG:name_as_word|trang web⟧ thuế điện tử nộp tờ khai mà quên mk r ạ. Tên e dùng để vô là ⟦USERNAME|tranghm.t83⟧, mã thuế của e nè ⟦TAX_CODE|8216211632⟧. E thử mk cũ ⟦SECRET:password|Hoamai!7227⟧ mà ko đc, bấm quên mk thì hộp thư e đăng ký là ⟦EMAIL|hoangtmtrang24@gmail.com⟧ cũng chưa thấy thư về. E gọi ⟦NEG:hotline|18003992⟧ chưa gặp ai hết á, anh chị alo e số ⟦PHONE|0352 927 474⟧ chỉ e làm tiếp đc hok ạ?",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000042",
+      "persona_id": null,
+      "tagged_text": "Trong cấu hình bạn gửi, hai giá trị xác thực đang bị đặt ngược chỗ: ô mật khẩu chứa khóa API ⟦SECRET:api_key|sgw_woD2VaIE1bTz4UXyPxnrjkdJTs3BUPtP⟧, còn ô khóa API lại chứa mật khẩu ⟦SECRET:password|k8b48Mjnb9Qj%7⟧. Vì cả hai đã xuất hiện trong cuộc trò chuyện, bạn nên thay mật khẩu, thu hồi khóa cũ rồi điền giá trị mới vào đúng ô. Không cần đổi mã gói ⟦NEG:product_code|GOI276N⟧. Trong bản cấu hình mẫu, bạn có thể để SĐT nhận là ⟦NEG:placeholder|{{sdt_nhan}}⟧. Nếu vẫn gặp lỗi, khi gọi tổng đài ⟦NEG:hotline|18007751⟧, hãy cung cấp mã đơn hàng ⟦NEG:ref_id|0925973160⟧ hoặc mã tra cứu hóa đơn ⟦NEG:ref_id|5575706455362508⟧ thay vì gửi lại thông tin xác thực.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

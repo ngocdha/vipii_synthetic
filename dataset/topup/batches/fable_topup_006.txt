@@ -1,0 +1,359 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8830884462, 8094969899. TAX_CODE, company: 3775718832, 3761323746. CARD_NUMBER: 9704439287689699 (domestic), 4908607513609583 (Visa).
+
+### Item ac-topup-dev-000041
+Card:
+{
+ "axis_card_id": "ac-topup-dev-000041",
+ "fmt": "llm_output",
+ "domain": "general_llm",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "USERNAME",
+  "IP_ADDRESS"
+ ],
+ "negatives_required": [
+  "provider_org"
+ ],
+ "secrets_required": [
+  "otp"
+ ],
+ "scenario": "Game thủ nhờ trợ lý AI soạn đơn khiếu nại tài khoản game bị khóa oan, dán tên đăng nhập, email, địa chỉ IP, mã thiết bị và họ tên chủ tài khoản"
+}
+Persona (use it exactly):
+{"persona_id": "p-00977", "name": "Ngô Nhật Tâm", "gender": "male", "birth_year": 1990, "birth_province_code": "031", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-topup-dev-000041",
+ "USERNAME": "ngotam.1990",
+ "IP_ADDRESS": "222.135.245.90",
+ "SECRETS": {
+  "otp": "649022"
+ },
+ "notes": [
+  "The persona's part in this scene: game account owner."
+ ]
+}
+
+### Item ac-topup-dev-000042
+Card:
+{
+ "axis_card_id": "ac-topup-dev-000042",
+ "fmt": "email",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "LICENSE_PLATE"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "confusables_required": [
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Người bán ô tô dán hợp đồng mua bán xe vào khung chat nhờ trợ lý AI kiểm tra xem đã đủ thông tin cho thủ tục sang tên hay chưa, hợp đồng có hai bên và biển số"
+}
+Persona (use it exactly):
+{"persona_id": "p-01701", "name": "Võ Chí Khải", "gender": "male", "birth_year": 2001, "birth_province_code": "079", "carrier": "mobifone", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-topup-dev-000042",
+ "LICENSE_PLATE": "59C-131.60",
+ "LOOKALIKES": {
+  "amount": "44.900.000 VND"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "LICENSE_PLATE",
+   "kind": "product_code",
+   "value": "75N3264",
+   "how": "as a product SKU (mã hàng), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: car seller."
+ ]
+}
+
+### Item ac-topup-dev-000043
+Card:
+{
+ "axis_card_id": "ac-topup-dev-000043",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "teencode",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OLD_NATIONAL_ID",
+  "NATIONAL_ID",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Người dân làm thủ tục cấp sổ đỏ nhờ công an phường xác nhận số chứng minh nhân dân cũ và số căn cước là của cùng một người"
+}
+Persona (use it exactly):
+{"persona_id": "p-00227", "name": "Phạm Bảo Huyền", "gender": "female", "birth_year": 1996, "birth_province_code": "027", "carrier": "wintel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-topup-dev-000043",
+ "OLD_NATIONAL_ID": "017832503",
+ "NATIONAL_ID": "027196835175",
+ "DATE_OF_BIRTH": "1996-06-24",
+ "CONFUSABLES": [
+  {
+   "shape": "DATE_OF_BIRTH",
+   "kind": "non_dob_date",
+   "value": "09/03/2008",
+   "how": "as the issue date (ngày cấp) of the OLD_NATIONAL_ID document, right after its number"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the citizen applying for the land certificate.",
+  "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+ ]
+}
+
+### Item ac-topup-dev-000044
+Card:
+{
+ "axis_card_id": "ac-topup-dev-000044",
+ "fmt": "document",
+ "domain": "gov",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PASSPORT",
+  "ADDRESS",
+  "DATE_OF_BIRTH",
+  "NATIONALITY",
+  "MARITAL_STATUS"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "OLD_NATIONAL_ID"
+ ],
+ "scenario": "Phường cấp giấy xác nhận tình trạng hôn nhân cho công dân sắp kết hôn với người nước ngoài; giấy ghi họ tên, hộ chiếu của vị hôn phu, quốc tịch và nơi cư trú",
+ "disclosed_example": true
+}
+Persona (use it exactly):
+{"persona_id": "p-00354", "name": "Đào Mai Thu", "gender": "female", "birth_year": 1984, "birth_province_code": "052", "carrier": "vinaphone", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-topup-dev-000044",
+ "PASSPORT": "E72988628",
+ "ADDRESS": "số 32 ngõ 37 Tô Hiệu, phường An Biên, TP. Hải Phòng",
+ "DATE_OF_BIRTH": "1984-05-20",
+ "NATIONALITY": "Việt Nam",
+ "MARITAL_STATUS": "Đã kết hôn",
+ "LOOKALIKES": {
+  "ref_id": "DH2026605783"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "spouse",
+   "name": "Callum Mitchell",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1989-07-17",
+   "nationality": "Úc",
+   "PASSPORT": "PA2452946"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "OLD_NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "237480739",
+   "how": "as a customer or member number (mã khách hàng, mã hội viên), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: woman marrying a foreigner.",
+  "Include 1-2 format-example or sample-data PII-shaped values (such as a documentation example or mock fixture entry) tagged disclosed: false. Keep all real pack values tagged disclosed: true.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-topup-dev-000045
+Card:
+{
+ "axis_card_id": "ac-topup-dev-000045",
+ "fmt": "log",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "product_code",
+  "ref_id",
+  "placeholder"
+ ],
+ "confusables_required": [
+  "SOCIAL_INSURANCE",
+  "NATIONAL_ID",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Log hệ thống kho báo cập nhật tồn kho theo mã sản phẩm sau mỗi đợt nhập hàng, không có dữ liệu khách"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"product_code": "SP169N", "ref_id": "req_c72ab6f70e7a5d97", "CONFUSABLES": [{"shape": "SOCIAL_INSURANCE", "kind": "non_dob_date", "value": "1777799902", "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "004162239081", "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "non_dob_date", "value": "1770618554742", "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"}], "notes": ["Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-topup-dev-000046
+Card:
+{
+ "axis_card_id": "ac-topup-dev-000046",
+ "fmt": "json",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "dotted",
+ "ctx_kw": "english",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "ref_id"
+ ],
+ "secrets_required": [
+  "otp"
+ ],
+ "confusables_required": [
+  "SOCIAL_INSURANCE",
+  "NATIONAL_ID",
+  "CARD_NUMBER"
+ ],
+ "scenario": "File cấu hình hệ thống payroll chứa chuỗi giữ chỗ cho tài khoản ngân hàng và email thông báo, dùng giá trị mẫu để kiểm thử"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "1be246cb770d9ceee8dc54c0462ae7aeea07bc8b", "SECRETS": {"otp": "655259"}, "CONFUSABLES": [{"shape": "SOCIAL_INSURANCE", "kind": "non_dob_date", "value": "1774232637", "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "080150052784", "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "non_dob_date", "value": "1708686958569", "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"}], "notes": ["Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-topup-dev-000047
+Card:
+{
+ "axis_card_id": "ac-topup-dev-000047",
+ "fmt": "table_csv",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "ref_id",
+  "provider_org",
+  "amount"
+ ],
+ "confusables_required": [
+  "SOCIAL_INSURANCE",
+  "CARD_NUMBER",
+  "NATIONAL_ID"
+ ],
+ "scenario": "Mẫu phiếu đổi trả hàng còn trống các ô họ tên, địa chỉ lấy hàng và số tài khoản hoàn tiền, in sẵn hướng dẫn đóng gói"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "488521eecae653480be10c6d8b14ac77", "amount": "19.700.000 VND", "CONFUSABLES": [{"shape": "SOCIAL_INSURANCE", "kind": "non_dob_date", "value": "1721239191", "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "non_dob_date", "value": "1744941506406", "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "058306525666", "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"}], "notes": ["Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-topup-dev-000048
+Card:
+{
+ "axis_card_id": "ac-topup-dev-000048",
+ "fmt": "log",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "mixed",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "place_name",
+  "provider_org",
+  "hotline",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "SOCIAL_INSURANCE",
+  "CARD_NUMBER",
+  "NATIONAL_ID"
+ ],
+ "scenario": "Thông báo bảo trì hệ thống mạng vào đêm cuối tuần tại một số tỉnh, dịch vụ có thể gián đoạn khoảng hai tiếng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "16/12/2026", "hotline": "1900003178", "ref_id": "09d0a037-5fac-434a-a8c7-fc4fd897e21d", "CONFUSABLES": [{"shape": "SOCIAL_INSURANCE", "kind": "non_dob_date", "value": "1711428165", "how": "as a Unix time in seconds (ts, time, created_at, exp), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "non_dob_date", "value": "1700249490529", "how": "as a Unix time in milliseconds (timestamp, ts_ms, eventTime), written bare, never as anyone's own identifier"}, {"shape": "NATIONAL_ID", "kind": "ref_id", "value": "086317392209", "how": "as a numeric job, batch, request or message ID in a log line, JSON field or table column, written bare, never as anyone's own identifier"}], "notes": ["Machine-written text: put each CONFUSABLES value where a system writes it, and the ref_id as a request, trace or commit ID, in machine form.", "Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

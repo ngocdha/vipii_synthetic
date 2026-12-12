@@ -1,0 +1,164 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8995949993, 8107201810. TAX_CODE, company: 0217150723, 4075071534. CARD_NUMBER: 9704481098213905 (domestic), 4338162750138177 (Visa).
+
+### Item ac-fill-test-000386
+Card:
+{
+ "axis_card_id": "ac-fill-test-000386",
+ "fmt": "form",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "pre_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "ORGANIZATION",
+  "TAX_CODE",
+  "EMAIL",
+  "PERSON",
+  "ADDRESS"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "product_code"
+ ],
+ "scenario": "Công ty đặt mua thiết bị văn phòng và yêu cầu xuất hóa đơn VAT, kế toán gửi tên pháp nhân, mã số thuế, địa chỉ và email nhận hóa đơn"
+}
+Persona (use it exactly):
+{"persona_id": "p-00373", "name": "Đỗ Bích Tâm", "gender": "female", "birth_year": 1991, "birth_province_code": "014", "carrier": "viettel", "bank": "Agribank", "occupation": "công chức", "employer": "Bảo hiểm xã hội TP. Hải Phòng"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000386",
+ "ORGANIZATION": "Bảo hiểm xã hội TP. Hải Phòng",
+ "TAX_CODE": "8975456365",
+ "EMAIL": "btam.do@gmail.com",
+ "ADDRESS": "số 32 ngách 68/19 phố Hai Bà Trưng, phường Vĩnh Niệm, quận Lê Chân, TP. Hải Phòng",
+ "LOOKALIKES": {
+  "ref_id": "TK2026127343",
+  "product_code": "KM407K"
+ },
+ "notes": [
+  "The persona's part in this scene: company accountant ordering equipment."
+ ]
+}
+
+### Item ac-fill-test-000390
+Card:
+{
+ "axis_card_id": "ac-fill-test-000390",
+ "fmt": "chat_turn",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "OLD_NATIONAL_ID",
+  "DRIVER_LICENSE"
+ ],
+ "negatives_required": [
+  "product_code"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER"
+ ],
+ "scenario": "Khách mua điện thoại trả góp bị công ty tài chính từ chối vì số chứng minh nhân dân cũ trong hồ sơ không khớp với căn cước, cửa hàng đề nghị bổ sung giấy phép lái xe"
+}
+Persona (use it exactly):
+{"persona_id": "p-00236", "name": "Quách Phúc Lâm", "gender": "male", "birth_year": 1984, "birth_province_code": "001", "carrier": "viettel", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000390",
+ "OLD_NATIONAL_ID": "076899113",
+ "DRIVER_LICENSE": "010175741463",
+ "LOOKALIKES": {
+  "product_code": "MX158N"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "CARD_NUMBER",
+   "kind": "ref_id",
+   "value": "5570972299837831",
+   "how": "as an invoice lookup code (mã tra cứu hóa đơn), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the customer buying on instalment."
+ ]
+}
+
+### Item ac-fill-test-000393
+Card:
+{
+ "axis_card_id": "ac-fill-test-000393",
+ "fmt": "chat_turn",
+ "domain": "hr",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "TAX_CODE",
+  "PERSON",
+  "NATIONAL_ID",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "scenario": "Nhân viên gửi phòng kế toán mã số thuế cá nhân, nay là số định danh 12 số, kèm họ tên, ngày sinh và số định danh của con để đăng ký người phụ thuộc"
+}
+Persona (use it exactly):
+{"persona_id": "p-00948", "name": "Lê Bảo Anh Thành", "gender": "male", "birth_year": 1999, "birth_province_code": "079", "carrier": "viettel", "bank": "Vietcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000393",
+ "TAX_CODE": "079099547924",
+ "NATIONAL_ID": "079099547924",
+ "DATE_OF_BIRTH": "1999-03-03",
+ "LOOKALIKES": {
+  "amount": "547k",
+  "non_dob_date": "16/09/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "child",
+   "name": "Lê Tuyết Thanh",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2025-12-08",
+   "NATIONAL_ID": "079325430541"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the employee registering a dependant.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+  "The personal tax code is the citizen ID number, as it has been since 1 July 2025: tag it NATIONAL_ID+TAX_CODE."
+ ]
+}

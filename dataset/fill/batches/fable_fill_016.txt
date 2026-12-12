@@ -1,0 +1,69 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8936082878, 8502994127. TAX_CODE, company: 0428605761, 3137718131. CARD_NUMBER: 9704168369513515 (domestic), 4484018190586502 (Visa).
+
+### Item ac-fill-dev-000293
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000293",
+ "fmt": "support_ticket",
+ "domain": "ecommerce",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PERSON",
+  "EMAIL",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "secrets_required": [
+  "otp",
+  "cvv"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER"
+ ],
+ "scenario": "Khách thanh toán đơn hàng trên website bằng thẻ nhưng trang báo lỗi, nhắn shop kèm số thẻ, ngày hết hạn, mã CVV và mã OTP vừa nhận để nhờ kiểm tra"
+}
+Persona (use it exactly):
+{"persona_id": "p-00306", "name": "Lại Nhật Công Tùng", "gender": "male", "birth_year": 1998, "birth_province_code": "042", "carrier": "vinaphone", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000293",
+ "CARD_NUMBER": "9704489615686248",
+ "EMAIL": "lai.tung.98@yahoo.com.vn",
+ "PHONE": "+84912363047",
+ "LOOKALIKES": {
+  "ref_id": "DH2026897482",
+  "amount": "49.000đ"
+ },
+ "SECRETS": {
+  "otp": "971240",
+  "cvv": "634"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "CARD_NUMBER",
+   "kind": "ref_id",
+   "value": "3913104143958377",
+   "how": "as a 16-digit payment reference (mã tham chiếu, mã giao dịch), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the customer paying by card."
+ ]
+}

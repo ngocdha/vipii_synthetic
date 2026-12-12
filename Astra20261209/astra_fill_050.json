@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000284",
+      "persona_id": null,
+      "tagged_text": "mình: bằng lái hết hạn đổi sao ạ? sau buổi sinh hoạt ⟦NEG:non_dob_date|23/08/2025⟧ ở ⟦NEG:place_name|huế⟧ có tin báo mã vận đơn ⟦NEG:ref_id|7852088844747184⟧, thu ⟦NEG:amount|4.900.000 đồng⟧, bảo gọi tổng đài ⟦NEG:hotline|18001081⟧.\ntrợ lý: khoan trả tiền nha. bạn hỏi điểm cấp đổi xem có phải sát hạch lại không rồi chuẩn bị giấy tờ theo hướng dẫn nhé.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000286",
+      "persona_id": "p-00810",
+      "tagged_text": "Tieu de: Quen PIN vi\nEm la ⟦PERSON|Nguyen Nhu Minh⟧, so dien thoai dang ky ⟦PHONE|+84 392 464 563⟧. Vi chi hien duoi ⟦PHONE#a|4563⟧. Em thu PIN cu ⟦SECRET:pin|975671⟧ may lan nen bi khoa. Goi ⟦NEG:hotline|19009684⟧ chua duoc, nho check ma ho so ⟦NEG:ref_id|060200856252⟧ giup em voi a. Em nhap OTP o dau de dat lai PIN vay?",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84392464563"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000288",
+      "persona_id": "p-00238",
+      "tagged_text": "Nhóm thống nhất trong buổi gặp ngày ⟦NEG:name_as_word|mai⟧, ai chưa muốn giới thiệu bản thân có thể ngồi nghe. Trong nhật ký, ⟦PERSON|tran xuan hong phu⟧ dùng tên ⟦USERNAME|phu.benhien⟧ trên Zalo và tự giới thiệu là người ⟦SEXUAL_ORIENTATION|song tính⟧. Anh ⟦PERSON|Phú⟧ để lại số điện thoại ⟦PHONE|+84 760 228 857⟧ kèm lời nhắn “neu doi gio thi bao rieng giup minh”.\n\nTrong bản dùng để bàn giao, bạn chỉ cần ghi “Nếu đổi giờ, nhắn riêng cho ⟦NEG:placeholder|[tên thành viên]⟧”. Phần tự giới thiệu không cần đưa vào danh sách liên lạc.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

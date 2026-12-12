@@ -1,0 +1,110 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8543828471, 8366149912. TAX_CODE, company: 0299950407, 3672020588. CARD_NUMBER: 9704039100677481 (domestic), 4472667670138160 (Visa).
+
+### Item ac-fill-testood-000051
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000051",
+ "fmt": "support_ticket",
+ "domain": "insurance",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "long",
+ "address_era": "both",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "LICENSE_PLATE",
+  "ADDRESS",
+  "DRIVER_LICENSE",
+  "EMAIL",
+  "LOCATION"
+ ],
+ "negatives_required": [
+  "place_name",
+  "ref_id"
+ ],
+ "scenario": "Nhân viên bồi thường dán hai bản tường trình tai nạn của hai tài xế vào trợ lý AI nhờ tóm tắt khác biệt, bản tường trình có tên, biển số, giấy phép lái xe, vị trí và thương tích"
+}
+Persona (use it exactly):
+{"persona_id": "p-00164", "name": "Vũ Xuân Khánh", "gender": "male", "birth_year": 1997, "birth_province_code": "004", "carrier": "viettel", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000051",
+ "LICENSE_PLATE": "11L-356.91",
+ "ADDRESS": {
+  "pre_2025": "67 Pác Bó, phường Duyệt Trung, thành phố Cao Bằng, tỉnh Cao Bằng",
+  "post_2025": "67 Pác Bó, phường Tân Giang, tỉnh Cao Bằng"
+ },
+ "DRIVER_LICENSE": "040215309695",
+ "EMAIL": "khanh.vu99@gmail.com",
+ "LOOKALIKES": {
+  "ref_id": "DH2026686292"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Văn Phú",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1985-10-09",
+   "LICENSE_PLATE": "51-B8 273.57",
+   "DRIVER_LICENSE": "790176717456",
+   "EMAIL": "phunguyen85@gmail.com",
+   "ADDRESS": "262/2/16 Nguyễn Hữu Thọ, phường Tân Hưng, TP. Hồ Chí Minh"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: driver in accident.",
+  "Write these yourself, fitting the scenario: LOCATION.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-testood-000083
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000083",
+ "fmt": "json",
+ "domain": "insurance",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "single",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON"
+ ],
+ "negatives_required": [
+  "place_name",
+  "ref_id"
+ ],
+ "scenario": "Ông An ở An Giang gửi ticket cho công ty bảo hiểm hỏi về hợp đồng bảo hiểm sức khỏe của vợ, đọc số hợp đồng, mã thẻ BHYT và số điện thoại liên hệ"
+}
+Persona (use it exactly):
+{"persona_id": "p-00481", "name": "Mai Văn An", "gender": "male", "birth_year": 1953, "birth_province_code": "034", "carrier": "viettel", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000083",
+ "LOOKALIKES": {
+  "ref_id": "YC2026744816"
+ },
+ "notes": [
+  "The persona's part in this scene: An, man asking about wife's insurance."
+ ]
+}

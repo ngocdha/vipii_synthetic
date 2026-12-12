@@ -1,0 +1,40 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000122",
+      "persona_id": null,
+      "tagged_text": "ca tối ngày ⟦NEG:non_dob_date|26/03/2026⟧ lưu ý giúp mình: pin két là ⟦SECRET:pin|593238⟧, mk máy tính tiền là ⟦SECRET:password|Halong_3129⟧. please count the cash before you close the till. riêng đh ⟦NEG:ref_id|045087643442⟧ xuất từ kho ⟦NEG:product_code|65K04546⟧, khách đã trả ⟦NEG:amount|752k⟧ trên ứng dụng rồi, nhớ ghi vào cột thanh toán trực tuyến chứ đừng cộng vào tiền mặt nhé. if the totals don't match, leave the shift open and post the difference here so we can check it together.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000124",
+      "persona_id": "p-01467",
+      "tagged_text": "Phiếu hỗ trợ nhân sự: Đề nghị giải quyết chế độ ốm đau\nNgười đề nghị: ⟦PERSON|Nguyễn Thành Lực⟧\nĐơn vị công tác: ⟦ORGANIZATION|Bệnh viện Đa khoa Tâm Đức⟧\nDữ liệu đã nhập, theo thứ tự trên biểu mẫu: ⟦DATE_OF_BIRTH|02/03/2001⟧ | ⟦SOCIAL_INSURANCE|1216786962⟧ | ⟦HEALTH_INSURANCE|HC4121216786962⟧\nTôi xin nghỉ sáu tuần kể từ ngày ⟦NEG:non_dob_date|18/09/2026⟧ để hồi phục sau ⟦HEALTH|phẫu thuật kết hợp xương đùi trái⟧. Giấy ra viện có ghi thời gian cần nghỉ đã được đính kèm. Khoản ⟦NEG:amount|53.000 đồng⟧ trên biên lai là phí sao hồ sơ, tôi không đề nghị hoàn trả khoản này.\nTrên bản xem trước, ô thứ hai hiển thị ⟦SOCIAL_INSURANCE#a|******6962⟧, khớp với bốn chữ số cuối tôi đã nhập. Riêng phần nhận thông báo vẫn còn giá trị minh họa ⟦EMAIL#b|thunghiem.hoso@hopthu.vn⟧. Kính đề nghị bộ phận nhân sự tiếp nhận hồ sơ và gửi phản hồi về ⟦EMAIL|luc.nguyen97@gmail.com⟧.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "1216786962"
+        },
+        {
+          "ref": "b",
+          "form": "complete",
+          "disclosed": false,
+          "owner": "person",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000126",
+      "persona_id": "p-00888",
+      "tagged_text": "Khach: Chao em, anh la ⟦PERSON|Tran Ba Hieu⟧. Anh dat xe tu lai ngay ⟦NEG:non_dob_date|25/10/2026⟧ tren ung dung, thay bao da giu xe ma chua thay cho gui giay to em a.\nCua hang: Da, anh mo lai ho so ⟦NEG:ref_id|036226695992⟧ roi bam vao muc bo sung giay to nhe. Anh gui giup em so giay phep lai xe, so can cuoc cong dan va so dien thoai de em doi chieu luon a.\nKhach: So giay phep lai xe cua anh la ⟦DRIVER_LICENSE|560218727017⟧, so can cuoc cong dan ⟦NATIONAL_ID|056097392050⟧, so dien thoai ⟦PHONE|+84 974 954 555⟧. Goi ⟦NEG:product_code|KM511K⟧ anh chon la goi tinh theo ngay dung khong em?\nCua hang: Dung roi anh nhe. Anh ⟦PERSON|Luan⟧ se mang xe ra sanh cho anh, bien so xe la ⟦LICENSE_PLATE|79F-819.11⟧. Luc nhan anh xem bien co khop voi tren ung dung roi ky giup em nha.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

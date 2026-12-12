@@ -1,0 +1,88 @@
+{
+ "records": [
+  {
+   "key": "r0053",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "06/01/1996",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0054",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0912.345.678",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": false
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "+84 912 345 678",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": false
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0055",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0359 198 771",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0056",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0057",
+   "pii": [
+    {
+     "labels": [
+      "TAX_CODE"
+     ],
+     "surface": "805-658-3492",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "org",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0058",
+   "pii": [],
+   "secrets": []
+  }
+ ]
+}

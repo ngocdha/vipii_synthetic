@@ -1,0 +1,166 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8467570771, 8517229721. TAX_CODE, company: 0300795597, 0139186180. CARD_NUMBER: 9704157445913740 (domestic), 4846793400754404 (Visa).
+
+### Item ac-fill-testood-000138
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000138",
+ "fmt": "code",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "mixed",
+ "num_fmt": "mixed",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "NATIONAL_ID",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Kiểm toán nội bộ phát hiện một nhân viên bán SIM dùng ảnh khuôn mặt và giấy tờ của người khác để kích hoạt hàng loạt, xuất danh sách nghi vấn"
+}
+Persona (use it exactly):
+{"persona_id": "p-00998", "name": "Nguyễn Văn Trung", "gender": "male", "birth_year": 1987, "birth_province_code": "014", "carrier": "mobifone", "bank": "SHB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000138",
+ "NATIONAL_ID": "014087438026",
+ "PHONE": "+84771687140",
+ "LOOKALIKES": {
+  "non_dob_date": "07/04/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Phạm Kim Trúc",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1980-12-13",
+   "NATIONAL_ID": "051180331610",
+   "PHONE": "+84843974676"
+  },
+  {
+   "relation": "other",
+   "name": "Trang Văn Thông",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1964-02-21",
+   "NATIONAL_ID": "001064031811",
+   "PHONE": "+84976087228"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "067225691916",
+   "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: person whose ID was misused.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-testood-000141
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000141",
+ "fmt": "ocr",
+ "domain": "banking",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "split"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OTHER_ID",
+  "PHONE",
+  "BANK_ACCOUNT",
+  "FINANCIAL_INFO"
+ ],
+ "negatives_required": [
+  "place_name",
+  "amount"
+ ],
+ "scenario": "Anh Phú quê Phú Yên bị trừ tiền hai lần khi nạp ví điện tử từ tài khoản ngân hàng, gửi ảnh chụp sao kê giao dịch để khiếu nại"
+}
+Persona (use it exactly):
+{"persona_id": "p-00913", "name": "Nguyễn Văn Phú", "gender": "male", "birth_year": 1987, "birth_province_code": "026", "carrier": "vinaphone", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000141",
+ "OTHER_ID": {
+  "kind": "số CIF",
+  "value": "102426181"
+ },
+ "PHONE": "+84915250282",
+ "BANK_ACCOUNT": "1821684230997",
+ "ORG": {
+  "name": "Công ty TNHH Điện tử Phú Quý Hưng",
+  "TAX_CODE": "3787171953",
+  "PHONE": "+842837077515",
+  "ADDRESS": "tổ 4, 83 Bùi Văn Hòa, phường Long Hưng, tỉnh Đồng Nai"
+ },
+ "LOOKALIKES": {
+  "amount": "23.700.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: Mr Phu double charged.",
+  "Write these yourself, fitting the scenario: FINANCIAL_INFO.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-fill-testood-000144
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000144",
+ "fmt": "ocr",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "provider_org",
+  "ref_id",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "PHONE",
+  "CARD_NUMBER"
+ ],
+ "scenario": "Hướng dẫn quy trình nộp hồ sơ hưởng chế độ BHXH một lần trong tài liệu scan của công ty, chỉ nêu các bước và cơ quan tiếp nhận"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "TK2026878175", "non_dob_date": "28/02/2026", "CONFUSABLES": [{"shape": "PHONE", "kind": "ref_id", "value": "0841221202", "how": "as a waybill or request number (mã vận đơn, mã yêu cầu), written bare, never as anyone's own identifier"}, {"shape": "CARD_NUMBER", "kind": "ref_id", "value": "9704325070925786", "how": "as an invoice lookup code (mã tra cứu hóa đơn), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

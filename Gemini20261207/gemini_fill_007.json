@@ -1,0 +1,68 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000145",
+      "persona_id": "p-00959",
+      "tagged_text": "KH: Chào bạn, mình thanh toán đơn hàng ⟦NEG:amount|896.000đ⟧ trên app nhưng nhập sai mã PIN ví điện tử nhiều lần nên bị khóa. SĐT đăng ký là ⟦PHONE|+84 987 331 074⟧, mã PIN cũ ⟦SECRET:pin|587252⟧ bấm lại vẫn báo lỗi. Nhờ bên bạn check và hỗ trợ reset giúp nhé.\nCSKH: Chào bạn, bộ phận hỗ trợ đã tiếp nhận yêu cầu. Bạn lưu ý không gửi mã PIN hay OTP qua khung chat để bảo mật nhé. Bạn bấm yêu cầu mã mới trong mục cài đặt ví để đặt lại.\nKH: Minh vua bam gui lai OTP tren app nhung doi may phut van chua thay tin nhan ve, khong biet don order co bi huy tu dong khong ban.\nCSKH: Nếu quá 5 phút chưa nhận được mã, bạn gọi tổng đài ⟦NEG:hotline|1900724245⟧ để kỹ thuật viên kiểm tra trực tiếp giúp bạn nhé.\nKH: Cam on ban nhieu, de minh cho them chut roi goi support neu can.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000152",
+      "persona_id": "p-01304",
+      "tagged_text": "Based on the diagnostic trace referenced under ⟦NEG:ref_id|YC2026878363⟧, the mobile application failure is caused by a clock-skew mismatch during session validation rather than a malformed request payload.\n\n1. Observed Record Details\nIn the pasted excerpt belonging to ⟦PERSON|Nguyen Xuan Trung⟧, the gateway processed f1: ⟦USERNAME|trung.nguyen51⟧ together with f2: ⟦IP_ADDRESS|118.99.240.81⟧ before returning HTTP 401. The omitted contact and hardware attributes in the remainder of the trace did not trigger this rejection.\n\n2. Root Cause and Security Remediation\nThe submitted six-digit verification code ⟦SECRET:otp|361356⟧ expired prior to server verification due to a 90-second timestamp drift. Additionally, the pasted excerpt exposes the live integration key ⟦SECRET:api_key|nvk-tvFgZgs56RbrRVFUeGAupVjBCt3uWvds⟧. Please revoke and rotate this credential immediately, synchronize the client clock via NTP, and sanitize diagnostic output before sharing future traces.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000155",
+      "persona_id": "p-00316",
+      "tagged_text": "bác sĩ ơi mk chụp sổ khám cũ của mẹ ⟦PERSON|lâm quỳnh yến⟧ sinh ⟦DATE_OF_BIRTH|14/08/1954⟧ gửi qua nè trước khám trên ⟦NEG:place_name|sơn la⟧ sổ ghi chứng minh cũ với thẻ bảo hiểm ⟦OLD_NATIONAL_ID|036485146⟧/⟦HEALTH_INSURANCE|ht3141466762837⟧ bác coi tiền sử giùm mk đc ko cần j bác alo số mẹ mk nha ⟦PHONE|+84 376 765 111⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000159",
+      "persona_id": null,
+      "tagged_text": "{\n  \"service\": \"public_fee_gateway\",\n  \"level\": \"ERROR\",\n  \"event_date\": \"⟦NEG:non_dob_date|11/09/2026⟧\",\n  \"transaction_id\": \"⟦NEG:ref_id|GD2026268323⟧\",\n  \"payment_reference\": \"⟦NEG:ref_id|7560229685096464⟧\",\n  \"invoice_number\": \"⟦NEG:ref_id|0583347388⟧\",\n  \"fee_plan_code\": \"⟦NEG:product_code|ST423-A⟧\",\n  \"error_code\": \"GATEWAY_TIMEOUT\",\n  \"message\": \"Upstream fee payment portal timed out after 30s; no user data captured.\"\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000163",
+      "persona_id": "p-01686",
+      "tagged_text": "So truc bao ve dem - Khu can ho\n[22:15] Vao | Ma_phieu=⟦NEG:ref_id|DH2026641615⟧ | KH=⟦PERSON|Ha Kieu Anh⟧ | BKS=⟦LICENSE_PLATE|43E-758.60⟧ | SDT_dau=⟦PHONE#a|+84 794⟧ | SDT_cuoi=⟦PHONE#a|846 625⟧ | CH=1208 | Ra=23:40\n[22:45] Vao | KH=⟦PERSON|Le Ngoc Giang⟧ | BKS=Khong | SDT=⟦PHONE|+84 335 496 945⟧ | CH=0503 | Ra=23:55",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84794846625"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000167",
+      "persona_id": "p-00590",
+      "tagged_text": "ĐƠN XIN VIỆC\n\nKính gửi: Ban Tuyển dụng - Phòng Nhân sự\n\nTHÔNG TIN CÁ NHÂN\nTôi tên là: ⟦PERSON|NGUYEN VAN VIET⟧\nSinh ngày: ⟦DATE_OF_BIRTH|14/06/1979⟧\nSố điện thoại liên hệ: ⟦PHONE|0984 897 108⟧\nSố giấy phép lái xe hạng C: ⟦DRIVER_LICENSE|010 190 263 404⟧\nMã số bảo hiểm xã hội: ⟦NATIONAL_ID+SOCIAL_INSURANCE|001 079 386 399⟧\n\nNỘI DUNG ỨNG TUYỂN\nQua thông báo tuyển dụng, tôi xin gửi bản CV cùng các file scan giấy tờ để ứng tuyển vào đội vận chuyển hàng hóa thuộc mảng logistics của quý công ty. Tôi có nhiều năm kinh nghiệm điều khiển phương tiện vận tải hạng nặng và đã chốt sổ tại đơn vị cũ để thuận tiện nối tiếp quá trình đóng bảo hiểm. Tôi cũng đã có tài khoản nhận lương mở tại ngân hàng ⟦NEG:provider_org|Vietcombank⟧.\n\nGHI CHU BO SUNG\nToi cam ket cac thong tin ke khai tren la trung thuc va chiu trach nhiem truoc phap luat. Mong quy cong ty xem xet, sap xep lich phong van som.\n\nNgày lập đơn: ⟦NEG:non_dob_date|20/09/2026⟧\nNgười làm đơn\n⟦PERSON|NGUYEN VAN VIET⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000171",
+      "persona_id": null,
+      "tagged_text": "common room pin mới là ⟦SECRET:pin|9237⟧ nha, weekly cleaning on ⟦NEG:non_dob_date|08/11/2026⟧.\nmã khách hàng ⟦NEG:ref_id|313046669⟧ ký từ ⟦NEG:non_dob_date|28/09/2023⟧, call ⟦NEG:hotline|18006131⟧ if needed nhé",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000175",
+      "persona_id": null,
+      "tagged_text": "Cho mình hỏi thủ tục đăng ký khai sinh tại ⟦NEG:place_name|Đà Nẵng⟧ cần giấy tờ gì và nộp ở đâu ạ? Hôm sinh hoạt tổ dân phố ⟦NEG:non_dob_date|20/01/2026⟧ có nhắc nộp trực tuyến, kèm biên lai ⟦NEG:provider_org|Vietcombank⟧ khoản đóng quỹ chung ⟦NEG:amount|25.600.000 VND⟧, mã giao dịch ⟦NEG:ref_id|022317580169⟧.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

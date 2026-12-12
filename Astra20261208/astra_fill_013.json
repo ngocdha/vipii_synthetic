@@ -1,0 +1,41 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000062",
+      "persona_id": "p-00076",
+      "tagged_text": "bồ ơi ngó hộ mk đoạn này với, mk lấy có hai dòng bên bảng khách ra chạy thử mà nó cứ báo dòng sau k đủ giá trị á. mk che bớt mấy số trc khi dán qua đây nha\ninsert into khach (c1,c2,c3,c4,c5,c6) values\n('⟦PERSON|phạm gia xuân⟧','⟦EMAIL|xuan.pg@anbinhphat.com.vn⟧','⟦NATIONAL_ID#a|079300****38⟧','⟦DATE_OF_BIRTH|2000-10-10⟧','⟦IP_ADDRESS|123.144.191.211⟧','⟦NEG:product_code|st979k⟧'),\n('⟦PERSON|lâm nhã uyên⟧','⟦NEG:placeholder|[chưa điền]⟧',null,'⟦DATE_OF_BIRTH|1998-04-23⟧','⟦IP_ADDRESS|10.26.47.103⟧');\nkhách sau chưa chọn gói nên mk bỏ ô cuối lun, tưởng nó tự lấy mặc định chứ nhỉ. giờ sửa ntn để vẫn thêm chung hai dòng đc z bồ",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "079300452038"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000064",
+      "persona_id": "p-01865",
+      "tagged_text": "Ban co the gui ban nhap sau cho Bo phan Lanh su:\n\nSubject: Lost passport during a business trip\n\nKinh gui Bo phan Lanh su,\n\nToi la ⟦PERSON|Truong Tuong Phuong⟧, ⟦JOB_TITLE|nhan vien thu mua⟧, hien dang di cong tac tai ⟦NEG:place_name|Bangkok⟧. So ho chieu cu cua toi la ⟦PASSPORT|C3775966⟧.\n\nOn ⟦NEG:non_dob_date|10/12/2026⟧, I showed my passport at a ⟦NEG:provider_org|DHL⟧ counter while sending a parcel. I believe I left it there. I gave the courier the waybill number ⟦NEG:ref_id|1108986021402554⟧ so they could check which counter handled the parcel.\n\nKinh nho Quy co quan huong dan toi thu tuc trinh bao mat ho chieu va cho biet toi can mang theo gi khi den lam viec. Xin vui long phan hoi qua thu nay hoac lien he voi toi theo so dien thoai ⟦PHONE|0395 469 545⟧.\n\nTran trong,\n⟦PERSON|Truong Tuong Phuong⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000066",
+      "persona_id": "p-00884",
+      "tagged_text": "phiếu ⟦NEG:ref_id|tk2026823825⟧ – hồ sơ đăng ký chạy xe bị treo\nem là ⟦PERSON|hoàng thanh hằng⟧, đang làm hồ sơ trên app ⟦NEG:provider_org|grab⟧ ạ. em bấm lưu xong thì app cứ đẩy về bước trước. ba dòng em nhập theo đúng thứ tự trên màn hình đây ạ:\n⟦DRIVER_LICENSE|141239381379⟧\n⟦LICENSE_PLATE|26c-138.06⟧\n⟦NATIONAL_ID|045195174692⟧\ncòn ở mục nhận tiền em nhập ⟦BANK_ACCOUNT|0487498642216⟧, lúc xem lại chỉ thấy đuôi ⟦BANK_ACCOUNT#a|2216⟧. nhờ bên mình check giúp phần nào đã lưu rồi với, em sợ nộp lại bị trùng hồ sơ. có gì nhắn em qua ⟦PHONE|0396115638⟧ hoặc ⟦EMAIL|hoang.hang.95@gmail.com⟧ nhé",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "0487498642216"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

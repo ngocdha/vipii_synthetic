@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000176",
+      "persona_id": "p-00233",
+      "tagged_text": "Phiếu ⟦NEG:ref_id|YC2026617556⟧ — Xin nghỉ ốm dài ngày\nEm là ⟦PERSON|Nguyễn Hà Thu Oanh⟧, vừa ⟦HEALTH|mổ cột sống⟧ ạ. Em gửi kèm file giấy ra viện, nhờ anh chị làm hồ sơ chế độ giúp em nhé.\nMã số bảo hiểm xã hội: ⟦SOCIAL_INSURANCE|5259858488⟧\nBốn số cuối thẻ bảo hiểm y tế: ⟦HEALTH_INSURANCE#a|8488⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "DN4525259858488"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000178",
+      "persona_id": "p-00578",
+      "tagged_text": "{\n  \"dịch vụ\": \"Thuê ô tô tự lái\",\n  \"mã đặt chỗ\": \"⟦NEG:product_code|SP3245518⟧\",\n  \"ngày nhận xe\": \"⟦NEG:non_dob_date|28/11/2026⟧\",\n  \"phí giữ chỗ\": \"⟦NEG:amount|380k⟧\",\n  \"hồ sơ đã nhận\": [\"⟦PERSON|trần thị mỹ⟧\", \"⟦DRIVER_LICENSE|741196172649⟧\", \"⟦NATIONAL_ID|074173648574⟧\", \"⟦PHONE|0833.467.408⟧\", \"⟦EMAIL|myttran1973@icloud.com⟧\", \"⟦USERNAME|bemy73⟧\"],\n  \"tin nhắn từ cửa hàng\": [\n    \"Để giữ xe theo giờ đã chọn, chị vui lòng gửi ảnh giấy phép lái xe, căn cước và số điện thoại liên hệ qua mục bổ sung hồ sơ trên ứng dụng.\",\n    \"Chị ⟦PERSON|Mỹ⟧ ơi, cửa hàng đã nhận đủ thông tin. Xe giao cho chị đậu ngay bên trái lối vào bãi, chị đối chiếu dãy này trước khi nhận chìa khóa nhé: ⟦LICENSE_PLATE|61-P3 411.16⟧.\"\n  ]\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000180",
+      "persona_id": "p-00137",
+      "tagged_text": "Mình trích được các mục sau từ phần hợp đồng dành cho người lao động. Dòng họ tên được giữ nguyên như trên bản quét:\n{\n  \"Ho ten\": \"⟦PERSON|La Van Giap⟧\",\n  \"Chức danh\": \"⟦JOB_TITLE|giao dịch viên ngân hàng⟧\",\n  \"Lương tháng\": \"⟦FINANCIAL_INFO|12.800.000 đồng⟧\",\n  \"MST\": \"⟦TAX_CODE|8012.598.195⟧\",\n  \"Mã BHXH\": \"⟦SOCIAL_INSURANCE|3655.304.693⟧\"\n}\nKhoản ⟦NEG:amount|221k⟧ nằm trên phiếu sao chụp ngày ⟦NEG:non_dob_date|10/02/2026⟧ kèm theo hợp đồng, nên mình không cộng khoản này vào lương. Dãy ⟦NEG:product_code|99C60108⟧ ở góc bìa là mã kho lưu bản giấy, không phải mã của người lao động.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

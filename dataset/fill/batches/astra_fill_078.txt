@@ -1,0 +1,145 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8580427372, 8628276318. TAX_CODE, company: 0122951531, 3582610800. CARD_NUMBER: 9704072381876357 (domestic), 4570738746913430 (Visa).
+
+### Item ac-fill-test-000258
+Card:
+{
+ "axis_card_id": "ac-fill-test-000258",
+ "fmt": "sms_zalo",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PASSPORT",
+  "DATE_OF_BIRTH",
+  "OLD_NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "place_name"
+ ],
+ "scenario": "Người dân nhắn Phòng Quản lý xuất nhập cảnh hỏi thủ tục cấp lại hộ chiếu, vì hộ chiếu cũ cấp năm 2016 còn ghi số CMND 9 số, gửi kèm số hộ chiếu cũ, số căn cước và ngày sinh"
+}
+Persona (use it exactly):
+{"persona_id": "p-01052", "name": "Đoàn Thị Thúy", "gender": "female", "birth_year": 1972, "birth_province_code": "052", "carrier": "mobifone", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000258",
+ "PASSPORT": "E32002137",
+ "DATE_OF_BIRTH": "1972-04-06",
+ "OLD_NATIONAL_ID": "258697062",
+ "notes": [
+  "The persona's part in this scene: the citizen renewing the passport.",
+  "Keep this message very brief (10-25 words), like a real quick chat or SMS."
+ ]
+}
+
+### Item ac-fill-test-000261
+Card:
+{
+ "axis_card_id": "ac-fill-test-000261",
+ "fmt": "json",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "OLD_NATIONAL_ID",
+  "SOCIAL_INSURANCE"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Phòng nhân sự rà hồ sơ người lao động lâu năm còn ghi số chứng minh nhân dân 9 số, cập nhật sang số căn cước và đối chiếu mã số BHXH"
+}
+Persona (use it exactly):
+{"persona_id": "p-00143", "name": "Trần Sỹ Hòa", "gender": "male", "birth_year": 1990, "birth_province_code": "001", "carrier": "mobifone", "bank": "BIDV"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000261",
+ "OLD_NATIONAL_ID": "171790591",
+ "SOCIAL_INSURANCE": "0167794844",
+ "LOOKALIKES": {
+  "non_dob_date": "25/05/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Dương Lệ",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1983-06-01",
+   "OLD_NATIONAL_ID": "315160413",
+   "SOCIAL_INSURANCE": "7948144702"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the long-serving employee.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000264
+Card:
+{
+ "axis_card_id": "ac-fill-test-000264",
+ "fmt": "email",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "LICENSE_PLATE"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Luật sư soạn đơn khiếu nại quyết định tạm giữ giấy phép lái xe cho thân chủ, nêu số giấy phép, biển số xe, số biên bản vi phạm và địa chỉ thân chủ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01143", "name": "Nguyễn Việt", "gender": "male", "birth_year": 1976, "birth_province_code": "001", "carrier": "vinaphone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000264",
+ "LICENSE_PLATE": "32H-284.91",
+ "ORG": {
+  "name": "Công ty Cổ phần Dược phẩm Tiến Thành Công",
+  "TAX_CODE": "0432490753",
+  "PHONE": "+842437054831",
+  "ADDRESS": "số 90 ngõ 66 Lê Văn Lương, phường Thanh Xuân, Hà Nội"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "27/11/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: the lawyer's client.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

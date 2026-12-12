@@ -1,0 +1,92 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-testood-000002",
+      "persona_id": "p-00268",
+      "tagged_text": "ma phieu: ⟦NEG:ref_id|yc2026620504⟧\nbo phan tiep nhan: ho tro boi thuong\ntieu de: de nghi doi chieu hai ban tuong trinh va cham\n\nkinh gui bo phan ho tro nghiep vu,\n\nbo phan tham dinh kinh de nghi he thong tong hop cac diem khac biet giua hai ban tuong trinh lien quan vu va cham tai khu vuc giap ranh ⟦NEG:place_name|binh duong⟧ va ⟦NEG:place_name|thanh pho ho chi minh⟧.\n\nthong tin ban tuong trinh mot:\nmuc 1: ⟦PERSON|tran mai chi⟧\nmuc 2: ⟦DRIVER_LICENSE|791165677810⟧/⟦LICENSE_PLATE|53-v3 725.63⟧\nmuc 3: ⟦EMAIL|tranmchi25@gmail.com⟧\nnoi dung: di chuyen dung lan duong, phanh gap do xe truoc re dot ngot.\n\nthong tin ban tuong trinh hai:\ntai xe thu hai chua bo sung du lieu ca nhan nhung khang dinh xe cua ⟦PERSON|tran mai chi⟧ lan lan khi vuot.\n\nde nghi ket qua tom tat hien thi chuoi doi soat theo gia tri mau ⟦DRIVER_LICENSE#a|790090012345⟧ (tuong ung muc 2). tran trong cam on.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "complete",
+          "disclosed": false,
+          "owner": "person",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-testood-000006",
+      "persona_id": null,
+      "tagged_text": "# Cấu hình lịch hẹn phòng khám (môi trường test)\nclinic_config:\n  phone: \"⟦NEG:placeholder|09xxxxxxxx⟧\" # Số điện thoại\n  email: \"⟦NEG:placeholder|{{email}}⟧\" # Email thông báo\n  order_ref: \"⟦NEG:ref_id|DH2026668049⟧\" # Mã lịch hẹn\n  invoice: \"⟦NEG:ref_id|0383190805⟧\" # Mã hóa đơn\n  voucher: \"⟦NEG:product_code|N3205156⟧\" # Mã đặt chỗ\n  otp: \"⟦SECRET:otp|195455⟧\" # Mã xác thực",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-testood-000009",
+      "persona_id": "p-00899",
+      "tagged_text": "[Bản scan - Trang 1/1]  Số: ⟦NEG:ref_id|TK2026852148⟧\nQuyết định  thôi việc  /  Termination Notice\nNV: ⟦PERSON|Đinh Thị Nguyệt⟧ | MST: ⟦NATIONAL_ID+TAX_CODE|001 184 950 069⟧\nBHXH: ⟦SOCIAL_INSURANCE|0158 014 314⟧\n---\nPlease complete handover today. Nhân sự sẽ trả sổ BHXH, chuyển hồ sơ ⟦POLITICAL_VIEW|Đảng viên⟧, and finalize final salary.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-testood-000015",
+      "persona_id": "p-01757",
+      "tagged_text": "{\n  \"k0\": \"⟦NEG:ref_id|DH2026861166⟧\",\n  \"k1\": \"⟦PERSON|Trần Văn An⟧\",\n  \"k2\": \"⟦USERNAME|antran_75⟧\",\n  \"k3\": \"⟦EMAIL|anvtran1975@yahoo.com⟧\",\n  \"k4a\": \"⟦PHONE#a|0353⟧\",\n  \"k4b\": \"⟦PHONE#a|616994⟧\",\n  \"k5\": \"⟦OTHER_ID|BH095817657⟧\",\n  \"k6\": \"⟦HEALTH_INSURANCE|DN4747413116013⟧\",\n  \"k7\": \"⟦ADDRESS|tổ 20, 40 Cách Mạng Tháng Tám, phường Định Hòa, thành phố Thủ Dầu Một, tỉnh Bình Dương⟧\",\n  \"k8\": \"⟦ADDRESS|tổ 20, 40 Cách Mạng Tháng Tám, phường Chánh Hiệp, TP. Hồ Chí Minh⟧\",\n  \"k9\": {\n    \"p1\": \"⟦PERSON|Phan Thị Hậu⟧\",\n    \"p2\": \"⟦HEALTH_INSURANCE|GD4747441620833⟧\",\n    \"p3\": \"⟦PHONE|0584095875⟧\"\n  },\n  \"k10\": \"Ông ⟦PERSON|An⟧ hiện đang đi công tác tại ⟦NEG:place_name|An Giang⟧ nên gửi phiếu yêu cầu hỏi về tình trạng gia hạn hợp đồng bảo hiểm sức khỏe cho vợ là bà ⟦PERSON|Phan Thị Hậu⟧. Đề nghị bộ phận chăm sóc kiểm tra lại hồ sơ và phản hồi sớm giúp gia đình, lưu ý cập nhật lại thông tin nơi cư trú mới theo sắp xếp hành chính.\"\n}",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84353616994"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-testood-000018",
+      "persona_id": "p-00215",
+      "tagged_text": "tieu de: mua bao hiem du lich\n\nchao ban oi, minh mua bao hiem cho trip ngay ⟦NEG:non_dob_date|03/10/2026⟧, mã đặt chỗ ⟦NEG:product_code|TB5542223⟧ nha:\n⟦PERSON|pham thi huong⟧\n⟦PASSPORT|p6110395⟧\n⟦PHONE|0832 212 943⟧\nđi cùng ⟦PERSON|le manh chinh⟧\n\nbạn check giúp mình cần thêm file gì nhé, cảm ơn ạ.\n⟦PERSON|huong⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-testood-000022",
+      "persona_id": null,
+      "tagged_text": "# Tệp cấu hình thời hạn xử lý tối đa các thủ tục hành chính\n# Phạm vi: Hệ thống một cửa điện tử\n# Ngày hiệu lực: ⟦NEG:non_dob_date|28/03/2026⟧\n# Mã văn bản cấu hình: ⟦NEG:ref_id|GD2026495113⟧\n---\n\"Danh mục thủ tục\":\n  - \"Mã thủ tục\": \"⟦NEG:product_code|SP909K⟧\"\n    \"Tên thủ tục\": \"Cấp bản sao trích lục hộ tịch trực tuyến\"\n    \"Số ngày làm việc\": 2 # Tính kể từ khi nhận đủ hồ sơ hợp lệ\n    \"Ghi chú\": \"Áp dụng cho hồ sơ nộp trực tuyến.\"\n\n  - \"Mã thủ tục\": \"⟦NEG:product_code|HC104B⟧\"\n    \"Tên thủ tục\": \"Chứng thực bản sao từ bản chính tại bộ phận một cửa\"\n    \"Số ngày làm việc\": 1 # Thời hạn xử lý tối đa theo quy định\n    \"Ghi chú\": \"Không tính ngày nghỉ cuối tuần và ngày lễ.\"\n\n\"Tham số kiểm thử biên lai\":\n  \"Mã yêu cầu\": \"⟦NEG:ref_id|0361311725⟧\" # Mã yêu cầu tiếp nhận mẫu\n  \"Mã giao dịch\": \"⟦NEG:ref_id|086213601470⟧\" # Mã giao dịch trên biên lai mẫu",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-testood-000026",
+      "persona_id": "p-01700",
+      "tagged_text": "# Cấu hình xuất danh sách truy cập kiểm toán nội bộ (ngân hàng)\n# Mã hồ sơ kiểm toán: ⟦NEG:ref_id|TK2026251250⟧\n---\n\"Thông số chung\":\n  \"Mã hội viên kiểm thử chung\": \"⟦NEG:ref_id|309154087⟧\" # Mã khách hàng kiểm thử, không gắn cá nhân\n  \"Người phê duyệt\": \"⟦NEG:placeholder|<họ tên người phê duyệt>⟧\"\n  \"Mức hiển thị số dư\": \"⟦NEG:placeholder|***⟧\"\n\n\"Danh sách truy cập trái thẩm quyền\":\n  - \"Họ và tên nhân viên\": \"⟦PERSON|Hà Văn Bình⟧\"\n    \"Hành vi phát hiện\": \"Tra cứu số dư tài khoản ngoài phạm vi phân công\"\n    \"Họ và tên khách hàng\": \"⟦PERSON|Võ Văn Toản⟧\"\n    \"Số tài khoản\": \"⟦BANK_ACCOUNT|1334469490⟧\"\n    \"Số tài khoản ẩn\": \"⟦BANK_ACCOUNT#a|1334***490⟧\"\n    \"Tên đăng nhập\": \"⟦USERNAME|toanpro011⟧\"\n    \"Địa chỉ IP\": \"⟦IP_ADDRESS|113.253.216.163⟧\"\n    \"Trạng thái xử lý\": \"Chờ giải trình và lập biên bản vi phạm quy trình nội bộ\"",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "1334469490"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-testood-000029",
+      "persona_id": "p-01338",
+      "tagged_text": "[Bản quét hồ sơ | Trang 1/1]\nGiấy khai đăng ký xe mô tô, xe gắn máy lần đầu\n---\n1. Thông tin chủ phương tiện:\nHọ tên: ⟦PERSON|Phạm Thị Xuyến⟧  |  GT: ⟦GENDER|Nữ⟧  |  SN: ⟦DATE_OF_BIRTH|14/05/1989⟧\nCCCD: ⟦NATIONAL_ID|086189314777⟧  |  Mã HS cư trú: ⟦OTHER_ID|CT318923505⟧\nĐ/c: ⟦ADDRESS|134 hẻm 50 Nguyễn Thông, phường 1, quận 3, TP. Hồ Chí Minh⟧\nMã kiểu loại xe: ⟦NEG:product_code|GOI076⟧\nSố hợp đồng mua bán: ⟦NEG:ref_id|062083576017⟧ (đại lý tại ⟦NEG:place_name|Đồng Nai⟧)\n\n---\n2. Phan kiem tra va cap bien so cua co quan chuc nang:\nDa doi chieu ban ca so khung, so may khop phieu kiem tra chat luong xuat xuong.\nCB kiem tra: ⟦PERSON|Nguyen Hoang Lam⟧\nKet qua: Ho so hop le, da bam cap BKS: ⟦LICENSE_PLATE|52M-844.43⟧ cho chu xe ⟦PERSON|Pham Thi Xuyen⟧, CCCD: ⟦NATIONAL_ID#a|086189***777⟧.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "086189314777"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

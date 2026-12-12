@@ -1,0 +1,153 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8528808784, 8584373696. TAX_CODE, company: 3667401147, 0454375232. CARD_NUMBER: 9704077818600668 (domestic), 4245017717292644 (Visa).
+
+### Item ac-fill-dev-000259
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000259",
+ "fmt": "email",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "PERSON",
+  "PHONE",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date"
+ ],
+ "scenario": "Học viên vừa thi sát hạch đạt hạng B nhắn trung tâm hỏi bao giờ nhận được giấy phép lái xe, kèm số giấy phép tra cứu được trên mạng, họ tên và ngày sinh"
+}
+Persona (use it exactly):
+{"persona_id": "p-01842", "name": "Ngô Văn Tuấn", "gender": "male", "birth_year": 1987, "birth_province_code": "001", "carrier": "mobifone", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000259",
+ "DRIVER_LICENSE": "010233779344",
+ "PHONE": "+84771891728",
+ "EMAIL": "vtuan.ngo@icloud.com",
+ "LOOKALIKES": {
+  "non_dob_date": "27/06/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: the learner who just passed the driving test."
+ ]
+}
+
+### Item ac-fill-dev-000295
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000295",
+ "fmt": "chat_turn",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "non_dob_date",
+  "amount"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID",
+  "PASSPORT"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI mẫu email xin nghỉ phép lịch sự, chỉ yêu cầu khung câu chữ với chỗ trống để tự điền"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "17/05/2026", "amount": "149k", "CONFUSABLES": [{"shape": "NATIONAL_ID", "kind": "ref_id", "value": "034300767439", "how": "as an order or contract number (mã đơn, số hợp đồng), written bare, never as anyone's own identifier"}, {"shape": "PASSPORT", "kind": "product_code", "value": "MX48799220", "how": "as a product, model or batch code (mã sản phẩm, mã lô), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-dev-000299
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000299",
+ "fmt": "sms_zalo",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "NATIONAL_ID",
+  "PHONE"
+ ],
+ "negatives_required": [
+  "hotline"
+ ],
+ "secrets_required": [
+  "otp",
+  "pin"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Cháu cài ứng dụng định danh điện tử cho ông, ông nhắn qua Zalo số định danh, số điện thoại, mã kích hoạt vừa nhận và mã passcode 6 số muốn đặt"
+}
+Persona (use it exactly):
+{"persona_id": "p-00561", "name": "Nguyễn Nam", "gender": "male", "birth_year": 1962, "birth_province_code": "093", "carrier": "mobifone", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000299",
+ "NATIONAL_ID": "093062986960",
+ "PHONE": "+84772691562",
+ "LOOKALIKES": {
+  "hotline": "1900952455"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "relative",
+   "name": "Nguyễn Thị Thương",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1993-10-26",
+   "NATIONAL_ID": "089193213122",
+   "PHONE": "+84344775944"
+  }
+ ],
+ "SECRETS": {
+  "otp": "755124",
+  "pin": "066058"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "087157778854",
+   "how": "as a record or application number on a service portal (mã hồ sơ, số biên nhận), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the grandfather setting up the app.",
+  "Keep this message very brief (10-25 words), like a real quick chat or SMS.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

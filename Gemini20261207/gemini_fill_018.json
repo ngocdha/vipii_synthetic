@@ -1,0 +1,68 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000053",
+      "persona_id": "p-00556",
+      "tagged_text": "{\n  \"loai_ho_so\": \"Kham suc khoe doi GPLX\",\n  \"don_vi\": \"⟦NEG:provider_org|Phong kham Da khoa An Khang⟧\",\n  \"ngay_kham\": \"⟦NEG:non_dob_date|21/11/2026⟧\",\n  \"le_phi_moi_ho_so\": \"⟦NEG:amount|303k⟧\",\n  \"ma_lo_sp\": \"⟦NEG:product_code|TB9817137⟧\",\n  \"ds_ho_so\": [\n    {\n      \"ho_ten\": \"⟦PERSON|Bui Cong Nam⟧\",\n      \"ns\": \"⟦DATE_OF_BIRTH|22/09/1988⟧\",\n      \"cccd\": \"⟦NATIONAL_ID|079088384040⟧\",\n      \"gplx\": \"⟦DRIVER_LICENSE|790213342407⟧\",\n      \"hom_thu\": \"⟦EMAIL|namcbui1988@gmail.com⟧\",\n      \"ten_tk\": \"⟦USERNAME|nam.bui62⟧\",\n      \"chieu_cao_cm\": 172,\n      \"can_nang_kg\": 68,\n      \"ket_qua_kham\": \"⟦HEALTH|Huyet ap 120/80 mmHg, tim phoi binh thuong, xet nghiem ma tuy am tinh⟧\",\n      \"ket_luan\": \"Du dieu kien lai xe hang B2\"\n    },\n    {\n      \"ho_ten\": \"⟦PERSON|Truong Chi Hoan⟧\",\n      \"ns\": \"⟦DATE_OF_BIRTH|01/02/1988⟧\",\n      \"cccd\": \"⟦NATIONAL_ID|022088914582⟧\",\n      \"gplx\": \"⟦DRIVER_LICENSE|220233522643⟧\",\n      \"hom_thu\": \"⟦EMAIL|hoantruong88@gmail.com⟧\",\n      \"ten_tk\": \"⟦USERNAME|hoanpro942⟧\",\n      \"chieu_cao_cm\": 169,\n      \"can_nang_kg\": 64,\n      \"ket_qua_kham\": \"⟦HEALTH|Can thi nhe 0.5 do, huyet ap 125/80 mmHg, xet nghiem ma tuy am tinh⟧\",\n      \"ket_luan\": \"Du dieu kien lai xe hang C\"\n    }\n  ],\n  \"ghi_chu\": \"Da doi chieu CCCD va GPLX ban goc tai quay tiep nhan, cap nhat ket qua len cong dich vu cong va gui thong bao qua hom thu cho tung nguoi.\"\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000056",
+      "persona_id": "p-00251",
+      "tagged_text": "Anh ⟦PERSON|Lực⟧ ơi, nhờ anh thanh toán hộ em đơn hàng ⟦NEG:amount|373.000đ⟧ trên trang nước ngoài với nha. Tên chủ thẻ là ⟦PERSON|Huỳnh Sương⟧, số thẻ ngân hàng ⟦CARD_NUMBER|9704157201141841⟧, ngày hết hạn ⟦SECRET:card_expiry|07/30⟧, mã bảo mật ⟦SECRET:cvv|197⟧. Ngân hàng vừa báo mã OTP ⟦SECRET:otp|822714⟧ đó anh nhập liền giúp em nhé!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000059",
+      "persona_id": "p-01439",
+      "tagged_text": "hi ⟦NEG:provider_org|sacombank⟧ pls lock my card asap, a fake agent offered voucher ⟦NEG:product_code|mx9080609⟧ and tricked me\nname ⟦PERSON|phạm hồng nương⟧, phone/card ⟦PHONE|0854.107.689⟧/⟦CARD_NUMBER|9704 0371 5670 1734⟧\ni gave exp ⟦SECRET:card_expiry|02/28⟧, cvv ⟦SECRET:cvv|471⟧ and otp ⟦SECRET:otp|135385⟧, pls dispute txn ⟦NEG:ref_id|tk2026343218⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000064",
+      "persona_id": "p-00541",
+      "tagged_text": "Mã hồ sơ,Họ và tên,Số điện thoại,Email,Mã số thuế,Ghi chú\n⟦NEG:ref_id|HS-2026-01⟧,⟦NEG:placeholder|<Họ và tên>⟧,⟦NEG:placeholder|09xxxxxxxx⟧,⟦NEG:placeholder|{{email}}⟧,⟦NATIONAL_ID+TAX_CODE|014 307 853 307⟧,Dữ liệu seed import hồ sơ văn phòng luật\n⟦NEG:ref_id|HS-2026-02⟧,⟦NEG:placeholder|<Ho va ten>⟧,⟦NEG:placeholder|[So dien thoai]⟧,⟦NEG:placeholder|[Email]⟧,⟦NEG:placeholder|[Ma so thue]⟧,Mau template kiem thu quan ly than chu SQL",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000067",
+      "persona_id": "p-01317",
+      "tagged_text": "BIỂU MẪU XÁC MINH DANH TÍNH NGƯỜI BÁN MỚI\nSàn thương mại điện tử: ⟦NEG:provider_org|Sendo⟧\nTrạng thái hồ sơ: Chờ duyệt kích hoạt gian hàng\n\nTHÔNG TIN CHỦ GIAN HÀNG\nHọ và tên: ⟦PERSON|NGUYỄN THÚY THƠ⟧\nMST cá nhân: ⟦TAX_CODE|8441128015⟧\nGiấy tờ tùy thân: Ảnh chụp CCCD hai mặt đã tải lên hệ thống\nDữ liệu sinh trắc: Đã gửi ⟦BIOMETRIC|video khuôn mặt⟧ trực tiếp trên ứng dụng để đối chiếu danh tính\n\nTHÔNG TIN THANH TOÁN VÀ XÁC THỰC\nNgân hàng nhận tiền: ⟦NEG:provider_org|OCB⟧\nSTK ngân hàng: ⟦BANK_ACCOUNT|7599226702759⟧\nTên chủ TK: ⟦PERSON|NGUYỄN THÚY THƠ⟧\nMã OTP xác nhận: ⟦SECRET:otp|539991⟧\n\nGhi chú hệ thống: Người bán đồng ý liên kết STK đuôi ⟦BANK_ACCOUNT#a|2759⟧ để nhận doanh thu bán hàng. Bộ phận kiểm duyệt sẽ phản hồi kết quả xác minh trong vòng hai ngày làm việc kể từ lúc nộp biểu mẫu.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "7599226702759"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000070",
+      "persona_id": "p-00197",
+      "tagged_text": "Chao ben minh a, em la ⟦PERSON|Pham Van Quang⟧, vua nhan duoc thong bao the tin dung quoc te Visa cua ngan hang ⟦NEG:provider_org|ACB⟧ bi tam khoa do phat sinh giao dich nuoc ngoai bat thuong. Em gui day du thong tin nho anh chi kiem tra giup em nha: so the tin dung ⟦CARD_NUMBER|4124.0614.8978.0291⟧, ngay het han ⟦SECRET:card_expiry|02/30⟧. Trong tin nhan canh bao co ghi ma giao dich ⟦NEG:ref_id|038055012293⟧ va nhat ky he thong bao phat sinh tu dia chi IP ⟦IP_ADDRESS|42.104.216.176⟧, luc do em con nhan them ma xac thuc OTP ⟦SECRET:otp|90976557⟧ nua ma em khong he mua sam o nuoc ngoai dau a. Em co goi tong dai ⟦NEG:hotline|1800973525⟧ nhung may ban qua nen nhan qua day luon, nho ben minh giu khoa the va ho tro tra soat som giup em nhe.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000073",
+      "persona_id": "p-01111",
+      "tagged_text": "Ban ke khai tai san chung trong vu viec ly hon\n\nMa GD doi chieu: ⟦NEG:ref_id|GD2026418428⟧\n\n1. Thong tin hai ben ke khai\n- Ben thu nhat: ong ⟦PERSON|Phan Van Hao⟧\n- Ben thu hai: ba ⟦PERSON|Ho Tuyet Trang⟧\n\n2. Danh muc tai san chung bang tien va TK ngan hang\n- Tai ngan hang ⟦NEG:provider_org|Sacombank⟧, dung ten ong ⟦PERSON|Phan Van Hao⟧: STK/the TD Mastercard ⟦BANK_ACCOUNT|7050-4292-9211⟧/⟦CARD_NUMBER|2694-4209-5861-8586⟧.\n- Tai ngan hang ⟦NEG:provider_org|Techcombank⟧, dung ten ba ⟦PERSON|Ho Tuyet Trang⟧: mot so tiet kiem ky han mot nam ban giay, so so va sao ke se nop kem theo ho so goc tai toa an.\n\n3. Xac nhan gia tri quy doi\nHai ben cung thong nhat tong gia tri tai san chung gom tien gui trong STK, so tiet kiem va han muc su dung the neu tren la ⟦FINANCIAL_INFO|850 trieu dong⟧. Ban ke khai nay duoc lap thanh hai ban co gia tri nhu nhau de nop cho toa an nhan dan xem xet giai quyet theo quy dinh phap luat.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000076",
+      "persona_id": "p-01688",
+      "tagged_text": "tiêu đề ticket: bổ sung thông tin bảo hiểm làm thủ tục cấp cứu\nphân loại: tiếp nhận cấp cứu\nngày gửi: ⟦NEG:non_dob_date|11/10/2026⟧\ntrạng thái: đang chờ xử lý\n\nkính gửi bộ phận tiếp nhận phòng cấp cứu,\n\ntôi thay mặt gia đình tạo ticket này nhằm bổ sung hồ sơ nhập viện cho người nhà vừa gặp tai nạn giao thông tại ⟦NEG:place_name|thành phố hồ chí minh⟧ và mới được đưa vào bệnh viện. gia đình xin cung cấp trước mã thẻ bảo hiểm y tế là ⟦HEALTH_INSURANCE|dn4797924744722⟧ để quý bệnh viện check quyền lợi và update lên hệ thống.\n\ndo sự việc đột ngột nên giấy tờ ghi ngày sinh và biển số chiếc xe máy hiện đang bị cơ quan công an tạm giữ, gia đình chưa kịp gửi file ảnh và sẽ bổ sung trực tiếp tại quầy. trân trọng cảm ơn quý bộ phận hỗ trợ.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

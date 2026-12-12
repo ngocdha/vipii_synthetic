@@ -1,0 +1,64 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-test-000421",
+    "persona_id": "p-01849",
+    "tagged_text": "Khách: Máy ⟦NEG:product_code|MX311K⟧ trả góp sao bị từ chối vậy em?\nCửa hàng: Chị ⟦PERSON|Lài⟧ ơi, bên tài chính báo số chứng minh cũ không khớp căn cước. Trên phiếu ⟦NEG:ref_id|294502188⟧ đang ghi ⟦OLD_NATIONAL_ID|248187651⟧. Chị bổ sung giấy phép lái xe nhé.\nKhách: Được, tôi nhắn luôn đây: ⟦DRIVER_LICENSE|421147428185⟧. Cần thì gọi ⟦PHONE|+84 998 452 633⟧.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000424",
+    "persona_id": "p-00424",
+    "tagged_text": "Em oi, anh ⟦PERSON|Son⟧ day. Anh dang ky thanh toan cuoc tra sau tu dong bang the ⟦NEG:provider_org|TPBank⟧ tren ung dung ⟦NEG:provider_org|MobiFone⟧ ma cu bao loi. SDT/so the: ⟦PHONE|0781.409.982⟧/⟦CARD_NUMBER|2671 5369 7149 4759⟧, ten tren the ⟦PERSON|Nguyen Van Son⟧, CVV ⟦SECRET:cvv|462⟧, ngay het han voi ma OTP anh nhap dung roi. Xem giup anh nha.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000436",
+    "persona_id": "p-00234",
+    "tagged_text": "Chị ⟦PERSON|Thảo⟧ ơi e ⟦PERSON|Dũng⟧ nè, ⟦PERSON|Nguyễn Viết Quốc Dũng⟧ sn ⟦DATE_OF_BIRTH|1999⟧, mã nv e hồi đó là ⟦OTHER_ID|KT-02718⟧, lm ⟦JOB_TITLE|thủ kho⟧ bên mk á. E nghỉ từ ⟦NEG:non_dob_date|14/02/2026⟧ r mà sổ bhxh vẫn chưa chốt, chị check giúp e vs nha, e cần gấp để nộp hồ sơ trợ cấp thất nghiệp, sắp tới deadline r huhu. Ma bhxh cua e ne (h la so dinh danh lun do chi): ⟦NATIONAL_ID+SOCIAL_INSURANCE|052.099.754.882⟧. Tien tam ung ⟦NEG:amount|37.200.000 VND⟧ e ck tra lai cty r nha, k thieu j het. Co j chi nhan qua mail e nha ⟦EMAIL|nguyenvqdung48@gmail.com⟧, mail cty e hok vo dc nua. Tien phep nam con lai thi ck vo stk ⟦NEG:provider_org|VIB⟧ e ne ⟦BANK_ACCOUNT|619.536.078⟧, chu tk ⟦PERSON|Nguyen Viet Quoc Dung⟧. E cảm ơn chị nhìu ạ",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000438",
+    "persona_id": "p-00949",
+    "tagged_text": "yeu cau #⟦NEG:ref_id|ctsv-30582⟧ | nguoi gui: ⟦PERSON#a|nguyen g. m. han⟧ (⟦OTHER_ID#b|195***68⟧)\nkinh gui phong ctsv: ⟦PERSON|nguyen gia mai han⟧, ⟦OTHER_ID|19528568⟧, ⟦DATE_OF_BIRTH|17/09/2005⟧, ⟦HEALTH_INSURANCE|sv4797989454914⟧. em da tham gia bao hiem y te ho gia dinh, kinh de nghi mien mua tai truong (anh dinh kem, duoi ⟦HEALTH_INSURANCE#c|4914⟧). hoc phi ⟦NEG:amount|26.800.000 vnd⟧ da nop du. tran trong.",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": null},
+      {"ref": "b", "form": "masked", "disclosed": true, "owner": "person", "normalized": "19528568"},
+      {"ref": "c", "form": "partial", "disclosed": true, "owner": "person", "normalized": "SV4797989454914"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000441",
+    "persona_id": "p-00170",
+    "tagged_text": "⟦PERSON|chính⟧ ơi ba soạn giấy ủy quyền rồi nha, con đi nhận bhxh một lần giùm ba\nGhi đúng vầy nè: ⟦PERSON|Ngô Văn Kiên⟧ ⟦SOCIAL_INSURANCE|8091 419 788⟧, ủy quyền cho ⟦PERSON|ngô hoàng chính⟧ ⟦SOCIAL_INSURANCE|8086 851 627⟧\nCăn cước hai cha con với tài khoản ba gửi sau. Mã hồ sơ ⟦NEG:ref_id|HD2026880086⟧ nha",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000444",
+    "persona_id": "p-00730",
+    "tagged_text": "Mình giải thích mã thẻ BHYT ⟦HEALTH_INSURANCE|GD4010121337675⟧ của mẹ bạn như sau:\n\n- Hai chữ cái đầu cho biết mẹ bạn tham gia theo nhóm hộ gia đình.\n- Chữ số kế tiếp là mức hưởng: quỹ chi trả 80% chi phí khám chữa bệnh đúng tuyến, mẹ bạn cùng chi trả 20%.\n- Hai chữ số tiếp theo là mã tỉnh nơi phát hành thẻ, ở đây là ⟦NEG:place_name|Hà Nội⟧.\n- Mười số cuối là mã số BHXH của mẹ.\n\nLưu ý: nếu một lần khám có chi phí thấp hơn 15% mức lương cơ sở, ví dụ ⟦NEG:amount|322.000đ⟧, thì quỹ thanh toán 100%. Mẹ bạn nên khám đúng nơi đăng ký ban đầu ghi trên thẻ để được hưởng đủ.\n\nCòn dãy ⟦NEG:ref_id|0897743993⟧ bạn dán kèm là mã khách hàng in trên biên lai thu tiền của đại lý, không phải thông tin trên thẻ nên không ảnh hưởng đến mức hưởng.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000450",
+    "persona_id": null,
+    "tagged_text": "⟦NEG:non_dob_date|13/08/2023⟧ 21:14:07.412 [INFO] cong-thanh-toan: Khởi tạo giao dịch, mã đơn hàng ⟦NEG:ref_id|0997923212⟧, mã tham chiếu ⟦NEG:ref_id|TK2026376444⟧\n⟦NEG:non_dob_date|13/08/2023⟧ 21:14:07.630 [DEBUG] cong-thanh-toan: Gửi yêu cầu xác thực tới dịch vụ ngân hàng, ma_otp=⟦SECRET:otp|241474⟧, khach_hang=⟦NEG:placeholder|[ĐÃ ẨN]⟧\n⟦NEG:non_dob_date|13/08/2023⟧ 21:14:37.655 [ERROR] cong-thanh-toan: Hết thời gian chờ (timeout 30000 ms) khi gọi dịch vụ ngân hàng, mã lỗi PG-504\n⟦NEG:non_dob_date|13/08/2023⟧ 21:14:37.702 [WARN] cong-thanh-toan: Thử lại lần 1/3 cho mã đơn hàng ⟦NEG:ref_id|0997923212⟧\n⟦NEG:non_dob_date|13/08/2023⟧ 21:15:07.731 [ERROR] cong-thanh-toan: Hết thời gian chờ lần 2, mã lỗi PG-504, mã tham chiếu ⟦NEG:ref_id|TK2026376444⟧\n⟦NEG:non_dob_date|13/08/2023⟧ 21:15:07.790 [INFO] cong-thanh-toan: Chuyển giao dịch sang trạng thái chờ đối soát, không ghi nhận dữ liệu người dùng",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-test-000453",
+    "persona_id": "p-00461",
+    "tagged_text": "[yêu cầu ⟦NEG:ref_id|dh2026215869⟧]\nchú ⟦PERSON|trọng⟧ đây cháu ơi. chú đăng ký gian hàng bằng chứng minh cũ, số chú nè ⟦OLD_NATIONAL_ID|232.881.089⟧, mà bên cháu báo hết hiệu lực. chú chụp căn cước mới gửi rồi, đuôi ⟦NATIONAL_ID#a|1130⟧ đó. phí chuyển rồi, mã giao dịch ⟦NEG:ref_id|048216085516⟧. địa chỉ kinh doanh vẫn như cũ nha.",
+    "attrs": [
+      {"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "052068681130"}
+    ],
+    "persona": null
+  }
+]}

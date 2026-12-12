@@ -1,0 +1,152 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8528413458, 8268481125. TAX_CODE, company: 0296406326, 4012199972. CARD_NUMBER: 9704419335437796 (domestic), 4325852634396844 (Visa).
+
+### Item ac-fill-test-000357
+Card:
+{
+ "axis_card_id": "ac-fill-test-000357",
+ "fmt": "json",
+ "domain": "realestate_utilities",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "both",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PASSPORT",
+  "EMAIL",
+  "ADDRESS",
+  "DATE_OF_BIRTH",
+  "NATIONALITY"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "place_name"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Người nước ngoài thuê căn hộ cần khai báo lưu trú; chủ nhà nhập hộ chiếu, quốc tịch, ngày sinh, thời hạn visa và địa chỉ căn hộ vào hệ thống của công an"
+}
+Persona (use it exactly):
+{"persona_id": "p-00023", "name": "Lachlan Harris", "gender": "male", "nationality": "Úc", "birth_year": 1983, "carrier": "mobifone", "bank": "ACB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000357",
+ "PASSPORT": "RT2658534",
+ "EMAIL": "lachlan.harris83@gmail.com",
+ "ADDRESS": {
+  "pre_2025": "số 83 ngách 48/22 phố Láng Hạ, phường Kim Mã, quận Ba Đình, Hà Nội",
+  "post_2025": "số 83 ngách 48/22 phố Láng Hạ, phường Ba Đình, Hà Nội"
+ },
+ "DATE_OF_BIRTH": "1983-10-18",
+ "NATIONALITY": "Úc",
+ "LOOKALIKES": {
+  "ref_id": "YC2026070658"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Văn Tín",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1958-02-15",
+   "PASSPORT": "E20946980",
+   "EMAIL": "tinnguyen58@gmail.com",
+   "ADDRESS": "81 Lê Duẩn, phường Minh Xuân, tỉnh Tuyên Quang"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "DATE_OF_BIRTH",
+   "kind": "non_dob_date",
+   "value": "22/12/2020",
+   "how": "as the issue date (ngày cấp) of the PASSPORT document, right after its number"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: foreign tenant.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000360
+Card:
+{
+ "axis_card_id": "ac-fill-test-000360",
+ "fmt": "log",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "english",
+ "code_switch": "english_carrier",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date",
+  "product_code"
+ ],
+ "confusables_required": [
+  "LICENSE_PLATE",
+  "PHONE"
+ ],
+ "scenario": "Log hệ thống chấm công báo máy chủ khởi động lại, đồng bộ trễ mười phút, không chứa mã nhân viên hay dữ liệu sinh trắc"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "YC2026166689", "non_dob_date": "06/02/2026", "product_code": "MX106N", "CONFUSABLES": [{"shape": "LICENSE_PLATE", "kind": "product_code", "value": "80X4278", "how": "as a product SKU (mã hàng), written bare, never as anyone's own identifier"}, {"shape": "PHONE", "kind": "ref_id", "value": "0917248743", "how": "as a customer or contract number (mã khách hàng, số hợp đồng), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000363
+Card:
+{
+ "axis_card_id": "ac-fill-test-000363",
+ "fmt": "support_ticket",
+ "domain": "gov",
+ "register": "chat",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "PASSPORT"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Người dân làm giấy phép lái xe quốc tế để sang nước ngoài, khai số giấy phép lái xe trong nước, số hộ chiếu, họ tên và ngày sinh"
+}
+Persona (use it exactly):
+{"persona_id": "p-00748", "name": "Lê Viết Đăng", "gender": "male", "birth_year": 1967, "birth_province_code": "075", "carrier": "viettel", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000363",
+ "DRIVER_LICENSE": "750267987415",
+ "PASSPORT": "B8900056",
+ "LOOKALIKES": {
+  "non_dob_date": "25/11/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: the citizen applying for an international driving permit."
+ ]
+}

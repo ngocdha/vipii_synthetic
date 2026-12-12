@@ -1,0 +1,75 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000183",
+      "persona_id": "p-00021",
+      "tagged_text": "{\n  \"ma_tiep_nhan\": \"⟦NEG:ref_id|tk2026088326⟧\",\n  \"nghiep_vu\": \"chu nha khai bao luu tru nguoi nuoc ngoai thue can ho gui cong an phuong\",\n  \"muc_1\": \"⟦PERSON|pierre moreau⟧\",\n  \"muc_2\": \"⟦PASSPORT|25zf34226⟧\",\n  \"muc_3\": \"⟦NATIONALITY|phap⟧\",\n  \"muc_4\": \"⟦ADDRESS|kiet 213, 147 ha huy tap, phuong thanh khe, tp. da nang⟧\",\n  \"muc_5\": \"⟦PERSON|tran dieu dao⟧\",\n  \"han_thi_thuc\": \"⟦NEG:non_dob_date|30/11/2026⟧\"\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000188",
+      "persona_id": "p-01373",
+      "tagged_text": "Mã ticket: ⟦NEG:ref_id|CS-2026-4189⟧\nTiêu đề: Ký gửi cho thuê villa tại ⟦NEG:place_name|Phú Quốc⟧\n\nChào bộ phận hỗ trợ,\n\nTôi là ⟦PERSON|Nguyễn Văn Phú⟧, tạo ticket theo hướng dẫn của bạn ⟦PERSON|Trần Minh Quân⟧ để ký gửi căn villa ở ⟦NEG:place_name|Phú Quốc⟧ cho khách nước ngoài thuê. Do ở ngoài ⟦NEG:place_name|Hà Nội⟧ nên tôi khoong tiện trực tiếp đón khách.\n\nThông tin chủ sở hữu để bên mình check và lên file hợp đồng:\n- Họ tên: ⟦PERSON|Nguyễn Văn Phú⟧\n- CCCD: ⟦NATIONAL_ID|001090718541⟧\n- MST: ⟦TAX_CODE|8305859915⟧\n- SĐT: ⟦PHONE|+84 340 961 745⟧\n- Email: ⟦EMAIL|vphu.nguyen@yahoo.com.vn⟧\n- Đ/c: ⟦ADDRESS|số 19 ngõ 81 Tạ Quang Bửu, phường Bạch Mai, Hà Nội⟧\n\nSTK nhận tiền tại ⟦NEG:provider_org|VPBank⟧ tôi sẽ gửi sau khi chốt hợp đồng. Mức phí quản lý trọn gói ⟦NEG:amount|39.200.000 VND⟧ đã gồm phí đăng booking chưa? Mong sớm dduowcj phản hồi.\n\nTrân trọng,\n⟦PERSON|Phú⟧",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000191",
+      "persona_id": "p-01005",
+      "tagged_text": "Cháu ơi, chú gửi thông tin làm hồ sơ bên Sở Giao thông trên cổng dịch vụ công để tháng sau sang ⟦NEG:place_name|Đức⟧ nhé: ⟦PERSON|Phạm Văn Tài⟧, ⟦DATE_OF_BIRTH|01/08/1963⟧, ⟦DRIVER_LICENSE|0102 0218 3147⟧/⟦PASSPORT|B1924685⟧. Thiếu giấy tờ gì cháu nhắn lại chú bổ sung luôn nha!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000194",
+      "persona_id": "p-01529",
+      "tagged_text": "Ad ơi, help me please! Em đang đi công tác ở ⟦NEG:place_name|Quy Nhơn⟧, nãy ghé cây ATM ⟦NEG:provider_org|BIDV⟧ rút tiền mặt để thanh toán cho mã đơn hàng ⟦NEG:ref_id|0811398016⟧ mà tự dưng the machine just swallowed my card luôn á. I tried calling the hotline ⟦NEG:hotline|19009746⟧ three times rồi mà line cứ bận hoài, so I have to text here for urgent support. Thẻ ATM bị nuốt của em là ⟦CARD_NUMBER|9704.1822.0265.4261⟧ nha. Weird thing is, hôm qua em mới đổi sang mã PIN mới là ⟦SECRET:pin|0047⟧ và hôm nay em nhập đúng y chang, I didn't enter the wrong code at all, thế mà màn hình đứng im rồi giữ luôn thẻ không trả. Hiện tại SĐT chính của em đang hết pin sập nguồn nên lát nữa em nhắn lại sau nhé. Could you temporarily lock the card first so nobody can touch my account? Nếu mai em mang CCCD ra chi nhánh ở ⟦NEG:place_name|Quy Nhơn⟧ thì có lấy lại được thẻ luôn không ạ? Thanks ad nhiều nha!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000200",
+      "persona_id": null,
+      "tagged_text": "service: fx rate lookup api\nrequest id: ⟦NEG:ref_id|yc2026265387⟧\nportal application no: ⟦NEG:ref_id|014223775876⟧\ninvoice no: ⟦NEG:ref_id|0947480903⟧\nquote amount: ⟦NEG:amount|1.900.000 vnd⟧\ntimestamp: ⟦NEG:non_dob_date|2026-11-18 14:22:09⟧\nerror code: err_504_timeout\napi key: ⟦SECRET:api_key|dpk_gql1cYfvEr4FYmlplVWj6zDipNbGht5i⟧\nuser field: ⟦NEG:placeholder|{{customer_id}}⟧\nnote: no personal data captured",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000203",
+      "persona_id": "p-01953",
+      "tagged_text": "Người dân: Anh ơi cho em hỏi chút ạ, hộ chiếu cũ đến ngày ⟦NEG:non_dob_date|04/11/2026⟧ là hết hạn rồi, giờ cấp đổi mới thì làm sao anh nhỉ?\n\nCán bộ: Chào chị, em là ⟦PERSON|Đỗ Quang Huy⟧ bên bộ phận tiếp nhận. Chị nhắn họ và tên, ngày sinh, số hộ chiếu cũ, số căn cước công dân và số điện thoại để em kiểm tra hệ thống nhé.\n\nNgười dân: Dạ họ và tên em là ⟦PERSON|Nguyễn Thị Loan⟧, ngày sinh ⟦DATE_OF_BIRTH|18/04/1990⟧, số hộ chiếu ⟦PASSPORT|P6753155⟧, số căn cước công dân ⟦NATIONAL_ID|046190926776⟧, số điện thoại ⟦PHONE|+84 377 366 565⟧ ạ. Em làm ở ⟦ORGANIZATION|Công ty TNHH Dệt May Sông Hương⟧ khá bận nên nộp trực tuyến được không anh?\n\nCán bộ: Em kiểm tra xong hồ sơ chị ⟦PERSON|Loan⟧ rồi nha, dữ liệu khớp hết nên chị nộp trực tuyến trên cổng dịch vụ công được ạ.\n\nNgười dân: May quá, nãy dịch vụ ngoài báo phí ⟦NEG:amount|599k⟧ làm em giật mình. Em cảm ơn anh ⟦PERSON|Huy⟧ nhiều nha!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000206",
+      "persona_id": null,
+      "tagged_text": "Duoi day la phan giai dap chung ve dieu kien va thu tuc mo the tin dung ca nhan:\n\nHoi: Dieu kien ve do tuoi va han muc mo the tin dung duoc quy dinh nhu the nao?\nDap: Theo quy dinh ban hanh ngay ⟦NEG:non_dob_date|04/08/2019⟧ va huong dan hien hanh, nguoi dang ky phai tu 18 tuoi tro len, co nang luc hanh vi dan su day du va thu nhap on dinh. Han muc the duoc cap dua tren ket qua tham dinh kha nang tra no cua ngan hang.\n\nHoi: Ho so can chuan bi nhung giay to nao va muc phi thuong nien ra sao?\nDap: Khach hang can chuan bi can cuoc cong dan con hieu luc, bang luong hoac sao ke tai khoan va dien thong tin theo so phieu ⟦NEG:ref_id|223724165⟧. Voi goi the ma ⟦NEG:product_code|SP630-A⟧, phi thuong nien ap dung la ⟦NEG:amount|514.000 dong⟧ moi nam.\n\nHoi: Can lien he kenh nao khi can giai dap them?\nDap: Quy khach vui long goi tong dai ho tro ⟦NEG:hotline|1900691973⟧ trong gio hanh chinh de duoc tu van cu the.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000208",
+      "persona_id": "p-01891",
+      "tagged_text": "[⟦NEG:non_dob_date|15/10/2026 09:14:22⟧] Hệ_thống ⟦NEG:provider_org|MobiFone⟧: đăng_ký_thanh_toán_tự_động loại=TB_trả_sau KH=\"⟦PERSON|Trần Thị Ly⟧\" IP=⟦IP_ADDRESS|113.15.93.77⟧ Thẻ_TD=⟦CARD_NUMBER|5167.4799.8810.7086⟧ HSD=⟦SECRET:card_expiry|11/28⟧ CVV=⟦SECRET:cvv|859⟧ cước=⟦NEG:amount|79.000đ⟧\n[⟦NEG:non_dob_date|15/10/2026 09:14:25⟧] Hệ_thống ⟦NEG:provider_org|MobiFone⟧: tách_mã_thẻ đầu_TD=⟦CARD_NUMBER#a|5167.4799⟧ sau_TD=⟦CARD_NUMBER#a|8810.7086⟧ kênh=ứng_dụng\n[⟦NEG:non_dob_date|15/10/2026 09:14:48⟧] Hệ_thống ⟦NEG:provider_org|MobiFone⟧: xác_nhận_OTP đuôi_TD=⟦CARD_NUMBER#b|7086⟧ OTP=⟦SECRET:otp|49908605⟧ mã_tra_cứu_hóa_đơn=⟦NEG:ref_id|6270396592676553⟧ KQ=thành_công",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "5167479988107086"
+        },
+        {
+          "ref": "b",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "5167479988107086"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

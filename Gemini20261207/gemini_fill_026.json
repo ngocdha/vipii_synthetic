@@ -1,0 +1,76 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000259",
+      "persona_id": "p-00981",
+      "tagged_text": "mã yêu cầu: ⟦NEG:ref_id|yc2026527110⟧\nnơi tiếp nhận: ⟦NEG:provider_org|bệnh viện đa khoa bình dương⟧\ntieu de: xin sao luc ho so benh an cua me\n\ndạ chào anh chị bên ⟦NEG:provider_org|bệnh viện đa khoa bình dương⟧ ạ, em là ⟦PERSON|phạm thùy thanh⟧, số điện thoại của em là ⟦PHONE|+84 393 993 306⟧. em nhờ bệnh viện hỗ trợ sao lục hồ sơ bệnh án của mẹ em là bà ⟦PERSON|trần thị yến⟧ mới mất để gia đình làm thủ tục bảo hiểm nhân thọ ạ.\n\nsố căn cước công dân của em là ⟦NATIONAL_ID#a|074190***002⟧ (em che bớt trên phiếu), còn số thẻ bảo hiểm y tế của mẹ là ⟦HEALTH_INSURANCE|ht3747436784424⟧ ạ. em đã đính kèm ảnh giấy tờ tùy thân hai mẹ con ở bên dưới rồi nha.\n\nhom truoc em nop thu tren cong dich vu ma chua thay bao gi, ma ho so la ⟦NEG:ref_id|094098854828⟧. nho anh chi xem giup con thieu gi khong voi hen lich len nhan nhe, em cam on nhieu a.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "074190365002"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000262",
+      "persona_id": null,
+      "tagged_text": "Mn ơi ⟦NEG:provider_org|Văn phòng Luật Pháp Việt⟧ nghỉ lễ từ ⟦NEG:non_dob_date|27/10/2026⟧ r nha, tạm ngưng nhận hs bảo trì cổng tra cứu nên ko xem đc j đâu nè. Ai giữ mã đặt chỗ như ⟦NEG:product_code|LH66366418⟧ hay số phiếu ⟦NEG:ref_id|269181406⟧ thì qua lễ làm típ lun, gấp thì gọi ⟦NEG:hotline|1900601431⟧ để bít thêm nha",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000265",
+      "persona_id": null,
+      "tagged_text": "buu cuc ⟦NEG:provider_org|ghtk⟧ ⟦NEG:place_name|ha noi⟧ nghi le ⟦NEG:non_dob_date|07/01/2026⟧ hok nhan kien dc nha\nma van don ⟦NEG:ref_id|0348668274⟧ so ho so ⟦NEG:ref_id|261381321⟧ goi ⟦NEG:hotline|19003130⟧ ne",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000267",
+      "persona_id": null,
+      "tagged_text": "Thông báo nội bộ: Cập nhật mật khẩu wifi khách và mã PIN máy in chung\nNgày thông báo: ⟦NEG:non_dob_date|17/12/2026⟧\n\nGửi các phòng ban,\n\nĐể tiện cho công việc chung và đảm bảo an toàn mạng, bộ phận Hành chính - Nhân sự gửi thông tin sử dụng mới áp dụng từ đầu tháng tới:\n\n1. Mạng wifi dành cho khách ở khu vực lễ tân và phòng họp:\n- Mật khẩu mới: ⟦SECRET:password|free_249489⟧\n- Anh chị lưu ý không chia sẻ mật khẩu wifi nội bộ cho khách.\n\n2. Máy in chung mã ⟦NEG:product_code|KM132⟧ đặt tại hành lang tầng 4:\n- Mã PIN in ấn: ⟦SECRET:pin|1830⟧\n- Máy vừa được bảo trì theo số hợp đồng ⟦NEG:ref_id|046225074090⟧ và mã yêu cầu ⟦NEG:ref_id|0867856091⟧.\n\nKhi gửi file in số lượng lớn hoặc cần nhóm kỹ thuật support setup lại, mọi người điền đúng mục ⟦NEG:placeholder|<tên phòng ban>⟧ trên phiếu đề nghị.\n\nCảm ơn các phòng ban đã phối hợp.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000270",
+      "persona_id": null,
+      "tagged_text": "Mọi người ơi, mình tóm tắt nhanh quy chế xét học bổng khuyến khích học tập của ⟦NEG:provider_org|Đại học Bách khoa Hà Nội⟧ theo bản quy định công tác sinh viên ⟦NEG:non_dob_date|10/11/2019⟧ nha. Basically, to qualify for the merit scholarship, students need a high GPA with zero failed credits, plus conduct scores at least in the good tier.\nPhan tinh diem ren luyen chia thanh 5 nhom tieu chi, tu y thuc hoc tap den hoat dong ngoai khoa nen ai di CLB nhieu se keo diem len rat nhanh a. For the payout, the policy lists a base rate from ⟦NEG:amount|646k⟧ per credit depending on the tier.\nNhớ nộp minh chứng hoạt động trên cổng trước ⟦NEG:non_dob_date|03/06/2026⟧ nhé, trễ là khóa luôn đó. If anyone sends a review request, save the mã yêu cầu like ⟦NEG:ref_id|0780980942⟧ to track it, or call the hotline ⟦NEG:hotline|18002512⟧ nha!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000273",
+      "persona_id": "p-01650",
+      "tagged_text": "nhân viên: hồ sơ trả góp mã ⟦NEG:product_code|mx921⟧ của anh ⟦PERSON|ngô văn hào⟧ bị bên tài chính từ chối vì ⟦OLD_NATIONAL_ID#a|205***569⟧ không khớp. anh gửi bản thay thế để bổ sung.\nkhách: ⟦DRIVER_LICENSE|010252790321⟧\nnhân viên: anh nhắn thêm để cửa hàng báo khi có kết quả.\nkhách: ⟦PHONE|+84 847 577 799⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "205742569"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000279",
+      "persona_id": "p-01209",
+      "tagged_text": "Kính gửi chị ⟦PERSON|Nguyễn Phương Diệu Sen⟧,\n\nDưới đây là phần giải thích theo thông tin chị vừa gửi đối với trường hợp của bà ⟦PERSON|Trần Thị Mỹ⟧ (⟦HEALTH_INSURANCE|DN4797972385365⟧).\n\nThứ nhất, hai chữ cái đầu dãy xác định đối tượng tham gia thuộc nhóm người lao động tại doanh nghiệp. Chữ số đứng kế tiếp thể hiện mức quyền lợi thanh toán tám mươi phần trăm chi phí khám chữa bệnh khi đi đúng tuyến đăng ký ban đầu tại địa bàn ⟦NEG:place_name|Thành phố Hồ Chí Minh⟧.\n\nThứ hai, người đi khám sẽ đồng chi trả hai mươi phần trăm còn lại trong phạm vi được thanh toán. Chẳng hạn, với mức phí dịch vụ ⟦NEG:amount|70k⟧ như chị nêu ví dụ, khoản cần nộp thêm sẽ rất thấp khi xuất trình đủ giấy tờ hợp lệ.\n\nCuối cùng, số hợp đồng ⟦NEG:ref_id|0974620715⟧ trên biên nhận đi kèm chỉ dùng để đối chiếu hành chính, không ảnh hưởng tới mức hưởng nêu trên.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000282",
+      "persona_id": "p-01600",
+      "tagged_text": "Bạn ơi xem hộ chị ⟦PERSON|Nguyễn Thị Trang⟧ số liệu quyết toán thuế năm nay với nhé, MST là ⟦TAX_CODE|8454271439⟧. Doanh thu chị ⟦PERSON|Trang⟧ làm thiết kế ⟦NEG:name_as_word|trang web⟧ cả năm là ⟦FINANCIAL_INFO|285 triệu⟧, STK nhận tiền lát chị gửi sau nha, tính thử số thuế giúp chị ạ.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

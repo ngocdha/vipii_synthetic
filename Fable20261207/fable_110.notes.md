@@ -1,0 +1,8 @@
+ac-seed-000562: Scenario bent to fit multi_turn + teencode_heavy: Ngân went to the bank in the morning (too crowded), now chats on Zalo with the teller to pre-fill the request and returns to the counter the next day; she still gives her account number and citizen ID in the chat.
+ac-seed-000562: Speaker labels are the lowercase given names ("ngân:", "quỳnh:"), each tagged PERSON.
+ac-seed-000562: num_fmt dotted applied to the phone (0987.732.313), and also to the bank account (815.637.716.113.684) and citizen ID (026.307.157.298) in groups of three; digits unchanged from the pack.
+ac-seed-000562: Pack has one phone only, so the old registered number is the mother's (invented: Đỗ Thị Thanh Hà, 0364.918.257, relation mother). Also invented: teller Quỳnh, DOB 14/09/2007 (agrees with the ID), age 19, customer code hd26058841 (OTHER_ID), login name haingan.pn07 (USERNAME), school đh thương mại (ORGANIZATION), balance 3tr2 (FINANCIAL_INFO).
+ac-seed-000562: "hdbank" tagged NEG:provider_org although it is also the teller's employer; "giao dịch viên" tagged JOB_TITLE for the teller. Could have gone ORGANIZATION for hdbank.
+ac-seed-000562: "ngân hàng" tagged NEG:name_as_word (all 4 mentions) for the Ngân/ngân hàng collision; "hà nội" tagged NEG:place_name beside mother's name Hà; first "mai" (tomorrow) tagged NEG:name_as_word, later repeats untagged. "bình thường", "vĩnh phúc", "cầu giấy" left untagged.
+ac-seed-000562: CCCD issue date 18/12/2021 tagged NEG:non_dob_date; OTP is mentioned without a value, so no SECRET tag. "chưa đủ 18" / "đủ 18" are thresholds, not tagged AGE.
+ac-seed-000562: Product codes smsb11 (SMS package) and sd90 (mobile plan) are invented; 19006060 used as the bank hotline. Length is about 1,280 words by my count.

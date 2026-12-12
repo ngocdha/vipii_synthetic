@@ -1,0 +1,68 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000135",
+      "persona_id": "p-01926",
+      "tagged_text": "A ơi giúp e với, e là ⟦PERSON|Nguyễn Kim Thêu⟧, mới ra cây ATM ở ⟦NEG:place_name|Nha Trang⟧ rút tiền trả mã hóa đơn ⟦NEG:ref_id|0360477066⟧ mà bị nuốt thẻ ạ. Thẻ e nè ⟦CARD_NUMBER|9704 3780 9499 7129⟧, hôm trước vừa đổi mã PIN ⟦SECRET:pin|4502⟧. Có gì alo số e nè ⟦PHONE|+84 559 070 016⟧ nha!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000138",
+      "persona_id": "p-00857",
+      "tagged_text": "stt,họ tên,mst,sđt,ghi chú\n1,⟦PERSON|hoàng văn khánh⟧,⟦NATIONAL_ID+TAX_CODE|001086292865⟧,⟦NEG:placeholder|09xxxxxxxx⟧,dữ liệu kiểm thử cổng dịch vụ công\n2,⟦PERSON|lê thành đạt⟧,4 số cuối ⟦TAX_CODE#a|4366⟧,⟦NEG:placeholder|[sđt]⟧,kiểm thử trường hợp thiếu đầu mst\n3,⟦NEG:placeholder|<họ tên>⟧,⟦NEG:placeholder|<mst>⟧,⟦NEG:placeholder|[sđt]⟧,dòng mẫu khởi tạo bảng công dân",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "8522154366"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000141",
+      "persona_id": "p-00930",
+      "tagged_text": "Ticket hoàn tiền đơn hủy - số hồ sơ ⟦NEG:ref_id|389388623⟧\nCustomer: ⟦PERSON|Vương Minh Thắng⟧\nCard no.: ⟦CARD_NUMBER|5326.1286.8728.7412⟧ (Mastercard)\nExpiry: ⟦SECRET:card_expiry|11/28⟧\nSố tiền: ⟦NEG:amount|888.000đ⟧\nGhi chú: Khách hủy đơn nên bên mình refund về thẻ giúp nha, email khách khoong có gửi kèm. Xong dduowcj thì báo lại ⟦PERSON|Ngọc Trâm⟧ nhé ạ.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000144",
+      "persona_id": "p-00448",
+      "tagged_text": "Văn bản khai nhận di sản thừa kế\nHồ sơ: ⟦NEG:ref_id|YC2026661441⟧\nMã vận đơn: ⟦NEG:ref_id|2232310426493701⟧\nNgười để lại di sản: ⟦PERSON|Phạm Văn Long⟧\nMục 1: ⟦OLD_NATIONAL_ID|153.365.480⟧\nNgười thừa kế: ⟦PERSON|Phạm Tú Tâm⟧\nQuan hệ: con ruột\nMục 2: ⟦NATIONAL_ID|079 199 776 869⟧/⟦OLD_NATIONAL_ID|307387618⟧\nGhi chú: Đã đối chiếu bản chính.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000146",
+      "persona_id": "p-00381",
+      "tagged_text": "khach: ad oi cho mik hoi xiu nha, if i come for an after-hours checkup tonight, ben minh co dc dung bhyt ko z?\nphong kham: chao b nha, our private clinic still supports after-hours visits until 8pm nhung tuy loai the vs noi dky kham ban dau do b. you can send the card code here de ben mk ktra truoc cho nha\nkhach: ok tks ad nhiu ne, ma the bhyt cua mk la ⟦HEALTH_INSURANCE|dn4797937163595⟧. my initial registration hospital is a public hospital in ⟦NEG:place_name|sai gon⟧, k bit qua phong kham tu o day co dc ho tro ko ha ad?\nphong kham: de mk ktra he thong xiu nha. for your card, after-hours outpatient visits are not covered by insurance directly, so the full package fee will be ⟦NEG:amount|886.000d⟧ do b. neu b van mun book lich toi nay thi nhan lai sdt de ben mk giu cho nha\nkhach: z ha ad, got it thanks a lot, ti nua mk chot gio r gui sdt sau nha",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000149",
+      "persona_id": null,
+      "tagged_text": "Anh oi check giup e vu nay voi a, tu sang ngay ⟦NEG:non_dob_date|22/02/2026⟧ he thong tong dai SMS ben minh bao loi xac thuc lien tuc khi goi API cua doi tac. E mo log ra thay ca ma ho so ⟦NEG:ref_id|094157192870⟧ lan ma yeu cau ⟦NEG:ref_id|0821435810⟧ deu bi tra ve ma loi 401 het, k gui tin di duoc luon. Log in ra 2 dong nhu nay ne: [ERROR] code=AUTH_401 ticket=⟦NEG:ref_id|YC2026212295⟧ key=⟦SECRET:api_key|nvk-SbmXmnkxIa9tWi0FFqexAlUayQI5wx2bKohbXhnm⟧; [ERROR] code=AUTH_401 retry=2 key=⟦SECRET:api_key|nvk-SbmXmnkxIa9tWi0FFqexAlUayQI5wx2bKohbXhnm⟧. E co goi len hotline ky thuat ⟦NEG:hotline|19009756⟧ ma ben ho bao phai cap lai khoa moi, a xem thu co phai key cu het han roi k nha.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000152",
+      "persona_id": "p-00725",
+      "tagged_text": "phiếu hỗ trợ kỹ thuật - sự cố tra cứu thông tin cư trú\nngày ghi nhận: ⟦NEG:non_dob_date|15/09/2026⟧\nmã gói dịch vụ: ⟦NEG:product_code|GOI056-A⟧\nngười lập phiếu: ⟦PERSON|đỗ thanh tùng⟧ (⟦JOB_TITLE|kỹ sư vận hành⟧)\nngười phản ánh: ⟦PERSON|trần quốc bảo⟧ (tài khoản ⟦USERNAME|cb.tqbao⟧), số điện thoại liên hệ: ⟦PHONE|091-843-2607⟧\n\nnội dung sự cố: vào sáng ngày ⟦NEG:non_dob_date|15/09/2026⟧, hệ thống tiếp nhận yêu cầu tra cứu hồ sơ cư trú của công dân ⟦PERSON|bùi mạnh tiến⟧, ngày sinh ⟦DATE_OF_BIRTH|14/05/1979⟧, nhưng trả về mã lỗi 500. trích xuất nhật ký hệ thống như sau:\nthoi gian: ⟦NEG:non_dob_date|15/09/2026⟧ | ma loi: 500\nho va ten cong dan: ⟦PERSON|bui manh tien⟧ | so dinh danh ca nhan: ⟦NATIONAL_ID|092-079-956-200⟧\ndia chi thu dien tu: ⟦EMAIL|mtien.bui@gmail.com⟧ | ten tai khoan: ⟦USERNAME|buitien.1979⟧\ndia chi ip truy cap: ⟦IP_ADDRESS|116.218.148.11⟧ | tai khoan can bo: ⟦USERNAME|cb.tqbao⟧ | dia chi ip noi bo: ⟦IP_ADDRESS|10.14.82.37⟧\nma khoa ket noi: ⟦SECRET:api_key|vtk_live_rWbWYK1560YrL2SOzAwwBrCT⟧\n\nđề nghị bộ phận kỹ thuật kiểm tra cấu hình máy chủ dữ liệu cư trú và phản hồi sớm để tiếp tục xử lý hồ sơ.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000155",
+      "persona_id": "p-00086",
+      "tagged_text": "Hồ sơ mua đt trả góp ⟦NEG:amount|21.800.000 VND⟧ của a ⟦PERSON|Nguyễn Mạnh Công⟧ bị bên tài chính từ chối r nha do CMND cũ ko khớp căn cước\nA bổ sung GPLX cho đc nha\nỦa z hả, CMND/GPLX: ⟦OLD_NATIONAL_ID|106.060.296⟧/⟦DRIVER_LICENSE|790.234.607.061⟧ SĐT ⟦PHONE|0827.409.714⟧ nè, làm lẹ giùm mk nha",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{"records": [
+  {
+    "axis_card_id": "ac-topup-test-000091",
+    "persona_id": null,
+    "tagged_text": "⟦NEG:non_dob_date|2026-12-01 02:14:07.311⟧ INFO  [cdr-sync] Bat dau dong bo tep du lieu cuoc goi tu DC-HN sang DC-HCM, batch=⟦NEG:ref_id|089051314867⟧\n⟦NEG:non_dob_date|2026-12-01 02:14:07.954⟧ INFO  [cdr-sync] dịch vụ billing-cdr bản build ⟦NEG:product_code|MX095-A⟧, trace=⟦NEG:ref_id|33a6db271278a9000004f181870cd8aa⟧\n⟦NEG:non_dob_date|2026-12-01 02:14:09.120⟧ WARN  [cdr-sync] Tệp cdr_part_0417.gz lệch mã kiểm tra giữa hai trung tâm dữ liệu, thử lại lần 1\n⟦NEG:non_dob_date|2026-12-01 02:14:39.488⟧ WARN  [cdr-sync] thu lai lan 2 khong thanh cong, moc dong bo gan nhat ts=⟦NEG:non_dob_date|1742972740⟧\n⟦NEG:non_dob_date|2026-12-01 02:15:10.002⟧ ERROR [cdr-sync] ĐỒNG BỘ THẤT BẠI: hết thời gian chờ khi ghi sang DC-HCM, eventTime=⟦NEG:non_dob_date|1762002812109⟧\n⟦NEG:non_dob_date|2026-12-01 02:15:10.050⟧ ERROR [cdr-sync] lô ⟦NEG:ref_id|089051314867⟧ chuyển trạng thái FAILED, chờ xử lý thủ công\n⟦NEG:non_dob_date|2026-12-01 02:15:10.300⟧ INFO  [cdr-sync] da ghi nhan su co, lich chay lai luc 03:00 cung ngay",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000098",
+    "persona_id": null,
+    "tagged_text": "{\n  \"service\": \"inventory-service\",\n  \"version\": \"⟦NEG:product_code|5.25.1.111⟧\",\n  \"level\": \"ERROR\",\n  \"time\": \"⟦NEG:non_dob_date|27/04/2026 09:12:44⟧\",\n  \"job_id\": \"⟦NEG:ref_id|030167697766⟧\",\n  \"trace_id\": \"⟦NEG:ref_id|req_4ed202838a6f3cb1⟧\",\n  \"row_created_at\": ⟦NEG:non_dob_date|1753897516⟧,\n  \"message\": \"Lỗi khóa trùng khi cập nhật số lượng tồn kho sau đợt khuyến mãi, tác vụ đã được hoàn tác\",\n  \"unit_price\": \"⟦NEG:amount|242.000đ⟧\",\n  \"api_key\": \"⟦NEG:placeholder|***⟧\"\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000099",
+    "persona_id": null,
+    "tagged_text": "MÃ GÓI,TÊN GÓI,NHÀ CUNG CẤP,TỐC ĐỘ,GIÁ HẰNG THÁNG,KHUYẾN MẠI LẮP ĐẶT,GHI CHÚ,BATCH_ID,EXPORTED_AT,APP_VERSION,REQUEST_ID\n⟦NEG:product_code|MX166⟧,HOME BASIC,⟦NEG:provider_org|VNPT⟧,150 Mbps,⟦NEG:amount|165.000đ⟧,Miễn phí lắp đặt if the customer prepays 6 months,Gói cơ bản cho hộ gia đình; best for 3 to 4 devices,⟦NEG:ref_id|026326558138⟧,⟦NEG:non_dob_date|1733385036⟧,⟦NEG:product_code|22.19.19.72⟧,⟦NEG:ref_id|238cb3db-bbb9-4bc9-a3aa-f60efa436855⟧\n⟦NEG:product_code|MX203⟧,HOME PLUS,⟦NEG:provider_org|VNPT⟧,300 Mbps,⟦NEG:amount|199.000đ⟧,Giảm ⟦NEG:amount|51k⟧ phí hòa mạng and a free WiFi 6 modem is included,Quý khách liên hệ số tổng đài ⟦NEG:hotline|1900181834⟧ to book an installation slot,⟦NEG:ref_id|026326558138⟧,⟦NEG:non_dob_date|1733385036⟧,⟦NEG:product_code|22.19.19.72⟧,⟦NEG:ref_id|238cb3db-bbb9-4bc9-a3aa-f60efa436855⟧\n⟦NEG:product_code|MX358⟧,HOME MESH,⟦NEG:provider_org|VNPT⟧,500 Mbps,⟦NEG:amount|259.000đ⟧,Tặng 01 thiết bị Mesh; the installation fee is waived this quarter,Giá đã bao gồm thuế giá trị gia tăng; minimum term is 12 months,⟦NEG:ref_id|026326558138⟧,⟦NEG:non_dob_date|1733385036⟧,⟦NEG:product_code|22.19.19.72⟧,⟦NEG:ref_id|238cb3db-bbb9-4bc9-a3aa-f60efa436855⟧\n⟦NEG:product_code|MX912⟧,HOME GIGA,⟦NEG:provider_org|VNPT⟧,1 Gbps,⟦NEG:amount|349.000đ⟧,Trang bị modem hai băng tần; no deposit is required for new households,Chỉ áp dụng tại khu vực đã có hạ tầng; please check coverage before signing,⟦NEG:ref_id|026326558138⟧,⟦NEG:non_dob_date|1733385036⟧,⟦NEG:product_code|22.19.19.72⟧,⟦NEG:ref_id|238cb3db-bbb9-4bc9-a3aa-f60efa436855⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000103",
+    "persona_id": null,
+    "tagged_text": "Nho tro ly xem giup log cong thanh toan duoi day, tu 23h cac lenh doi soat cuoi ngay bi tra ve loi 502 hang loat ma chua ro nguyen nhan:\n\n⟦NEG:non_dob_date|2026-07-17 23:00:02.118⟧ INFO  recon-gateway version=⟦NEG:product_code|17.2.12.174⟧ ma san pham ⟦NEG:product_code|MX447⟧ khoi dong job doi soat cuoi ngay\n⟦NEG:non_dob_date|2026-07-17 23:00:02.640⟧ INFO  ma lo doi soat batch_id=⟦NEG:ref_id|033164433088⟧ request_id=⟦NEG:ref_id|ef71f4c1f8f99f240a33e36c15320a1a⟧\n⟦NEG:non_dob_date|2026-07-17 23:00:05.907⟧ WARN  upstream core-settlement phan hoi cham, da cho 3000ms\n⟦NEG:non_dob_date|2026-07-17 23:00:09.215⟧ ERROR lenh doi soat bi tra ve HTTP 502 Bad Gateway, retry lan 1\n⟦NEG:non_dob_date|2026-07-17 23:00:15.733⟧ ERROR HTTP 502 Bad Gateway, retry lan 2 that bai, connection pool da day\n⟦NEG:non_dob_date|2026-07-17 23:00:15.801⟧ WARN  cau hinh upstream trong cache cap nhat lan cuoi ts=⟦NEG:non_dob_date|1739355315⟧, co the da cu\n⟦NEG:non_dob_date|2026-07-17 23:00:16.044⟧ INFO  dung job, danh dau lo ⟦NEG:ref_id|033164433088⟧ trang thai cho xu ly lai\n\nLog chi co ma yeu cau, thoi diem va phien ban dich vu, khong co du lieu khach hang. Theo tro ly thi loi nam o upstream hay do cache cau hinh?",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000104",
+    "persona_id": null,
+    "tagged_text": "{\n  \"note\": \"bộ phận cntt bệnh viện gửi nhà cung cấp log đồng bộ danh mục thuốc giữa phần mềm quản lý bệnh viện và cổng giám định, nhờ bên mình kiểm tra giúp\",\n  \"app\": \"his-sync\",\n  \"version\": \"⟦NEG:product_code|4.21.8.159⟧\",\n  \"commit\": \"⟦NEG:ref_id|74724f1e70f292e9da62859d0cb90799d4435dcd⟧\",\n  \"batch_id\": \"⟦NEG:ref_id|087060155749⟧\",\n  \"run_date\": \"⟦NEG:non_dob_date|18/04/2026⟧\",\n  \"catalog_ts\": ⟦NEG:non_dob_date|1754795594⟧,\n  \"events\": [\n    {\"time\": \"⟦NEG:non_dob_date|2026-04-18 01:30:04⟧\", \"level\": \"info\", \"msg\": \"bắt đầu đẩy danh mục thuốc lên cổng giám định\"},\n    {\"time\": \"⟦NEG:non_dob_date|2026-04-18 01:30:11⟧\", \"level\": \"warn\", \"msg\": \"mã danh mục ⟦NEG:product_code|st111-a⟧ chưa được ánh xạ trên cổng, tạm bỏ qua\"},\n    {\"time\": \"⟦NEG:non_dob_date|2026-04-18 01:30:19⟧\", \"level\": \"error\", \"msg\": \"cổng giám định trả lỗi 409, lô đồng bộ bị từ chối\"},\n    {\"time\": \"⟦NEG:non_dob_date|2026-04-18 01:30:20⟧\", \"level\": \"info\", \"msg\": \"kết thúc, 0 trên 1 danh mục đồng bộ thành công\"}\n  ]\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000105",
+    "persona_id": null,
+    "tagged_text": "report_id,job_id,quarter,case_type,cases,won,win_rate,avg_fee,report_date,template_ts,app_version\n⟦NEG:ref_id|5acbe0224e824502a7983ba32f371d7b⟧,⟦NEG:ref_id|079133000888⟧,Q3/2026,Dan su,42,29,69%,⟦NEG:amount|530.000d⟧,⟦NEG:non_dob_date|03/12/2026⟧,⟦NEG:non_dob_date|1769753030⟧,⟦NEG:product_code|19.24.14.136⟧\n⟦NEG:ref_id|5acbe0224e824502a7983ba32f371d7b⟧,⟦NEG:ref_id|079133000888⟧,Q3/2026,Hinh su,11,6,55%,⟦NEG:amount|800.000d⟧,⟦NEG:non_dob_date|03/12/2026⟧,⟦NEG:non_dob_date|1769753030⟧,⟦NEG:product_code|19.24.14.136⟧\n⟦NEG:ref_id|5acbe0224e824502a7983ba32f371d7b⟧,⟦NEG:ref_id|079133000888⟧,Q3/2026,Lao dong,18,14,78%,⟦NEG:amount|450.000d⟧,⟦NEG:non_dob_date|03/12/2026⟧,⟦NEG:non_dob_date|1769753030⟧,⟦NEG:product_code|19.24.14.136⟧\n⟦NEG:ref_id|5acbe0224e824502a7983ba32f371d7b⟧,⟦NEG:ref_id|079133000888⟧,Q3/2026,Hon nhan gia dinh,23,17,74%,⟦NEG:amount|500.000d⟧,⟦NEG:non_dob_date|03/12/2026⟧,⟦NEG:non_dob_date|1769753030⟧,⟦NEG:product_code|19.24.14.136⟧\n⟦NEG:ref_id|5acbe0224e824502a7983ba32f371d7b⟧,⟦NEG:ref_id|079133000888⟧,Q3/2026,Kinh doanh thuong mai,9,5,56%,⟦NEG:amount|1.200.000d⟧,⟦NEG:non_dob_date|03/12/2026⟧,⟦NEG:non_dob_date|1769753030⟧,⟦NEG:product_code|19.24.14.136⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000107",
+    "persona_id": null,
+    "tagged_text": "{\n  \"tieu_de\": \"Bang tong hop so ho so da tiep nhan va da giai quyet theo tuan cua cac phuong, xa\",\n  \"don_vi_bao_cao\": \"Trung tam Phuc vu hanh chinh cong tinh ⟦NEG:place_name|Bac Ninh⟧\",\n  \"ngay_xuat_bao_cao\": \"⟦NEG:non_dob_date|25/11/2026⟧\",\n  \"ma_yeu_cau\": \"⟦NEG:ref_id|96e5763aa4381b2aee482c5054c158ad⟧\",\n  \"ma_lo_xuat\": \"⟦NEG:ref_id|024300165176⟧\",\n  \"phien_ban_phan_mem\": \"⟦NEG:product_code|23.40.18.1⟧\",\n  \"thoi_diem_cap_nhat_danh_muc\": ⟦NEG:non_dob_date|1722358348⟧,\n  \"tong_le_phi_da_thu\": \"⟦NEG:amount|36.400.000 VND⟧\",\n  \"du_lieu\": [\n    {\"don_vi\": \"Phuong ⟦NEG:place_name|Kinh Bac⟧\", \"tuan\": 46, \"tiep_nhan\": 412, \"da_giai_quyet\": 398, \"qua_han\": 3},\n    {\"don_vi\": \"Phuong ⟦NEG:place_name|Kinh Bac⟧\", \"tuan\": 47, \"tiep_nhan\": 437, \"da_giai_quyet\": 429, \"qua_han\": 1},\n    {\"don_vi\": \"Phuong ⟦NEG:place_name|Vo Cuong⟧\", \"tuan\": 46, \"tiep_nhan\": 286, \"da_giai_quyet\": 271, \"qua_han\": 0},\n    {\"don_vi\": \"Phuong ⟦NEG:place_name|Vo Cuong⟧\", \"tuan\": 47, \"tiep_nhan\": 304, \"da_giai_quyet\": 297, \"qua_han\": 2},\n    {\"don_vi\": \"Xa ⟦NEG:place_name|Yen Phong⟧\", \"tuan\": 46, \"tiep_nhan\": 193, \"da_giai_quyet\": 188, \"qua_han\": 0},\n    {\"don_vi\": \"Xa ⟦NEG:place_name|Yen Phong⟧\", \"tuan\": 47, \"tiep_nhan\": 215, \"da_giai_quyet\": 206, \"qua_han\": 4}\n  ]\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000108",
+    "persona_id": null,
+    "tagged_text": "MÃ KHUNG,BẬC,LƯƠNG TỐI THIỂU,LƯƠNG TỐI ĐA,PC ĂN CA/NGÀY,MÃ LÔ,TG XUẤT,PHIÊN BẢN,MÃ YC\n⟦NEG:product_code|KM864N⟧,NHÂN VIÊN,⟦NEG:amount|9.000.000đ⟧,⟦NEG:amount|14.000.000đ⟧,⟦NEG:amount|54.000đ⟧,⟦NEG:ref_id|077322388664⟧,⟦NEG:non_dob_date|1764038542338⟧,⟦NEG:product_code|22.31.6.98⟧,⟦NEG:ref_id|req_aa7176a473839855⟧\n⟦NEG:product_code|KM864N⟧,CHUYÊN VIÊN,⟦NEG:amount|13.500.000đ⟧,⟦NEG:amount|21.000.000đ⟧,⟦NEG:amount|54.000đ⟧,⟦NEG:ref_id|077322388664⟧,⟦NEG:non_dob_date|1764038542338⟧,⟦NEG:product_code|22.31.6.98⟧,⟦NEG:ref_id|req_aa7176a473839855⟧\n⟦NEG:product_code|KM864N⟧,CHUYÊN VIÊN CHÍNH,⟦NEG:amount|19.000.000đ⟧,⟦NEG:amount|29.500.000đ⟧,⟦NEG:amount|54.000đ⟧,⟦NEG:ref_id|077322388664⟧,⟦NEG:non_dob_date|1764038542338⟧,⟦NEG:product_code|22.31.6.98⟧,⟦NEG:ref_id|req_aa7176a473839855⟧\n⟦NEG:product_code|KM864N⟧,TRƯỞNG NHÓM,⟦NEG:amount|26.000.000đ⟧,⟦NEG:amount|38.000.000đ⟧,⟦NEG:amount|54.000đ⟧,⟦NEG:ref_id|077322388664⟧,⟦NEG:non_dob_date|1764038542338⟧,⟦NEG:product_code|22.31.6.98⟧,⟦NEG:ref_id|req_aa7176a473839855⟧\n⟦NEG:product_code|KM864N⟧,TRƯỞNG PHÒNG,⟦NEG:amount|35.000.000đ⟧,⟦NEG:amount|52.000.000đ⟧,⟦NEG:amount|54.000đ⟧,⟦NEG:ref_id|077322388664⟧,⟦NEG:non_dob_date|1764038542338⟧,⟦NEG:product_code|22.31.6.98⟧,⟦NEG:ref_id|req_aa7176a473839855⟧\n⟦NEG:product_code|KM864N⟧,GIÁM ĐỐC KHỐI,⟦NEG:amount|48.000.000đ⟧,⟦NEG:amount|75.000.000đ⟧,⟦NEG:amount|54.000đ⟧,⟦NEG:ref_id|077322388664⟧,⟦NEG:non_dob_date|1764038542338⟧,⟦NEG:product_code|22.31.6.98⟧,⟦NEG:ref_id|req_aa7176a473839855⟧",
+    "attrs": [],
+    "persona": null
+  }
+]}

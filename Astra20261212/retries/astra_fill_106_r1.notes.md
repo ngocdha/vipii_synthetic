@@ -1,0 +1,1 @@
+The audit found an expiry of 08/22 in the refund ticket on ac-fill-testood-000047, although the pack supplied no secret. The original session cleared the expiry. All three records passed and the audit found no extra secrets. The two patient ID warnings concern a separate card.

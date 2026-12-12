@@ -217,5 +217,67 @@
    "IP_ADDRESS",
    "BANK_ACCOUNT"
   ]
+ },
+ {
+  "axis_card_id": "ex-I",
+  "form_targets": [
+   "complete"
+  ],
+  "negatives_required": [
+   "amount",
+   "ref_id"
+  ],
+  "secrets_required": [
+   "card_expiry",
+   "cvv",
+   "otp"
+  ],
+  "confusables_required": [
+   "NATIONAL_ID"
+  ],
+  "scenario": "Khách báo giao dịch lạ trên thẻ và đọc luôn hạn thẻ, CVV, mã OTP cho tổng đài viên",
+  "fmt": "chat_turn",
+  "domain": "banking",
+  "register": "chat",
+  "diacritics": "full",
+  "casing": "normal",
+  "num_fmt": "spaced",
+  "ctx_kw": "abbrev",
+  "code_switch": "none",
+  "density": "medium",
+  "length": "short",
+  "address_era": "na",
+  "labels_required": [
+   "PERSON",
+   "CARD_NUMBER"
+  ]
+ },
+ {
+  "axis_card_id": "ex-J",
+  "form_targets": [
+   "complete"
+  ],
+  "negatives_required": [
+   "product_code"
+  ],
+  "secrets_required": [
+   "password",
+   "api_key"
+  ],
+  "scenario": "Lập trình viên dán cấu hình đăng nhập vào chatbot để hỏi vì sao gọi API bị lỗi 401",
+  "fmt": "chat_turn",
+  "domain": "general_llm",
+  "register": "neutral",
+  "diacritics": "mixed",
+  "casing": "normal",
+  "num_fmt": "plain",
+  "ctx_kw": "english",
+  "code_switch": "heavy",
+  "density": "single",
+  "length": "short",
+  "address_era": "na",
+  "labels_required": [
+   "EMAIL"
+  ]
  }
 ]

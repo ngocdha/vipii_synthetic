@@ -1,0 +1,98 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000313",
+      "persona_id": "p-01959",
+      "tagged_text": "Chào anh chị bên ⟦NEG:provider_org|SPX Express⟧ ạ, em là ⟦PERSON|Đỗ Như Thi⟧, I just submitted my onboarding form for part-time delivery on the app this morning. Em có nhận được mã hồ sơ ⟦NEG:ref_id|GD2026276631⟧ rồi, but the portal keeps showing pending verification so I wanted to double check here. Bằng lái e nè ⟦DRIVER_LICENSE|4832 6281 2240⟧, còn biển xe e chạy là ⟦LICENSE_PLATE|43H-597.59⟧ nha anh chị. I already took clear photos of both documents and uploaded them, cơ mà chắc mạng lag nên ảnh load hơi chậm. Còn giấy tờ tùy thân với số alo thì lát e bổ sung trực tiếp trên app sau vì giờ e đang ngoài đường. Could you please check my status and let me know if anything else is missing? Cảm ơn team hỗ trợ nhiều ạ!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000316",
+      "persona_id": "p-00084",
+      "tagged_text": "MA_PHIEU,MA_HD,SDT_DAU,SDT_DUOI,CHU_XE/BKS,D/C,GHI_CHU\n⟦NEG:ref_id|GD2026852886⟧,⟦NEG:ref_id|0761353194⟧,⟦PHONE#a|0983.918⟧,⟦PHONE#a|343⟧,⟦PERSON|TRAN QUOC CONG⟧/⟦LICENSE_PLATE|30-N3 558.29⟧,\"⟦ADDRESS|So nha 67, thon Co Dien, xa Nguyen Khe, huyen Dong Anh, Ha Noi⟧\",Bao ve da chup giay dk xe\n⟦NEG:ref_id|GD2026419305⟧,CHO_XU_LY,,⟦PHONE#b|3278⟧,CHO_BO_SUNG,CHO_BO_SUNG,Moi ghi 4 so cuoi SDT cho nop them giay to",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84983918343"
+        },
+        {
+          "ref": "b",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84835893278"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000319",
+      "persona_id": "p-00079",
+      "tagged_text": "Tiêu đề: Đề nghị sao lục bệnh án\nKính gửi: ⟦NEG:provider_org|Bệnh viện Bạch Mai⟧\n\nTôi đề nghị quý viện sao lục hồ sơ điều trị của mẹ tôi đã mất để hoàn tất thủ tục quyền lợi. Mục đối chiếu: ⟦HEALTH_INSURANCE|HC4202063058525⟧. Giấy tờ tùy thân hai mẹ con đã đính kèm.\n\nTrân trọng,",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000322",
+      "persona_id": "p-00442",
+      "tagged_text": "chào phòng quản lý xuất nhập cảnh tỉnh ⟦NEG:place_name|quảng trị⟧ ạ, tôi là ⟦PERSON|phan thị giang⟧, ngày sinh ⟦DATE_OF_BIRTH|14/04/1985⟧.\ntôi muốn hỏi thủ tục làm lại hộ chiếu phổ thông vì quyển cũ trước đây vẫn còn ghi số chứng minh nhân dân 9 số.\nsố hộ chiếu cũ của tôi là ⟦PASSPORT|e96716313⟧ ngày cấp ⟦NEG:non_dob_date|23/06/2019⟧, trước đó gắn với số chứng minh nhân dân ⟦OLD_NATIONAL_ID|322064636⟧.\nnay tôi đã đổi sang số căn cước công dân ⟦NATIONAL_ID|045185188989⟧ thì khi khai trên cổng dịch vụ công tôi có cần nộp thêm giấy xác nhận gì không ạ?\ntôi dự kiến lên trực tiếp bộ phận một cửa vào ngày ⟦NEG:non_dob_date|17/12/2026⟧ để đối chiếu bản gốc và nhận hướng dẫn thêm.\nmong anh chị giải đáp giúp tôi để chuẩn bị đủ giấy tờ, tôi xin cảm ơn nhiều ạ.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000325",
+      "persona_id": "p-00670",
+      "tagged_text": "Chi ⟦PERSON|Nguyen Thu Huong⟧ oi cho e nho xiu nha, e la ⟦PERSON|Bui Gia Hoai Dung⟧ truoc lam ⟦JOB_TITLE|ke toan kho⟧ ben ⟦ORGANIZATION|Cong ty Co phan Minh Phat⟧ ne chi. Nay e nghi viec dc hon tuan r ma chua thay ben nhan su bao len lay giay chot so de di lam tro cap that nghiep, den ngay ⟦NEG:non_dob_date|28/10/2026⟧ la het han nop r ko bit co thieu j nua hok chi oi. Vs ca truoc e co dong tien coc dong phuc ⟦NEG:amount|519k⟧ thi nho chi bao ben ke toan chuyen tra giup e lun nha. E gui luon may muc doi chieu cua e o day cho chi de tim ko mat cong luc lai: ⟦OTHER_ID|NV84729⟧, ⟦NATIONAL_ID+SOCIAL_INSURANCE|0011.9559.7611⟧, ⟦BANK_ACCOUNT|5900.7930.5580⟧, ⟦EMAIL|buighdung42@icloud.com⟧. Khi nao xong giay to chi nhan lai cho e bit lien z nha, e cam on chi ⟦PERSON|Huong⟧ nhiu lam lun a",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000335",
+      "persona_id": "p-01597",
+      "tagged_text": "Chào ⟦NEG:provider_org|Công ty Luật Minh Khuê⟧, tôi là ⟦PERSON|Nguyen Xuan Quan⟧, tình trạng hôn nhân ⟦MARITAL_STATUS|Độc thân⟧, số hộ chiếu và ngày sinh ⟦PASSPORT|E87700354⟧/⟦DATE_OF_BIRTH|09/02/1980⟧. Ben vo sap cuoi nuoc ngoai moi gui tam 4 so cuoi so ho chieu ⟦PASSPORT#a|4549⟧, mai chung toi gui du ho so dang ky ket hon a.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "M83914549"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000338",
+      "persona_id": "p-00586",
+      "tagged_text": "Dựa trên nội dung thông báo xử phạt vi phạm hành chính qua hệ thống camera giám sát mà bạn cung cấp, tôi xin giải thích chi tiết các hạng mục chính như sau:\n\n1. Thông tin ghi nhận: Hồ sơ gắn với dữ liệu đối chiếu ⟦DRIVER_LICENSE|7912.4230.6567⟧ được lập cho hành vi vượt đèn đỏ và chạy quá tốc độ quy định. Thời điểm ghi nhận vi phạm là ngày ⟦NEG:non_dob_date|19/03/2026⟧.\n\n2. Mức xử phạt: Tổng số tiền cần nộp theo thông báo là ⟦NEG:amount|27.400.000 VND⟧, bao gồm hai lỗi cộng dồn theo khung phạt hiện hành.\n\n3. Hướng dẫn xử lý: Bạn nên đối chiếu biên bản gốc và nộp phạt online qua portal dịch vụ công trước deadline ghi trong giấy báo để tránh phát sinh tiền chậm nộp. Nếu có thắc mắc về file hình ảnh trích xuất, bạn có thể gửi đơn đề nghị xác minh tới cơ quan có thẩm quyền.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000341",
+      "persona_id": "p-00338",
+      "tagged_text": "Hợp đồng giảng dạy thỉnh giảng\nSố: ⟦NEG:ref_id|TK2026076499⟧\nNgày ký: ⟦NEG:non_dob_date|26/09/2026⟧\n\nBên A: ⟦ORGANIZATION|Trường Đại học Văn Lang⟧\nĐại diện: ⟦PERSON|Nguyễn Mạnh Hùng⟧, chức vụ: ⟦JOB_TITLE|Trưởng khoa⟧\n\nBên B: ⟦PERSON|Khương Thị Thảo⟧\nChức danh: ⟦JOB_TITLE|giảng viên⟧\nĐơn vị công tác: ⟦ORGANIZATION|Đại học Tôn Đức Thắng⟧\nThông tin đối chiếu Bên B:\n- Mục 1: ⟦TAX_CODE|8473 298 845⟧\n- Mục 2: ⟦BANK_ACCOUNT|631 627 998⟧\n- Mục 3: ⟦OTHER_ID|GV72491⟧\n\nĐiều 1. Nội dung hợp tác\nBên B đảm nhận giảng dạy học phần kinh tế lượng học kỳ mùa thu theo lịch của khoa và nộp điểm tổng kết đúng hạn.\n\nĐiều 2. Thù lao và nghiệm thu\nBên A thanh toán thù lao theo định mức giờ chuẩn sau khi ký biên bản nghiệm thu. Các khoản khấu trừ áp dụng theo quy định chung.\n\nGhi chú biểu mẫu (ví dụ định dạng, không phải dữ liệu thật):\n- Mẫu Mục 1: ⟦TAX_CODE#a|8260 542 369⟧\n- Mẫu Mục 2: ⟦BANK_ACCOUNT#b|1029 384 756⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "complete",
+          "disclosed": false,
+          "owner": "person",
+          "normalized": null
+        },
+        {
+          "ref": "b",
+          "form": "complete",
+          "disclosed": false,
+          "owner": "person",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

@@ -26,7 +26,7 @@ teencode. A dataset for this gateway needs:
 5. Character-offset spans on NFC text, with disclosure form, `disclosed` flag, `owner`, and legal
    tier per span.
 6. Deterministic value generators, automated format/consistency validators, deduplication, and
-   persona/scenario-isolated splits (including an OOD holdout slice).
+   scenario-isolated splits (persona isolation only in bulk), including an OOD holdout slice.
 7. A separate human-written, double-annotated gold set plus slice-level evaluation.
 
 ## 2. Existing datasets and tools

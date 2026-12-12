@@ -1,0 +1,100 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8444413927, 8127124219. TAX_CODE, company: 3110511098, 0453858540. CARD_NUMBER: 9704073032411529 (domestic), 4577184683221177 (Visa).
+
+### Item ac-topup2-dev-000016
+Card:
+{
+ "axis_card_id": "ac-topup2-dev-000016",
+ "fmt": "support_ticket",
+ "domain": "general_llm",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "mixed",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "placeholder",
+  "name_as_word"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE",
+  "TAX_CODE",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Sinh viên nhờ trợ lý AI giải thích từng bước một bài tập xác suất có điều kiện, đề bài chỉ có quả bóng và hộp"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "20/09/2026", "CONFUSABLES": [{"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "BN5066412824074", "how": "as a shipping or waybill code (mã vận đơn), written bare, never as anyone's own identifier"}, {"shape": "TAX_CODE", "kind": "ref_id", "value": "4103547017", "how": "as a record or application number (số hồ sơ, mã hồ sơ), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "98P6125", "how": "as a warehouse, shelf or part code (mã kho, mã linh kiện), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-topup2-dev-000017
+Card:
+{
+ "axis_card_id": "ac-topup2-dev-000017",
+ "fmt": "chat_turn",
+ "domain": "gov",
+ "register": "teencode_heavy",
+ "diacritics": "full",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "hotline",
+  "place_name"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE",
+  "TAX_CODE",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI quy trình đổi giấy phép lái xe khi hết hạn thì cần chuẩn bị những bước nào, trợ lý trả lời tổng quát không cần thông tin cá nhân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "916.000đ", "hotline": "19000825", "CONFUSABLES": [{"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "VT1333745362161", "how": "as a shipping or waybill code (mã vận đơn), written bare, never as anyone's own identifier"}, {"shape": "TAX_CODE", "kind": "ref_id", "value": "5315609429", "how": "as a record or application number (số hồ sơ, mã hồ sơ), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "26S09643", "how": "as a parking bay, locker or ticket code (mã ô đỗ, mã tủ, mã vé), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-topup2-dev-000019
+Card:
+{
+ "axis_card_id": "ac-topup2-dev-000019",
+ "fmt": "sms_zalo",
+ "domain": "realestate_utilities",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "mixed",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "place_name",
+  "non_dob_date",
+  "hotline",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE",
+  "TAX_CODE",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Thông báo của công ty điện lực về lịch cắt điện luân phiên để sửa chữa lưới điện trong khu vực, gửi qua tin nhắn, email và đăng trên trang tin"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "18/01/2026", "hotline": "1800394983", "CONFUSABLES": [{"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "VT1720318136946", "how": "as a product, lot or serial code in a stock list (mã hàng, số lô, số seri), written bare, never as anyone's own identifier"}, {"shape": "TAX_CODE", "kind": "ref_id", "value": "5723095108", "how": "as an e-invoice lookup code or receipt number (mã tra cứu hóa đơn, số biên lai), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "20S07376", "how": "as a warehouse, shelf or part code (mã kho, mã linh kiện), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

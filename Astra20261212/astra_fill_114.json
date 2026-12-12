@@ -1,0 +1,40 @@
+{
+ "records": [
+  {
+   "axis_card_id": "ac-fill-testood-000113",
+   "persona_id": "p-01009",
+   "tagged_text": "VĂN BẢN KHAI NHẬN DI SẢN\nBẢN SCAN  |  TRANG 0l/02\nMã yêu cầu: ⟦NEG:ref_id|YC2026134634⟧\nMã hồ sơ: ⟦NEG:ref_id|027051365345⟧\nNgười để lại di sản: Ông ⟦PERSON|ĐINH QUỐC THẠCH⟧, số chứng minh nhân dân cũ ⟦OLD_NATIONAL_ID|083106313⟧.\nCác con ruột:\n01. Ông ⟦PERSON|ĐINH VĂN THÔNG⟧, số căn cước công dân ⟦NATIONAL_ID|001090662657⟧.\n02. Ông ⟦PERSON|ĐINH VĂN QUÂN⟧.",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-fill-testood-000116",
+   "persona_id": "p-01336",
+   "tagged_text": "Bệnh viện Quốc tế An Phúc\nPhiếu ủy quyền trừ tiền đặt cọc phẫu thuật\nMã yêu cầu: ⟦NEG:ref_id|DH2026936768⟧\nThông tin người bệnh kiêm người ủy quyền:\nA1: ⟦PERSON|Nguyễn Hồng Bích⟧\nA2: ⟦DATE_OF_BIRTH|11/10/1992⟧\nA3: ⟦OTHER_ID|BN-867294⟧\nA4: ⟦PHONE|091-975-0909⟧\nA5: ⟦EMAIL#a|bichhnguyen1992 a còng gmail chấm com⟧\nThông tin thanh toán:\nB1: ⟦CARD_NUMBER|4363-0115-4910-2838⟧\nB2: Đã đối chiếu ngày hết hạn, còn hiệu lực\nB3: ⟦SECRET:cvv|813⟧\nSố tiền đặt cọc: ⟦NEG:amount|15.000.000 đồng⟧\nPhí khám đã thu riêng: ⟦NEG:amount|277k⟧\nNội dung ủy quyền: Tôi đồng ý để bệnh viện trừ tiền một lần theo số tiền đặt cọc ghi trên phiếu này.\nGhi chú khi in biên lai: Chỉ hiển thị bốn số cuối ⟦CARD_NUMBER#b|2838⟧.",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "obfuscated",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "bichhnguyen1992@gmail.com"
+    },
+    {
+     "ref": "b",
+     "form": "partial",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "4363011549102838"
+    }
+   ],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-fill-testood-000118",
+   "persona_id": "p-01632",
+   "tagged_text": "c oi e mua bh du lich goi ⟦NEG:product_code|st759⟧ nha e la ⟦PERSON|tran phuong thi⟧ sn ⟦DATE_OF_BIRTH|16/09/2004⟧ hc ⟦PASSPORT|e42244485⟧ sdt ⟦PHONE|+84 930 797 253⟧ di cung chu ⟦PERSON|tran phuc bao⟧ a bay tu ⟦NEG:place_name|sai gon⟧ qua ⟦NEG:place_name|bangkok⟧ sang ⟦NEG:non_dob_date|18/12⟧ toi ⟦NEG:non_dob_date|22/12⟧ ve c check dum e vay ok chua z",
+   "attrs": [],
+   "persona": null
+  }
+ ]
+}

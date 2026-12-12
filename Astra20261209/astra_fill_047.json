@@ -1,0 +1,41 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000266",
+      "persona_id": "p-00081",
+      "tagged_text": "Bác sĩ ơi, em gửi trang đầu sổ khám năm ⟦NEG:non_dob_date|2018⟧ của mẹ em ⟦PERSON|Nguyễn Thị Huyền⟧, NS ⟦DATE_OF_BIRTH|11/05/1945⟧. CMND/BHYT: ⟦OLD_NATIONAL_ID|355.622.717⟧/⟦HEALTH_INSURANCE|HT3.20.2037506448⟧. Hóa đơn ⟦NEG:ref_id|0701188324⟧ hôm ⟦NEG:non_dob_date|09/07/2026⟧ cũng ghi CMND đuôi ⟦OLD_NATIONAL_ID#a|2717⟧. Bác tra giúp hồi đó mẹ em điều trị bệnh gì với ạ.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "355622717"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000268",
+      "persona_id": "p-01465",
+      "tagged_text": "Người dùng: Tôi chép lại hai đoạn trong bản án sơ thẩm cũ của tôi: “Bị cáo ⟦PERSON|Nguyễn Khánh Quỳnh⟧, sinh ngày ⟦DATE_OF_BIRTH|17/09/1964⟧, số chứng minh nhân dân ⟦OLD_NATIONAL_ID#a|384***386⟧. […] Xử phạt bị cáo ⟦CRIMINAL_RECORD|sáu tháng tù⟧ về ⟦CRIMINAL_RECORD|tội đánh bạc⟧.” Phiếu gửi bản sao ngày ⟦NEG:non_dob_date|28/04/2026⟧ còn ghi mã yêu cầu ⟦NEG:ref_id|TK2026348067⟧ và mã hóa đơn ⟦NEG:ref_id|0812645469⟧. Bản án này có ảnh hưởng gì khi tôi xin việc không?\nTrợ lý: Đoạn bạn chép cho biết tòa đã tuyên án gì, nhưng chưa cho biết tình trạng án tích của bạn hiện nay. Bạn đang dự tuyển vị trí nào? Bên tuyển dụng yêu cầu nộp phiếu lý lịch tư pháp hay chỉ có một câu hỏi trong đơn xin việc? Bạn có thể chép nguyên câu họ hỏi, không cần gửi thêm giấy tờ tùy thân.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "384669386"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000270",
+      "persona_id": null,
+      "tagged_text": "Tiêu đề: Đề nghị giải thích lệ phí xe\n\nTrích nghị định: “Lệ phí trước bạ được tính theo tỷ lệ phần trăm.” Xin giải thích khoản này khác lệ phí đăng ký, cấp biển số xe thế nào.\nPhiếu ⟦NEG:ref_id|GD2026766641⟧ ngày ⟦NEG:non_dob_date|22/07/2026⟧: ⟦NEG:amount|14.600.000 VND⟧; gói ⟦NEG:product_code|GOI424N⟧; mã kho ⟦NEG:product_code|24E45278⟧; mã giao dịch ⟦NEG:ref_id|9704801822841605⟧.\nTrân trọng.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

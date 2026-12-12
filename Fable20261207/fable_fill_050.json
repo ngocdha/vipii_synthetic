@@ -1,0 +1,66 @@
+{"records": [
+  {
+    "axis_card_id": "ac-fill-testood-000134",
+    "persona_id": null,
+    "tagged_text": "# one-stop portal: max processing time (working days) per procedure type\n# effective ⟦NEG:non_dob_date|2026-12-08⟧, change ticket ⟦NEG:ref_id|TK2026385085⟧\nsla_working_days:\n  ⟦NEG:product_code|SP820⟧: 5   # birth registration\n  ⟦NEG:product_code|SP821⟧: 15  # land title update\n  ⟦NEG:product_code|SP822⟧: 3\ntest_sample:\n  dossier_no: \"⟦NEG:ref_id|046206223447⟧\"\n  invoice_no: \"⟦NEG:ref_id|0895573155⟧\"\n  phone: \"⟦PHONE#a|0912 345 678⟧\"   # format example only",
+    "attrs": [
+      {"ref": "a", "form": "complete", "disclosed": false, "owner": "person", "normalized": null}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000137",
+    "persona_id": "p-00248",
+    "tagged_text": "SƠ YẾU LÝ L|CH CÁN BỘ\n⟦PERSON|LÊ QUANG PHÚC⟧ . ⟦DATE_OF_BIRTH|04/02/1985⟧\nDân tôc: ⟦ETHNICITY|Kinh⟧ | Tôn giáo: Không | ⟦MARITAL_STATUS|Đã có vợ⟧\n⟦POLITICAL_VIEW|Đảng viên Đảng Cộng sản Việt Nam⟧, kết nạp ⟦NEG:non_dob_date|19/05/2012⟧\nSinh hoạt chi bộ gần nhất: ⟦NEG:non_dob_date|14/05/2025⟧\nQuá trình công tác: trang 2\nNgày khai ⟦NEG:non_dob_date|24/08/2026⟧ - người khai ⟦PERSON#a|L* Q***G PH*C⟧",
+    "attrs": [
+      {"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": null}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000140",
+    "persona_id": "p-00020",
+    "tagged_text": "MÃ YC,LOẠI,HỌ TÊN KHÁCH,QUỐC TỊCH,CỬA KHẨU,VISA ĐẾN,Đ/C LƯU TRÚ,EMAIL,CHỦ NHÀ,MÃ BOOKING,GHI CHÚ\n⟦NEG:ref_id|YC2026862315⟧,Khai báo lưu trú,⟦PERSON|NAKAMURA SAKURA⟧,⟦NATIONALITY|Nhật Bản⟧,⟦NEG:place_name|Nội Bài⟧,⟦NEG:non_dob_date|15/03/2027⟧,\"⟦ADDRESS|số 163 ngõ 114 Chùa Bộc, phường Đống Đa, Hà Nội⟧\",⟦EMAIL|n.sakura75@gmail.com⟧,⟦PERSON|LÊ THỊ HIỀN⟧,⟦NEG:product_code|MX64338822⟧,Khách check-in ngày ⟦NEG:non_dob_date|02/12/2026⟧; HC chủ nhà bổ sung bản scan sau\n⟦NEG:ref_id|YC2026862390⟧,Gia hạn lưu trú,⟦PERSON|NAKAMURA SAKURA⟧,⟦NATIONALITY|Nhật Bản⟧,⟦NEG:place_name|Nội Bài⟧,⟦NEG:non_dob_date|15/03/2027⟧,\"⟦ADDRESS|số 163 ngõ 114 Chùa Bộc, phường Đống Đa, Hà Nội⟧\",⟦EMAIL#a|n.sakura75 a còng gmail chấm com⟧,⟦PERSON|LÊ THỊ HIỀN⟧,,Form báo lỗi ký tự nên chủ nhà nhập email bằng chữ; đã gửi thông báo cho bà ⟦PERSON|SAKURA⟧",
+    "attrs": [
+      {"ref": "a", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "n.sakura75@gmail.com"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000143",
+    "persona_id": null,
+    "tagged_text": "Mng ơi ⟦NEG:provider_org|BH An Phát⟧ mới ra gói sk gia đình ⟦NEG:product_code|ST092⟧ nè, phí chỉ ⟦NEG:amount|519.000đ⟧/ng/năm thui, bảo lãnh viện phí lun nha\nKý hđ trc ⟦NEG:non_dob_date|18/05/2026⟧ đc tặng thêm 1 tháng, nhà nào có hđ cũ r nhắn số hđ kiểu ⟦NEG:ref_id|0327482189⟧ để đc giảm nữa\nHok rõ j cứ gọi ⟦NEG:hotline|19007317⟧ nha",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000146",
+    "persona_id": "p-00352",
+    "tagged_text": "-- seed data cho bảng cư dân + hợp đồng thuê, only run on staging, đừng commit lên main\n-- note: so_dien_thoai là số điện thoại chính chủ, so_can_cuoc là số căn cước công dân, email chưa collect nên keep placeholder\ninsert into cu_dan (ho_ten, ten_dang_nhap, so_dien_thoai, so_can_cuoc, email, dia_chi_thuong_tru, ma_danh_bo_nuoc, ma_goi_dich_vu) values\n('⟦PERSON|le hong xuan⟧', '⟦USERNAME|xuan.le03⟧', '⟦PHONE|0889 883 528⟧', '⟦NATIONAL_ID|035 187 082 584⟧', '⟦NEG:placeholder|{{email}}⟧', '⟦ADDRESS|số 277 ngách 31/3 phố lạch tray, phường gia viên, tp. hải phòng⟧', '⟦OTHER_ID|33487536561⟧', '⟦NEG:product_code|st322-a⟧'),\n('⟦PERSON|tran thi yen⟧', '⟦USERNAME|yen.tran62⟧', '⟦PHONE|0891 191 247⟧', '⟦NATIONAL_ID|010 186 077 342⟧', '⟦NEG:placeholder|{{email}}⟧', '⟦ADDRESS|tổ 21, 303 bùi văn hòa, phường biên hòa, tỉnh đồng nai⟧', null, '⟦NEG:product_code|st322-a⟧'),\n('⟦PERSON|ngo bao dai⟧', '⟦USERNAME|daingo_64⟧', '⟦PHONE|0940 825 320⟧', '⟦NATIONAL_ID|014 064 891 533⟧', '⟦NEG:placeholder|{{email}}⟧', '⟦ADDRESS|số 15 đường điện biên, phường chiềng an, tỉnh sơn la⟧', null, '⟦NEG:product_code|st322-a⟧');\n-- todo: after insert, verify hợp đồng của chị ⟦PERSON|xuân⟧ map đúng ma_danh_bo_nuoc before we run billing job",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000149",
+    "persona_id": null,
+    "tagged_text": "# Cấu hình lịch hẹn khám - Phòng khám đa khoa (tệp mẫu, các giá trị chỉ để thử nghiệm)\nlich_hen:\n  gio_bat_dau: \"07:30\"\n  gio_ket_thuc: \"17:00\"\n  so_phut_moi_luot: 20\n  so_luot_toi_da_moi_ngay: 48\nthong_bao:\n  # Số điện thoại và thư điện tử nhận thông báo: điền khi triển khai\n  so_dien_thoai_nhan_tin: \"⟦NEG:placeholder|{{SO_DIEN_THOAI}}⟧\"\n  thu_dien_tu: \"⟦NEG:placeholder|<dia_chi_thu_dien_tu>⟧\"\n  nhac_truoc_gio: 24\ndu_lieu_thu:\n  # Mã hồ sơ, số phiếu khám và số hợp đồng dịch vụ dùng cho bản thử\n  ma_ho_so: \"⟦NEG:ref_id|070082823222⟧\"\n  so_phieu_kham: \"⟦NEG:ref_id|336503515⟧\"\n  so_hop_dong: \"⟦NEG:ref_id|HD2026938368⟧\"\n  # Mã xác thực một lần cố định để thử bước xác nhận lịch hẹn\n  ma_xac_thuc: \"⟦SECRET:otp|359572⟧\"",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000151",
+    "persona_id": "p-00658",
+    "tagged_text": "Khach: E oi a mun doi ng thu huong hd nhan tho sang vo a dc k\nDai ly: Dc a, a gui e CCCD de e check hd nha\nKhach: CCCD a ⟦NATIONAL_ID|014-094-104-235⟧ nha, cua vo a gui sau\nDai ly: Ok a, le phi doi la ⟦NEG:amount|278k⟧, e update xong bao a",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-fill-testood-000157",
+    "persona_id": "p-01089",
+    "tagged_text": "Chị ⟦PERSON|Thu⟧ ơi, em ⟦PERSON|Hải⟧ thuê nhà bên ⟦NEG:place_name|Hải Phòng⟧ của chị đây ạ. Em gửi thông tin để chị làm hợp đồng nha: họ tên ⟦PERSON|Trần Tuấn Hải⟧, sinh ngày ⟦DATE_OF_BIRTH|26/05/1988⟧, số căn cước công dân ⟦NATIONAL_ID|079088907959⟧, số điện thoại ⟦PHONE|+84 349 434 175⟧ (chị lưu Zalo thì bỏ +84 thêm số 0, tức là ⟦PHONE#a|không ba bốn chín, bốn ba bốn, một bảy năm⟧ ạ). Địa chỉ thường trú nhà cũ của em là ⟦ADDRESS|283 đường Lạc Long Quân, phường 11, quận Tân Bình, TP. Hồ Chí Minh⟧. Vợ em tên ⟦PERSON|Đỗ Thị Ngân⟧, ở cùng em với hai bé, chị ghi thêm vào hợp đồng giúp em nhé. Em đang làm ⟦JOB_TITLE|kỹ sư cơ điện⟧ bên ⟦ORGANIZATION|Công ty CP Cơ điện Đông Á⟧ nên tính thuê lâu dài chị ạ. Còn tiền mạng ⟦NEG:amount|590k⟧ tháng đầu em chuyển sau khi ký nha chị.",
+    "attrs": [
+      {"ref": "a", "form": "obfuscated", "disclosed": true, "owner": "person", "normalized": "+84349434175"}
+    ],
+    "persona": null
+  }
+]}

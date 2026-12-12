@@ -1,0 +1,120 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8917476154, 8941822052. TAX_CODE, company: 4013859981, 3110939207. CARD_NUMBER: 9704030335725484 (domestic), 4311325292013726 (Visa).
+
+### Item ac-fill-dev-000091
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000091",
+ "fmt": "email",
+ "domain": "hr",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "SOCIAL_INSURANCE",
+  "HEALTH_INSURANCE",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "non_dob_date",
+  "place_name"
+ ],
+ "scenario": "Nhân viên mới điền phiếu thông tin để phòng nhân sự đăng ký bảo hiểm, ghi mã số BHXH, mã thẻ BHYT cũ, nơi khám bệnh ban đầu và số căn cước"
+}
+Persona (use it exactly):
+{"persona_id": "p-01678", "name": "Nguyễn Anh Trọng Lĩnh", "gender": "male", "birth_year": 1992, "birth_province_code": "056", "carrier": "vinaphone", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000091",
+ "SOCIAL_INSURANCE": "5667946164",
+ "HEALTH_INSURANCE": "DN4565667946164",
+ "ORG": {
+  "name": "Công ty CP Bảo hiểm Sông Hồng Việt",
+  "TAX_CODE": "0229240040",
+  "PHONE": "+842363674164",
+  "ADDRESS": "kiệt 145, 31 Nguyễn Văn Linh, phường Hòa Cường, TP. Đà Nẵng"
+ },
+ "LOOKALIKES": {
+  "non_dob_date": "02/04/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: the new employee.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}
+
+### Item ac-fill-dev-000119
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000119",
+ "fmt": "form",
+ "domain": "ecommerce",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "upper",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PASSPORT",
+  "CARD_NUMBER",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "amount"
+ ],
+ "secrets_required": [
+  "cvv",
+  "card_expiry"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Khách đặt vé máy bay quốc tế trên trang đại lý, nhập họ tên, số hộ chiếu, ngày hết hạn hộ chiếu, ngày sinh, email nhận vé rồi thanh toán bằng thẻ"
+}
+Persona (use it exactly):
+{"persona_id": "p-01128", "name": "Hoàng Văn Hòa", "gender": "male", "birth_year": 1991, "birth_province_code": "031", "carrier": "vinaphone", "bank": "MB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000119",
+ "PASSPORT": "C6038057",
+ "CARD_NUMBER": "9704226806709805",
+ "DATE_OF_BIRTH": "1991-02-17",
+ "LOOKALIKES": {
+  "ref_id": "GD2026792299",
+  "amount": "849.000đ"
+ },
+ "SECRETS": {
+  "cvv": "025",
+  "card_expiry": "10/29"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "DATE_OF_BIRTH",
+   "kind": "non_dob_date",
+   "value": "02/04/2023",
+   "how": "as the issue date (ngày cấp) of the PASSPORT document, right after its number"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the traveller booking the ticket."
+ ]
+}

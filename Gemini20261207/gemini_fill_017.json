@@ -1,0 +1,129 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000027",
+      "persona_id": "p-01917",
+      "tagged_text": "[⟦NEG:non_dob_date|2026-05-14 08:42:11⟧] info service=kyc_onboarding platform=⟦NEG:provider_org|shopee⟧ req_id=⟦NEG:ref_id|kyc-20260514-3902⟧ event=seller_register username=⟦USERNAME|nguyentheu.1974⟧ ip_address=⟦IP_ADDRESS|115.225.241.179⟧ full_name=\"⟦PERSON|nguyen thi theu⟧\" note=\"he thong tiep nhan ho so dang ky seller moi\"\n[⟦NEG:non_dob_date|2026-05-14 08:42:35⟧] info service=kyc_onboarding actor=⟦USERNAME|nguyentheu.1974⟧/⟦IP_ADDRESS|115.225.241.179⟧ national_id=\"⟦NATIONAL_ID|0251 7489 1569⟧\" address=\"⟦ADDRESS|243 châu phong, phường nông trang, tỉnh phú thọ⟧\" note=\"đã hoàn tất đối chiếu căn cước công dân và video trực tuyến trong quy trình kyc của người bán ⟦PERSON|nguyễn thị thêu⟧\"\n[⟦NEG:non_dob_date|2026-05-14 08:43:02⟧] info service=otp_verify national_id_masked=⟦NATIONAL_ID#a|0251****1569⟧ id_last4=⟦NATIONAL_ID#b|1569⟧ otp_code=⟦SECRET:otp|33888039⟧ status=verified note=\"xác thực mã otp thành công cho hồ sơ người bán\"\n[⟦NEG:non_dob_date|2026-05-14 08:43:19⟧] info service=tax_payout full_name=\"⟦PERSON|nguyễn thị thêu⟧\" tax_id=⟦NATIONAL_ID+TAX_CODE|025174891569⟧ bank_name=⟦NEG:provider_org|techcombank⟧ payout_status=pending note=\"đã ghi nhận mã số thuế cá nhân, chờ người bán bổ sung số tài khoản ngân hàng nhận tiền\"",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "025174891569"
+        },
+        {
+          "ref": "b",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "025174891569"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000030",
+      "persona_id": "p-01040",
+      "tagged_text": "[⟦NEG:non_dob_date|18/05/2026 14:22:09⟧] [Lỗi] Mã YC: ⟦NEG:ref_id|DH2026569691⟧; NH: ⟦NEG:provider_org|ACB⟧; KH: ⟦PERSON|Nguyễn Thị Hoài Liên⟧; SĐT: ⟦PHONE|0593 797 208⟧; IP: ⟦IP_ADDRESS|115.156.166.181⟧\n[⟦NEG:non_dob_date|18/05/2026 14:22:10⟧] [Ghi nhận] CCCD đầu: ⟦NATIONAL_ID#a|087 191⟧; CCCD cuối: ⟦NATIONAL_ID#a|077 111⟧; PIN: ⟦SECRET:pin|315788⟧; Ghi chú: Lỗi kích hoạt OTP thông minh sau mở tài khoản.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "087191077111"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000033",
+      "persona_id": "p-00801",
+      "tagged_text": "⟦NEG:provider_org|VNeID⟧ hok hiện thẻ khám nè cc mk ⟦NATIONAL_ID#a|0492****7964⟧ bảo hiểm ⟦SOCIAL_INSURANCE|4956 535 576⟧ thẻ ⟦HEALTH_INSURANCE|DN449 4956535576⟧ mã hồ sơ ⟦NEG:ref_id|079057525294⟧ ảnh lỗi r",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "049201557964"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000036",
+      "persona_id": "p-01332",
+      "tagged_text": "tu: bo phan moi gioi\nden: phong phap che\ntieu de: ban chup hop dong dat coc ma ho so ⟦NEG:ref_id|tk2026766579⟧\n\nchao anh chi a, em gui anh chi ban chup hop dong dat coc can ho cua khach viet kieu vua ky xong chieu nay nha. khach chon ma san pham ⟦NEG:product_code|st440k⟧, em da doi chieu giay to goc het roi a.\n\nthong tin ben mua ghi tren hop dong nhu sau nhe:\n- ho va ten: ⟦PERSON|tong hai ngoc giao⟧\n- ngay thang nam sinh: ⟦DATE_OF_BIRTH|14/06/1991⟧\n- so ho chieu: ⟦PASSPORT|p9663441⟧ (hom qua em moi ghi bon so cuoi so ho chieu la ⟦PASSPORT#a|3441⟧, gio em gui du a)\n- dia chi lien he: ⟦ADDRESS|so 197 duong hung vuong, phuong huong tra, tp. da nang⟧\n- so tai khoan ngan hang: ⟦BANK_ACCOUNT|4997 1392 2544⟧ tai ⟦NEG:provider_org|vietinbank⟧\n\nanh chi xem giup em tep dinh kem coi con thieu gi khong de em nhan chi ⟦PERSON|giao⟧ bo sung som nha. cam on anh chi nhieu a!",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "P9663441"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000042",
+      "persona_id": "p-01779",
+      "tagged_text": "Ticket: ⟦NEG:ref_id|VT-2026-41902⟧\nSubject: Roaming overcharge refund\n\nHey ⟦NEG:provider_org|Viettel⟧ team, just got back from an overseas work trip and noticed a wrong roaming fee of ⟦NEG:amount|558k⟧. Pls refund it to my ⟦NEG:provider_org|BIDV⟧ bank account (will share account details next). My passport no. is ⟦PASSPORT|B0141908⟧ for verification, thanks a lot!",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000044",
+      "persona_id": "p-00606",
+      "tagged_text": "Từ: Văn phòng luật\nĐến: Bộ phận hỗ trợ\nTiêu đề: Rà lỗi chính tả đơn khởi kiện mã ⟦NEG:ref_id|YC2026429412⟧\n\nem ơi, anh gửi bản thảo đơn khởi kiện nộp ⟦NEG:provider_org|Tòa án nhân dân thành phố Hà Nội⟧ nhé, rà lỗi chính tả với bố cục hộ anh nha. vụ này của bên ⟦ORGANIZATION|công ty cổ phần vận tải phúc khang gia⟧, anh ⟦PERSON|nguyễn viết quý⟧ đại diện đấy.\n\nNguyên đơn: ⟦ORGANIZATION|Công ty Cổ phần Vận tải Phúc Khang Gia⟧\nMã số thuế: ⟦TAX_CODE#a|0344676371⟧\nĐịa chỉ trụ sở: ⟦ADDRESS#b|số 270 ngách 34/16 phố Nguyễn Phong Sắc, phường Nghĩa Đô, quận Cầu Giấy, Hà Nội⟧\nSố điện thoại: ⟦PHONE#c|02465326185⟧\nNgười đại diện: Ông ⟦PERSON|Nguyễn Viết Quý⟧\nChức vụ: ⟦JOB_TITLE|nhân viên văn phòng⟧\nMã số thuế cá nhân: ⟦TAX_CODE|8878656432⟧\nĐịa chỉ thường trú: ⟦ADDRESS|số 199 ngõ 31 Lò Đúc, phường Quỳnh Mai, quận Hai Bà Trưng, Hà Nội⟧\nĐịa chỉ thư điện tử: ⟦EMAIL|quy.nv@vantaiphuckhanggia.vn⟧\n\nxem xong báo anh sớm nha!",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        },
+        {
+          "ref": "b",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        },
+        {
+          "ref": "c",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000047",
+      "persona_id": "p-00878",
+      "tagged_text": "ad ơi mk đóng học phí du học với phí hồ sơ ⟦NEG:amount|333.000đ⟧ cho bé nha hs ⟦PERSON|cao xuân minh⟧ hc ⟦PASSPORT|b7374840⟧ ngày cấp ⟦NEG:non_dob_date|26/02/2023⟧ nè the visa mk ⟦CARD_NUMBER|4051-4705-7462-9403⟧ hsd ⟦SECRET:card_expiry|11/31⟧ cvv ⟦SECRET:cvv|261⟧ hc mk duoi ⟦PASSPORT#a|4978⟧ ad check giup mk xem thanh toan dc chua r bao nha",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "P2154978"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000050",
+      "persona_id": "p-00754",
+      "tagged_text": "F1,F2,F3,F4,F5,F6,F7\n⟦NEG:ref_id|YC2026059394⟧,⟦PERSON|LÊ VĂN TRIẾT⟧,⟦DATE_OF_BIRTH|08/07/1969⟧,⟦OLD_NATIONAL_ID|198.867.843⟧,\"⟦ADDRESS|số 12 đường Lương Ngọc Quyến, phường Tân Thịnh, thành phố Thái Nguyên, tỉnh Thái Nguyên⟧\",⟦NEG:non_dob_date|16/02/2026⟧,\"Bản scan hồ sơ mở thẻ năm xưa tại ngân hàng ⟦NEG:provider_org|MB⟧ được trích xuất tự động, chờ rà soát để thực hiện mapping chuyển đổi dữ liệu sang hệ thống lõi mới.\"\n⟦NEG:ref_id|YC2026059395⟧,⟦PERSON|LÊ VĂN TRIẾT⟧,,,,⟦NEG:non_dob_date|17/02/2026⟧,\"Hồ sơ lưu trữ đợt hai của cùng khách hàng đã hoàn tất đối chiếu thủ công tại chi nhánh, đủ điều kiện chuyển sang bước cập nhật dữ liệu mới trong đợt batch cuối tuần.\"",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

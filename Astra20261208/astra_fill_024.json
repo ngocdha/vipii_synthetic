@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000128",
+      "persona_id": null,
+      "tagged_text": "Trong đoạn Python bạn gửi, khóa API ⟦SECRET:api_key|dpk_2ML5QlG3o7hj1JWrdcsPzpAqWg0bXRcHqTmu0w1o⟧ và mật khẩu máy chủ SMTP ⟦SECRET:password|anhduong.8110⟧ đều nằm ngay trong mã nguồn. Rotate both before the next test, then load the new values from a secret store.\n\nVề tốc độ, bạn có thể tạo API client một lần cho cả lô thay vì tạo lại sau mỗi thư. For the preview, keep the plan code ⟦NEG:product_code|SP195-A⟧, the SKU ⟦NEG:product_code|94P09502⟧ and the dummy member number ⟦NEG:ref_id|090561908⟧ as strings so the leading zero survives. O buoc thu mau, cu de nguyen ⟦NEG:placeholder|{{recipient_email}}⟧ va chi xem noi dung, khong can goi ham gui.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000130",
+      "persona_id": "p-01807",
+      "tagged_text": "tiêu đề: cập nhật bảng phân xe\n\nkính gửi phòng nhân sự,\nphòng hành chính gửi dòng phân công mới cho gói vận chuyển ⟦NEG:product_code|goi284-a⟧ như sau:\n\nhọ tên | ns | gplx | hạng | hết hạn | bks\n⟦PERSON|trần văn hòa⟧ | ⟦DATE_OF_BIRTH|19/08/1980⟧ | ⟦DRIVER_LICENSE|010170013951⟧ | c | ⟦NEG:non_dob_date|18/09/2029⟧ | ⟦LICENSE_PLATE|30b-349.40⟧\n\ntrân trọng.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000132",
+      "persona_id": "p-00275",
+      "tagged_text": "Tieu de: Ho so ung tuyen lai xe tai\n\nChi oi, em gui kem ban chup bang hang C va ca to roi ben cong ty cu tra em luc nghi. Chi xem giup em co noi tiep qua trinh dong duoc luon khong hay em phai xin them gi o ben cu nha. Em chep lai hai dong theo dung thu tu tren phieu cho chi de doi chieu:\n⟦PERSON|Pham Phuc Anh⟧, ⟦DATE_OF_BIRTH|23/11/1978⟧\n⟦DRIVER_LICENSE|0101 5004 4463⟧/⟦SOCIAL_INSURANCE|0163 665 904⟧\n\nBan giay em gui qua ⟦NEG:provider_org|Viettel Post⟧ hom ⟦NEG:non_dob_date|12/04/2026⟧ roi a. Neu can em bo sung gi thi chi cu nhan em nhe: ⟦PHONE|0357 312 952⟧.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

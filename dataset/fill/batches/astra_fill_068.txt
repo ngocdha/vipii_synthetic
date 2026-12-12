@@ -1,0 +1,180 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8338938802, 8320510484. TAX_CODE, company: 3642197348, 4047622444. CARD_NUMBER: 9704264524711738 (domestic), 4465514191079037 (Visa).
+
+### Item ac-fill-test-000159
+Card:
+{
+ "axis_card_id": "ac-fill-test-000159",
+ "fmt": "chat_turn",
+ "domain": "education",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "light",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE",
+  "OTHER_ID",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Sinh viên nộp mã thẻ BHYT hộ gia đình cho phòng công tác sinh viên để được miễn mua BHYT ở trường, kèm mã sinh viên và ngày sinh"
+}
+Persona (use it exactly):
+{"persona_id": "p-01648", "name": "Ngô Minh Dung", "gender": "female", "birth_year": 2003, "birth_province_code": "091", "carrier": "gmobile", "bank": "VietinBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000159",
+ "HEALTH_INSURANCE": "SV4919187129220",
+ "OTHER_ID": {
+  "kind": "mã sinh viên",
+  "value": "23345246"
+ },
+ "DATE_OF_BIRTH": "2003-11-15",
+ "LOOKALIKES": {
+  "amount": "986.000đ"
+ },
+ "notes": [
+  "The persona's part in this scene: the university student."
+ ]
+}
+
+### Item ac-fill-test-000162
+Card:
+{
+ "axis_card_id": "ac-fill-test-000162",
+ "fmt": "json",
+ "domain": "hr",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "mixed",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial",
+  "masked"
+ ],
+ "labels_required": [
+  "OTHER_ID",
+  "SOCIAL_INSURANCE",
+  "EMAIL",
+  "TAX_CODE"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date"
+ ],
+ "scenario": "Bảng lương tháng xuất CSV từ hệ thống payroll gồm mã nhân viên, mã số thuế cá nhân, số tài khoản ngân hàng, lương thực nhận và mã số BHXH"
+}
+Persona (use it exactly):
+{"persona_id": "p-00075", "name": "Nguyễn Kim Nhàn", "gender": "female", "birth_year": 1977, "birth_province_code": "079", "carrier": "viettel", "bank": "TPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000162",
+ "OTHER_ID": {
+  "kind": "mã nhân viên",
+  "value": "EMP-38349"
+ },
+ "SOCIAL_INSURANCE": "7979200614",
+ "EMAIL": "nhan.nk@dichvuquangminhtri.vn",
+ "TAX_CODE": "8638599928",
+ "ORG": {
+  "name": "Công ty TNHH Dịch vụ Quang Minh Trí",
+  "TAX_CODE": "0485279634",
+  "PHONE": "+842873584085",
+  "ADDRESS": "282 đường Quang Trung, phường Gò Vấp, TP. Hồ Chí Minh"
+ },
+ "LOOKALIKES": {
+  "ref_id": "GD2026175562",
+  "non_dob_date": "06/02/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Lê Văn Tuấn Hải",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1992-11-10",
+   "SOCIAL_INSURANCE": "4893378521",
+   "EMAIL": "levthai83@gmail.com",
+   "TAX_CODE": "8019635745"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: employee on payroll list.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000167
+Card:
+{
+ "axis_card_id": "ac-fill-test-000167",
+ "fmt": "form",
+ "domain": "gov",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "heavy",
+ "density": "single",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "LICENSE_PLATE"
+ ],
+ "negatives_required": [
+  "ref_id"
+ ],
+ "confusables_required": [
+  "OLD_NATIONAL_ID"
+ ],
+ "scenario": "Chủ xe đặt lịch đăng kiểm ô tô trực tuyến, khai biển số, số khung, họ tên chủ xe và số điện thoại nhận tin nhắn nhắc lịch"
+}
+Persona (use it exactly):
+{"persona_id": "p-01495", "name": "Lương Văn Công Hào", "gender": "male", "birth_year": 2003, "birth_province_code": "008", "carrier": "itel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000167",
+ "LICENSE_PLATE": "22G-356.28",
+ "ORG": {
+  "name": "Công ty CP Xây dựng Phú Quý Hưng",
+  "TAX_CODE": "3146433686",
+  "PHONE": "+842438918193",
+  "ADDRESS": "số 17 ngõ 36 Giải Phóng, phường Thanh Xuân, Hà Nội"
+ },
+ "LOOKALIKES": {
+  "ref_id": "HD2026183792"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "OLD_NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "242706717",
+   "how": "as a receipt or form number (số phiếu, số biên lai), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the car owner.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org."
+ ]
+}

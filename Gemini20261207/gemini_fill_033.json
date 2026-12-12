@@ -1,0 +1,106 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000434",
+      "persona_id": null,
+      "tagged_text": "[⟦NEG:non_dob_date|05/11/2026 08:15:02⟧] WARN hr-attendance: server restarted, sync delayed 10 minutes; no employee ID or biometric data exported.\n[⟦NEG:non_dob_date|05/11/2026 08:25:04⟧] INFO hr-attendance: ticket=⟦NEG:ref_id|TK2026275637⟧ plan=⟦NEG:product_code|KM383K⟧ invoice_lookup=⟦NEG:ref_id|5173759904224880⟧ activity=\"sinh hoạt chi bộ ⟦NEG:non_dob_date|09/09/2025⟧\"",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000443",
+      "persona_id": "p-00003",
+      "tagged_text": "{\n  \"nghiệp vụ\": \"mở tk và thẻ cho người nước ngoài làm việc tại ⟦NEG:place_name|việt nam⟧\",\n  \"số hc\": \"⟦PASSPORT|p7684878⟧\",\n  \"chứng từ\": [\"bản gốc hc\", \"thị thực\", \"hợp đồng lao động\"],\n  \"ngày tiếp nhận\": \"⟦NEG:non_dob_date|28/03/2026⟧\",\n  \"trạng thái\": \"đã đối chiếu, đủ điều kiện mở hồ sơ\"\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000446",
+      "persona_id": "p-00869",
+      "tagged_text": "{\n  \"loại_hồ_sơ\": \"Khám sức khỏe tổng quát tại phòng khám đa khoa\",\n  \"ngày_khám\": \"⟦NEG:non_dob_date|05/02/2026⟧\",\n  \"lệ_phí\": \"⟦NEG:amount|455k⟧\",\n  \"dữ_liệu_ghi_nhận\": {\n    \"mục_1\": \"⟦PERSON|Nguyễn Phước Khắc Lực⟧\",\n    \"mục_2\": \"⟦DRIVER_LICENSE#a|400 183⟧\",\n    \"mục_3\": \"⟦DRIVER_LICENSE#a|187 812⟧\",\n    \"mục_4\": \"⟦EMAIL#b|luc.***75@yahoo.com.vn⟧\",\n    \"mục_5\": \"⟦USERNAME|luc_hn63⟧\"\n  },\n  \"thông_số_kiểm_tra\": {\n    \"tình_trạng_giấy_tờ\": \"Đã xuất trình bản gốc giấy tờ tùy thân tại quầy tiếp đón để nhân viên đối chiếu trực tiếp, phần này không lưu dãy số định danh.\",\n    \"chỉ_số_và_kết_luận\": \"⟦HEALTH|Chiều cao 168 cm, cân nặng 64 kg, thị lực hai mắt đạt yêu cầu, huyết áp ổn định, kết luận đủ điều kiện sức khỏe lái xe.⟧\",\n    \"ghi_chú_phòng_khám\": \"Hồ sơ kiểm tra lâm sàng và cận lâm sàng đã được bác sĩ chuyên khoa ký xác nhận, đóng dấu đầy đủ để người đến khám làm thủ tục cấp đổi giấy phép lái xe theo đúng quy định hiện hành.\"\n  }\n}",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "400183187812"
+        },
+        {
+          "ref": "b",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "luc.nguyen75@yahoo.com.vn"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000449",
+      "persona_id": "p-01026",
+      "tagged_text": "PHIEU DANG KY THANH TOAN CUOC TU DONG QUA UNG DUNG NHA MANG\nDon vi cung cap dich vu: ⟦NEG:provider_org|Viettel⟧\nLoai dich vu: Thue bao tra sau dang ky trich no tu dong hang thang\nHo ten chu TB: ⟦PERSON|vo khanh xuan⟧\nSDT TB dang ky: ⟦PHONE|+84 974 697 793⟧\nCuoc ky gan nhat: ⟦NEG:amount|882k⟧\nngan hang phat hanh the quoc te: ⟦NEG:provider_org|BIDV⟧\nchu the: ⟦PERSON|Vo Khanh Xuan⟧\nMa the TD (8 so dau): ⟦CARD_NUMBER#a|4993 5330⟧\nMa the TD (8 so cuoi): ⟦CARD_NUMBER#a|8284 1181⟧\nThong tin bao mat the: Ngay het han va ma bao mat mat sau da duoc he thong xac thuc truc tuyen, khong luu lai tren ban in nay.\nMa xac thuc giao dich mot lan: ⟦SECRET:otp|188060⟧\nCam ket cua KH: Toi dong y de ⟦NEG:provider_org|Viettel⟧ tu dong thu cuoc dinh ky vao ngay chot hoa don hang thang qua the tin dung neu tren va chiu trach nhiem ve tinh chinh xac cua thong tin da khai bao.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "split",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "4993533082841181"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000451",
+      "persona_id": "p-01155",
+      "tagged_text": "⟦PERSON|Phong⟧ ơi mua hộ chị đơn nước ngoài nhé, phí chuyển ⟦NEG:amount|100k⟧ cũng được nha. Dùng số thẻ tín dụng ⟦CARD_NUMBER|4042438592064558⟧, chủ thẻ ⟦PERSON|Dương Như Thương⟧, ngày hết hạn ⟦SECRET:card_expiry|03/29⟧, mã bảo mật ⟦SECRET:cvv|802⟧, đừng dùng số thẻ đuôi ⟦CARD_NUMBER#a|0836⟧ của em nhé, mã xác thực vừa gửi là ⟦SECRET:otp|266038⟧ nè",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "9704377647350836"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000457",
+      "persona_id": "p-01235",
+      "tagged_text": "KH,SĐT,CMND/CCCD,Nhà mạng,Ghi chú\n⟦PERSON|Đinh Văn Trọng⟧,⟦PHONE|0968.823.596⟧,⟦OLD_NATIONAL_ID|196473982⟧/⟦NATIONAL_ID|030 050 212 172⟧,⟦NEG:provider_org|Viettel⟧,Khách dùng CMND 9 số cũ đã được nhân viên check đối chiếu và update sang CCCD gắn chip\n⟦PERSON|Võ Thị Hậu⟧,Chưa bổ sung,Chờ đối chiếu,⟦NEG:provider_org|Wintel⟧,Hẹn mang giấy tờ ra quầy để check lại thông tin SIM",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000460",
+      "persona_id": "p-01621",
+      "tagged_text": "from: ⟦EMAIL|phuc.pv@cokhiminhlong.vn⟧\nto: ⟦EMAIL#b|hr@cokhiminhlong.vn⟧\nsubject: quyet dinh thoi viec va bien ban handover ⟦NEG:ref_id|gd2026262541⟧\n\nchào team nhân sự nhé, anh gửi lại file quyết định thôi việc kèm biên bản bàn giao mã ⟦NEG:ref_id|gd2026262541⟧ để bên mình check lại thông tin giúp anh nha:\n- full name: ⟦PERSON|phung van phuc⟧\n- dob: ⟦DATE_OF_BIRTH|18/02/1980⟧\n- title: ⟦JOB_TITLE|giam doc⟧\n- company: ⟦ORGANIZATION|cong ty tnhh co khi minh long⟧\n- org tax id: ⟦TAX_CODE#a|3104 383 881⟧\n- tax id: ⟦TAX_CODE|8073 183 173⟧\n- social insurance: ⟦SOCIAL_INSURANCE|0847 524 803⟧\n- email: ⟦EMAIL|phuc.pv@cokhiminhlong.vn⟧\n\nnhờ các em chốt sớm khoản final salary tháng cuối là ⟦FINANCIAL_INFO|42 triệu đồng⟧ nha, còn tiền vé xe với phí gửi hồ sơ hết ⟦NEG:amount|365.000đ⟧ anh thanh toán riêng rồi đó. xong xuôi thì gửi trả lại sổ bảo hiểm xã hội với làm giúp anh giấy giới thiệu chuyển sinh hoạt ⟦POLITICAL_VIEW|đảng viên⟧ luôn nhé.\n\ncam on moi nguoi nhieu nha,\n⟦PERSON|phung van phuc⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        },
+        {
+          "ref": "b",
+          "form": "complete",
+          "disclosed": true,
+          "owner": "org",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000463",
+      "persona_id": null,
+      "tagged_text": "Khách: Công chứng mua bán nhà cần giấy tờ j z, mk hok bít biên lai ⟦NEG:amount|31.700.000đ⟧ mã giao dịch ⟦NEG:ref_id|084226631163⟧ với mã lô ⟦NEG:product_code|N83646083⟧ đem ko nè\nTrợ lý: Đem sổ đỏ, giấy tùy thân, điền ⟦NEG:placeholder|<họ tên>⟧ nha, kẹp biên lai, gọi ⟦NEG:hotline|19000212⟧ đc r\nKhách: Ừ cảm ơn nha",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

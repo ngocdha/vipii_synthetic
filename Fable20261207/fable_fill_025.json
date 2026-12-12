@@ -1,0 +1,60 @@
+{"records": [
+{
+"axis_card_id": "ac-fill-test-000224",
+"persona_id": null,
+"tagged_text": "{\n  \"ticket\": \"⟦NEG:ref_id|INC-PAY-7731⟧\",\n  \"type\": \"internal\",\n  \"title\": \"Payment webhook rejected with 401, signature mismatch\",\n  \"service\": \"payment-webhook\",\n  \"severity\": \"high\",\n  \"txn_ref\": \"⟦NEG:ref_id|HD2026400041⟧\",\n  \"txn_amount\": \"⟦NEG:amount|41.200.000 VND⟧\",\n  \"error_date\": \"⟦NEG:non_dob_date|03/10/2026⟧\",\n  \"error_time\": \"14:07:52 ICT\",\n  \"merchant_contract_no\": \"⟦NEG:ref_id|037147826031⟧\",\n  \"contract_signed_on\": \"⟦NEG:non_dob_date|22/12/2025⟧\",\n  \"error\": {\n    \"http_status\": 401,\n    \"code\": \"INVALID_SIGNATURE\",\n    \"detail\": \"HMAC-SHA256 digest does not match the X-Signature header\"\n  },\n  \"config\": {\n    \"webhook_secret\": \"⟦SECRET:api_key|dpk_Y1bxvzrdqzwVAS9wteWwTOXU⟧\",\n    \"algo\": \"HMAC-SHA256\"\n  },\n  \"description\": \"All callbacks for this transaction have been rejected since the error time above. The secret currently configured on our verifier is pasted in config for comparison with the value the merchant received when the contract was signed. No customer data is attached.\",\n  \"next_steps\": [\n    \"Compare the configured secret with the merchant portal value\",\n    \"Replay the failed callback and confirm HTTP 200\",\n    \"Rotate the secret after the fix, since it was pasted into this ticket\"\n  ]\n}",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-test-000248",
+"persona_id": "p-00724",
+"tagged_text": "2026-11-18 09:41:52 info [onboard] khách mở tk mới trên app, ekyc pass, mã yêu cầu ⟦NEG:ref_id|yc2026813096⟧, ip ⟦IP_ADDRESS|115.199.216.173⟧\n2026-11-18 09:42:10 info [promo] áp mã voucher ⟦NEG:product_code|HH78959367⟧ cho tk mới: ok\n2026-11-18 09:43:05 info [smartotp] gửi otp kích hoạt ⟦SECRET:otp|731909⟧ qua sms, hiệu lực 120s\n2026-11-18 09:43:31 warn [smartotp] activate lỗi sotp-408: thiết bị chưa được đăng ký\n2026-11-18 09:44:02 warn [smartotp] retry lần 2 vẫn timeout\n2026-11-18 09:46:18 info [chat-cskh] khách nhắn: \"em mới mở tk mà không kích hoạt được smart otp, sđt ⟦NEG:placeholder|[đã ẩn]⟧, cccd ⟦NEG:placeholder|[đã ẩn]⟧, pin smart otp em vừa đặt là ⟦SECRET:pin|895920⟧, check giúp em với ạ\"\n2026-11-18 09:46:19 warn [dlp] tin nhắn có mã pin, đã che sđt và cccd trước khi lưu log\n2026-11-18 09:46:40 info [chat-cskh] bot trả lời: không gửi pin hay otp qua chat, vui lòng đổi pin rồi gọi tổng đài ⟦NEG:hotline|19001866⟧\n2026-11-18 09:47:03 info [ticket] chuyển yêu cầu ⟦NEG:ref_id|yc2026813096⟧ cho nhóm hỗ trợ smart otp",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-test-000251",
+"persona_id": null,
+"tagged_text": "PHIEU GHI NHAN LOI CONG THANH TOAN\nMA GIAO DICH: ⟦NEG:ref_id|GD2026413774⟧\nSO BIEN NHAN: ⟦NEG:ref_id|095079021741⟧\nNGAY GHI NHAN: ⟦NEG:non_dob_date|05/02/2024⟧\nMA LOI: TIMEOUT_504 khi goi dich vu ngan hang\nMA OTP GIAO DICH: ⟦SECRET:otp|350638⟧ (da het hieu luc)\nNGUOI TIEP NHAN: ⟦NEG:placeholder|[ho ten]⟧\nDU LIEU NGUOI DUNG: khong co",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-test-000257",
+"persona_id": "p-00697",
+"tagged_text": "Chào phòng khám, em là ⟦PERSON|Huỳnh Trọng Quang Đạt⟧. Em muốn hỏi phòng khám có nhận khám ngoài giờ theo thẻ bảo hiểm y tế không ạ? Mã thẻ bảo hiểm y tế của em là ⟦HEALTH_INSURANCE|GD4404075384916⟧, nơi đăng ký khám chữa bệnh ban đầu là ⟦NEG:provider_org|Bệnh viện Đa khoa thành phố Vinh⟧ ở ⟦NEG:place_name|Nghệ An⟧, hiện em đang đi làm ở ⟦NEG:place_name|Hà Nội⟧ nên chỉ tranh thủ đi khám được sau 18 giờ. Mấy hôm nay em bị ⟦HEALTH|đau thượng vị⟧, muốn khám tiêu hóa. Em thấy trên trang của phòng khám ghi phụ thu ngoài giờ ⟦NEG:amount|72.000đ⟧, vậy nếu dùng thẻ thì khoản này có được bảo hiểm chi trả không, hay em phải tự thanh toán toàn bộ ạ? Phòng khám phản hồi giúp em qua số điện thoại ⟦PHONE|+84 962 707 201⟧ nhé. Em cảm ơn.",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-test-000260",
+"persona_id": "p-00797",
+"tagged_text": "DRIVER APPLICATION FORM\n\nTo: The Recruitment Department\n\nFull name: ⟦PERSON|LÊ NGỌC ĐẠI⟧\nDOB: ⟦DATE_OF_BIRTH|07/03/1979⟧\nPhone: ⟦PHONE|0368746150⟧\nDriving licence no.: ⟦DRIVER_LICENSE|310251983377⟧ (class D)\nVehicle previously driven, plate no.: ⟦LICENSE_PLATE|15-F9 002.54⟧\n\nExperience: I have fourteen years of experience carrying passengers on the ⟦NEG:place_name|Hải Phòng⟧ - ⟦NEG:place_name|Hà Nội⟧ intercity route and on charter trips to ⟦NEG:place_name|Quảng Ninh⟧. I have had no at-fault accidents and no licence suspensions during this period.\n\nDeclaration: I confirm that the information given above is true and complete, and I agree to take a road test and a medical check at the company's request. I am available to start work immediately.\n\nDate of application: ⟦NEG:non_dob_date|15/08/2026⟧\nApplicant's signature: ⟦PERSON|LÊ NGỌC ĐẠI⟧",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-test-000263",
+"persona_id": "p-01204",
+"tagged_text": "To: ⟦EMAIL|haovi87@gmail.com⟧\nSubject: xac nhan thong tin dong BHXH truoc khi xuat canh - ma yeu cau ⟦NEG:ref_id|0780191831⟧\n\nChao anh ⟦PERSON|hao⟧,\n\nCong ty dang chot danh sach dong BHXH bat buoc cho doan di ⟦NEG:place_name|Nhat⟧ dot nay. Anh check giup em thong tin cua anh ben duoi, sai cho nao thi reply lai mail nay truoc deadline ⟦NEG:non_dob_date|18/04/2026⟧ nhe:\n\n- Ho ten: ⟦PERSON|Vi Van Hao⟧\n- NS: ⟦DATE_OF_BIRTH|26-01-1987⟧\n- So HC: ⟦PASSPORT#a|B98***17⟧ (gui qua mail nen em che bot, so day du cong ty da luu trong ho so)\n- Ma so BHXH: ⟦SOCIAL_INSURANCE|195-352-1457⟧\n\nPhi lam thu tuc la ⟦NEG:amount|393k⟧, cong ty thu cung dot phi xuat canh, anh khong can chuyen khoan rieng. Sau khi anh xac nhan, em se nop danh sach theo ma yeu cau ⟦NEG:ref_id|0780191831⟧ o tren.\n\nCam on anh.\nphong hanh chinh - nhan su",
+"attrs": [
+{"ref": "a", "form": "masked", "disclosed": true, "owner": "person", "normalized": "B9856917"}
+],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-test-000266",
+"persona_id": "p-00156",
+"tagged_text": "{\"ky_luong\": \"10/2026\", \"ngay_chi\": \"⟦NEG:non_dob_date|15/10/2026⟧\", \"bang_luong\": [{\"mnv\": \"⟦OTHER_ID|hr-74337⟧\", \"ho_ten\": \"⟦PERSON|vu van hai⟧\", \"mst\": \"⟦TAX_CODE|8728686004⟧\", \"bhxh\": \"⟦SOCIAL_INSURANCE|4938083007⟧\", \"thuc_nhan\": \"⟦FINANCIAL_INFO|18.450.000đ⟧\", \"ghi_chu\": \"đã khấu trừ thuế tncn và bảo hiểm theo quy định\"}]}",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-test-000272",
+"persona_id": "p-00916",
+"tagged_text": "Toi da trich xuat thong tin tu anh scan danh sach doan (tour code ⟦NEG:product_code|KM909-A⟧, booking ⟦NEG:ref_id|GD2026799629⟧) thanh bang nhu sau:\n\n| No. | Full name | Passport No. | Gender | DOB | Nationality |\n|---|---|---|---|---|---|\n| 1 | ⟦PERSON|Ngo Anh Loan⟧ | ⟦PASSPORT|B1345285⟧ | ⟦GENDER|Nu⟧ | ⟦DATE_OF_BIRTH|19/06/1969⟧ | ⟦NATIONALITY|Viet Nam⟧ |\n| 2 | ⟦PERSON|Trinh Quoc Bao⟧ | ⟦PASSPORT|C6283047⟧ | ⟦GENDER|Nam⟧ | ⟦DATE_OF_BIRTH|03/11/1982⟧ | ⟦NATIONALITY|Viet Nam⟧ |\n| 3 | ⟦PERSON|Duong Thi Kim Yen⟧ | ⟦PASSPORT|E41907356⟧ | ⟦GENDER|Nu⟧ | ⟦DATE_OF_BIRTH|27/08/1994⟧ | ⟦NATIONALITY|Viet Nam⟧ |\n\nLuu y:\n- Day so ⟦NEG:ref_id|6062372747345223⟧ o goc duoi anh la ma van don gui ho so visa, khong phai so ho chieu, nen toi khong dua vao bang.\n- Dong so 3 bi mo o phan DOB, anh/chi vui long doi chieu lai voi ho chieu goc truoc khi gui cho doi tac.",
+"attrs": [],
+"persona": null
+}
+]}

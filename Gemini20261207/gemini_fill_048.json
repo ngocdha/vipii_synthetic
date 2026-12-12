@@ -1,0 +1,113 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-testood-000092",
+      "persona_id": "p-01739",
+      "tagged_text": "[08:15:42 ⟦NEG:non_dob_date|12/05/2026⟧] [nhap_kq] ktv nhap phieu goi xn ⟦NEG:product_code|sp819⟧ | bn: ⟦PERSON|vuong van sang⟧ | ns: ⟦DATE_OF_BIRTH|17/03/1990⟧ | bhyt: ⟦HEALTH_INSURANCE|gd4757548059990⟧\n[08:16:05 12/05/2026] [ghi_chu] ⟦HEALTH|chi so duong huyet luc doi tang cao bat thuong⟧ | thu dt gui kq: ⟦EMAIL#a|vuong cham sang cham 90 a cong gmail cham com⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "obfuscated",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "vuong.sang.90@gmail.com"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-testood-000095",
+      "persona_id": "p-01064",
+      "tagged_text": "chào chị đại lý nha, mik là ⟦PERSON|trần thế bảo⟧ nè, mik mún hỏi về quyền lợi gói ⟦NEG:name_as_word|bảo hiểm⟧ nhân thọ đg đóng á\nhôm trc tổng đài ⟦NEG:hotline|19001951⟧ gọi r ⟦NEG:name_as_word|bảo⟧ gói này có thêm quyền lợi nằm viện mà mik check trên app hok thấy hiện j hết á\nmã hợp đồng của mik là ⟦NEG:ref_id|bh2024089312⟧ nha, mik tuổi thìn đẻ đúng hôm ⟦DATE_OF_BIRTH|14/08/2000⟧ nè\nsố alo mik đuôi ⟦PHONE#a|3263⟧ á chị có lưu ko hay để mik gửi lại nguyên số\nok bạn ⟦PERSON|bảo⟧ nha, hệ thống bên mik hiện tên ⟦PERSON#b|trần t. b.⟧ với zalo ⟦PHONE#c|+84553***263⟧ đúng hok z, cho mik xin full số check lại cho chắc nha\nđúng r chị ơi, zalo mik nè ⟦PHONE|+84 553 003 263⟧ chị check claim giúp mik sớm nha cảm ơn chị nhìu lắm lun",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84553003263"
+        },
+        {
+          "ref": "b",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": null
+        },
+        {
+          "ref": "c",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84553003263"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-testood-000102",
+      "persona_id": "p-00509",
+      "tagged_text": "Chị, mk ⟦PERSON|Nguyễn Kiều Lan⟧ nè, bảo hiểm mk ⟦NATIONAL_ID+SOCIAL_INSURANCE|001.198.951.281⟧, send maternity pay to OCB ⟦BANK_ACCOUNT|2155-6378-08407⟧ nha, đơn ⟦NEG:ref_id|TK2026322689⟧, payment ref ⟦NEG:ref_id|7166170921554965⟧ đc hok",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-testood-000105",
+      "persona_id": null,
+      "tagged_text": "| Mẫu số: ⟦NEG:ref_id|TK2026578768⟧   Ngày ban hành: ⟦NEG:non_dob_date|03/10/2026⟧ |\n---\nHợp đồng thuê nhà ở (Bản mẫu)\n\nHôm nay, ngày ⟦NEG:placeholder|..../..../20....⟧, hai bên gồm:\nBên cho thuê (Bên A):\n- Họ và tên: ⟦NEG:placeholder|..............................⟧\n- Số căn cước công dân: ⟦NEG:placeholder|______________________⟧\n- Địa chỉ thường trú: ⟦NEG:placeholder|........................................⟧\n- Số điện thoại: ⟦NEG:placeholder|09xxxxxxxx⟧\n\nBên thuê nhà (Bên B):\n- Họ và tên: ⟦NEG:placeholder|<Họ và tên>⟧\n- Địa chỉ thường trú: ⟦NEG:placeholder|........................................⟧\n\nĐiều 1. Giá thuê và đặt cọc\nGiá thuê hàng tháng: ⟦NEG:placeholder|....................⟧ đồng. Tiền đặt cọc tối đa theo khung mẫu là ⟦NEG:amount|40.400.000 VNĐ⟧. Biên lai thu phí hồ sơ đối chiếu theo mã giao dịch ⟦NEG:ref_id|093311952096⟧.\n\nĐiều 2. Điều khoản chung\nHai bên tuân thủ thời hạn bàn giao, thanh toán tiền điện nước theo đồng hồ và giữ nguyên hiện trạng nhà thuê.\n[Trang 1/2 | Bản quét]",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-testood-000109",
+      "persona_id": null,
+      "tagged_text": "| Page 2/4 | Contract No. ⟦NEG:ref_id|034312272866⟧ |\n⟦NEG:provider_org|Phú Mỹ Hưng Management⟧ - House Rules (Effective ⟦NEG:non_dob_date|06/02/2020⟧, updated ⟦NEG:non_dob_date|13/10/2026⟧)\n1. Quiet hours:  22:00 - 06:00 daily.\n2. Motorbike parking fee: ⟦NEG:amount|121,000 VND⟧/month in Basement B1.\n3. Pets must be leashed in elevators and hallways.\n---\nCould you explain these rules simply?",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-testood-000112",
+      "persona_id": "p-00948",
+      "tagged_text": "[10:42:18] request_id=⟦NEG:ref_id|0827038527⟧ name=\"⟦PERSON|lê bảo anh thành⟧\" phone=⟦PHONE#a|0327.***.308⟧ ref_phone=⟦PHONE#b|o327.9oo.678⟧ old_address=\"⟦ADDRESS|209/29 lê văn sỹ, phường 9, quận 3, tp. hồ chí minh⟧\" new_address=\"⟦ADDRESS|209/29 lê văn sỹ, phường nhiêu lộc, tp. hồ chí minh⟧\" note=\"đương sự đang công tác tại ⟦NEG:name_as_word|thành phố⟧ huế, cam kết thanh toán trả góp đúng hạn\"",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84327185308"
+        },
+        {
+          "ref": "b",
+          "form": "obfuscated",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "+84327900678"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-testood-000119",
+      "persona_id": "p-01329",
+      "tagged_text": "Từ: ⟦PERSON|Phạm Thu Hằng⟧ (⟦JOB_TITLE|công chứng viên⟧)\nĐến: ⟦EMAIL|tongphuong07@gmail.com⟧\nTiêu đề: Đối chiếu hồ sơ thừa kế sổ tiết kiệm - mã hồ sơ ⟦NEG:ref_id|010215219274⟧\n\nChị ⟦PERSON|Phượng⟧ ơi, em kiểm tra xong bộ giấy tờ thừa kế của chú rồi nha. Trên sổ tiết kiệm mở năm ⟦NEG:non_dob_date|2010⟧ tại ⟦NEG:provider_org|Agribank⟧ có số dư ⟦FINANCIAL_INFO|350 triệu đồng⟧, đang ghi họ và tên là ông ⟦PERSON|Tống Văn Đạt⟧, ngày sinh ⟦DATE_OF_BIRTH|11/08/1964⟧, số chứng minh nhân dân cũ ⟦OLD_NATIONAL_ID|094102684⟧. Bên em đối chiếu khớp số căn cước công dân ⟦NATIONAL_ID|087064232350⟧ và địa chỉ thư điện tử cũ là ⟦EMAIL#a|tongvdat76 a còng yahoo chấm com⟧ nhé.\n\nThông tin người thừa kế là chị, họ và tên ⟦PERSON|Tống Phượng⟧, ngày sinh ⟦DATE_OF_BIRTH|04/12/1998⟧, số căn cước công dân ⟦NATIONAL_ID|049198343054⟧ cũng khớp rồi ạ. Chị mang sổ gốc qua văn phòng ngày ⟦NEG:non_dob_date|12/01/2026⟧ ký nhé, phí công chứng khoảng ⟦NEG:amount|748.000đ⟧ ạ. Có gì thắc mắc cứ nhắn lại cho em nha.\n\nThân mến,\n⟦PERSON|Phạm Thu Hằng⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "obfuscated",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "tongvdat76@yahoo.com"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-testood-000122",
+      "persona_id": "p-00349",
+      "tagged_text": "# hàm xử lý gửi otp xác thực đổi sim, validate request payload before dispatch\n# kiem tra thong tin kh va thiet bi, always archive audit trail to log stream\n\ndef build_sim_swap_log(yc):\n    # ghép chuỗi thông tin thuê bao, format fields compactly for gateway logging\n    line = (\n        f\"[sim_swap] ma_yc={yc['ma_yc']} kh={yc['kh']} \"\n        f\"sdt_imei={yc['sdt']}/{yc['imei']} tk={yc['tk']} \"\n        f\"otp={yc['otp']} trang_thai={yc['tt']}\"\n    )\n    return line\n\n# dữ liệu phiên đổi sim vừa ghi nhận, replay this record when debugging parser\nyc_mau = {\n    \"ma_yc\": \"⟦NEG:ref_id|hd2026233893⟧\",\n    \"kh\": \"⟦PERSON|lo xuan vinh⟧\",\n    \"sdt\": \"⟦PHONE|0984.945.443⟧\",\n    \"imei\": \"⟦DEVICE_ID|862222.57.324676.3⟧\",\n    \"tk\": \"⟦USERNAME|vinh0560⟧/⟦EMAIL|vinhlo05@yahoo.com.vn⟧\",\n    \"otp\": \"⟦SECRET:otp|880187⟧\",\n    \"tt\": \"da gui otp cho kh ⟦PERSON|lò xuân vinh⟧, waiting for carrier confirmation\",\n}\n\n# gọi hàm xuất dòng log đổi sim, print output for troubleshooting\nprint(build_sim_swap_log(yc_mau))",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

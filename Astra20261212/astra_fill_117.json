@@ -1,0 +1,33 @@
+{
+ "records": [
+  {
+   "axis_card_id": "ac-fill-testood-000138",
+   "persona_id": "p-00998",
+   "tagged_text": "# Kiem toan noi bo ngay ⟦NEG:non_dob_date|07/04/2026⟧: nhan vien ban SIM dung lai ⟦BIOMETRIC|anh khuon mat⟧ va giay to cua khach de kich hoat hang loat.\n# Export all suspicious activations linked to this customer.\nexport_suspects(maHoSo=\"⟦NEG:ref_id|067225691916⟧\", hoTen=\"⟦PERSON|Nguyen Van trung⟧\", CCCD=\"⟦NATIONAL_ID|014087438026⟧\", sdtLienHe=\"⟦PHONE|0771.687.140⟧\")",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-fill-testood-000141",
+   "persona_id": "p-00913",
+   "tagged_text": "PHIẾU ĐỀ NGHỊ TRA SOÁT GIAO DỊCH\nKính gửi: Ngân hàng TMCP Phương Đông (⟦NEG:provider_org|OCB⟧)\nHọ và tên khách hàng: ⟦PERSON|Nguyễn Văn Phú⟧\nQuê quán: ⟦NEG:place_name|Phú Yên⟧\nMã số khách hàng (CIF): ⟦OTHER_ID|102426181⟧\nSố điện thoại liên hệ: ⟦PHONE|+84 915 250 282⟧\nSố tài khoản: ⟦BANK_ACCOUNT#a|1821684⟧       Loại tiền: VND\n              ⟦BANK_ACCOUNT#a|230997⟧\nNội dung khiếu nại: Tôi chỉ thực hiện một lần nạp tiền vào ví điện tử nhưng tài khoản bị ghi nợ hai lần. Kính đề nghị ngân hàng kiểm tra và hoàn trả khoản ghi nợ trùng.\nTài liệu đính kèm: Ảnh chụp sao kê gia0 dịch\nSố dư đầu kỳ: ⟦FINANCIAL_INFO|55.862.350 VND⟧\nNgày giao dịch  |  Diễn giải  |  Số tiền ghi nợ\n⟦NEG:non_dob_date|16/03/2026 09:42:18⟧  Nạp ví điện tử  ⟦NEG:amount|23.700.000 VND⟧\n⟦NEG:non_dob_date|16/03/2026 09:42:21⟧  Nạp ví điện tử  ⟦NEG:amount|23.700.000 VND⟧\nSố dư sau giao dịch: ⟦FINANCIAL_INFO|8.462.350 VND⟧\nNgười đề nghị\n⟦PERSON|Nguyễn Văn Phú⟧",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "split",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "1821684230997"
+    }
+   ],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-fill-testood-000144",
+   "persona_id": null,
+   "tagged_text": "Hướng dẫn nộp hồ sơ BHXH một lần\nMã tài liệu: ⟦NEG:ref_id|TK2026878175⟧ | Cập nhật: ⟦NEG:non_dob_date|28/02/2026⟧\n1. Kiểm tra hồ sơ theo checklist.\n2. Gửi qua ⟦NEG:provider_org|Bưu điện Việt Nam⟧ đến cơ quan BHXH nơi cư trú.\n3. Lưu biên lai gử i hồ sơ.\nMã vận đơn: ⟦NEG:ref_id|0841221202⟧\nMã tra cứu hóa đơn: ⟦NEG:ref_id|9704325070925786⟧",
+   "attrs": [],
+   "persona": null
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "records": [
+  {
+   "axis_card_id": "ac-fill-test-000425",
+   "persona_id": "p-00351",
+   "tagged_text": "HỌ TÊN THÂN CHỦ,CCCD,SĐT/MST,EMAIL,MÃ GÓI DỊCH VỤ,MÃ GD THANH TOÁN,NGUỒN DỮ LIỆU\n⟦PERSON|NGUYEN MY VY⟧,,⟦PHONE#a|+84 348 *** 698⟧/⟦TAX_CODE|8058982044⟧,,⟦NEG:product_code|ST863-A⟧,⟦NEG:ref_id|5224667352097568⟧,File import mẫu",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "masked",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "+84348367698"
+    }
+   ],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-fill-test-000428",
+   "persona_id": "p-01634",
+   "tagged_text": "Anh ⟦PERSON|Thuận⟧ nhé, theo thông tin anh gửi, mẹ anh là bà ⟦PERSON|võ thị hậu⟧, mã thẻ BHYT ⟦HEALTH_INSURANCE|HT3797945559021⟧, nơi đăng ký khám chữa bệnh ban đầu là ⟦NEG:provider_org|Bệnh viện Quận 6⟧ tại ⟦NEG:place_name|TP.HCM⟧.\n\nTrong phần đầu mã thẻ ⟦HEALTH_INSURANCE#a|HT3⟧, hai chữ HT chỉ nhóm người hưởng lương hưu, còn số 3 tương ứng với mức hưởng 95% chi phí thuộc phạm vi BHYT khi khám chữa bệnh đúng quy định, trừ trường hợp được hưởng 100% theo luật.\n\nVí dụ, nếu bệnh viện yêu cầu tạm ứng ⟦NEG:amount|500.000đ⟧ thì đó chưa phải là số tiền mẹ anh thực tế phải trả. Bệnh viện sẽ quyết toán sau khi khám.\n\nKhi gửi ảnh thẻ để hỏi về mức hưởng, anh có thể che bớt mã như sau: ⟦HEALTH_INSURANCE#b|HT379******9021⟧.",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "partial",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "HT3797945559021"
+    },
+    {
+     "ref": "b",
+     "form": "masked",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "HT3797945559021"
+    }
+   ],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-fill-test-000432",
+   "persona_id": "p-00353",
+   "tagged_text": "tiêu đề: chưa xác minh được gian hàng mới\nnội dung: em đã chụp cccd, làm xong bước xác minh và khai stk nhận tiền rồi ạ. mst của em là ⟦TAX_CODE|8879 181 421⟧, nhập mã otp ⟦SECRET:otp|414124⟧ xong cứ báo lỗi, bên mình xem giúp em với ạ",
+   "attrs": [],
+   "persona": null
+  }
+ ]
+}

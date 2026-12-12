@@ -1,0 +1,142 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8271689109, 8901762470. TAX_CODE, company: 3583323485, 3196107575. CARD_NUMBER: 9704185811350809 (domestic), 4699497029668494 (Visa).
+
+### Item ac-fill-testood-000070
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000070",
+ "fmt": "code",
+ "domain": "realestate_utilities",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "product_code"
+ ],
+ "confusables_required": [
+  "NATIONAL_ID"
+ ],
+ "scenario": "Thu ngân công ty điện nước xuất file đối soát thanh toán qua ví điện tử, mỗi dòng có mã khách hàng, tên người trả, số tiền, số điện thoại và tài khoản ngân hàng liên kết"
+}
+Persona (use it exactly):
+{"persona_id": "p-00695", "name": "Nguyễn Thế Đông", "gender": "male", "birth_year": 1990, "birth_province_code": "045", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000070",
+ "BANK_ACCOUNT": "20070336676237",
+ "LOOKALIKES": {
+  "ref_id": "YC2026927383",
+  "product_code": "MX397"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "NATIONAL_ID",
+   "kind": "ref_id",
+   "value": "004212497048",
+   "how": "as an order or contract number (mã đơn, số hợp đồng), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: utility bill payer."
+ ]
+}
+
+### Item ac-fill-testood-000073
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000073",
+ "fmt": "log",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "none",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "obfuscated"
+ ],
+ "labels_required": [
+  "USERNAME",
+  "EMAIL",
+  "IP_ADDRESS"
+ ],
+ "negatives_required": [
+  "placeholder"
+ ],
+ "scenario": "Kỹ thuật viên gỡ lỗi mất mạng của khách, kiểm tra log kết nối PPPoE gồm tên đăng nhập, địa chỉ IP cấp phát và MAC của modem"
+}
+Persona (use it exactly):
+{"persona_id": "p-00631", "name": "Trương Văn Thành", "gender": "male", "birth_year": 1954, "birth_province_code": "062", "carrier": "vinaphone", "bank": "VPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-testood-000073",
+ "USERNAME": "bethanh54",
+ "EMAIL": "truongvthanh54@gmail.com",
+ "IP_ADDRESS": "115.112.246.235",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Vũ Thành Thạch",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1950-05-06",
+   "USERNAME": "thachpro161",
+   "EMAIL": "vutthach03@gmail.com",
+   "IP_ADDRESS": "123.231.228.189"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: broadband customer.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-testood-000076
+Card:
+{
+ "axis_card_id": "ac-fill-testood-000076",
+ "fmt": "ocr",
+ "domain": "telecom",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "placeholder",
+  "provider_org",
+  "ref_id",
+  "amount"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Mẫu hợp đồng thuê bao trả sau còn trống các ô họ tên, số giấy tờ và địa chỉ, in sẵn điều khoản và quyền lợi của khách"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "DH2026494547", "amount": "31.300.000 VND", "CONFUSABLES": [{"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "16/08/2022", "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "65N9933", "how": "as a product SKU (mã hàng), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}

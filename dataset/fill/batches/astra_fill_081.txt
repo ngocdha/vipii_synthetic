@@ -1,0 +1,165 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8619114014, 8591586448. TAX_CODE, company: 3628360433, 3764680256. CARD_NUMBER: 9704185586798513 (domestic), 4491843667027982 (Visa).
+
+### Item ac-fill-test-000288
+Card:
+{
+ "axis_card_id": "ac-fill-test-000288",
+ "fmt": "multi_turn",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "telex_leftover",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "english",
+ "code_switch": "heavy",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "hotline",
+  "amount",
+  "placeholder"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH",
+  "OLD_NATIONAL_ID"
+ ],
+ "scenario": "Người dùng hỏi trợ lý AI chung chung về các loại giấy tờ thường cần khi công chứng hợp đồng mua bán nhà, không nêu thông tin cá nhân nào"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"hotline": "1800057720", "amount": "20.500.000 VND", "CONFUSABLES": [{"shape": "DATE_OF_BIRTH", "kind": "non_dob_date", "value": "19/07/2025", "how": "as the date of an event in the scene (an order, a signing, a visit), with no birth keyword"}, {"shape": "OLD_NATIONAL_ID", "kind": "ref_id", "value": "118702173", "how": "as a receipt or form number (số phiếu, số biên lai), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-fill-test-000291
+Card:
+{
+ "axis_card_id": "ac-fill-test-000291",
+ "fmt": "chat_turn",
+ "domain": "legal",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "teencode",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "PERSON",
+  "PASSPORT",
+  "EMAIL",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "provider_org",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "DATE_OF_BIRTH"
+ ],
+ "scenario": "Công ty luật hỗ trợ đăng ký kết hôn có yếu tố nước ngoài, thu thập hộ chiếu, quốc tịch, tình trạng hôn nhân, ngày sinh của hai bên qua email"
+}
+Persona (use it exactly):
+{"persona_id": "p-01180", "name": "Phạm Gia Sen", "gender": "female", "birth_year": 2001, "birth_province_code": "079", "carrier": "viettel", "bank": "Sacombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000291",
+ "PASSPORT": "B4239296",
+ "EMAIL": "sen.pg@nhuatantienphat.vn",
+ "DATE_OF_BIRTH": "2001-11-12",
+ "LOOKALIKES": {
+  "non_dob_date": "05/09/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "spouse",
+   "name": "Suzuki Daiki",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1993-12-15",
+   "nationality": "Nhật Bản",
+   "PASSPORT": "TV7610554",
+   "EMAIL": "suzuki.daiki93@hotmail.com"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "DATE_OF_BIRTH",
+   "kind": "non_dob_date",
+   "value": "26/12/2020",
+   "how": "as the issue date (ngày cấp) of the PASSPORT document, right after its number"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: party to international marriage.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-test-000294
+Card:
+{
+ "axis_card_id": "ac-fill-test-000294",
+ "fmt": "llm_output",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "mixed",
+ "casing": "mixed",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "medium",
+ "address_era": "post_2025",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "ORGANIZATION",
+  "TAX_CODE",
+  "ADDRESS",
+  "PERSON",
+  "EMAIL",
+  "JOB_TITLE"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "CARD_NUMBER"
+ ],
+ "scenario": "Luật sư dán bản thảo đơn khởi kiện vào trợ lý AI nhờ rà lỗi chính tả và bố cục, đơn nêu tên công ty, mã số thuế, địa chỉ trụ sở và người đại diện"
+}
+Persona (use it exactly):
+{"persona_id": "p-00412", "name": "Đinh Tường Thảo", "gender": "female", "birth_year": 1986, "birth_province_code": "070", "carrier": "vietnamobile", "bank": "MB", "occupation": "chuyên viên tín dụng", "employer": "Ngân hàng ACB, chi nhánh Vinh"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-test-000294",
+ "ORGANIZATION": "Ngân hàng ACB, chi nhánh Vinh",
+ "TAX_CODE": "8979532472",
+ "ADDRESS": "tổ 17, 133 Quang Trung, phường Trường Vinh, tỉnh Nghệ An",
+ "EMAIL": "dinh.thao.86@icloud.com",
+ "JOB_TITLE": "chuyên viên tín dụng",
+ "LOOKALIKES": {
+  "ref_id": "YC2026169737"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "CARD_NUMBER",
+   "kind": "ref_id",
+   "value": "5510078866716022",
+   "how": "as a waybill number (mã vận đơn), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: company legal representative."
+ ]
+}

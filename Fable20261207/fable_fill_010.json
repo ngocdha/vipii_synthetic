@@ -1,0 +1,65 @@
+{"records": [
+{
+"axis_card_id": "ac-fill-dev-000261",
+"persona_id": "p-01132",
+"tagged_text": "e ⟦PERSON|hạnh⟧ nè c ơi, book lịch tái khám ⟦NEG:non_dob_date|12/07/2026⟧ đc hok, ⟦HEALTH_INSURANCE|dn4797920500182⟧, hsơ cũ lưu đuôi ⟦HEALTH_INSURANCE#a|0182⟧ á, ⟦PHONE|+84967007810⟧, hđ gói khám ⟦NEG:ref_id|0320756513⟧",
+"attrs": [
+{"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "DN4797920500182"}
+],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-dev-000265",
+"persona_id": "p-00562",
+"tagged_text": "{\n  \"so_phieu_yeu_cau\": \"⟦NEG:ref_id|HD2026461168⟧\",\n  \"nghiep_vu\": \"Cap nhat giay to tuy than\",\n  \"ho_ten_khach_hang\": \"⟦PERSON|Pham Thi Tham⟧\",\n  \"so_chung_minh_nhan_dan_da_luu\": \"⟦OLD_NATIONAL_ID|088882827⟧\",\n  \"so_can_cuoc_cong_dan_moi\": \"⟦NATIONAL_ID|022169169486⟧\",\n  \"so_dien_thoai\": \"⟦PHONE|0948446939⟧\",\n  \"ghi_chu\": \"Da doi chieu can cuoc, gui tin xac nhan den so dien thoai duoi ⟦PHONE#a|6939⟧\",\n  \"giao_dich_vien\": \"⟦PERSON|Huynh Thuy Hien⟧\"\n}",
+"attrs": [
+{"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "+84948446939"}
+],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-dev-000269",
+"persona_id": null,
+"tagged_text": "Mình tóm tắt lại đoạn nghị định bạn dán cho dễ hiểu nhé:\n\n1. Lệ phí trước bạ: tính theo tỷ lệ phần trăm trên giá tính lệ phí của xe. Xe máy đăng ký lần đầu thường là 2%, riêng ở thành phố trực thuộc trung ương là 5%. Giá tính lấy theo bảng giá của cơ quan thuế cho từng mã kiểu loại, ví dụ dòng ⟦NEG:product_code|KM332N⟧ bạn nhắc tới.\n2. Lệ phí đăng ký, cấp biển số: là khoản thu cố định theo khu vực, nộp một lần khi làm thủ tục, tách riêng với lệ phí trước bạ.\n\nVới hồ sơ của bạn: mã yêu cầu ⟦NEG:ref_id|0925078224⟧ trên cổng dịch vụ công đang chờ nộp lệ phí, hạn đến ⟦NEG:non_dob_date|27/12/2026⟧. Biên lai ⟦NEG:ref_id|GD2026686573⟧ bạn gửi là của khoản lệ phí trước bạ, chưa gồm lệ phí cấp biển. Lịch hẹn nộp hồ sơ giấy dùng mã đặt chỗ ⟦NEG:product_code|SP59265312⟧, còn phí chuyển phát biển số về nhà khoảng ⟦NEG:amount|61k⟧ thì không nằm trong nghị định.\n\nBạn có cần mình tính thử số tiền cụ thể không?",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-dev-000273",
+"persona_id": "p-01411",
+"tagged_text": "from: ⟦EMAIL|duyen.mt@vantaitruongphat.vn⟧\nto: ⟦EMAIL|oanh.dtk@vantaitruongphat.vn⟧\nsubject: bảng tài xế update tháng 12\n\nchị ⟦PERSON|oanh⟧ ơi,\n\nem guwir chị 2 dòng em vừa update trong file tài xế, chị check giúp em nha:\n\n⟦PERSON|khổng văn khôi⟧ | ⟦DATE_OF_BIRTH|21.04.1972⟧ | ⟦DRIVER_LICENSE|790242709314⟧ | fc | ⟦NEG:non_dob_date|16/12/2026⟧ | ⟦LICENSE_PLATE|52-p8 546.90⟧ | ⟦PHONE|0871.717.449⟧ | ⟦EMAIL|khoii72@gmail.com⟧\n⟦PERSON|nguyễn thị thêu⟧ | ⟦DATE_OF_BIRTH|20.09.1974⟧ | ⟦DRIVER_LICENSE|251136754362⟧ | c | ⟦NEG:non_dob_date|03/08/2029⟧ | ⟦LICENSE_PLATE|19g-380.67⟧ | ⟦PHONE|0329.219.270⟧ | ⟦EMAIL|theutnguyen1974@gmail.com⟧\n\nanh ⟦PERSON|khôi⟧ sắp hết hạn rồi, em tạo yêu cầu ⟦NEG:ref_id|0981962387⟧ để đổi cho ảnh, deadline trước tết. bản scan của chị ⟦PERSON|thêu⟧ đuôi ⟦DRIVER_LICENSE#a|4362⟧ bị mờ, phần mềm cũ thì chỉ hiện ⟦EMAIL#b|theu***@gmail.com⟧ nên em phải hỏi lại chị ấy mới điền đủ dduowcj. xe anh ⟦PERSON|khôi⟧ tuần sau lắp thêm hộp đen ⟦NEG:product_code|sp358k⟧.\n\nem cảm ơn chị,\n⟦PERSON|duyên⟧",
+"attrs": [
+{"ref": "a", "form": "partial", "disclosed": true, "owner": "person", "normalized": "251136754362"},
+{"ref": "b", "form": "masked", "disclosed": true, "owner": "person", "normalized": "theutnguyen1974@gmail.com"}
+],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-dev-000277",
+"persona_id": "p-00102",
+"tagged_text": "Help mk draft don de nghi cap lai tb thue vs. Mk la ⟦PERSON|Nguyen Thanh Kieu Thuy⟧, ⟦JOB_TITLE|chu ho kd⟧, info: ⟦TAX_CODE|818-580-4037⟧/⟦OLD_NATIONAL_ID|054-973-676⟧. Shop name vs address chua chot, u just leave ⟦NEG:placeholder|[ten cua hang]⟧ n ⟦NEG:placeholder|[dia chi kd]⟧ blank dc hok? Btw ⟦NEG:ref_id|9022274394208525⟧ la ma tra cuu hoa don, dont put in nha",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-dev-000281",
+"persona_id": null,
+"tagged_text": "THÔNG BÁO THU PHÍ THÁNG 06/2026\nĐơn vị thu: BAN QUẢN LÝ TÒA NHÀ\nPhí quản lý và gửi xe: ⟦NEG:amount|835.000 đồng⟧/căn\nHạn nộp: ⟦NEG:non_dob_date|25/06/2026⟧\nKênh thanh toán: ⟦NEG:provider_org|Viettel Money⟧, số hợp đồng thu hộ ⟦NEG:ref_id|0980358837⟧\nThẻ xe cấp mới: mã hàng ⟦NEG:product_code|97S3891⟧\nTổng đài hỗ trợ: ⟦NEG:hotline|1900793282⟧",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-dev-000285",
+"persona_id": "p-00614",
+"tagged_text": "GIẤY ĐỀ NGHỊ CUNG CẤP BÁO CÁO TÍN DỤNG CÁ NHÂN\n\nKính gửi: ⟦NEG:provider_org|Trung tâm Thông tin tín dụng Quốc gia Việt Nam⟧ (CIC)\n\nNgười đề nghị: ⟦PERSON|NGUYỄN VĂN DANH⟧ – ⟦DATE_OF_BIRTH|19/04/1961⟧ – ⟦OLD_NATIONAL_ID|010 952 443⟧\n\nTôi đang làm hồ sơ vay tiêu dùng số ⟦NEG:ref_id|HD2026634798⟧ tại ⟦NEG:provider_org|VPBank⟧ và được yêu cầu bổ sung report lịch sử tín dụng. Kính đề nghị Trung tâm xác nhận giúp tôi các nội dung sau:\n\n1. Lịch sử quan hệ tín dụng trong 05 năm gần nhất;\n2. Tình trạng nợ xấu (nhóm 3 đến nhóm 5), nếu có.\n\nPhí khai thác báo cáo tôi đã chuyển từ ⟦BANK_ACCOUNT|1437 412 877⟧, nhờ Trung tâm check và gửi file kết quả qua email tôi đã đăng ký trên app. Tôi gửi kèm bản scan giấy tờ cá nhân hai mặt.\n\nTôi cam đoan các thông tin trên là đúng sự thật.\n\nNgười đề nghị\n(ký, ghi rõ họ tên)\n⟦PERSON|NGUYỄN VĂN DANH⟧",
+"attrs": [],
+"persona": null
+},
+{
+"axis_card_id": "ac-fill-dev-000289",
+"persona_id": null,
+"tagged_text": "Bạn: xin mau email xin nghi phep lich su tu ⟦NEG:non_dob_date|17/05/2026⟧, de trong cho dien. bo may cai mail cu nhu ma KH ⟦NEG:ref_id|089027845⟧, ma hang ⟦NEG:product_code|17V58315⟧, ⟦NEG:amount|12.600.000 VND⟧ nha\nTrợ lý: Mẫu nè: Kính gửi ⟦NEG:placeholder|[tên quản lý]⟧, em xin nghỉ phép từ ⟦NEG:non_dob_date|17/05/2026⟧ đến ⟦NEG:placeholder|[ngày]⟧ vì ⟦NEG:placeholder|[lý do]⟧. Trân trọng, ⟦NEG:placeholder|[họ tên]⟧",
+"attrs": [],
+"persona": null
+}
+]}

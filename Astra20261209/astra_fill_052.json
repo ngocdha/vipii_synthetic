@@ -1,0 +1,41 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000296",
+      "persona_id": null,
+      "tagged_text": "Phụ huynh: Trường thông báo học phí năm nay bao nhiêu ạ?\nTrợ lý AI: ⟦NEG:amount|40.900.000 VND⟧, hạn nộp ⟦NEG:non_dob_date|24/07/2026⟧ ạ.\nPhụ huynh: Trong hướng dẫn, ⟦NEG:product_code|SP48280794⟧ là mã voucher hay mã GD?\nTrợ lý AI: Mã voucher ạ. Mã GD trên biên lai mẫu là ⟦NEG:ref_id|9704352450812931⟧. SĐT hỗ trợ của ⟦NEG:provider_org|Học Phí Mây⟧: ⟦NEG:hotline|1800594224⟧.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000298",
+      "persona_id": null,
+      "tagged_text": "Phieu ho tro: Dat lich kham\nThong bao ⟦NEG:non_dob_date|08/07/2026⟧ ghi cuoi tuan bao tri. Ma ho so ⟦NEG:ref_id|054209234465⟧, ma van don tra ket qua ⟦NEG:ref_id|9911937964189740⟧. Man hinh chi hien so dien thoai vi du ⟦PHONE#a|0835462719⟧. Ma xac thuc ⟦SECRET:otp|560707⟧ het han roi, ma moi chua ve. Em cho mo lai, neu van loi se goi ⟦NEG:hotline|1800732317⟧ nhe.",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "complete",
+          "disclosed": false,
+          "owner": "person",
+          "normalized": null
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000300",
+      "persona_id": "p-01666",
+      "tagged_text": "từ: ⟦EMAIL|khoabui58@gmail.com⟧\nchủ đề: đề nghị xem xét giấy vay tiền viết tay năm ⟦NEG:non_dob_date|2016⟧\n\nkính gửi văn phòng luật sư,\n\ntôi là ⟦PERSON|bùi văn khoa⟧, bên cho vay. trên giấy vay, số chứng minh nhân dân của tôi là ⟦OLD_NATIONAL_ID|219338986⟧, địa chỉ ghi là ⟦ADDRESS|số 28 đường hàm nghi, phường 3, thành phố đông hà, tỉnh quảng trị⟧. bên vay là ông ⟦PERSON|phạm văn long⟧, địa chỉ ⟦ADDRESS|số 250 đường võ nguyên giáp, xã san thàng, thành phố lai châu, tỉnh lai châu⟧. phần số chứng minh nhân dân của ông trên bản chụp bị nhòe, tôi chỉ đọc được bốn số cuối là ⟦OLD_NATIONAL_ID#a|9568⟧.\n\ngiấy ghi ông ⟦PERSON|long⟧ vay của tôi ⟦FINANCIAL_INFO|85 triệu đồng⟧, có chữ ký của cả hai bên nhưng không ghi ngày trả. kính nhờ quý văn phòng xem bản chụp đính kèm và cho biết tôi cần làm gì để yêu cầu bên vay trả nợ. tôi đã chuyển phí tư vấn ⟦NEG:amount|684k⟧ ngày ⟦NEG:non_dob_date|10/02/2026⟧, mã giao dịch trên biên lai là ⟦NEG:ref_id|033223900524⟧.\n\ntrân trọng,\n⟦PERSON|bùi văn khoa⟧",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "partial",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "323119568"
+        }
+      ],
+      "persona": null
+    }
+  ]
+}

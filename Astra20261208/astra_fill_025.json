@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000134",
+      "persona_id": "p-01684",
+      "tagged_text": "chị ơi e trả đơn ⟦NEG:amount|959.000đ⟧ trên trang mà k dduowcj á\ns.thẻ ⟦CARD_NUMBER|9704484947832370⟧, hsd ⟦SECRET:card_expiry|05/31⟧, cvv ⟦SECRET:cvv|250⟧ nè. otp về r mà nó cứ báo lỗi, chị coi giùm e vs nha",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000136",
+      "persona_id": "p-01085",
+      "tagged_text": "{\n  \"yêu cầu\": \"Nhờ kiểm tra xem tôi có dán nhầm cột mã số thuế của anh ⟦PERSON|Quý⟧ khi sao chép bảng lương ⟦NEG:name_as_word|quý⟧ IV từ file Excel không.\",\n  \"họ và tên\": \"⟦PERSON|Lê Hữu Quý⟧\",\n  \"mã số thuế\": \"⟦TAX_CODE|800-716-4273⟧\",\n  \"mã số bảo hiểm xã hội\": \"⟦SOCIAL_INSURANCE#a|144-***-3021⟧\",\n  \"số tài khoản\": null,\n  \"tổng lương\": \"⟦FINANCIAL_INFO|68.700.000 đồng⟧\"\n}",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "1441603021"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000138",
+      "persona_id": null,
+      "tagged_text": "Ca tối ⟦NEG:non_dob_date|24/06/2026⟧: PIN két ⟦SECRET:pin|4013⟧, pass máy tính tiền ⟦SECRET:password|hoaphuong*6972⟧. Chốt ca nhớ cộng khoản ⟦NEG:amount|28.000đ⟧, mã GD ⟦NEG:ref_id|9704548201216945⟧, số hợp đồng ⟦NEG:ref_id|0362352630⟧ nha.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

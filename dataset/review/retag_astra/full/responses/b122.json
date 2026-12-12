@@ -1,0 +1,61 @@
+{
+ "records": [
+  {
+   "key": "r0938",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0912.345.678",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": false
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r0939",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r0940",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0871.233.250",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "nam.vu@gmail.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "116.206.170",
+     "occurrence": null,
+     "form": "partial",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  }
+ ]
+}

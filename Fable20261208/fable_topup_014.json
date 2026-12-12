@@ -1,0 +1,60 @@
+{"records": [
+  {
+    "axis_card_id": "ac-topup-test-000035",
+    "persona_id": "p-00085",
+    "tagged_text": "Chị ơi em nộp hồ sơ lái xe tải hôm qua rồi nha. Chị cần đối chiếu quá trình đóng bảo hiểm ở công ty cũ thì check theo dãy này giúp em: ⟦NATIONAL_ID+SOCIAL_INSURANCE|048.183.503.148⟧. Bằng C với giấy khám sức khỏe bản gốc em gửi ⟦NEG:provider_org|Viettel Post⟧ chiều nay ạ.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000042",
+    "persona_id": "p-01251",
+    "tagged_text": "khach: app bao loi thanh toan hoai em oi, ma yeu cau ⟦NEG:ref_id|yc2026274748⟧\ncskh: da chi nhan bang lai voi the, em check roi giu coc giup nha\nkhach: ⟦DRIVER_LICENSE|791 191 478 671⟧ cap ⟦NEG:non_dob_date|11/06/2017⟧, ⟦CARD_NUMBER|2331 8042 3269 8739⟧ / ⟦PHONE|0966 430 826⟧, can thi goi chi",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000045",
+    "persona_id": "p-00160",
+    "tagged_text": "c1;c2;c3;c4;c5;c6;c7;c8;c9;c10;c11\n1;⟦NEG:non_dob_date|02/11/2026⟧;đăng ký xe lần đầu;⟦PERSON|nguyễn thị xuyến⟧;⟦NATIONAL_ID|020.160.077.925⟧;xe mô tô hai bánh honda vision mua mới;⟦NEG:amount|9.900.000 vnd⟧;⟦LICENSE_PLATE#a|12c⟧;nền trắng;⟦LICENSE_PLATE#a|940.21⟧;đã kiểm tra thực tế xe và đối chiếu số khung số máy khớp hồ sơ - đã cấp biển và giấy hẹn trả chứng nhận đăng ký\n2;⟦NEG:non_dob_date|02/11/2026⟧;đăng ký xe lần đầu;⟦PERSON|nguyễn văn phú⟧;⟦NATIONAL_ID|026.087.952.659⟧;xe mô tô hai bánh yamaha sirius mua tại ⟦NEG:place_name|thành phố lạng sơn⟧;;;;;hồ sơ thiếu hóa đơn điện tử của đại lý - đề nghị chủ xe bổ sung trước khi nộp lệ phí - chưa cấp biển",
+    "attrs": [
+      {"ref": "a", "form": "split", "disclosed": true, "owner": "person", "normalized": "12C-940.21"}
+    ],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000046",
+    "persona_id": "p-00629",
+    "tagged_text": "Hi, need a quick hand voi ham calcShippingFee ben service order nha. Minh vua pull 1 don that tu prod ve de lam fixture, key minh rut gon lai cho de doc ne:\n{\"don\": \"⟦NEG:ref_id|YC2026598408⟧\", \"ma_kh\": \"⟦NEG:ref_id|104012173⟧\", \"nick\": \"⟦USERNAME|lyxinh301⟧\", \"ten_nhan\": \"⟦PERSON|Lai Hong Ly⟧\", \"alo\": \"⟦PHONE|0337 834 522⟧\", \"mail\": \"⟦EMAIL|lylai07@gmail.com⟧\", \"ship_ve\": \"⟦ADDRESS|so 81 duong Nam Ky Khoi Nghia, phuong 10, thanh pho My Tho, tinh Tien Giang⟧\", \"ip_dat\": \"⟦IP_ADDRESS|42.119.18.66⟧\", \"tong\": \"⟦NEG:amount|37.200.000 VND⟧\"}\nPlease write unit tests bang Jest cho case nay: don tren ⟦NEG:amount|30tr⟧ thi free ship noi thanh, con ship ve tinh thi cong them phi vung xa. Also cover edge cases nhu tong = 0 hoac dia chi thieu phuong, ok? Btw data nay cua khach that nen trong test doi thanh mock giup minh, don't keep the real values nha.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000047",
+    "persona_id": "p-01548",
+    "tagged_text": "ĐƠN XIN VIỆC\nVị trí ứng tuyển: lái xe khách giường nằm\n\nKính gửi: Phòng Nhân sự ⟦NEG:provider_org|Nhà xe Hải Vân Limousine⟧\n\nHO VA TEN: ⟦PERSON|DOAN PHUC VU⟧\nGIOI TINH: ⟦GENDER|Nam⟧\nNGAY SINH: ⟦DATE_OF_BIRTH|27/02/1987⟧\nSO DIEN THOAI: ⟦PHONE|078.826.5349⟧\nSO GIAY PHEP LAI XE: ⟦DRIVER_LICENSE|790227018993⟧ (hang D)\n\nQuá trình làm việc: từ năm 2019 đến tháng 8/2026 tôi là ⟦JOB_TITLE|lái xe khách⟧ tại ⟦ORGANIZATION|Công ty TNHH Vận tải Tân Sơn Phát⟧, chạy tuyến ⟦NEG:place_name|TP. Hồ Chí Minh⟧ - ⟦NEG:place_name|Đà Lạt⟧. Xe tôi được giao điều khiển mang biển kiểm soát số ⟦LICENSE_PLATE|41-D4 273.82⟧.\n\nTôi đã khám sức khỏe lái xe theo quy định, mã hóa đơn ⟦NEG:ref_id|0905672822⟧ nộp kèm hồ sơ. Khi cần trao đổi, xin liên hệ số điện thoại ⟦PHONE|0788 265 349⟧.\n\nTôi cam đoan các thông tin trên là đúng sự thật.\n\nNgày ⟦NEG:non_dob_date|06/10/2026⟧\nNgười làm đơn\n⟦PERSON|DOÃN PHÚC VŨ⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000048",
+    "persona_id": "p-00587",
+    "tagged_text": "Chào trung tâm, tôi là ⟦PERSON|Nguyễn Văn Hào⟧, trước làm ⟦JOB_TITLE|thợ bảo trì⟧ ở ⟦ORGANIZATION|Công ty TNHH Bao bì Tân Vĩnh Lộc⟧, mới nghỉ việc nên muốn nộp hồ sơ hưởng trợ cấp thất nghiệp online. Tôi khai trước thông tin: mã số BHXH ⟦SOCIAL_INSURANCE|7919.306.407⟧, CCCD ⟦NATIONAL_ID|079.072.287.415⟧, Đ/c: ⟦ADDRESS|90/54 Nguyễn Văn Trỗi, phường Đức Nhuận, TP. Hồ Chí Minh⟧, SĐT ⟦PHONE|0908.782.756⟧. Quyết định thôi việc ký ngày ⟦NEG:non_dob_date|26/10/2026⟧, tôi đã scan gửi kèm file. Lúc photo công chứng giấy tờ tiệm có xuất hóa đơn, mã tra cứu hóa đơn là ⟦NEG:ref_id|5231491368534228⟧, không biết trung tâm có cần bản này không? Mấy hôm nay tôi về quê ở ⟦NEG:place_name|Tây Ninh⟧, vậy nộp tại điểm tiếp nhận ⟦NEG:place_name|Tây Ninh⟧ được không hay phải lên lại thành phố? Nhờ trung tâm check giúp, tôi cảm ơn.",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000049",
+    "persona_id": "p-01055",
+    "tagged_text": "C ơi e cọc tour Hàn đơn ⟦NEG:ref_id|TK2026878609⟧ nha, thẻ e nè ⟦CARD_NUMBER|4991736424447466⟧ hạn ⟦SECRET:card_expiry|06/29⟧, cục wifi kho ⟦NEG:product_code|40N7767⟧ giữ e lun đc hok",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000050",
+    "persona_id": "p-00239",
+    "tagged_text": "chủ đề: tố giác lừa đảo đầu tư\nnội dung: ngày ⟦NEG:non_dob_date|20/07/2026⟧ tôi bị dụ nạp tiền mua gói đầu tư mã hàng ⟦NEG:product_code|89n45600⟧, nạp xong bị khóa tài khoản. nhật ký còn lưu ip ⟦IP_ADDRESS|27.119.139.50⟧. sđt với stk nhận tiền của bọn nó tôi gửi ảnh sau, nhờ cơ quan xem giúp ạ.",
+    "attrs": [],
+    "persona": null
+  }
+]}

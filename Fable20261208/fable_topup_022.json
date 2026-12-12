@@ -1,0 +1,58 @@
+{"records": [
+  {
+    "axis_card_id": "ac-topup-test-000094",
+    "persona_id": null,
+    "tagged_text": "⟦NEG:non_dob_date|14/08/2026 02:13:07⟧ ERROR tinh-cuoc dong bo tep du lieu cuoc goi giua hai trung tam du lieu that bai, ma lo ⟦NEG:ref_id|064305062273⟧, ts_ms=⟦NEG:non_dob_date|1770089340597⟧, ma truy vet ⟦NEG:ref_id|96a67de7-94ff-4615-b925-85a189e6cc53⟧\n⟦NEG:non_dob_date|14/08/2026 02:13:08⟧ WARN tinh-cuoc thu lai lan 2 sau 30 giay, ban build ⟦NEG:product_code|15.15.17.160⟧, bang cuoc ⟦NEG:product_code|MX097⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000100",
+    "persona_id": null,
+    "tagged_text": "⟦NEG:non_dob_date|01/08/2026 00:05:12⟧ [lỗi] dịch vụ tồn kho bản ⟦NEG:product_code|7.27.18.208⟧: khóa trùng khi cập nhật số lượng hàng sau khuyến mãi, mã tác vụ ⟦NEG:ref_id|tk-58214⟧, mã truy vết ⟦NEG:ref_id|89f73af4-5cfd-4b1c-a81d-23451936c456⟧, ts_ms=⟦NEG:non_dob_date|1705587349070⟧\n⟦NEG:non_dob_date|01/08/2026 00:05:12⟧ [gỡ lỗi] môi trường thử nghiệm, khóa api: ⟦SECRET:api_key|vtk_live_R6C289vYpFcfzn0GzoqzsIoo55chaDWb36EC3gt2⟧, exp=⟦NEG:non_dob_date|1713241969⟧, giá trị đơn đang giữ hàng ⟦NEG:amount|937.000đ⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000102",
+    "persona_id": null,
+    "tagged_text": "Mã gói,Tốc độ,Giá/tháng,KM lắp đặt,Ngân sách KM,NCC,Tổng đài,Mã lô xuất,Hiệu lực (ts),Xuất lúc (ts_ms),Mã yêu cầu\n⟦NEG:product_code|GOI625⟧,300 Mbps,⟦NEG:amount|245.000 VND⟧,Miễn phí lắp đặt,⟦NEG:amount|40.100.000 VND⟧,⟦NEG:provider_org|FPT Telecom⟧,⟦NEG:hotline|1900680866⟧,⟦NEG:ref_id|034214962769⟧,⟦NEG:non_dob_date|1724994609⟧,⟦NEG:non_dob_date|1743761896665⟧,⟦NEG:ref_id|bb8dbec0-1876-4d15-830a-a39785707e43⟧\n⟦NEG:product_code|GOI810⟧,500 Mbps,⟦NEG:amount|320.000 VND⟧,Tặng 1 tháng cước,⟦NEG:amount|26.500.000 VND⟧,⟦NEG:provider_org|FPT Telecom⟧,⟦NEG:hotline|1900680866⟧,⟦NEG:ref_id|034214962769⟧,⟦NEG:non_dob_date|1724994609⟧,⟦NEG:non_dob_date|1743761896665⟧,⟦NEG:ref_id|bb8dbec0-1876-4d15-830a-a39785707e43⟧",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000106",
+    "persona_id": null,
+    "tagged_text": "⟦NEG:non_dob_date|09/06/2026 21:40:03⟧ INFO HIS-Sync ⟦NEG:product_code|1.32.8.25⟧ (commit ⟦NEG:ref_id|795bd6ab4ee28897a3638b3e46a9be3c6e58a81d⟧) drug catalog sync to claims gateway started, batch ⟦NEG:ref_id|058051624712⟧\n⟦NEG:non_dob_date|09/06/2026 21:40:09⟧ error his-sync catalog item ⟦NEG:product_code|KM270N⟧ rejected by gateway: unit mismatch, ts_ms=⟦NEG:non_dob_date|1710412727003⟧\n⟦NEG:non_dob_date|09/06/2026 21:40:09⟧ Warn his-sync batch ⟦NEG:ref_id|058051624712⟧ marked partial, retry scheduled",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000110",
+    "persona_id": null,
+    "tagged_text": "{\n  \"tieu_de\": \"so sánh giá gói trợ lý ai doanh nghiệp theo tháng\",\n  \"ma_yc\": \"⟦NEG:ref_id|c47557e76cd3cb8ee3f90dfe8f45f8b54a1efaf8⟧\",\n  \"ma_lo\": \"⟦NEG:ref_id|051226299893⟧\",\n  \"cap_nhat\": ⟦NEG:non_dob_date|1770038310⟧,\n  \"phien_ban\": \"⟦NEG:product_code|1.5.9.199⟧\",\n  \"goi\": [\n    {\"ncc\": \"⟦NEG:provider_org|viettel ai⟧\", \"ma_goi\": \"⟦NEG:product_code|goi394-a⟧\", \"gia_thang\": \"⟦NEG:amount|371k⟧\", \"luot_goi\": 5000, \"han_muc\": \"50 người dùng\"},\n    {\"ncc\": \"⟦NEG:provider_org|fpt ai⟧\", \"ma_goi\": \"⟦NEG:product_code|goi520-b⟧\", \"gia_thang\": \"⟦NEG:amount|890k⟧\", \"luot_goi\": 20000, \"han_muc\": \"khong gioi han\"}\n  ]\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000113",
+    "persona_id": null,
+    "tagged_text": "{\n  \"bao_cao\": \"Tổng hợp hồ sơ một cửa theo tuần\",\n  \"tinh\": \"⟦NEG:place_name|Đắk Lắk⟧\",\n  \"tuan_tu\": \"⟦NEG:non_dob_date|19/03/2026⟧\",\n  \"ma_lo\": \"⟦NEG:ref_id|066142831321⟧\",\n  \"ma_yc\": \"⟦NEG:ref_id|7e4e26c9187f761db1bae3eab6c0c5f5⟧\",\n  \"ts_ms\": ⟦NEG:non_dob_date|1737069733612⟧,\n  \"phien_ban\": \"⟦NEG:product_code|22.24.9.18⟧\",\n  \"don_vi\": [\n    {\"ten\": \"⟦NEG:place_name|Phường Buôn Ma Thuột⟧\", \"tiep_nhan\": 214, \"da_gq\": 198, \"le_phi\": \"⟦NEG:amount|556.000đ⟧\"},\n    {\"ten\": \"⟦NEG:place_name|Xã Ea Kar⟧\", \"tiep_nhan\": 97, \"da_gq\": 91, \"le_phi\": \"⟦NEG:amount|312.000đ⟧\"}\n  ]\n}",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000114",
+    "persona_id": null,
+    "tagged_text": "loai_an,so_case,ty_le_thang,phi_tb,ma_lo,export_ts,ngay_duyet,ban_app,ma_report,ghi_chu\ndân sự,42,71%,⟦NEG:amount|9.100.000 vnd⟧,⟦NEG:ref_id|038207522713⟧,⟦NEG:non_dob_date|1774705065⟧,⟦NEG:non_dob_date|12/04/2026⟧,⟦NEG:product_code|11.21.19.22⟧,⟦NEG:ref_id|6c6910e0f642150d4228257a246d0a26⟧,số liệu đã check với team tố tụng\nlao động,17,65%,⟦NEG:amount|6.400.000 vnd⟧,⟦NEG:ref_id|038207522713⟧,⟦NEG:non_dob_date|1774705065⟧,⟦NEG:non_dob_date|12/04/2026⟧,⟦NEG:product_code|11.21.19.22⟧,⟦NEG:ref_id|6c6910e0f642150d4228257a246d0a26⟧,ok\nkinh doanh thuong mai,23,57%,⟦NEG:amount|15.800.000 vnd⟧,⟦NEG:ref_id|038207522713⟧,⟦NEG:non_dob_date|1774705065⟧,⟦NEG:non_dob_date|12/04/2026⟧,⟦NEG:product_code|11.21.19.22⟧,⟦NEG:ref_id|6c6910e0f642150d4228257a246d0a26⟧,cho update 2 case dang khang cao",
+    "attrs": [],
+    "persona": null
+  },
+  {
+    "axis_card_id": "ac-topup-test-000115",
+    "persona_id": null,
+    "tagged_text": "Tôi gửi log của payment gateway bên dưới, please help identify the root cause: hàng loạt lệnh đối soát cuối ngày bị trả về lỗi 502. Log chỉ gồm request ID, timestamp và service version, there is no customer data in it.\n\n⟦NEG:non_dob_date|03/11/2026 23:02:11⟧ INFO recon-gw ⟦NEG:product_code|v4.12.3⟧ commit=⟦NEG:ref_id|07e2792b9de63026fa89b3c26f8cc570c0c25ee1⟧ bắt đầu batch đối soát cuối ngày, batch_id=⟦NEG:ref_id|075206842715⟧, profile=⟦NEG:product_code|GOI291-A⟧\n⟦NEG:non_dob_date|03/11/2026 23:02:14⟧ WARN recon-gw upstream settlement-core phản hồi chậm, route config created_at=⟦NEG:non_dob_date|1769965123⟧, retry 1/3\n⟦NEG:non_dob_date|03/11/2026 23:02:31⟧ ERROR recon-gw request trong batch_id=⟦NEG:ref_id|075206842715⟧ bị trả về 502 Bad Gateway, upstream connection reset before headers\n⟦NEG:non_dob_date|03/11/2026 23:02:31⟧ ERROR recon-gw connection pool đã cạn (200/200), pool config chưa thay đổi từ ts_ms=⟦NEG:non_dob_date|1705800847744⟧, remaining requests fail fast\n⟦NEG:non_dob_date|03/11/2026 23:03:02⟧ INFO recon-gw batch kết thúc với trạng thái FAILED, 1184 lệnh chưa đối soát, will rerun on schedule",
+    "attrs": [],
+    "persona": null
+  }
+]}

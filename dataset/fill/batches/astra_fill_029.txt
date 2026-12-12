@@ -1,0 +1,171 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8213873003, 8112644198. TAX_CODE, company: 0595644657, 3756769221. CARD_NUMBER: 9704053014021959 (domestic), 4758176957221363 (Visa).
+
+### Item ac-fill-dev-000158
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000158",
+ "fmt": "email",
+ "domain": "legal",
+ "register": "neutral",
+ "diacritics": "mixed",
+ "casing": "normal",
+ "num_fmt": "dashed",
+ "ctx_kw": "english",
+ "code_switch": "light",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PERSON",
+  "OLD_NATIONAL_ID"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Phòng tổ chức cán bộ một cơ quan nhà nước thẩm tra lý lịch ứng viên, đối chiếu phiếu lý lịch tư pháp, quá trình công tác, số căn cước và ngày kết nạp Đảng"
+}
+Persona (use it exactly):
+{"persona_id": "p-00359", "name": "Ngô Tiến Lâm", "gender": "male", "birth_year": 1997, "birth_province_code": "030", "carrier": "viettel", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000158",
+ "OLD_NATIONAL_ID": "211724395",
+ "LOOKALIKES": {
+  "non_dob_date": "23/06/2026"
+ },
+ "notes": [
+  "The persona's part in this scene: job candidate being verified."
+ ]
+}
+
+### Item ac-fill-dev-000160
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000160",
+ "fmt": "chat_turn",
+ "domain": "education",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PASSPORT",
+  "HEALTH_INSURANCE",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "scenario": "Phòng hợp tác quốc tế gửi email cho sinh viên được chọn đi trao đổi một học kỳ ở nước ngoài, đề nghị nộp số hộ chiếu và ngày sinh để làm visa, kèm mã thẻ BHYT để nhà trường gia hạn BHYT học sinh sinh viên trong thời gian vắng mặt"
+}
+Persona (use it exactly):
+{"persona_id": "p-01200", "name": "Nguyễn Công Tài", "gender": "male", "birth_year": 2007, "birth_province_code": "033", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000160",
+ "PASSPORT": "B9643718",
+ "HEALTH_INSURANCE": "SV4898942955613",
+ "EMAIL": "taii07@yahoo.com",
+ "LOOKALIKES": {
+  "non_dob_date": "26/12/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Kim Thu Mỹ Tuyết",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2006-09-28",
+   "PASSPORT": "B9117215",
+   "HEALTH_INSURANCE": "GD4278425146335",
+   "EMAIL": "tuyettmkim2006@outlook.com"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: a student going on the exchange.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-fill-dev-000162
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000162",
+ "fmt": "table_csv",
+ "domain": "hr",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "abbrev",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "DRIVER_LICENSE",
+  "LICENSE_PLATE",
+  "PHONE",
+  "EMAIL"
+ ],
+ "negatives_required": [
+  "product_code",
+  "non_dob_date"
+ ],
+ "scenario": "Phòng hành chính một công ty vận tải lập bảng tài xế gồm họ tên, ngày sinh, số giấy phép lái xe, hạng bằng, ngày hết hạn và biển số xe phụ trách"
+}
+Persona (use it exactly):
+{"persona_id": "p-01139", "name": "Nguyễn Thanh Hường", "gender": "female", "birth_year": 2001, "birth_province_code": "020", "carrier": "viettel", "bank": "LPBank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000162",
+ "DRIVER_LICENSE": "203255990947",
+ "LICENSE_PLATE": "12L-143.75",
+ "PHONE": "+84973703925",
+ "EMAIL": "huong.nguyen30@icloud.com",
+ "LOOKALIKES": {
+  "product_code": "MX467N",
+  "non_dob_date": "11/03/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Lê Công Việt",
+   "gender": "male",
+   "DATE_OF_BIRTH": "2001-08-25",
+   "DRIVER_LICENSE": "792223090043",
+   "LICENSE_PLATE": "58B-321.98",
+   "PHONE": "+84768832243",
+   "EMAIL": "viet.le76@gmail.com"
+  },
+  {
+   "relation": "other",
+   "name": "Lê Văn Thành",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1979-04-22",
+   "DRIVER_LICENSE": "010233737551",
+   "LICENSE_PLATE": "31-Z5 767.93",
+   "PHONE": "+84330448947",
+   "EMAIL": "thanhh79@fpt.vn"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: one of the drivers in the table.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

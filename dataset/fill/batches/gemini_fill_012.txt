@@ -1,0 +1,135 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8515101349, 8993364974. TAX_CODE, company: 3197392597, 3575259469. CARD_NUMBER: 9704267027915177 (domestic), 4835286504793256 (Visa).
+
+### Item ac-fill-dev-000005
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000005",
+ "fmt": "multi_turn",
+ "domain": "education",
+ "register": "teencode_heavy",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "intl",
+ "ctx_kw": "none",
+ "code_switch": "heavy",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "HEALTH_INSURANCE",
+  "SOCIAL_INSURANCE",
+  "DATE_OF_BIRTH",
+  "PHONE",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "amount",
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Phụ huynh nhắn cô chủ nhiệm mã số BHXH và mã thẻ BHYT của con để nhà trường gia hạn BHYT học sinh, kèm họ tên và ngày sinh của bé"
+}
+Persona (use it exactly):
+{"persona_id": "p-00182", "name": "Lê Kiều Thanh", "gender": "female", "birth_year": 2012, "birth_province_code": "082"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000005",
+ "HEALTH_INSURANCE": "HS4828229046621",
+ "SOCIAL_INSURANCE": "8229046621",
+ "DATE_OF_BIRTH": "2012-02-16",
+ "LOOKALIKES": {
+  "amount": "697k",
+  "non_dob_date": "08/07/2026"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "parent",
+   "name": "Lê Tuyết Thoa",
+   "gender": "female",
+   "DATE_OF_BIRTH": "1988-10-28",
+   "HEALTH_INSURANCE": "DN4828205665184",
+   "SOCIAL_INSURANCE": "8205665184",
+   "PHONE": "+84369737756"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "LICENSE_PLATE",
+   "kind": "product_code",
+   "value": "73P57777",
+   "how": "as a warehouse, shelf or part code (mã kho, mã linh kiện), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the pupil whose health insurance card is renewed.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+  "The persona is 14 years old and has no PHONE of their own: use the parent's."
+ ]
+}
+
+### Item ac-fill-dev-000033
+Card:
+{
+ "axis_card_id": "ac-fill-dev-000033",
+ "fmt": "email",
+ "domain": "education",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "dense",
+ "length": "long",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "PASSPORT",
+  "HEALTH_INSURANCE",
+  "PERSON",
+  "EMAIL",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "amount",
+  "place_name"
+ ],
+ "scenario": "Phòng hợp tác quốc tế gửi email cho sinh viên được chọn đi trao đổi một học kỳ ở nước ngoài, đề nghị nộp số hộ chiếu và ngày sinh để làm visa, kèm mã thẻ BHYT để nhà trường gia hạn BHYT học sinh sinh viên trong thời gian vắng mặt"
+}
+Persona (use it exactly):
+{"persona_id": "p-00203", "name": "Lê Gia Mai", "gender": "female", "birth_year": 2007, "birth_province_code": "001", "carrier": "viettel", "bank": "Techcombank"}
+Value pack:
+{
+ "value_pack_id": "vp-fill-dev-000033",
+ "PASSPORT": "C5284635",
+ "HEALTH_INSURANCE": "SV4010131070445",
+ "EMAIL": "mai.le75@gmail.com",
+ "DATE_OF_BIRTH": "2007-02-21",
+ "LOOKALIKES": {
+  "amount": "514k"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Nguyễn Khánh Cẩm Thương",
+   "gender": "female",
+   "DATE_OF_BIRTH": "2001-02-17",
+   "PASSPORT": "B3053864",
+   "HEALTH_INSURANCE": "GD4383827560205",
+   "EMAIL": "kcthuong.nguyen@gmail.com"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: a student going on the exchange.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}

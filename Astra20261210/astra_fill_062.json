@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-test-000100",
+      "persona_id": "p-01588",
+      "tagged_text": "chi oi e la ⟦PERSON|truong bich nhu⟧ sn ⟦DATE_OF_BIRTH|1997⟧, e lam ⟦JOB_TITLE|thu ngan⟧ nen tan ca muon. may bua nay e bi ⟦HEALTH|dau tai⟧, sau 6h chieu e qua kham co xai the bhyt dc hok chi\nma tren the e ne ⟦HEALTH_INSURANCE|dn4010194311762⟧, cho kham ban dau ghi ⟦NEG:provider_org|bv thanh nhan⟧ o ⟦NEG:place_name|ha noi⟧ a. e thay goi kham tai mui hong de ⟦NEG:amount|826.000d⟧, co the thi e phai tra bn z chi\nzalo e ne ⟦PHONE|+84 331 736 799⟧, con cho toi nay thi nhan e voi nha",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000103",
+      "persona_id": "p-00688",
+      "tagged_text": "{\n  \"Họ tên khách hàng\": \"⟦PERSON|Vien Van Bach⟧\",\n  \"Số thẻ nhận hoàn tiền\": \"⟦CARD_NUMBER|9704033676768873⟧\",\n  \"Ngày hết hạn\": \"⟦SECRET:card_expiry|07/27⟧\",\n  \"Mã giao dịch\": \"⟦NEG:ref_id|TK2026500596⟧\",\n  \"Thư điện tử\": null,\n  \"Nội dung phiếu gửi khách\": \"Đã tiếp nhận yêu cầu hoàn tiền đơn hủy về thẻ ⟦CARD_NUMBER#a|970403******8873⟧.\"\n}",
+      "attrs": [
+        {
+          "ref": "a",
+          "form": "masked",
+          "disclosed": true,
+          "owner": "person",
+          "normalized": "9704033676768873"
+        }
+      ],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-test-000107",
+      "persona_id": "p-00307",
+      "tagged_text": "Anh ⟦PERSON|Phú⟧ đây em, căn biệt thự ở ⟦NEG:place_name|Phú Quốc⟧ anh muốn cho khách nước ngoài thuê nhé. Em xem hộp thư giúp anh, anh vừa gửi bản chụp giấy tờ đứng tên ⟦PERSON|Nguyễn Văn Phú⟧. Hai ô còn thiếu em điền theo thứ tự này giùm anh nha: ⟦TAX_CODE|8268 683 918⟧/⟦BANK_ACCOUNT|98 3850 1797 7381⟧.",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

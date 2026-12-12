@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-fill-dev-000116",
+      "persona_id": "p-00173",
+      "tagged_text": "App vừa hiện biên lai có mã giao dịch ⟦NEG:ref_id|084322764638⟧ xong lại đá em về màn đăng nhập. Nick em nè ⟦USERNAME|bechinh06⟧, log máy em đây ạ:\nsession_expired ip=⟦IP_ADDRESS|222.99.59.146⟧ imei=⟦DEVICE_ID|863658756803335⟧ otp=⟦SECRET:otp|781879⟧ key=⟦SECRET:api_key|sgw_lN8kiw4CNJeOmBZgFQKJRXaHjKBgciq4⟧\nEm bỏ dòng email rồi, soi giúp em sao cứ bị văng với ạ.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000118",
+      "persona_id": null,
+      "tagged_text": "mk gửi mail vầy hơi chậm á tối ưu giùm đc hok\napi.send_mail(to=\"⟦NEG:placeholder|[email]⟧\", key=\"⟦SECRET:api_key|vtk_live_UhAf9yCU8qac9taM0WMAO8htTmIHc9TJ⟧\", smtp_pass=\"⟦SECRET:password|Cunyeu@35⟧\", body=\"biên lai gd ⟦NEG:ref_id|011088782077⟧: sp ⟦NEG:product_code|sp421k⟧ lô ⟦NEG:product_code|N65861954⟧\")",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-fill-dev-000120",
+      "persona_id": "p-00976",
+      "tagged_text": "Subject: Collecting my retained licence\nName: ⟦PERSON|Trần Thị Thắm⟧\nPlate: ⟦LICENSE_PLATE|16H-732.04⟧\nDriver's licence no.: ⟦DRIVER_LICENSE|311.153.843.307⟧\nI entered my personal ID on the public services portal and paid the traffic fine on ⟦NEG:non_dob_date|26/04/2026⟧. Where can I collect my licence, and do I need to bring the payment receipt?",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}
