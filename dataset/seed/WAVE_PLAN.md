@@ -7,9 +7,9 @@ How every batch of release v0.1 was generated, with the progress tables. The det
 - Seed A (Fable): 500 / 500.
 - Seed B (Neon): 500 / 500, of which Wave 11 (11 cards) was written by Fable (§6.6).
 - Seed C (Astra): 41 records from `astra_001`–`012`; the rest of its plan is retired (§9).
-- Fill (§10): Fable 300 / 300 and Neon 300 / 300 done; Astra in progress (§10.4).
+- Fill (§10): Fable 300 / 300, Neon 300 / 300 and Astra 359 / 359 done (§10.4).
 - Top-up (§10.6): 205 / 205.
-- Next: Astra fill Waves 15–16 on GPT-6.3 Astra ([ASTRA_RUNBOOK.md](ASTRA_RUNBOOK.md)), then release assembly (§10.7).
+- Next: release assembly (§10.7).
 
 ---
 
@@ -194,7 +194,7 @@ The fill plan (959 cards) takes the 1,041 seed records to 2,000; the Fable top-u
 | Kept Seed A and B cards | `fable_081`–`fable_128` (59 cards) and `gemini_105`–`gemini_126` (22 cards) under prompt v3 | Done 2026-12-08: Seed A and Seed B complete |
 | Fill plan | `python3 dataset/tools/fill_plan.py plan dataset/fill`: 300 Fable, 300 Neon and 359 Astra cards in 228 batches (`fable_fill_001`–`055`, `gemini_fill_001`–`053`, `astra_fill_001`–`120`); every floor met in `dataset/fill/coverage_report.md` | Done 2026-12-06 |
 | Pilots | One fill batch per model per split (§10.3) | Done 2026-12-07: Astra 9 / 9, Fable 24 / 24, Neon 24 / 24 |
-| Fill waves | Fable and Neon in four waves each, Astra one batch at a time (§10.4) | Fable 300 / 300 and Neon 300 / 300 done 2026-12-07. Astra 255 / 359 done through `astra_fill_085` (2026-12-11). Astra 086–120 pending |
+| Fill waves | Fable and Neon in four waves each, Astra one batch at a time (§10.4) | Fable 300 / 300 and Neon 300 / 300 done 2026-12-07. Astra 359 / 359 done through `astra_fill_120` (2026-12-12). |
 | Top-up | 205 Fable cards (§10.6) | Done 2026-12-08: 205 / 205. No card has needed a replacement (§10.5) |
 | Release | Assembly and audits (§10.7), then review (guideline §11) and a rebuild with its label fixes | Pending |
 
@@ -212,7 +212,7 @@ Beyond §4, the pilots checked the v3 features: every required secret present wi
 
 ### 10.4 Order and pace
 
-Astra is the critical path. After `astra_fill_085`, 35 batches remain in two waves, one per split (16 and 19 batches), on GPT-6.3 Astra at `high`; a wave that outgrows the five-hour window finishes after the reset.
+Astra is done. Wave 16 completed `test_ood` through `astra_fill_120` on 2026-12-12.
 
 Fable and Neon ran their kept seed waves, a pilot wave, and four fill waves each, all on 2026-12-07. A fill wave is a contiguous range of batches, at 11–13 concurrent subagents and 70–104 weight units.
 
@@ -260,9 +260,9 @@ Pacing: a batch or retry starts only if the balance minus its allowance stays at
 | **Wave 12** | `astra_fill_065` – `astra_fill_071` | 7 | 21 | test | Done 2026-12-11. [Wave 12 report](../../Astra20261211/wave_report.md) | 21 / 21 | One V11 retry in batch 067 corrected a currency suffix. No final warnings. Review the insurance prefix in batch 068. |
 | **Wave 13** | `astra_fill_072` – `astra_fill_078` | 7 | 21 | test | Done 2026-12-11. [Wave 13 report](../../Astra20261211/wave_report.md#astra-fill-wave-13) | 21 / 21 | All records passed on the first attempt without warnings; added values in batches 072 and 077 are noted in the batch notes. |
 | **Wave 14** | `astra_fill_079` – `astra_fill_085` | 7 | 21 | test | Done 2026-12-11. [Wave 14 report](../../Astra20261211/wave_report.md#astra-fill-wave-14) | 21 / 21 | All records passed on the first attempt without warnings, and one bank account also appeared in a Gemini test record. |
-| **Wave 15** | `astra_fill_086` – `astra_fill_101` | 16 | 47 | test | Pending | — | GPT-6.3 Astra at `high`. Completes test |
-| **Wave 16** | `astra_fill_102` – `astra_fill_120` | 19 | 57 | test_ood | Pending | — | GPT-6.3 Astra at `high`. Completes test_ood |
-| **Total** | **`astra_fill_001` – `astra_fill_120`** | **120** | **359** | | **14 / 16** | **255 / 359** | |
+| **Wave 15** | `astra_fill_086` – `astra_fill_101` | 16 | 47 | test | Done 2026-12-12. [Wave 15 report](../../Astra20261212/wave_report.md) | 47 / 47 | Completed test with three retries and three reviewed warnings, two for birth dates and one for a child’s name. |
+| **Wave 16** | `astra_fill_102` – `astra_fill_120` | 19 | 57 | test_ood | Done 2026-12-12. [Wave 16 report](../../Astra20261212/wave_report.md#astra-fill-wave-16) | 57 / 57 | Completed test_ood with four retries and five reviewed warnings covering two birth dates, two patient IDs and a receiving account. |
+| **Total** | **`astra_fill_001` – `astra_fill_120`** | **120** | **359** | | **16 / 16** | **359 / 359** | |
 
 ### 10.5 Retries
 

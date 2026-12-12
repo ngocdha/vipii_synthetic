@@ -1,0 +1,62 @@
+{
+ "records": [
+  {
+   "axis_card_id": "ac-fill-testood-000044",
+   "persona_id": null,
+   "tagged_text": "Tờ khai thay đổi thông tin cư trú\nKính gửi: ⟦NEG:placeholder|................................................⟧\n1. Họ, chữ đệm và tên: ⟦NEG:placeholder|........................................⟧\n2. Ngày, tháng, năm sinh: ⟦NEG:placeholder|..../..../........⟧    3. Giới tính: ⟦NEG:placeholder|..........⟧\n4. Số định danh cá nhân: ⟦NEG:placeholder|........................⟧\n5. Số điện thoại liên hệ: ⟦NEG:placeholder|........................⟧\n6. Nơi thường  trú: ⟦NEG:placeholder|..............................................⟧\n7. Nội dung đề nghị thay đổ i: ⟦NEG:placeholder|....................................⟧\n8. Ý kiến của chủ hộ: ⟦NEG:placeholder|.............................................⟧\nHướng dẫn ghi: Ghi họ, chữ đệm và tên bằng chữ in hoa, có dấu. Tại mục 7, ghi rõ nội dung thông tin cư trú đề nghị điều chỉnh và lý do điều chỉnh.\nNgười kê khai\n(Ký, ghi rõ họ tên)\n.............................\nMẫu đã phát tại buổi sinh hoạt tổ dân phố ngày ⟦NEG:non_dob_date|11/09/2025⟧\nIn bổ sung ngày ⟦NEG:non_dob_date|28/04/2026⟧ | Mã đơn in: ⟦NEG:ref_id|DH2026031112⟧\nMã yêu cầu: ⟦NEG:ref_id|0581044683⟧",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-fill-testood-000047",
+   "persona_id": "p-00796",
+   "tagged_text": "phiếu hoàn tiền | mã gd: ⟦NEG:ref_id|ht83726195⟧\nchị ⟦PERSON|linh⟧ hủy đơn đặt ngày ⟦NEG:non_dob_date|27/05/2019⟧, nhờ bên mình hoàn ⟦NEG:amount|715k⟧ về thẻ ⟦CARD_NUMBER#a|9704.****.****.7847⟧, hsd ⟦NEG:placeholder|__/__⟧ nhé\nđ/c email kh đọc qua máy: ⟦EMAIL#b|linhle74 a còng gmail chấm com⟧\nhoàn xong báo chị giúp em ạ",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "masked",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "9704182121107847"
+    },
+    {
+     "ref": "b",
+     "form": "obfuscated",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "linhle74@gmail.com"
+    }
+   ],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-fill-testood-000050",
+   "persona_id": "p-01889",
+   "tagged_text": "import csv\n\n# Khoa Khám bệnh: xuất danh sách tái khám ngày mai để gửi các phòng.\n# Giữ nguyên thứ tự các cột theo mẫu CSV đã thống nhất.\nngay_hen = '⟦NEG:non_dob_date|14/05/2026⟧'\nyeu_cau = '⟦NEG:ref_id|GD2026833218⟧'\n\n# Ví dụ định dạng hai cột đầu, không đưa vào danh sách chính thức:\n# ('⟦OTHER_ID#a|BN73816425⟧', '⟦PERSON#b|Trần Ngọc Quỳnh⟧')\n\ndanh_sach = [\n    ('⟦OTHER_ID|BN49580990⟧', '⟦PERSON|Nguyễn Viết Hoàng⟧', '⟦PHONE|0935 318 457⟧', '⟦DATE_OF_BIRTH|20/02/1988⟧', '⟦GENDER|Nam⟧', '⟦EMAIL|hoangg88@gmail.com⟧', '⟦USERNAME|hoang.nguyen66⟧'),\n    ('⟦OTHER_ID|BN62718354⟧', '⟦PERSON|Dương Thị Hiên⟧', '⟦PHONE#c|0376 *** 644⟧', '⟦DATE_OF_BIRTH|23/11/2002⟧', '⟦GENDER|Nữ⟧', '⟦EMAIL|hien.duong77@icloud.com⟧', '⟦USERNAME|hien.duong39⟧'),\n    ('⟦OTHER_ID|BN85372619⟧', '⟦PERSON|Võ Bích Phương Hạnh⟧', '⟦PHONE|0861 688 826⟧', '⟦DATE_OF_BIRTH|01/12/2000⟧', '⟦GENDER|Nữ⟧', '⟦EMAIL|hanhvo00@yahoo.com⟧', '⟦USERNAME|hanhvo_00⟧'),\n]\n\n# Không tự khôi phục các ký tự đã được che trên hệ thống nguồn.\nwith open(f'tai_kham_{yeu_cau}.csv', 'w', encoding='utf-8-sig', newline='') as tep:\n    writer = csv.writer(tep)\n    for dong in danh_sach:\n        writer.writerow((*dong, ngay_hen))",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "complete",
+     "disclosed": false,
+     "owner": "person",
+     "normalized": null
+    },
+    {
+     "ref": "b",
+     "form": "complete",
+     "disclosed": false,
+     "owner": "person",
+     "normalized": null
+    },
+    {
+     "ref": "c",
+     "form": "masked",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "+84376387644"
+    }
+   ],
+   "persona": null
+  }
+ ]
+}

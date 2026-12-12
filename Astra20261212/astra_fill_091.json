@@ -1,0 +1,48 @@
+{
+ "records": [
+  {
+   "axis_card_id": "ac-fill-test-000386",
+   "persona_id": "p-00373",
+   "tagged_text": "Phieu yeu cau xuat hoa don gia tri gia tang\nDon hang: ⟦NEG:ref_id|TK2026127343⟧\nMat hang: Bo ban phim va chuot khong day ⟦NEG:product_code|KM407K⟧\nSo luong: 8 bo\nNguoi dat hang: ⟦PERSON|Do Bich Tam⟧\nChuc vu: ⟦JOB_TITLE|Ke toan⟧\nThong tin ca nhan he thong tu dien can xoa: ⟦TAX_CODE|8975456365⟧\nThong tin don vi mua hang:\nDong 1: ⟦ORGANIZATION|Bao hiem xa hoi TP. Hai Phong⟧\nDong 2: ⟦TAX_CODE#a|0217150723⟧\nDong 3: ⟦ADDRESS#b|So 46 pho Le Dai Hanh, phuong Minh Khai, quan Hong Bang, TP. Hai Phong⟧\nNoi nhan hoa don dien tu: ⟦EMAIL|btam.do@gmail.com⟧\nNoi giao hang: ⟦ADDRESS|so 32 ngach 68/19 pho Hai Ba Trung, phuong Vinh Niem, quan Le Chan, TP. Hai Phong⟧\nGhi chu: Vui long gui ban nhap de toi kiem tra thong tin don vi truoc khi phat hanh hoa don.",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "complete",
+     "disclosed": true,
+     "owner": "org",
+     "normalized": null
+    },
+    {
+     "ref": "b",
+     "form": "complete",
+     "disclosed": true,
+     "owner": "org",
+     "normalized": null
+    }
+   ],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-fill-test-000390",
+   "persona_id": "p-00236",
+   "tagged_text": "anh ơi hồ sơ mua máy ⟦NEG:product_code|MX158N⟧ trả góp bị bên tài chính từ chối vì không khớp với căn cước ạ. hồi trước em khai ⟦OLD_NATIONAL_ID|076899113⟧, còn cái anh bảo bổ sung đuôi ⟦DRIVER_LICENSE#a|1463⟧ thì chụp cả hai mặt hả anh? mã tra cứu hóa đơn ⟦NEG:ref_id|5570972299837831⟧ đây ạ",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "partial",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "010175741463"
+    }
+   ],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-fill-test-000393",
+   "persona_id": "p-00948",
+   "tagged_text": "Chị ơi, chị đk người phụ thuộc cho e với nha. Mã thuế e giờ lấy luôn số cc này nè ⟦NATIONAL_ID+TAX_CODE|079-099-547-924⟧, e sinh ⟦DATE_OF_BIRTH|03/03/1999⟧ ạ. Bé nhà e tên ⟦PERSON|Lê Tuyết Thanh⟧, sinh ⟦DATE_OF_BIRTH|08/12/2025⟧, định danh bé đây nha chị ⟦NATIONAL_ID|079-325-430-541⟧. E nộp bản giấy hôm ⟦NEG:non_dob_date|16/09/2026⟧ r á mà ko bít còn thiếu j hok. À cái hóa đơn mua văn phòng phẩm ⟦NEG:amount|547k⟧ e lỡ kẹp chung sau tờ khai, chị lấy ra giùm e đc ko ạ",
+   "attrs": [],
+   "persona": null
+  }
+ ]
+}

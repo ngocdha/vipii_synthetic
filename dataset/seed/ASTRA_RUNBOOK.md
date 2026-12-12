@@ -8,8 +8,6 @@ Read this file and nothing else before you start. It stands in for `WAVE_PLAN.md
 
 | Wave | Batches | Cards | Split |
 |---|---|---:|---|
-| 15 | `086`–`101` | 47 | test; completes test |
-| 16 | `102`–`120` | 57 | test_ood; completes test_ood |
 
 From Wave 15 the batches run on GPT-6.3 Astra (`gpt-6.3-astra`) at effort `high`; `astra_fill_001`–`085` stay GPT-6.2 Astra at `xhigh`. `dataset/fill/assignments.json` names each card's model, and `astra_wave.py` takes the model and its effort from there. A wave is one split. At `preflight`'s estimate (5 points a batch, from the last 14 batches until `high`'s own readings replace them), 16 or 19 batches can outgrow one five-hour window: such a wave stops at a quota hold and finishes after the reset.
 

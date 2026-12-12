@@ -1,0 +1,1 @@
+The audit found a card expiry and CVV in `ac-fill-test-000475` even though its pack supplied no secrets. The original session cleared both values while retaining the payment card and the card-shaped waybill reference. The batch passed with zero warnings and zero audit problems.

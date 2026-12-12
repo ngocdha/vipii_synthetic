@@ -1,0 +1,47 @@
+{
+ "records": [
+  {
+   "axis_card_id": "ac-fill-testood-000155",
+   "persona_id": "p-00498",
+   "tagged_text": "TRANG,VÙNG,Ô 01,Ô 02,Ô 03,GHI CHÚ ĐỐI CHIẾU\n01,A,⟦NEG:ref_id|TK2026448750⟧,⟦NEG:product_code|GOI616K⟧,Số phiếu ⟦NEG:ref_id|046071873⟧,Giấy chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới\n01,B,⟦PERSON|BẠCH THỊ LỤA⟧,⟦OTHER_ID|PH00794950⟧,⟦EMAIL|bach.lua.61@yahoo.com⟧,Thông tin chủ xe phù hợp với hồ sơ bên mua bảo hiểm.\n01,C,\"⟦ADDRESS|SO 164 DUONG XUAN TRUONG, PHUONG THUC PHAN, TINH CAO BANG⟧\",,,Bản in không thể hiện dấu tiếng Việt tại dòng này.\n01,D,⟦LICENSE_PLATE|11-G2 482.52⟧,,,Đã đối chiếu biển số xe với bản in. Số khung và số máy không đọc được trên bản quét.\n01,E,⟦DEVICE_ID|868766954265614⟧,,,Thiết bị di động dùng để quét lại giấy chứng nhận sau khi in.",
+   "attrs": [],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-fill-testood-000158",
+   "persona_id": "p-00451",
+   "tagged_text": "# Vui lòng chuẩn hóa SĐT và Đ/c giao hàng.\n# Use this format as an example: ⟦PHONE#a|+84 937 285 416⟧.\n# Preserve masked emails and verify phone suffixes.\nkhach_hang = [{\"Họ tên\": \"⟦PERSON|Trần Kiều Hoa⟧\", \"SĐT\": \"⟦PHONE|+84 897 018 073⟧\", \"Đuôi SĐT\": \"⟦PHONE#b|8073⟧\", \"Đ/c\": \"\", \"Email\": \"⟦EMAIL#c|hoa*****2001@gmail.com⟧\", \"Facebook\": \"⟦USERNAME|hoa.kieu01⟧\", \"⟦NEG:name_as_word|hoa hồng⟧ CTV\": 0}]",
+   "attrs": [
+    {
+     "ref": "a",
+     "form": "complete",
+     "disclosed": false,
+     "owner": "person",
+     "normalized": null
+    },
+    {
+     "ref": "b",
+     "form": "partial",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "+84897018073"
+    },
+    {
+     "ref": "c",
+     "form": "masked",
+     "disclosed": true,
+     "owner": "person",
+     "normalized": "hoaktran2001@gmail.com"
+    }
+   ],
+   "persona": null
+  },
+  {
+   "axis_card_id": "ac-fill-testood-000161",
+   "persona_id": null,
+   "tagged_text": "ghi_nhật_ký(\"⟦NEG:non_dob_date|01/11/2026⟧\", \"⟦NEG:ref_id|gd2026351282⟧\", \"máy chủ chấm công khởi động lại; đồng bộ trễ mười phút\")\nghi_nhật_ký(\"khôi phục lịch sinh hoạt chi bộ ngày ⟦NEG:non_dob_date|14/03/2025⟧\")\nghi_nhật_ký(\"đối chiếu thiết bị ⟦NEG:product_code|st968k⟧ theo mã vận đơn ⟦NEG:ref_id|4302842430672898⟧\")",
+   "attrs": [],
+   "persona": null
+  }
+ ]
+}

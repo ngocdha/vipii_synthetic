@@ -1,0 +1,1 @@
+On `ac-fill-test-000428`, V10 counted six pieces of PII for medium density and W PACK flagged the mother’s birth year because the pack supplied only her son’s birth date. The original session removed the optional birth year, keeping both names and the full, partial and masked insurance number. All three records then passed without warnings.
