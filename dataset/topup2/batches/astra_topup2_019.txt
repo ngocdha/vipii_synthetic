@@ -1,0 +1,100 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8913042935, 8592421223. TAX_CODE, company: 0361084093, 3614445905. CARD_NUMBER: 9704418106256989 (domestic), 4279528381930425 (Visa).
+
+### Item ac-topup2-test-000033
+Card:
+{
+ "axis_card_id": "ac-topup2-test-000033",
+ "fmt": "sms_zalo",
+ "domain": "realestate_utilities",
+ "register": "teencode_heavy",
+ "diacritics": "telex_leftover",
+ "casing": "lower",
+ "num_fmt": "dashed",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "provider_org",
+  "hotline"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE",
+  "TAX_CODE",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Bảng giá các gói cước internet cáp quang cho hộ gia đình, gồm tốc độ, giá hằng tháng và khuyến mại lắp đặt, xuất từ hệ thống bán hàng"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "30.800.000 VND", "product_code": "ST649N", "hotline": "19004094", "CONFUSABLES": [{"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "DV5039113992791", "how": "as a stock, lot, serial, shipping or record code this situation really holds (mã hàng, số lô, số seri, mã vận đơn, mã hồ sơ), written bare, never as anyone's own identifier"}, {"shape": "TAX_CODE", "kind": "ref_id", "value": "7724179298", "how": "as an order, contract, invoice, receipt, record or application number this situation really holds (mã đơn hàng, số hợp đồng, mã tra cứu hóa đơn, số biên lai, số hồ sơ), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "86T0322", "how": "as a warehouse, shelf, part, SKU, parking bay, locker or ticket code this situation really holds (mã kho, mã linh kiện, mã hàng, mã ô đỗ, mã tủ, mã vé), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled.", "Make the CONFUSABLES codes part of what this message is about, each in a role this situation really has; do not set them apart as text pasted, attached or sent by mistake, or as lines to ignore."]}
+
+### Item ac-topup2-test-000035
+Card:
+{
+ "axis_card_id": "ac-topup2-test-000035",
+ "fmt": "support_ticket",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE",
+  "TAX_CODE",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Bảng niêm yết phí công chứng và thù lao công chứng theo giá trị tài sản của một văn phòng công chứng, chỉ có mức phí và tên dịch vụ"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "714k", "product_code": "KM564-A", "CONFUSABLES": [{"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "XK4418399544682", "how": "as a stock, lot, serial, shipping or record code this situation really holds (mã hàng, số lô, số seri, mã vận đơn, mã hồ sơ), written bare, never as anyone's own identifier"}, {"shape": "TAX_CODE", "kind": "ref_id", "value": "4478221278", "how": "as an order, contract, invoice, receipt, record or application number this situation really holds (mã đơn hàng, số hợp đồng, mã tra cứu hóa đơn, số biên lai, số hồ sơ), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "19T7554", "how": "as a warehouse, shelf, part, SKU, parking bay, locker or ticket code this situation really holds (mã kho, mã linh kiện, mã hàng, mã ô đỗ, mã tủ, mã vé), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled.", "Make the CONFUSABLES codes part of what this message is about, each in a role this situation really has; do not set them apart as text pasted, attached or sent by mistake, or as lines to ignore."]}
+
+### Item ac-topup2-test-000036
+Card:
+{
+ "axis_card_id": "ac-topup2-test-000036",
+ "fmt": "multi_turn",
+ "domain": "hr",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "amount",
+  "product_code",
+  "ref_id"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE",
+  "TAX_CODE",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Bảng khung lương theo cấp bậc của công ty xuất CSV, chỉ có tên bậc, mức tối thiểu và tối đa, không gắn với cá nhân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"amount": "981.000đ", "product_code": "ST891-A", "ref_id": "TK2026228235", "CONFUSABLES": [{"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "PX1301965656490", "how": "as a stock, lot, serial, shipping or record code this situation really holds (mã hàng, số lô, số seri, mã vận đơn, mã hồ sơ), written bare, never as anyone's own identifier"}, {"shape": "TAX_CODE", "kind": "ref_id", "value": "9613152512", "how": "as an order, contract, invoice, receipt, record or application number this situation really holds (mã đơn hàng, số hợp đồng, mã tra cứu hóa đơn, số biên lai, số hồ sơ), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "43C7028", "how": "as a warehouse, shelf, part, SKU, parking bay, locker or ticket code this situation really holds (mã kho, mã linh kiện, mã hàng, mã ô đỗ, mã tủ, mã vé), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled.", "Make the CONFUSABLES codes part of what this message is about, each in a role this situation really has; do not set them apart as text pasted, attached or sent by mistake, or as lines to ignore."]}

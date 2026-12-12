@@ -1,0 +1,167 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8755192798, 8044324535. TAX_CODE, company: 3661164764, 0462162830. CARD_NUMBER: 9704322439325828 (domestic), 4025745204722261 (Visa).
+
+### Item ac-topup2-test-000003
+Card:
+{
+ "axis_card_id": "ac-topup2-test-000003",
+ "fmt": "support_ticket",
+ "domain": "ecommerce",
+ "register": "neutral",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "heavy",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "PERSON"
+ ],
+ "negatives_required": [
+  "non_dob_date"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE"
+ ],
+ "scenario": "Khách nhờ công ty du lịch đặt tour và khách sạn ở Hàn Quốc, gửi số hộ chiếu để làm hồ sơ xin thị thực và số thẻ tín dụng để thanh toán tiền đặt cọc"
+}
+Persona (use it exactly):
+{"persona_id": "p-00420", "name": "Hồ Tiến Công", "gender": "male", "birth_year": 1982, "birth_province_code": "075", "carrier": "mobifone", "bank": "Agribank"}
+Value pack:
+{
+ "value_pack_id": "vp-topup2-test-000003",
+ "CARD_NUMBER": "4712194696188715",
+ "LOOKALIKES": {
+  "non_dob_date": "11/10/2026"
+ },
+ "CONFUSABLES": [
+  {
+   "shape": "HEALTH_INSURANCE",
+   "kind": "product_code",
+   "value": "VT2969068351857",
+   "how": "as a stock, lot, serial, shipping or record code this situation really holds (mã hàng, số lô, số seri, mã vận đơn, mã hồ sơ), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: the traveller booking the tour.",
+  "CARD_NUMBER is an international Visa card.",
+  "Make the CONFUSABLES codes part of what this message is about, each in a role this situation really has; do not set them apart as text pasted, attached or sent by mistake, or as lines to ignore."
+ ]
+}
+
+### Item ac-topup2-test-000006
+Card:
+{
+ "axis_card_id": "ac-topup2-test-000006",
+ "fmt": "json",
+ "domain": "legal",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "overlapping",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "masked"
+ ],
+ "labels_required": [
+  "PERSON",
+  "CARD_NUMBER",
+  "MARITAL_STATUS",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "provider_org"
+ ],
+ "scenario": "Bản kê khai tài sản chung trong vụ ly hôn liệt kê tài khoản ngân hàng, thẻ tín dụng, sổ tiết kiệm của hai vợ chồng và giá trị từng khoản"
+}
+Persona (use it exactly):
+{"persona_id": "p-00368", "name": "Ngô Kiều Khuê", "gender": "female", "birth_year": 1993, "birth_province_code": "004", "carrier": "viettel", "bank": "MSB"}
+Value pack:
+{
+ "value_pack_id": "vp-topup2-test-000006",
+ "CARD_NUMBER": "5585245691968617",
+ "MARITAL_STATUS": "Đã kết hôn",
+ "BANK_ACCOUNT": "22473554186090",
+ "OTHER_PEOPLE": [
+  {
+   "relation": "spouse",
+   "name": "Thái Văn Tiến Thạch",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1994-07-11",
+   "CARD_NUMBER": "4093251232431634",
+   "BANK_ACCOUNT": "81831670004810",
+   "card": "visa",
+   "bank": "MSB"
+  },
+  {
+   "relation": "other",
+   "name": "Vũ Văn Nam",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1984-12-20",
+   "CARD_NUMBER": "4723750280982578",
+   "BANK_ACCOUNT": "0951630537959",
+   "card": "visa",
+   "bank": "Vietcombank"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: spouse in divorce asset declaration.",
+  "CARD_NUMBER is an international Mastercard card.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers."
+ ]
+}
+
+### Item ac-topup2-test-000007
+Card:
+{
+ "axis_card_id": "ac-topup2-test-000007",
+ "fmt": "email",
+ "domain": "healthcare",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [
+  "complete",
+  "partial"
+ ],
+ "labels_required": [
+  "CARD_NUMBER",
+  "DATE_OF_BIRTH"
+ ],
+ "negatives_required": [
+  "amount"
+ ],
+ "scenario": "Bệnh viện quốc tế nhận đặt cọc phẫu thuật qua thẻ, phiếu ủy quyền trừ tiền ghi họ tên bệnh nhân, ngày sinh, số thẻ, ngày hết hạn và mã CVV"
+}
+Persona (use it exactly):
+{"persona_id": "p-01003", "name": "Lê Phúc Thịnh", "gender": "male", "birth_year": 1980, "birth_province_code": "001", "carrier": "mobifone", "bank": "VIB"}
+Value pack:
+{
+ "value_pack_id": "vp-topup2-test-000007",
+ "CARD_NUMBER": "9704414865730553",
+ "DATE_OF_BIRTH": "1980-07-08",
+ "LOOKALIKES": {
+  "amount": "30.800.000 VND"
+ },
+ "notes": [
+  "The persona's part in this scene: the patient paying the deposit."
+ ]
+}

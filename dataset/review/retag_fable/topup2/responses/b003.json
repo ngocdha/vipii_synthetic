@@ -1,0 +1,230 @@
+{
+ "records": [
+  {
+   "key": "r041",
+   "pii": [
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "222.18.96.209",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "14.47.109.148",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "249 815 801 6282",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r042",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r043",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0937.682.415",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": false
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r044",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r045",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r046",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r047",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0383",
+     "occurrence": null,
+     "form": "split",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "128.524",
+     "occurrence": null,
+     "form": "split",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "NATIONAL_ID"
+     ],
+     "surface": "066.159.894.602",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "yentran59@gmail.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "222.66.204.77",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "0769.641.4976",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r048",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r049",
+   "pii": [
+    {
+     "labels": [
+      "BANK_ACCOUNT"
+     ],
+     "surface": "2247 3554 1860 90",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "5585 **** **** 8617",
+     "occurrence": null,
+     "form": "masked",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r050",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r051",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r052",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0376***476",
+     "occurrence": null,
+     "form": "masked",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "222.153.188.155",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "tquang.tran@gmail.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "otp",
+     "surface": "780380",
+     "occurrence": null
+    },
+    {
+     "kind": "otp",
+     "surface": "223267",
+     "occurrence": null
+    }
+   ]
+  }
+ ]
+}

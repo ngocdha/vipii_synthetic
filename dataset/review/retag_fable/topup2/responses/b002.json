@@ -1,0 +1,227 @@
+{
+ "records": [
+  {
+   "key": "r022",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r023",
+   "pii": [],
+   "secrets": [
+    {
+     "kind": "otp",
+     "surface": "429721",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r024",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r025",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r026",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r027",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r028",
+   "pii": [
+    {
+     "labels": [
+      "IP_ADDRESS"
+     ],
+     "surface": "171.16.236.14",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r029",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r030",
+   "pii": [
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "4712194696188715",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r031",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r032",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r033",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r034",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r035",
+   "pii": [
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "4234779603257865",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r036",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r037",
+   "pii": [
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0836 725 491",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": [
+    {
+     "kind": "api_key",
+     "surface": "vkt_test_8Rm4Qz72Np6Ls9Wa",
+     "occurrence": null
+    }
+   ]
+  },
+  {
+   "key": "r038",
+   "pii": [
+    {
+     "labels": [
+      "DATE_OF_BIRTH"
+     ],
+     "surface": "18/09/1986",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PASSPORT"
+     ],
+     "surface": "c1441667",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "PHONE"
+     ],
+     "surface": "0586.240.231",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "hoaitnguyen1986@yahoo.com.vn",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "4188.2485.5289.9925",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  },
+  {
+   "key": "r039",
+   "pii": [],
+   "secrets": []
+  },
+  {
+   "key": "r040",
+   "pii": [
+    {
+     "labels": [
+      "EMAIL"
+     ],
+     "surface": "danhtran88@gmail.com",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    },
+    {
+     "labels": [
+      "CARD_NUMBER"
+     ],
+     "surface": "4064-0610-0436-8129",
+     "occurrence": null,
+     "form": "complete",
+     "owner": "person",
+     "disclosed": true
+    }
+   ],
+   "secrets": []
+  }
+ ]
+}

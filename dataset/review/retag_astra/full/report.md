@@ -1,4 +1,4 @@
-# Re-tag run `full`: gpt-6.3-astra at high
+# Re-tag run `astra/full`: gpt-6.3-astra at high
 
 131 of 131 batches answered; 1029 of 1029 records (169,984 words) compared with the stored labels.
 
@@ -47,23 +47,24 @@ Dismissed and ambiguous flags are closed by rule and go to nobody; the verdict c
 
 | Type | Open | Dismissed by rule | Ambiguous by rule | label_error | astra_error | unclear |
 |---|---:|---:|---:|---:|---:|---:|
-| astra_only | 0 | 0 | 0 | 0 | 0 | 0 |
+| tagger_only | 0 | 0 | 0 | 0 | 0 | 0 |
 | stored_only | 0 | 0 | 0 | 0 | 0 | 0 |
 | label | 10 | 14 | 1 | 1 | 1 | 8 |
 | boundary | 0 | 0 | 0 | 0 | 0 | 0 |
-| attribute | 45 | 0 | 0 | 45 | 0 | 0 |
+| attribute | 3 | 42 | 0 | 1 | 2 | 0 |
 | kind | 1 | 0 | 0 | 1 | 0 | 0 |
-| **All** | 56 | 14 | 1 | 47 | 1 | 8 |
+| **All** | 14 | 56 | 1 | 3 | 3 | 8 |
 
+- 42 dismissed: a value-pack value, which the writers mark disclosed even in a test fixture or seed file (seed prompt, rule 5).
 - 14 dismissed: same first label; the stored second label is the role the card gave the value.
 - 1 ambiguous: a partial value with no keyword; the text does not settle its label.
 
 ## Go / no-go
 
 - Values not located: 0.0%; within the 2% limit.
-- Records with an open flag: 26 of 1029, 3%; within the 20% limit.
-- Open flags per record: 0.05.
+- Records with an open flag: 13 of 1029, 1%; within the 20% limit.
+- Open flags per record: 0.01.
 - Ambiguous labels (a partial value with no keyword): 1; a known limit for the dataset card.
-- Verdicts: 56 of 56 open flags judged; 47 label errors (84% of those judged).
+- Verdicts: 14 of 14 open flags judged; 3 label errors (21% of those judged).
 - Cost of all 1,029 records: about 75 points of the five-hour balance.
-- Label fixes from this run in dataset/review/label_fixes.jsonl: 52 on 18 records.
+- Label fixes from this run in dataset/review/label_fixes.jsonl: 3 on 3 records.

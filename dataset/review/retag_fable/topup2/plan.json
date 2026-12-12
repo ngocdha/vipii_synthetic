@@ -1,0 +1,561 @@
+{
+ "run": "topup2",
+ "tagger": "fable",
+ "created": "2026-12-12T23:59:22.881172+07:00",
+ "seed": 1,
+ "n": 52,
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "writers": [
+  "gpt-6.2-astra",
+  "gpt-6.3-astra"
+ ],
+ "prompt": "dataset/prompts/retag_prompt.md",
+ "prompt_sha256": "910c303fc758d315b7cbd5ddaf2a520a6924322fdba5b7aada75b4229e5a16fe",
+ "batch_words": 1500,
+ "skipped_runs": [
+  "fable/full"
+ ],
+ "records": [
+  {
+   "key": "r001",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000050",
+   "axis_card_id": "ac-topup2-test-000050",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 46
+  },
+  {
+   "key": "r002",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000010",
+   "axis_card_id": "ac-topup2-test-000010",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 125
+  },
+  {
+   "key": "r003",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000038",
+   "axis_card_id": "ac-topup2-test-000038",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 41
+  },
+  {
+   "key": "r004",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000023",
+   "axis_card_id": "ac-topup2-test-000023",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 47
+  },
+  {
+   "key": "r005",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000004",
+   "axis_card_id": "ac-topup2-test-000004",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 47
+  },
+  {
+   "key": "r006",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000040",
+   "axis_card_id": "ac-topup2-test-000040",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 52
+  },
+  {
+   "key": "r007",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000020",
+   "axis_card_id": "ac-topup2-test-000020",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 41
+  },
+  {
+   "key": "r008",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000012",
+   "axis_card_id": "ac-topup2-test-000012",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 29
+  },
+  {
+   "key": "r009",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000036",
+   "axis_card_id": "ac-topup2-test-000036",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 104
+  },
+  {
+   "key": "r010",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000007",
+   "axis_card_id": "ac-topup2-test-000007",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 53
+  },
+  {
+   "key": "r011",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000031",
+   "axis_card_id": "ac-topup2-test-000031",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 115
+  },
+  {
+   "key": "r012",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000052",
+   "axis_card_id": "ac-topup2-test-000052",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 52
+  },
+  {
+   "key": "r013",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000044",
+   "axis_card_id": "ac-topup2-test-000044",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 20
+  },
+  {
+   "key": "r014",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000016",
+   "axis_card_id": "ac-topup2-test-000016",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 55
+  },
+  {
+   "key": "r015",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000024",
+   "axis_card_id": "ac-topup2-test-000024",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 109
+  },
+  {
+   "key": "r016",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000047",
+   "axis_card_id": "ac-topup2-test-000047",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 141
+  },
+  {
+   "key": "r017",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000048",
+   "axis_card_id": "ac-topup2-test-000048",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 53
+  },
+  {
+   "key": "r018",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000022",
+   "axis_card_id": "ac-topup2-test-000022",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 145
+  },
+  {
+   "key": "r019",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000041",
+   "axis_card_id": "ac-topup2-test-000041",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 47
+  },
+  {
+   "key": "r020",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000039",
+   "axis_card_id": "ac-topup2-test-000039",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 90
+  },
+  {
+   "key": "r021",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000013",
+   "axis_card_id": "ac-topup2-test-000013",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 68
+  },
+  {
+   "key": "r022",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000051",
+   "axis_card_id": "ac-topup2-test-000051",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 111
+  },
+  {
+   "key": "r023",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000034",
+   "axis_card_id": "ac-topup2-test-000034",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 42
+  },
+  {
+   "key": "r024",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000021",
+   "axis_card_id": "ac-topup2-test-000021",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 52
+  },
+  {
+   "key": "r025",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000026",
+   "axis_card_id": "ac-topup2-test-000026",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 46
+  },
+  {
+   "key": "r026",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000028",
+   "axis_card_id": "ac-topup2-test-000028",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 109
+  },
+  {
+   "key": "r027",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000035",
+   "axis_card_id": "ac-topup2-test-000035",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 48
+  },
+  {
+   "key": "r028",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000011",
+   "axis_card_id": "ac-topup2-test-000011",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 49
+  },
+  {
+   "key": "r029",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000033",
+   "axis_card_id": "ac-topup2-test-000033",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 40
+  },
+  {
+   "key": "r030",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000003",
+   "axis_card_id": "ac-topup2-test-000003",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 43
+  },
+  {
+   "key": "r031",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000018",
+   "axis_card_id": "ac-topup2-test-000018",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 161
+  },
+  {
+   "key": "r032",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000015",
+   "axis_card_id": "ac-topup2-test-000015",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 53
+  },
+  {
+   "key": "r033",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000019",
+   "axis_card_id": "ac-topup2-test-000019",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 55
+  },
+  {
+   "key": "r034",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000045",
+   "axis_card_id": "ac-topup2-test-000045",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 26
+  },
+  {
+   "key": "r035",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000001",
+   "axis_card_id": "ac-topup2-test-000001",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 101
+  },
+  {
+   "key": "r036",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000027",
+   "axis_card_id": "ac-topup2-test-000027",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 43
+  },
+  {
+   "key": "r037",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000043",
+   "axis_card_id": "ac-topup2-test-000043",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 134
+  },
+  {
+   "key": "r038",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000002",
+   "axis_card_id": "ac-topup2-test-000002",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 100
+  },
+  {
+   "key": "r039",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000046",
+   "axis_card_id": "ac-topup2-test-000046",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 103
+  },
+  {
+   "key": "r040",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000005",
+   "axis_card_id": "ac-topup2-test-000005",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 89
+  },
+  {
+   "key": "r041",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000014",
+   "axis_card_id": "ac-topup2-test-000014",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 120
+  },
+  {
+   "key": "r042",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000025",
+   "axis_card_id": "ac-topup2-test-000025",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 130
+  },
+  {
+   "key": "r043",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000042",
+   "axis_card_id": "ac-topup2-test-000042",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 149
+  },
+  {
+   "key": "r044",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000030",
+   "axis_card_id": "ac-topup2-test-000030",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 44
+  },
+  {
+   "key": "r045",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000029",
+   "axis_card_id": "ac-topup2-test-000029",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 167
+  },
+  {
+   "key": "r046",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000032",
+   "axis_card_id": "ac-topup2-test-000032",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 145
+  },
+  {
+   "key": "r047",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000008",
+   "axis_card_id": "ac-topup2-test-000008",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 127
+  },
+  {
+   "key": "r048",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000017",
+   "axis_card_id": "ac-topup2-test-000017",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 131
+  },
+  {
+   "key": "r049",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000006",
+   "axis_card_id": "ac-topup2-test-000006",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "short",
+   "words": 29
+  },
+  {
+   "key": "r050",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000049",
+   "axis_card_id": "ac-topup2-test-000049",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 86
+  },
+  {
+   "key": "r051",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000037",
+   "axis_card_id": "ac-topup2-test-000037",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 149
+  },
+  {
+   "key": "r052",
+   "id": "vipii-seed-gpt-6.3-astra-topup2-test-000009",
+   "axis_card_id": "ac-topup2-test-000009",
+   "writer": "gpt-6.3-astra",
+   "split": "test",
+   "length": "medium",
+   "words": 72
+  }
+ ],
+ "batches": [
+  {
+   "name": "b001",
+   "keys": [
+    "r001",
+    "r002",
+    "r003",
+    "r004",
+    "r005",
+    "r006",
+    "r007",
+    "r008",
+    "r009",
+    "r010",
+    "r011",
+    "r012",
+    "r013",
+    "r014",
+    "r015",
+    "r016",
+    "r017",
+    "r018",
+    "r019",
+    "r020",
+    "r021"
+   ],
+   "words": 1480
+  },
+  {
+   "name": "b002",
+   "keys": [
+    "r022",
+    "r023",
+    "r024",
+    "r025",
+    "r026",
+    "r027",
+    "r028",
+    "r029",
+    "r030",
+    "r031",
+    "r032",
+    "r033",
+    "r034",
+    "r035",
+    "r036",
+    "r037",
+    "r038",
+    "r039",
+    "r040"
+   ],
+   "words": 1405
+  },
+  {
+   "name": "b003",
+   "keys": [
+    "r041",
+    "r042",
+    "r043",
+    "r044",
+    "r045",
+    "r046",
+    "r047",
+    "r048",
+    "r049",
+    "r050",
+    "r051",
+    "r052"
+   ],
+   "words": 1349
+  }
+ ]
+}

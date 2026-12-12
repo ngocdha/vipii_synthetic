@@ -37,9 +37,11 @@ time. Every record and every value in it is fictional.
     entry. A value that merely wraps over a line break is not split; it is one entry.
 - `owner`: `person`, unless the value belongs to an organization: a company's tax code, its office
   phone line, its bank account. Hotlines are not listed at all (see "Not listed").
-- `disclosed`: `true`, unless the value belongs to nobody in the text: a format example in
-  documentation, sample or test data, a number quoted to show what a field looks like (`Số căn cước
-  gồm 12 chữ số, ví dụ 001099012345`).
+- `disclosed`: `true`, unless the value belongs to nobody in the text: a format example quoted to show
+  what a field looks like (`Số căn cước gồm 12 chữ số, ví dụ 001099012345`), or a sample that is
+  plainly not a real value (counting or repeated digits, a well-known sample number). A realistic value
+  in a test fixture, a seed file, a sample log or test data is `true`: such files often hold real
+  people's data, and it has to be caught there too.
 
 ## Labels
 

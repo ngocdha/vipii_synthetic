@@ -24,8 +24,8 @@ such as gpt-6.3-astra for astra_fill_086 on (astra_wave.py passes it), and the m
 (EFFORT). --plan names the plan directory that holds the
 batches/, cards.json, packs.json, assignments.json and personas.json of the batches: dataset/seed by
 default, dataset/seed/astra for an Astra folder. In a plan whose batch files are named
-<model>_fill_NNN.txt (dataset/fill) or <model>_topup_NNN.txt (dataset/topup), batch number 7 means
-<model>_fill_007 or <model>_topup_007. --batches=gemini (or fable, astra) names another model's batch
+<model>_fill_NNN.txt (dataset/fill), <model>_topup_NNN.txt (dataset/topup) or <model>_topup2_NNN.txt
+(dataset/topup2), batch number 7 means <model>_fill_007, <model>_topup_007 or <model>_topup2_007. --batches=gemini (or fable, astra) names another model's batch
 files, for a batch moved to the folder's model: `check Fable20261208 116 126 --batches=gemini` checks
 Fable's outputs Fable20261208/gemini_116.json-gemini_126.json of Seed B Wave 11 (WAVE_PLAN.md §6.6). The
 folder still picks the model and effort; --plan defaults to the batches' plan. Standard library only;
@@ -78,7 +78,7 @@ def plan_dir(plan, prefix: str) -> Path:
 def batch_name(plan: Path, prefix: str, n) -> str:
     """fable_007 in the seed plans, fable_fill_007 or fable_topup_007 in a plan whose batch files are named
     that way."""
-    for kind in ("fill", "topup"):
+    for kind in ("fill", "topup", "topup2"):
         name = f"{prefix}_{kind}_{int(n):03d}"
         if (plan / "batches" / f"{name}.txt").exists():
             return name

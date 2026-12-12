@@ -4,6 +4,7 @@
     python3 dataset/tools/fill_plan.py partition
     python3 dataset/tools/fill_plan.py plan dataset/fill
     python3 dataset/tools/fill_plan.py topup [--margin=1.15] [--write]
+    python3 dataset/tools/fill_plan.py topup2 [--write | --replan]
 
 partition  Splits the generated records and the kept Seed A and B cards by scenario, then prints, per
            regex label, secret kind and side, what those records hold, what the floors still need, and
@@ -17,6 +18,15 @@ topup      Sizes the Fable top-up for the regex labels the release will still la
            waves land. With --write, samples the cards with the fill sampler (Fable only, PII cards,
            short or medium), adds TECH_CARDS PII-free cards in technical formats with machine-made
            look-alikes, and writes the plan to dataset/topup/, which must not exist yet.
+topup2     The second top-up, for GPT-6.3 Astra (decided 2026-12-12): look-alikes shaped like a health
+           insurance number, a tax code and a licence plate (LOOKALIKE_SHAPES), the thinnest in test, up to
+           LOOKALIKE_GOAL per split, three to a PII-free card; and ctx_kw: none PII cards for the labels of
+           CTX_FREE until their keyword-free share in test reaches 25% (§12). Counts the finished release
+           and prints what each split needs; with --write, writes the plan to dataset/topup2/, which must
+           not exist yet. Its batches are astra_topup2_NNN, run with `astra_wave.py ... --plan=topup2`.
+           --replan keeps the batches whose records are all on disk, drops the cards not yet generated,
+           plans their need again and writes the plan back with the kept batches first (the old plan is
+           moved to dataset/topup2.old for comparison).
 
 Release v0.1 is fixed at Fable 800, Neon 800, Astra 400 records, split dev 900 / test 800 /
 test_ood 300 (CELLS). The split is by scenario only: a record that uses a held-out axis value is
@@ -32,6 +42,7 @@ import json
 import math
 import random
 import re
+import shutil
 import sys
 from pathlib import Path
 
@@ -54,7 +65,7 @@ MOVED = {f"gemini_{n:03d}": "fable" for n in range(116, 127)}
 # Fill batches that a later model of the same family writes (switched 2026-12-12): GPT-6.3 Astra, at effort high,
 # from astra_fill_086. assignments.json names it on their cards. Until it has fill records, the coverage projection
 # estimates its cards at the yields of the model it replaced.
-SWITCHED = {"astra_fill": (86, "gpt-6.3-astra")}
+SWITCHED = {"astra_fill": (86, "gpt-6.3-astra"), "astra_topup2": (1, "gpt-6.3-astra")}
 REPLACES = {"gpt-6.3-astra": "gpt-6.2-astra"}
 
 
@@ -348,7 +359,8 @@ CONFUSABLE_SHARE = 0.40  # PII cards with one confusable; every PII-free card ha
 SHAPES = {"NATIONAL_ID": 25, "PHONE": 20, "CARD_NUMBER": 15, "DATE_OF_BIRTH": 15, "OLD_NATIONAL_ID": 10,
           "PASSPORT": 8, "LICENSE_PLATE": 7}
 SHAPE_KIND = {"NATIONAL_ID": "ref_id", "PHONE": "ref_id", "CARD_NUMBER": "ref_id", "OLD_NATIONAL_ID": "ref_id",
-              "PASSPORT": "product_code", "LICENSE_PLATE": "product_code", "DATE_OF_BIRTH": "non_dob_date"}
+              "PASSPORT": "product_code", "LICENSE_PLATE": "product_code", "DATE_OF_BIRTH": "non_dob_date",
+              "HEALTH_INSURANCE": "product_code", "TAX_CODE": "ref_id"}  # the last two: the second top-up only
 ID_LABELS = ("NATIONAL_ID", "OLD_NATIONAL_ID", "PASSPORT", "DRIVER_LICENSE")
 KEY_PREFIXES = ["vtk_live_", "qhx_", "nvk-", "tmx_prod_", "dpk_", "zlx_", "sgw_"]  # invented; none is a provider's
 CAPACITY = {"fable": 8, "gemini": 8, "astra": 3}
@@ -701,6 +713,12 @@ HOW = {
                         "as an internal file number (số hồ sơ)"],
     "PASSPORT": ["as a product, model or batch code (mã sản phẩm, mã lô)", "as a booking or voucher code (mã đặt chỗ, mã voucher)"],
     "LICENSE_PLATE": ["as a warehouse, shelf or part code (mã kho, mã linh kiện)", "as a product SKU (mã hàng)"],
+    "HEALTH_INSURANCE": ["as a shipping or waybill code (mã vận đơn)", "as a product, lot or serial code in a stock list (mã hàng, số lô, số seri)",
+                         "as a clinic's medical record or lab sample code (mã hồ sơ bệnh án, mã mẫu xét nghiệm), a field that is "
+                         "plainly not a health insurance card"],
+    "TAX_CODE": ["as an order, contract or customer number (mã đơn hàng, số hợp đồng, mã khách hàng)",
+                 "as an e-invoice lookup code or receipt number (mã tra cứu hóa đơn, số biên lai)",
+                 "as a record or application number (số hồ sơ, mã hồ sơ)"],
 }
 
 
@@ -727,6 +745,11 @@ def gen_confusable(shape, card, rng, taken):
             v = rng.choice(["SP", "MX", "KH", "LH", "TB", "HH", "C", "N"]) + assets.clean(lambda: assets.rdigits(rng, rng.choice([7, 8])))
         elif shape == "LICENSE_PLATE":
             v = f"{rng.randint(11, 99)}{rng.choice('ABCDEFGHKLMNPSTUVXYZ')}" + assets.clean(lambda: assets.rdigits(rng, rng.choice([4, 5])))
+        elif shape == "HEALTH_INSURANCE":  # two letters, 1-5 and twelve digits: a stock, shipping or record code
+            v = rng.choice(["SP", "VT", "GH", "PX", "NK", "XK", "MH", "DV", "LO", "BN"]) + str(rng.randint(1, 5)) + \
+                assets.clean(lambda: assets.rdigits(rng, 12))
+        elif shape == "TAX_CODE":  # ten digits that pass the tax code check, not starting with 0 (no phone shape)
+            v = assets.clean(lambda: str(rng.randint(1, 9)) + assets.rdigits(rng, 9))
         else:  # DATE_OF_BIRTH: a date that is not a birth date
             ids = [l for l in labels if l in ID_LABELS]
             if ids:
@@ -1134,9 +1157,9 @@ MIN_YIELD_N = 15  # fill cards a per-label yield needs; below it the model's poo
 
 def release_units():
     """Every card of the release: the generated seed records and kept cards of partition.json, the fill cards
-    and, once written, the top-up cards, each with its model, split, scenario, persona and card, and its
+    and, once written, the top-up cards of both top-ups, each with its model, split, scenario, persona and card, and its
     record once the output is on disk. A kept batch in MOVED counts under the model that writes it."""
-    plans = [SEED, SEED / "astra", DS / "fill"] + ([TOPUP] if (TOPUP / "assignments.json").exists() else [])
+    plans = [SEED, SEED / "astra", DS / "fill"] + [p for p in (TOPUP, TOPUP2) if (p / "assignments.json").exists()]
     cards, persona = {}, {}
     for p in plans:
         cards.update({c["axis_card_id"]: c for c in read(p / "cards.json")})
@@ -1559,6 +1582,341 @@ def topup_write(T, us, scen, scs, margin):
     return 1 if low else 0
 
 
+# ---------------------------------------------------------------- second top-up: look-alikes (Astra)
+TOPUP2 = DS / "topup2"
+TOPUP2_MODEL = "astra"  # GPT-6.3 Astra at high (SWITCHED)
+LOOKALIKE_SHAPES = ("HEALTH_INSURANCE", "TAX_CODE", "LICENSE_PLATE")  # the thinnest look-alikes in test (§12)
+LOOKALIKE_GOAL = {"dev": 40, "test": 60}  # look-alikes per shape: 0 false hits in 60 bounds the rate under 5% (95%)
+PER_CARD, PER_SHAPE = 3, 2  # look-alikes on a PII-free card, at most PER_SHAPE of one shape
+CTX_FREE = {"test": ("CARD_NUMBER", "IP_ADDRESS")}  # labels whose keyword-free share in test is under CTX_FREE_SHARE
+CTX_FREE_SHARE, CTX_FREE_SLACK = 0.25, 1.5  # §12; cards for 1.5 times the spans short, as not every value lands bare
+CLINIC_HOW = HOW["HEALTH_INSURANCE"][2]  # a medical record code: only on a healthcare card, where it is the hard case
+BARE = ", written bare, never as anyone's own identifier"
+CODE_NEGS = {"product_code", "ref_id"}  # a PII-free look-alike card's scenario lists one of these, so its codes have a place
+FIT_HOW = {  # the roles a look-alike may take; the writer picks the one the situation really has
+    "HEALTH_INSURANCE": "as a stock, lot, serial, shipping or record code this situation really holds "
+                        "(mã hàng, số lô, số seri, mã vận đơn, mã hồ sơ)",
+    "TAX_CODE": "as an order, contract, invoice, receipt, record or application number this situation really holds "
+                "(mã đơn hàng, số hợp đồng, mã tra cứu hóa đơn, số biên lai, số hồ sơ)",
+    "LICENSE_PLATE": "as a warehouse, shelf, part, SKU, parking bay, locker or ticket code this situation really holds "
+                     "(mã kho, mã linh kiện, mã hàng, mã ô đỗ, mã tủ, mã vé)",
+}
+FIT_NOTE = ("Make the CONFUSABLES codes part of what this message is about, each in a role this situation really has; "
+            "do not set them apart as text pasted, attached or sent by mistake, or as lines to ignore.")
+
+
+def fit_placements(rows, rng):
+    """Where the second top-up's look-alikes go. A health-insurance-shaped code on a healthcare card is
+    mostly a medical record or lab sample code, the hard case for a keyword rule; every other look-alike
+    takes a role its shape allows that the situation really has, which the writer picks (FIT_HOW). Cards
+    with look-alikes get FIT_NOTE, and PII-free cards lose the very-brief note, as they hold three. Wave L1
+    (astra_topup2_001-007) was planned before this, with a fixed placement drawn for each value; six of its
+    19 records set the codes apart as pasted by mistake."""
+    for r in rows:
+        conf = r["pack"].get("CONFUSABLES", [])
+        for c in conf:
+            if c["shape"] == "HEALTH_INSURANCE" and r["card"]["domain"] == "healthcare" and rng.random() < 0.6:
+                c["how"] = CLINIC_HOW + BARE
+            elif c["shape"] in FIT_HOW:
+                c["how"] = FIT_HOW[c["shape"]] + BARE
+        notes = [n for n in r["pack"].get("notes", [])
+                 if not (r["card"]["density"] == "zero" and n.startswith("Keep this message very brief"))]
+        notes += [FIT_NOTE] if conf else []
+        if notes:
+            r["pack"]["notes"] = notes
+        else:
+            r["pack"].pop("notes", None)
+
+
+def lookalike_need(us):
+    """Look-alikes per split and shape on disk (negatives whose confusable_with names the shape), the
+    keyword-free spans of the CTX_FREE labels, and what each split needs: look-alikes per shape to reach
+    LOOKALIKE_GOAL, and per CTX_FREE label the spans and ctx_kw: none cards that lift its keyword-free
+    share to CTX_FREE_SHARE at GPT-6.3 Astra's yield."""
+    N = {"have": {sp: collections.Counter() for sp in SPLITS}, "spans": {sp: collections.Counter() for sp in SPLITS},
+         "bare": {sp: collections.Counter() for sp in SPLITS}, "planned": {sp: collections.Counter() for sp in SPLITS}}
+    packs2 = read(TOPUP2 / "packs.json") if (TOPUP2 / "packs.json").exists() else {}
+    for u in us:
+        sp, cid = u["split"], u["card"]["axis_card_id"]
+        if u["record"] is None:
+            if cid not in packs2:
+                sys.exit(f"{cid} ({u['model']}): no record on disk; the second top-up is planned on the finished release")
+            N["planned"][sp].update(c["shape"] for c in packs2[cid].get("CONFUSABLES", []))
+            continue
+        for n in u["record"]["negatives"]:
+            N["have"][sp].update(sh for sh in n.get("confusable_with", []) if sh in LOOKALIKE_SHAPES)
+        for s in u["record"]["spans"]:
+            for l in span_labels(s):
+                N["spans"][sp][l] += 1
+                N["bare"][sp][l] += s.get("ctx") == "none"
+    N["need"] = {sp: {sh: max(0, LOOKALIKE_GOAL.get(sp, 0) - N["have"][sp][sh]) for sh in LOOKALIKE_SHAPES} for sp in SPLITS}
+    rate = yields(us)
+    N["ctx"] = {}
+    for sp, labels in CTX_FREE.items():
+        for l in labels:
+            have, bare = N["spans"][sp][l], N["bare"][sp][l]
+            short = max(0, math.ceil((CTX_FREE_SHARE * have - bare) / (1 - CTX_FREE_SHARE)))
+            y = rate[(model_id(TOPUP2_MODEL, f"{TOPUP2_MODEL}_topup2_001"), l)][0]
+            N["ctx"][(sp, l)] = {"have": have, "bare": bare, "short": short, "yield": y,
+                                 "cards": math.ceil(short * CTX_FREE_SLACK / y) if short else 0}
+    return N
+
+
+def with_confusables(c, shapes):
+    """The card with confusables_required set to shapes, placed before its scenario as finish() places it."""
+    out = {}
+    for k, v in c.items():
+        if k == "confusables_required":
+            continue
+        if k == "scenario" and shapes:
+            out["confusables_required"] = list(shapes)
+        out[k] = v
+    c.clear()
+    c.update(out)
+
+
+def deal_shapes(need, n_cards):
+    """PER_CARD shapes for each of n_cards PII-free cards, the most-needed first, at most PER_SHAPE of one
+    shape a card. Returns the lists and what stays unmet."""
+    rem, out = dict(need), []
+    for _ in range(n_cards):
+        card = []
+        for _ in range(PER_CARD):
+            ok = [sh for sh in LOOKALIKE_SHAPES if card.count(sh) < PER_SHAPE]
+            pick = max(ok, key=lambda sh: (rem[sh], -LOOKALIKE_SHAPES.index(sh)))
+            card.append(pick)
+            rem[pick] -= 1
+        out.append(sorted(card, key=LOOKALIKE_SHAPES.index))
+    return out, {sh: v for sh, v in rem.items() if v > 0}
+
+
+def sample_topup2(N, scs, sc_use, seen_specs, first=None):
+    """Per split: the ctx_kw: none PII cards of CTX_FREE (each requiring its label), then the PII-free cards
+    that carry the look-alikes still needed after the PII cards' own. Cards are sampled as in the fill
+    (FillSampler, finish), on scenarios of the split's side with room; a PII-free card only on a scenario
+    that lists a product code or a reference number (CODE_NEGS), so that its look-alikes have a place.
+    Card numbers start at first[split] (1). Updates sc_use and seen_specs."""
+    out, samplers, notes = {}, [], []
+    pool = dict.fromkeys(LOOKALIKE_SHAPES, 1)
+    for sp in SPLITS:
+        wants = [l for (s2, l), x in N["ctx"].items() if s2 == sp for _ in range(x["cards"])]
+        need = dict(N["need"][sp])
+        if not wants and not any(need.values()):
+            out[sp] = []
+            continue
+        nd = Need(sp, {l: 0 for l in REGEX}, {k: 0 for k in SECRET_KINDS}, len(wants), len(wants))
+        S = FillSampler(random.Random(f"topup2-{sp}"), scs[sp], sp, len(wants) + sum(need.values()) // PER_CARD + 1,
+                        TOPUP2_MODEL, nd, sc_use)
+        S.lengths = TOPUP_LENGTHS
+        got = []
+        for label in wants:
+            cands = candidates(S, False, None, label)
+            if not cands:
+                sys.exit(f"{sp}: no PII scenario with room can require {label}")
+            S.pii, S.must_secret = True, None
+            S.fmt_allow = {f for s in cands for f in fmts_for(s, label, None)}
+            for _ in range(120):
+                c = S.card({"_label": label, "ctx_kw": "none"})
+                if c and finish(S, nd, S.rng, c[0], c[1], None, label, seen_specs, shape_pool=pool):
+                    break
+            else:
+                sys.exit(f"{sp}: no ctx_kw none card could be sampled for {label}")
+            commit(S, nd, c[0], c[1], None, collections.Counter())
+            for sh in c[0].get("confusables_required", []):
+                need[sh] = need.get(sh, 0) - 1
+            got.append(c)
+        need = {sh: max(0, v) for sh, v in need.items()}
+        n_free = math.ceil(sum(need.values()) / PER_CARD)
+        shapes, unmet = deal_shapes(need, n_free)
+        if unmet:
+            notes.append(f"{sp}: look-alikes left unmet {unmet}")
+        S.pii, S.must_secret, S.fmt_allow = False, None, None
+        S.scs = [s for s in S.scs if not s["pii_free"] or CODE_NEGS & set(s["negatives"])]
+        for sh in shapes:
+            for _ in range(120):
+                c = S.card({"density": "zero"})
+                if c and finish(S, nd, S.rng, c[0], c[1], None, None, seen_specs, shape_pool=pool, n_shapes=0):
+                    break
+            else:
+                sys.exit(f"{sp}: no PII-free card could be sampled")
+            with_confusables(c[0], sh)
+            commit(S, nd, c[0], c[1], None, collections.Counter())
+            got.append(c)
+        samplers.append(S)
+        out[sp] = [({"axis_card_id": f"ac-topup2-{ID_TAG[sp]}-{i:06d}", **c}, sc, TOPUP2_MODEL, sp)
+                   for i, (c, sc) in enumerate(got, (first or {}).get(sp, 1))]
+    return out, samplers, notes
+
+
+def topup2_report(N, rows, batches, us, sc_use, notes):
+    new = {sp: collections.Counter() for sp in SPLITS}
+    for r in rows:
+        new[r["pool"]].update(c["shape"] for c in r["pack"].get("CONFUSABLES", []))
+    size = collections.Counter(u["split"] for u in us)
+    n_sp = collections.Counter(r["pool"] for r in rows)
+    nb = collections.Counter(b[0]["pool"] for _, b in batches)
+    out = ["# Second top-up: look-alikes", "",
+           f"{len(rows)} GPT-6.3 Astra cards on top of the {len(us)} release records, for precision on look-alikes "
+           "(GENERATION_GUIDELINE.md §12) and the keyword-free share of two test labels. Written by "
+           "`dataset/tools/fill_plan.py topup2 --write`.", "", "## Cards per split", "",
+           "| Split | Cards | Batches | Split after the top-up |", "|---|---:|---:|---:|"]
+    for sp in SPLITS:
+        if n_sp[sp]:
+            out.append(f"| {sp} | {n_sp[sp]} | {nb[sp]} | {size[sp]} + {n_sp[sp]} = {size[sp] + n_sp[sp]} |")
+    out.append(f"| total | {len(rows)} | {len(batches)} | {len(us)} + {len(rows)} = {len(us) + len(rows)} |")
+    out += ["", "## Look-alikes", "",
+            f"Negatives whose `confusable_with` names the shape: on disk + planned = after / goal. A planned look-alike is a "
+            f"CONFUSABLES value, written exactly as given; the goal is {LOOKALIKE_GOAL}.", "",
+            "| Shape | " + " | ".join(SPLITS) + " |", "|---|---|---|---|"]
+    for sh in LOOKALIKE_SHAPES:
+        out.append(f"| {sh} | " + " | ".join(
+            f"{N['have'][sp][sh]} + {new[sp][sh]} = {N['have'][sp][sh] + new[sp][sh]}" + (f" / {LOOKALIKE_GOAL[sp]}" if sp in LOOKALIKE_GOAL else "")
+            for sp in SPLITS) + " |")
+    out += ["", "## Keyword-free values", "",
+            f"Disclosed person-owned spans with `ctx: none`, on disk; spans short of {100 * CTX_FREE_SHARE:.0f}%; "
+            f"`ctx_kw: none` cards planned for {CTX_FREE_SLACK:g} times that at GPT-6.3 Astra's yield.", "",
+            "| Split | Label | Spans | Keyword-free | Share | Short | Yield | Cards |", "|---|---|---:|---:|---:|---:|---:|---:|"]
+    for (sp, l), x in N["ctx"].items():
+        out.append(f"| {sp} | {l} | {x['have']} | {x['bare']} | {100 * x['bare'] / max(1, x['have']):.0f}% | {x['short']} | "
+                   f"{x['yield']:.2f} | {x['cards']} |")
+    out += ["", "## Cards", ""]
+    for sp in SPLITS:
+        mine = [r for r in rows if r["pool"] == sp]
+        if mine:
+            free = [r for r in mine if r["card"]["density"] == "zero"]
+            out.append(f"- {sp}: {len(mine) - len(free)} PII cards (`ctx_kw: none`), {len(free)} PII-free; formats "
+                       + ", ".join(f"{f} {k}" for f, k in collections.Counter(r["card"]["fmt"] for r in mine).most_common())
+                       + f"; with a secret {sum(bool(r['card'].get('secrets_required')) for r in mine)}")
+    placed = collections.Counter(c["how"].split(" (")[0].removeprefix("as ") for r in rows for c in r["pack"].get("CONFUSABLES", []))
+    out += ["- Look-alike placements: " + ", ".join(f"{h} {k}" for h, k in placed.most_common())]
+    used = collections.Counter(r["scenario"]["id"] for r in rows)
+    out += [f"- Scenarios: {len(used)}; the most used now has {max(sc_use[s] for s in used)} cards (cap {MAX_USES})"]
+    free_before = collections.Counter(u["split"] for u in us if u["card"]["density"] == "zero")
+    free_new = collections.Counter(r["pool"] for r in rows if r["card"]["density"] == "zero")
+    out += ["- PII-free share after the top-up: " + ", ".join(
+        f"{sp} {free_before[sp] + free_new[sp]} of {size[sp] + n_sp[sp]} ({100 * (free_before[sp] + free_new[sp]) / (size[sp] + n_sp[sp]):.0f}%)"
+        for sp in SPLITS if n_sp[sp])]
+    out += ["", "## Batches", ""] + [f"- {sp}: " + ", ".join(f"`{n}`" for n, b in batches if b[0]["pool"] == sp) for sp in SPLITS if nb[sp]]
+    if notes:
+        out += ["", "## Notes", ""] + [f"- {n}" for n in notes]
+    return "\n".join(out) + "\n"
+
+
+def kept_topup2(us):
+    """For --replan: the second top-up's batches whose records are all on disk, in plan order, and the
+    assignments of their cards. Stops on a batch that is only partly on disk."""
+    done = {u["card"]["axis_card_id"] for u in us if u["record"] is not None}
+    a = read(TOPUP2 / "assignments.json")
+    order = list(dict.fromkeys(x["batch"] for x in a))
+    kept = [b for b in order if all(x["axis_card_id"] in done for x in a if x["batch"] == b)]
+    partial = [b for b in order if b not in kept and any(x["axis_card_id"] in done for x in a if x["batch"] == b)]
+    if partial:
+        sys.exit(f"partly on disk: {', '.join(partial)}; finish or drop those records before a replan")
+    if kept != order[:len(kept)]:
+        sys.exit(f"the kept batches {', '.join(kept)} are not the first of the plan")
+    return kept, [x for x in a if x["batch"] in kept]
+
+
+def cmd_topup2(write=False, replan=False):
+    us = release_units()
+    if replan and not TOPUP2.exists():
+        sys.exit(f"{TOPUP2.relative_to(WS)} does not exist; plan it with --write")
+    kept, kept_a = kept_topup2(us) if replan else ([], [])
+    if replan:  # the cards not yet generated are planned again
+        us = [u for u in us if not (u["card"]["axis_card_id"].startswith("ac-topup2-") and u["record"] is None)]
+    N = lookalike_need(us)
+    if not write and not replan:
+        print(f"Release units: {len(us)} records. Look-alikes per shape on disk (goal {LOOKALIKE_GOAL}):")
+        for sp in SPLITS:
+            print(f"  {sp:8s} " + "  ".join(f"{sh} {N['have'][sp][sh]} (need {N['need'][sp][sh]}"
+                                             + (f", planned in {TOPUP2.name} {N['planned'][sp][sh]}" if TOPUP2.exists() else "") + ")"
+                                             for sh in LOOKALIKE_SHAPES))
+        print(f"Keyword-free share (goal {100 * CTX_FREE_SHARE:.0f}%):")
+        for (sp, l), x in N["ctx"].items():
+            print(f"  {sp:8s} {l:12s} {x['bare']}/{x['have']} = {100 * x['bare'] / max(1, x['have']):.1f}%; short {x['short']} spans "
+                  f"-> {x['cards']} ctx_kw none cards at {x['yield']:.2f}")
+        total = sum(x["cards"] for x in N["ctx"].values()) + sum(math.ceil(sum(N["need"][sp].values()) / PER_CARD) for sp in SPLITS)
+        print(f"About {total} cards in {math.ceil(total / CAPACITY[TOPUP2_MODEL])} batches of {CAPACITY[TOPUP2_MODEL]} "
+              f"(fewer PII-free cards when the PII cards bring look-alikes of their own).")
+        return 0
+    if TOPUP2.exists() and not replan:
+        sys.exit(f"{TOPUP2.relative_to(WS)} exists. The second top-up plan is written once; --replan plans the cards not yet generated again.")
+    old = TOPUP2.with_name(TOPUP2.name + ".old")
+    if replan and old.exists():
+        sys.exit(f"{old.relative_to(WS)} exists; remove it before another replan")
+    assets.CFG["form_extra"] = dict(FORM_EXTRA)
+    scen = all_scenarios(topup=True)
+    scs = topup_pools(scen)
+    sc_use = collections.Counter(u["sc"] for u in us)
+    plans = (SEED, SEED / "astra", DS / "fill", TOPUP)
+    seen_specs = {astra_plan.card_spec(c) for p in plans for c in read(p / "cards.json")}
+    kept_ids = {x["axis_card_id"] for x in kept_a}
+    old_cards = read(TOPUP2 / "cards.json") if replan else []
+    seen_specs |= {astra_plan.card_spec(c) for c in old_cards if c["axis_card_id"] in kept_ids}
+    first = {sp: 1 + sum(x["pool"] == sp for x in kept_a) for sp in SPLITS}
+    cards, samplers, notes = sample_topup2(N, scs, sc_use, seen_specs, first)
+
+    bank = assets.read_bank()
+    picker = assets.PersonaPicker(bank, random.Random("topup2-personas"))
+    used = {"dev": set(), "held": set()}
+    for u in us:
+        if u["persona"]:
+            picker.use[u["persona"]] += 1
+            used["dev" if u["split"] == "dev" else "held"].add(u["persona"])
+    taken = bank_values(bank) | pack_values(DS / "fill" / "packs.json") | pack_values(TOPUP / "packs.json")
+    if replan:
+        taken |= pack_values(TOPUP2 / "packs.json")
+    prng = random.Random("topup2-packs")
+    picker.by_split = {"dev": [p for p in bank if p["persona_id"] not in used["held"]],
+                       "held": [p for p in bank if p["persona_id"] not in used["dev"]]}
+    rows, _ = assemble_fill(cards["dev"], picker, "dev", prng, taken)
+    more, _ = assemble_fill(cards["test"] + cards["test_ood"], picker, "held", prng, taken)
+    rows += more
+    fit_placements(rows, random.Random("topup2-how"))
+
+    brng, batches = random.Random("topup2-batches"), []
+    for sp in SPLITS:
+        for batch in assets.make_batches([r for r in rows if r["pool"] == sp], brng, capacity=CAPACITY[TOPUP2_MODEL]):
+            name = f"{TOPUP2_MODEL}_topup2_{len(kept) + len(batches) + 1:03d}"
+            for r in batch:
+                r["batch"] = name
+            batches.append((name, batch))
+    S_all = assets.Sampler(random.Random(0), [], None, len(rows))
+    for r in rows:
+        S_all.commit(r["card"], r["scenario"])
+    S_all.fmt_fallback = sum(S.fmt_fallback for S in samplers)
+    if replan:
+        notes = [f"Replanned: {len(kept_a)} cards in {len(kept)} batches already on disk are kept as they were "
+                 f"({kept[0]}–{kept[-1]}); the counts above are what this plan adds to them."] + notes if kept else notes
+    report = topup2_report(N, rows, batches, us, sc_use, notes)
+    generic = assets.coverage_report(rows, S_all, [], "Axis coverage of the second top-up cards")
+    if not replan:
+        write_plan(TOPUP2, batches, brng, report, generic)
+        print(f"wrote {len(rows)} cards in {len(batches)} batches to {TOPUP2.relative_to(WS)}")
+        return 0
+    new = TOPUP2.with_name(TOPUP2.name + ".new")
+    if new.exists():
+        shutil.rmtree(new)
+    write_plan(new, batches, brng, report, generic)
+    old_personas = {p["persona_id"]: p for p in read(TOPUP2 / "personas.json")}
+    kept_personas = [old_personas[x["persona_id"]] for x in kept_a if x["persona_id"]]
+    merged = {
+        "cards.json": [c for c in old_cards if c["axis_card_id"] in kept_ids] + read(new / "cards.json"),
+        "packs.json": {**{k: v for k, v in read(TOPUP2 / "packs.json").items() if k in kept_ids}, **read(new / "packs.json")},
+        "personas.json": list({p["persona_id"]: p for p in kept_personas + read(new / "personas.json")}.values()),
+        "assignments.json": kept_a + read(new / "assignments.json"),
+    }
+    for name, obj in merged.items():
+        (new / name).write_text(json.dumps(obj, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    for b in kept:
+        shutil.copy2(TOPUP2 / "batches" / f"{b}.txt", new / "batches" / f"{b}.txt")
+    TOPUP2.rename(old)
+    new.rename(TOPUP2)
+    print(f"kept {len(kept_a)} cards in {len(kept)} batches; planned {len(rows)} cards in {len(batches)} batches "
+          f"({batches[0][0] if batches else '-'}–{batches[-1][0] if batches else '-'}); old plan in {old.relative_to(WS)}")
+    return 0
+
+
 def main(argv):
     cmd = argv[1] if len(argv) > 1 else ""
     if cmd == "partition" and len(argv) == 2:
@@ -1569,6 +1927,8 @@ def main(argv):
     if cmd == "topup" and all(a == "--write" or a.startswith("--margin=") for a in opts):
         margin = next((float(a.split("=", 1)[1]) for a in opts if a.startswith("--margin=")), MARGIN)
         sys.exit(cmd_topup(margin, "--write" in opts))
+    if cmd == "topup2" and all(a in ("--write", "--replan") for a in opts) and len(opts) <= 1:
+        sys.exit(cmd_topup2("--write" in opts, "--replan" in opts))
     sys.exit(__doc__)
 
 

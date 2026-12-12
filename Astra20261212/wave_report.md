@@ -127,3 +127,87 @@ All projected cells meet their floors. Seven fall short of the 15% target. In de
 ### Suggested checks
 
 Review whether the apartment codes on [card 036](astra_fill_105.notes.md) and [card 170](astra_fill_120.notes.md) should receive the same label. The complaint tags `a12.08` as OTHER_ID and the lease import treats `b.1207` as a negative.
+
+## Astra second top-up wave L1
+
+Wave L1 wrote 19 dev records in 7 batches, `astra_topup2_001`–`007`, on 2026-12-12. All 19 passed the first time, with no retries and no warnings. These are the second top-up's look-alike cards (`WAVE_PLAN.md` §10.6): each is PII-free and carries three CONFUSABLES values shaped like a health insurance number, a tax code or a licence plate. Review is pending (guideline §11).
+
+| Batch | Passed | Five-hour balance before → after | Reset before → after (ICT) | Generator session |
+|---|---:|---|---|---|
+| [astra_topup2_001](astra_topup2_001.json) · [JSONL](astra_topup2_001.jsonl) · [Notes](astra_topup2_001.notes.md) | 3/3 | 100% → 99% | 04:27:44 → 04:28:21 | `01a26b14-f429-7cf3-8321-1e234748f467` |
+| [astra_topup2_002](astra_topup2_002.json) · [JSONL](astra_topup2_002.jsonl) · [Notes](astra_topup2_002.notes.md) | 3/3 | 99% → 98% | 04:28:21 → 04:28:21 | `01a26b15-8b74-70f2-bde8-fa76c365a853` |
+| [astra_topup2_003](astra_topup2_003.json) · [JSONL](astra_topup2_003.jsonl) · [Notes](astra_topup2_003.notes.md) | 3/3 | 98% → 97% | 04:28:21 → 04:28:21 | `01a26b16-3aaf-7560-a3ea-1fa4ba899da0` |
+| [astra_topup2_004](astra_topup2_004.json) · [JSONL](astra_topup2_004.jsonl) · [Notes](astra_topup2_004.notes.md) | 3/3 | 97% → 97% | 04:28:21 → 04:28:21 | `01a26b16-a308-7c70-aab4-aa6ba8241aec` |
+| [astra_topup2_005](astra_topup2_005.json) · [JSONL](astra_topup2_005.jsonl) · [Notes](astra_topup2_005.notes.md) | 3/3 | 97% → 96% | 04:28:21 → 04:28:22 | `01a26b17-3dec-70a3-a327-14b51b47307c` |
+| [astra_topup2_006](astra_topup2_006.json) · [JSONL](astra_topup2_006.jsonl) · [Notes](astra_topup2_006.notes.md) | 3/3 | 96% → 95% | 04:28:22 → 04:28:21 | `01a26b17-f224-7411-9c55-e187483924e3` |
+| [astra_topup2_007](astra_topup2_007.json) · [JSONL](astra_topup2_007.jsonl) · [Notes](astra_topup2_007.notes.md) | 1/1 | 95% → 94% | 04:28:21 → 04:28:21 | `01a26b18-85b5-7132-8053-c325a7f07aa7` |
+
+Each batch ran in a fresh session on `gpt-6.3-astra` at `high` with web search disabled, and every session log was confirmed. The balance was 100% at preflight and at the first launch. The wave used 6 points; the largest drop in one batch was 1 point.
+
+### Retry and review
+
+- No batch was retried.
+- **Bolted-on look-alikes.** In 6 of the 19 records the three codes sit in a block the text sets aside: lines copied by mistake ([card 010](astra_topup2_004.notes.md)), a file attached by mistake ([013](astra_topup2_005.notes.md)), box labels to ignore ([016](astra_topup2_006.notes.md)), an internal message sent by mistake ([019](astra_topup2_006.notes.md)), or a delivery slip in a licence question ([005](astra_topup2_002.notes.md), [018](astra_topup2_007.notes.md)). The values are still exact and correctly tagged, but the scenario had no place for stock or shipping codes. The fee table on [card 014](astra_topup2_005.notes.md) adds contract, SKU and lot columns for the same reason.
+- The two healthcare cards placed a health-insurance-shaped code as a lab sample code ([007](astra_topup2_003.notes.md), [012](astra_topup2_004.notes.md)), the hard case for a keyword rule.
+
+### Annotation checks
+
+19 records, all zero-density. All 57 CONFUSABLES values appear exactly as given and are tagged as negatives with their shape. The 2 required secrets (OTPs on cards 009 and 011) are tagged. One JSON and one CSV record; problems 0.
+
+### Corpus checks
+
+Rebuilding `astra_topup2_001`–`007` from raw JSON converted 19 records with zero rejections; all passed and matched the stored records exactly, with no warnings. No structured value is shared with another persona. The release has 2,224 records on disk; the second top-up stands at 19/71. Dev now holds 41 health-insurance-shaped, 42 tax-code-shaped and 41 plate-shaped look-alikes, against a goal of 40 each. L1 held no PII, so the coverage projection is unchanged: every cell meets its floor.
+
+### Suggested checks
+
+- Decided the same day: Wave L2 was replanned (`fill_plan.py topup2 --replan`, `WAVE_PLAN.md` §10.6) so that each PII-free card sits on a scenario that holds codes and the writer picks their role. L1's records stay as they are.
+
+## Astra second top-up wave L2
+
+Wave L2 wrote 52 test records in 18 batches, `astra_topup2_008`–`025`, on 2026-12-12, after the replan that followed Wave L1. 16 of 18 batches passed the first time; two were retried once each. One benign warning remains. The wave holds 38 PII-free look-alike cards and the 14 `ctx_kw: none` cards for card numbers and IP addresses. Review is pending (guideline §11).
+
+| Batch | Passed | Five-hour balance before → after | Reset before → after (ICT) | Generator session |
+|---|---:|---|---|---|
+| [astra_topup2_008](astra_topup2_008.json) · [JSONL](astra_topup2_008.jsonl) · [Notes](astra_topup2_008.notes.md) | 3/3 initially | 94% → 94% | 04:28:21 → 04:28:21 | `01a26b21-b157-7812-bb70-3036078fc53d` |
+| [astra_topup2_008_r1](retries/astra_topup2_008_r1.json) · [Notes](retries/astra_topup2_008_r1.notes.md) | 1/1 | 94% → 93% | 04:28:21 → 04:28:21 | `01a26b21-b157-7812-bb70-3036078fc53d` |
+| [astra_topup2_009](astra_topup2_009.json) · [JSONL](astra_topup2_009.jsonl) · [Notes](astra_topup2_009.notes.md) | 3/3 initially | 93% → 92% | 04:28:21 → 04:28:21 | `01a26b23-2078-7ea0-ad3d-eb77e797585c` |
+| [astra_topup2_009_r1](retries/astra_topup2_009_r1.json) · [Notes](retries/astra_topup2_009_r1.notes.md) | 1/1 | 92% → 92% | 04:28:21 → 04:28:22 | `01a26b23-2078-7ea0-ad3d-eb77e797585c` |
+| [astra_topup2_010](astra_topup2_010.json) · [JSONL](astra_topup2_010.jsonl) · [Notes](astra_topup2_010.notes.md) | 3/3 | 92% → 90% | 04:28:22 → 04:28:22 | `01a26b24-7bd9-7123-bee6-a468b06b9d44` |
+| [astra_topup2_011](astra_topup2_011.json) · [JSONL](astra_topup2_011.jsonl) · [Notes](astra_topup2_011.notes.md) | 3/3 | 90% → 90% | 04:28:21 → 04:28:21 | `01a26b25-ba1c-77d1-bf45-b841d536e93e` |
+| [astra_topup2_012](astra_topup2_012.json) · [JSONL](astra_topup2_012.jsonl) · [Notes](astra_topup2_012.notes.md) | 3/3 | 90% → 89% | 04:28:21 → 04:28:21 | `01a26b26-4236-7f23-a403-808d9f080313` |
+| [astra_topup2_013](astra_topup2_013.json) · [JSONL](astra_topup2_013.jsonl) · [Notes](astra_topup2_013.notes.md) | 3/3 | 89% → 88% | 04:28:21 → 04:28:21 | `01a26b26-ff3a-7e50-8f12-8f0c36ac5f1a` |
+| [astra_topup2_014](astra_topup2_014.json) · [JSONL](astra_topup2_014.jsonl) · [Notes](astra_topup2_014.notes.md) | 3/3 | 88% → 87% | 04:28:21 → 04:28:21 | `01a26b27-9507-7691-847b-793feeef3623` |
+| [astra_topup2_015](astra_topup2_015.json) · [JSONL](astra_topup2_015.jsonl) · [Notes](astra_topup2_015.notes.md) | 3/3 | 87% → 87% | 04:28:21 → 04:28:21 | `01a26b28-39e7-73a1-9b27-50c38c8ae6da` |
+| [astra_topup2_016](astra_topup2_016.json) · [JSONL](astra_topup2_016.jsonl) · [Notes](astra_topup2_016.notes.md) | 3/3 | 87% → 87% | 04:28:21 → 04:28:21 | `01a26b28-d33f-7b22-a630-20459ca88a91` |
+| [astra_topup2_017](astra_topup2_017.json) · [JSONL](astra_topup2_017.jsonl) · [Notes](astra_topup2_017.notes.md) | 3/3 | 87% → 86% | 04:28:21 → 04:28:21 | `01a26b29-6a98-7aa0-9a9e-7dd3c00df2ee` |
+| [astra_topup2_018](astra_topup2_018.json) · [JSONL](astra_topup2_018.jsonl) · [Notes](astra_topup2_018.notes.md) | 3/3 | 86% → 85% | 04:28:22 → 04:28:21 | `01a26b2a-01c9-7c41-b046-728feacf5ed5` |
+| [astra_topup2_019](astra_topup2_019.json) · [JSONL](astra_topup2_019.jsonl) · [Notes](astra_topup2_019.notes.md) | 3/3 | 85% → 84% | 04:28:22 → 04:28:21 | `01a26b2a-75a6-7fb2-9e7d-521475453b39` |
+| [astra_topup2_020](astra_topup2_020.json) · [JSONL](astra_topup2_020.jsonl) · [Notes](astra_topup2_020.notes.md) | 3/3 | 84% → 83% | 04:28:21 → 04:28:21 | `01a26b2a-f364-77e3-b78f-6e1588f7efd3` |
+| [astra_topup2_021](astra_topup2_021.json) · [JSONL](astra_topup2_021.jsonl) · [Notes](astra_topup2_021.notes.md) | 3/3 | 83% → 83% | 04:28:21 → 04:28:21 | `01a26b2b-87dd-7fc0-95ad-2bd9fe421c92` |
+| [astra_topup2_022](astra_topup2_022.json) · [JSONL](astra_topup2_022.jsonl) · [Notes](astra_topup2_022.notes.md) | 3/3 | 83% → 82% | 04:28:21 → 04:28:21 | `01a26b2c-1712-7f33-afd8-d3614bc0a8e5` |
+| [astra_topup2_023](astra_topup2_023.json) · [JSONL](astra_topup2_023.jsonl) · [Notes](astra_topup2_023.notes.md) | 3/3 | 82% → 81% | 04:28:21 → 04:28:21 | `01a26b2d-79eb-77e1-9113-41179783cf98` |
+| [astra_topup2_024](astra_topup2_024.json) · [JSONL](astra_topup2_024.jsonl) · [Notes](astra_topup2_024.notes.md) | 3/3 | 81% → 80% | 04:28:22 → 04:28:21 | `01a26b2e-0b0e-7cb1-8604-0f5f3a2dc43d` |
+| [astra_topup2_025](astra_topup2_025.json) · [JSONL](astra_topup2_025.jsonl) · [Notes](astra_topup2_025.notes.md) | 1/1 | 80% → 80% | 04:28:21 → 04:28:22 | `01a26b2e-90b2-76e3-b93d-689c8860f433` |
+
+Each batch ran in a fresh session on `gpt-6.3-astra` at `high` with web search disabled, and every session log was confirmed. The balance was 94% at preflight and at the first launch. The wave used 14 points, including the two retries and a batch 10 session I stopped four seconds in when I had launched the run detached; the largest drop in one batch was 2 points.
+
+### Retry and review
+
+- [`astra_topup2_008`](retries/astra_topup2_008_r1.notes.md): W V23 on card 001, a card number introduced by "Thẻ tín dụng quốc tế Visa" in the next column; the retry described the row without a card word.
+- [`astra_topup2_009`](retries/astra_topup2_009_r1.notes.md): W V23 on card 003, where "visa" meant the travel visa but is also a card keyword; the retry wrote it as "thi thuc".
+- W V12 on [card 005](astra_topup2_010.notes.md) is benign: "tran bao Danh" mixes casing inside the name, but the check counts it as title case like "Danh".
+- The audit's PROBLEM on [card 043](astra_topup2_022.notes.md) is benign: its scenario says a test-environment API key was printed in the log, so the writer added one and tagged it as a secret, though the card lists none.
+- **The replan worked.** No record sets its codes apart as text pasted or sent by mistake: they are elevator serial numbers and roller part codes in maintenance tickets, case files in a law office, plan SKUs in price tables, print lots on blank forms. Several health-insurance-shaped codes sit in a hospital, clinic or BHXH context, the hard case for a keyword rule (cards [022](astra_topup2_015.notes.md), [034](astra_topup2_018.notes.md), [040](astra_topup2_020.notes.md) and [049](astra_topup2_024.notes.md)).
+- The quarterly report CSV on [card 045](astra_topup2_022.notes.md) repeats its lot and cabinet codes untagged in the second row.
+
+### Annotation checks
+
+52 records, 38 of them zero-density. 120 look-alikes on 44 cards, all exact and tagged with their shape. 4 required secrets with 5 tagged mentions. 8 tier B spans, all without a keyword. Three CSV records have consistent rows. Problems: 1, the API key above.
+
+### Corpus checks
+
+Rebuilding all 71 second top-up records from raw JSON converted them with zero rejections; all passed and matched the stored records exactly, and the one warning is the V12 above. No structured value is shared with another persona. The release now has 2,276 records on disk: dev 975, test 975, test_ood 326, with the second top-up at 71/71. Test holds 62 health-insurance-shaped, 60 tax-code-shaped and 60 plate-shaped look-alikes (goal 60), and its keyword-free share is 27.2% for CARD_NUMBER and 27.9% for IP_ADDRESS (goal 25%). Every cell still meets its floor.
+
+### Suggested checks
+
+- A Fable blind re-tag of these 52 test records, as for Astra's other test records (guideline §11).

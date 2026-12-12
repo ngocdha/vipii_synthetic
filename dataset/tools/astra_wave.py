@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
-"""Astra fill waves, one command per step (dataset/seed/ASTRA_RUNBOOK.md, WAVE_PLAN.md §10.4 and §9.2).
+"""Astra waves, one command per step (dataset/seed/ASTRA_RUNBOOK.md, WAVE_PLAN.md §10.4 and §9.2).
 
-    python3 dataset/tools/astra_wave.py preflight <first> <last>
-    python3 dataset/tools/astra_wave.py run <first> <last> [--allowance=N]
-    python3 dataset/tools/astra_wave.py review <n> [<n> ...]
-    python3 dataset/tools/astra_wave.py notes <n> <card>=<note> [<card>=<note> ...] [--force]
-    python3 dataset/tools/astra_wave.py retry <n> <card> <feedback>
-    python3 dataset/tools/astra_wave.py close <first> <last>
+    python3 dataset/tools/astra_wave.py preflight <first> <last> [--plan=topup2]
+    python3 dataset/tools/astra_wave.py run <first> <last> [--allowance=N] [--plan=topup2]
+    python3 dataset/tools/astra_wave.py review <n> [<n> ...] [--plan=topup2]
+    python3 dataset/tools/astra_wave.py notes <n> <card>=<note> [<card>=<note> ...] [--force] [--plan=topup2]
+    python3 dataset/tools/astra_wave.py retry <n> <card> <feedback> [--plan=topup2]
+    python3 dataset/tools/astra_wave.py close <first> <last> [--plan=topup2]
+
+--plan picks the track: the fill (default; dataset/fill, batches astra_fill_NNN) or the second top-up
+(topup2; dataset/topup2, batches astra_topup2_NNN, GPT-6.3 Astra at high). Every command below works the
+same on either; a track's cost estimate falls back to the fill's last batches until it has its own.
 
 preflight  Batch files present, outputs not yet written, prompt v3 current, the batches' model and effort,
            the five-hour balance, the allowance, the expected cost per batch (mean drop of the 14 batches
@@ -55,6 +59,8 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[2]
 DS = ROOT / "dataset"
 PLAN = DS / "fill"
+SERIES = "astra_fill"
+TRACKS = {"fill": (DS / "fill", "astra_fill"), "topup2": (DS / "topup2", "astra_topup2")}  # --plan=<track>
 SEED_PROMPT = DS / "prompts" / "rendered" / "seed_system_prompt.txt"
 RUNS = ROOT / ".astra_runs"
 SESSIONS = Path.home() / ".codex" / "sessions"
@@ -88,8 +94,21 @@ def plan(key: str):
     return _cache[key]
 
 
+def use_track(track: str):
+    """Point the commands at a track's plan and batch series: the fill (default) or the second top-up."""
+    global PLAN, SERIES
+    if track not in TRACKS:
+        sys.exit(f"--plan={track}: one of {', '.join(TRACKS)}")
+    PLAN, SERIES = TRACKS[track]
+
+
 def name(n: int) -> str:
-    return f"astra_fill_{n:03d}"
+    return f"{SERIES}_{n:03d}"
+
+
+def run_file(stem: str) -> Path:
+    """A wave-level file in .astra_runs/, prefixed with the track for a track other than the fill."""
+    return RUNS / (stem if SERIES == "astra_fill" else f"{SERIES}_{stem}")
 
 
 def batch_file(n: int) -> Path:
@@ -185,12 +204,16 @@ def read_balance():
 
 
 def drops_before(n: int, count: int) -> list:
-    """Balance drops (points) of the last `count` batches before this one that recorded both readings."""
+    """Balance drops (points) of the last `count` batches before this one that recorded both readings; on
+    another track, the fill's last batches after the track's own."""
+    stems = [name(k) for k in range(n - 1, 0, -1)]
+    if SERIES != "astra_fill":
+        stems += [f"astra_fill_{k:03d}" for k in range(999, 0, -1)]
     drops = []
-    for k in range(n - 1, 0, -1):
+    for stem in stems:
         if len(drops) == count:
             break
-        if "after" in (m := load_meta(name(k))) and "before" in m:
+        if "after" in (m := load_meta(stem)) and "before" in m:
             drops.append(m["before"] - m["after"])
     return drops
 
@@ -636,7 +659,7 @@ def rebuild(last: int) -> dict:
     RUNS.mkdir(exist_ok=True)
     log, converted, conv_exit = "", {}, 0
     for (model, effort), records in by_generator.items():
-        part_raw, part = RUNS / f"rebuild_{model}.json", RUNS / f"rebuild_{model}.jsonl"
+        part_raw, part = run_file(f"rebuild_{model}.json"), run_file(f"rebuild_{model}.jsonl")
         part_raw.write_text(json.dumps({"records": records}, ensure_ascii=False), encoding="utf-8")
         conv = run_cmd(VIPII + ["convert", str(part_raw), str(PLAN / "cards.json"), str(part), "--stage=seed",
                                 f"--model={model}", f"--effort={effort}", f"--packs={PLAN / 'packs.json'}",
@@ -647,15 +670,15 @@ def rebuild(last: int) -> dict:
         if part.exists():
             for line in part.read_text(encoding="utf-8").splitlines():
                 converted[json.loads(line)["provenance"]["axis_card_id"]] = line
-    combined = RUNS / "rebuild.jsonl"
+    combined = run_file("rebuild.jsonl")
     combined.write_text("".join(converted[r["axis_card_id"]] + "\n" for r in raw if r["axis_card_id"] in converted),
                         encoding="utf-8")
     val = run_cmd(VIPII + ["validate", str(combined), str(PLAN / "personas.json"), f"--packs={PLAN / 'packs.json'}"])
     log += val.stdout + val.stderr
-    (RUNS / f"rebuild_{last:03d}.log").write_text(log, encoding="utf-8")
+    run_file(f"rebuild_{last:03d}.log").write_text(log, encoding="utf-8")
     same = [json.loads(l) for l in combined.read_text(encoding="utf-8").splitlines()] == stored
     if conv_exit or val.returncode:
-        problems.append(f"convert exit {conv_exit}, validate exit {val.returncode}; see .astra_runs/rebuild_{last:03d}.log")
+        problems.append(f"convert exit {conv_exit}, validate exit {val.returncode}; see {run_file(f'rebuild_{last:03d}.log').relative_to(ROOT)}")
     if not same:
         problems.append("the rebuilt records differ from the stored .jsonl records")
     warnings = sorted({l.strip() for l in log.splitlines() if re.match(r"\s*W ", l)})
@@ -734,7 +757,7 @@ def cmd_close(first: int, last: int):
     for (folder, model), ns in groups.items():
         res = run_cmd(WAVE_CHECK + ["check", folder.name, str(ns[0]), str(ns[-1]), f"--plan={PLAN.relative_to(ROOT)}",
                                     f"--model={model}"])
-        (RUNS / f"wave_{ns[0]:03d}_{ns[-1]:03d}.check.txt").write_text(res.stdout + res.stderr, encoding="utf-8")
+        run_file(f"wave_{ns[0]:03d}_{ns[-1]:03d}.check.txt").write_text(res.stdout + res.stderr, encoding="utf-8")
         total_fail += res.returncode
         print(compact_check(res.stdout + res.stderr))
     print("\n== audit")
@@ -751,10 +774,10 @@ def cmd_close(first: int, last: int):
     print(f"{R['records']} records; identical to the stored records: {R['same']}")
     for p in R["problems"]:
         print("PROBLEM", p)
-    earlier = sorted(RUNS.glob("rebuild_warnings_*.json"))
+    earlier = sorted(RUNS.glob(run_file("rebuild_warnings_").name + "[0-9]*.json"))
     earlier = [f for f in earlier if int(f.stem.rsplit("_", 1)[1]) < last]
     old = set(read(earlier[-1])) if earlier else None
-    (RUNS / f"rebuild_warnings_{last:03d}.json").write_text(json.dumps(R["warnings"], ensure_ascii=False, indent=1), encoding="utf-8")
+    run_file(f"rebuild_warnings_{last:03d}.json").write_text(json.dumps(R["warnings"], ensure_ascii=False, indent=1), encoding="utf-8")
     if old is None:
         print(f"{len(R['warnings'])} conversion/validation warnings (no earlier rebuild to compare):")
         for w in R["warnings"]:
@@ -769,11 +792,12 @@ def cmd_close(first: int, last: int):
     from fill_plan import release_units
     units = release_units()
     on_disk = [u for u in units if u["record"] is not None]
-    fill = [u for u in units if u["card"]["axis_card_id"].startswith("ac-fill-")]
+    track = "ac-fill-" if SERIES == "astra_fill" else "ac-" + SERIES.removeprefix("astra_") + "-"
+    fill = [u for u in units if u["card"]["axis_card_id"].startswith(track)]
     astra = collections.Counter(u["split"] for u in fill if u["record"] is not None and u["model"] in EFFORTS)
     print("\n== release on disk")
-    print(f"{len(on_disk)} release records on disk; fill {sum(u['record'] is not None for u in fill)}/{len(fill)}; "
-          f"Astra fill by split {dict(astra)}")
+    print(f"{len(on_disk)} release records on disk; {track.strip('-').removeprefix('ac-')} "
+          f"{sum(u['record'] is not None for u in fill)}/{len(fill)}; Astra by split {dict(astra)}")
     pairs = structured_pairs(numbers, units)
     print(f"structured values this wave shares with another persona: {len(pairs)}")
     for label, value, a, b in pairs:
@@ -786,7 +810,7 @@ def cmd_close(first: int, last: int):
     print("projected under the floor:", ", ".join(under(lambda sp, l: FLOOR[sp][l])) or "none")
     print("projected under the 15% target:", ", ".join(under(lambda sp, l: need["goal"][sp][l])) or "none")
     cov = run_cmd([sys.executable, str(DS / "tools" / "fill_plan.py"), "topup"])
-    (RUNS / f"topup_{last:03d}.txt").write_text(cov.stdout + cov.stderr, encoding="utf-8")
+    run_file(f"topup_{last:03d}.txt").write_text(cov.stdout + cov.stderr, encoding="utf-8")
     for line in (cov.stdout + cov.stderr).splitlines():
         if re.match(r"(\s+(dev|test|test_ood)\s+\d+ slots ->|Total: )", line):
             print(line)
@@ -805,7 +829,8 @@ def main(argv):
     opts = dict(a[2:].partition("=")[::2] for a in argv[2:] if a.startswith("--"))
     args = [a for a in argv[2:] if not a.startswith("--")]
     cmd = argv[1] if len(argv) > 1 else ""
-    num = lambda s: int(s.removeprefix("astra_fill_"))
+    use_track(opts.get("plan", "fill"))
+    num = lambda s: int(s.removeprefix(SERIES + "_"))
     if cmd == "preflight" and len(args) == 2:
         return cmd_preflight(num(args[0]), num(args[1]))
     if cmd == "run" and len(args) == 2:

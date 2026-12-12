@@ -1,4 +1,4 @@
-# Re-tag run `pilot`: gpt-6.3-astra at high
+# Re-tag run `astra/pilot`: gpt-6.3-astra at high
 
 6 of 6 batches answered; 50 of 50 records (6,617 words) compared with the stored labels.
 
@@ -46,7 +46,7 @@ Dismissed and ambiguous flags are closed by rule and go to nobody; the verdict c
 
 | Type | Open | Dismissed by rule | Ambiguous by rule | label_error | astra_error | unclear |
 |---|---:|---:|---:|---:|---:|---:|
-| astra_only | 0 | 0 | 0 | 0 | 0 | 0 |
+| tagger_only | 0 | 0 | 0 | 0 | 0 | 0 |
 | stored_only | 0 | 0 | 0 | 0 | 0 | 0 |
 | label | 0 | 4 | 1 | 0 | 0 | 0 |
 | boundary | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -65,3 +65,4 @@ Dismissed and ambiguous flags are closed by rule and go to nobody; the verdict c
 - Ambiguous labels (a partial value with no keyword): 1; a known limit for the dataset card.
 - Verdicts: 0 of 0 open flags judged; 0 label errors.
 - Cost of all 1,029 records: about 103 points of the five-hour balance.
+- Label fixes from this run in dataset/review/label_fixes.jsonl: 0 on 0 records.

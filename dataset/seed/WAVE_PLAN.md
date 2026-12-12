@@ -2,14 +2,16 @@
 
 How every batch of release v0.1 was generated, with the progress tables. The details of each wave are in its `wave_report.md`; this file keeps one row per wave.
 
-**Status.** Release v0.1 is 2,205 records: dev 956, test 923, test_ood 326; Fable 1,016, Neon 789, Astra 400.
+**Status.** Release v0.1 is 2,276 records: dev 975, test 975, test_ood 326; Fable 1,016, Neon 789, Astra 471.
 
 - Seed A (Fable): 500 / 500.
 - Seed B (Neon): 500 / 500, of which Wave 11 (11 cards) was written by Fable (§6.6).
 - Seed C (Astra): 41 records from `astra_001`–`012`; the rest of its plan is retired (§9).
 - Fill (§10): Fable 300 / 300, Neon 300 / 300 and Astra 359 / 359 done (§10.4).
 - Top-up (§10.6): 205 / 205.
-- Next: release assembly (§10.7). The Astra re-tag is done: no untagged PII in test and test_ood, and 52 label fixes in `dataset/review/label_fixes.jsonl` (guideline §11).
+- Second top-up (§10.6, GPT-6.3 Astra, look-alikes): 71 / 71 in `astra_topup2_001`–`025`, done 2026-12-12 (Waves L1 and L2).
+- Blind re-tag (guideline §11): all 1,301 test and test_ood records, each by a family that did not write it; no untagged PII, 3 label fixes in `dataset/review/label_fixes.jsonl`.
+- Next: release assembly (§10.7).
 
 ---
 
@@ -187,7 +189,7 @@ One fresh Codex session per batch, `gpt-6.2-astra` at effort `xhigh`, with the r
 
 ## 10. Fill and top-up (prompt v3)
 
-The fill plan (959 cards) takes the 1,041 seed records to 2,000; the Fable top-up (§10.6) adds 205, for 2,205: dev 956, test 923, test_ood 326, split by scenario (guideline §2 and §9).
+The fill plan (959 cards) takes the 1,041 seed records to 2,000; the Fable top-up (§10.6) adds 205, for 2,205, and the Astra second top-up 71, for 2,276: dev 975, test 975, test_ood 326, split by scenario (guideline §2 and §9).
 
 | Step | Scope | Status |
 |---|---|---|
@@ -196,6 +198,7 @@ The fill plan (959 cards) takes the 1,041 seed records to 2,000; the Fable top-u
 | Pilots | One fill batch per model per split (§10.3) | Done 2026-12-07: Astra 9 / 9, Fable 24 / 24, Neon 24 / 24 |
 | Fill waves | Fable and Neon in four waves each, Astra one batch at a time (§10.4) | Fable 300 / 300 and Neon 300 / 300 done 2026-12-07. Astra 359 / 359 done through `astra_fill_120` (2026-12-12). |
 | Top-up | 205 Fable cards (§10.6) | Done 2026-12-08: 205 / 205. No card has needed a replacement (§10.5) |
+| Second top-up | 71 GPT-6.3 Astra cards: look-alikes, and keyword-free card numbers and IP addresses (§10.6) | Done 2026-12-12: 71 / 71 (Waves L1 and L2) |
 | Release | Assembly and audits (§10.7), then review (guideline §11) and a rebuild with its label fixes | Pending |
 
 ### 10.1 Prompt v3
@@ -268,7 +271,7 @@ Pacing: a batch or retry starts only if the balance minus its allowance stays at
 
 Two retry rounds in the batch's own session (§4; `astra_wave.py retry` for Astra). A card that still fails is reported in `wave_report.md`, and a rerun or a replacement card is then planned by hand. None has been needed so far.
 
-### 10.6 Top-up (Fable)
+### 10.6 Top-ups (Fable, then Astra)
 
 A Fable top-up of 205 cards takes release v0.1 to 2,205 records (decided 2026-12-08). It adds records rather than replacing any:
 
@@ -293,11 +296,26 @@ The Fable column counts seed and fill records only; Seed B Wave 11 adds 11 (§6.
 | **Wave T3** | `fable_topup_023` – `030` | 37 | test, test_ood | 2026-12-08 | 37 / 37 | 0 retries. Completes the top-up. [Report](../../Fable20261208/wave_report.md#wave-t3--fable_topup_023fable_topup_030-2026-12-08) |
 | **Total** | **`fable_topup_001` – `030`** | **205** | | | **205 / 205** | |
 
-After T3, `fill_plan.py topup` projected every cell at or above its floor, with 12 cells 0.2–2.9 spans under the 15% target (about 14 Fable cards if a second top-up is wanted). `astra_wave.py close` prints the current projection; decide on a second top-up after Wave 16.
+After T3, `fill_plan.py topup` projected every cell at or above its floor, with 12 cells 0.2–2.9 spans under the 15% target (about 14 Fable cards if a second top-up is wanted). `astra_wave.py close` prints the current projection.
+
+#### Second top-up (Astra)
+
+Decided 2026-12-12. After Wave 16 every floor was met and seven cells were 1–3 spans under the 15% target, which changes little; what test measured worst was precision on look-alikes (guideline §12). The second top-up is 71 GPT-6.3 Astra cards at effort `high`, planned by `python3 dataset/tools/fill_plan.py topup2 --write` into `dataset/topup2/` (see its `coverage_report.md`), in 25 batches of three, `astra_topup2_001`–`025`, run with `astra_wave.py <command> ... --plan=topup2` (`ASTRA_RUNBOOK.md`):
+
+- **57 PII-free look-alike cards** (dev 19, test 38). Test held 4 look-alikes shaped like a health insurance number and 28 each like a tax code and a licence plate; with 4, even no false hit bounds a rule's misfire rate only under 53%. Each card carries three CONFUSABLES values, written exactly as given, for up to 60 per shape in test and 40 in dev (no false hit in 60 bounds the rate under 5%): a 15-character stock, shipping or record code of the health insurance shape, ten digits that pass the tax code check as an order, invoice or record number, and a plate-shaped warehouse, SKU or parking code. Health-insurance-shaped codes go in as medical record or sample codes on healthcare cards, the hard case for a keyword rule.
+- **Replanned after Wave L1** (2026-12-12, `fill_plan.py topup2 --replan`). Six of L1's 19 records set the codes apart as text pasted or sent by mistake, because the scenario had no place for them. Wave L2's 52 cards were planned again, with L1's batches kept byte for byte: each PII-free card now sits on a scenario that lists a product code or a reference number, the writer picks a role for each code that the situation really has, and a note asks it not to set the codes apart. The look-alike counts are unchanged.
+- **14 `ctx_kw: none` PII cards** (test), 7 requiring CARD_NUMBER and 7 IP_ADDRESS, whose keyword-free share in test is 22% against the 25% of guideline §12.
+
+
+| Wave | Batch range | Cards | Splits | Done | Pass / Total | Notes |
+|---|---|---:|---|---|---|---|
+| **Wave L1** | `astra_topup2_001` – `007` | 19 | dev | 2026-12-12. [Report](../../Astra20261212/wave_report.md#astra-second-top-up-wave-l1) | 19 / 19 | 0 retries, 0 warnings, 6 points. Six records set the codes aside as pasted by mistake |
+| **Wave L2** | `astra_topup2_008` – `025` | 52 | test | 2026-12-12. [Report](../../Astra20261212/wave_report.md#astra-second-top-up-wave-l2) | 52 / 52 | 2 retries (`008`, `009` V23), 14 points. Codes fit their situations after the replan |
+| **Total** | **`astra_topup2_001` – `025`** | **71** | | | **71 / 71** | Test look-alikes 62 / 60 / 60; keyword-free CARD_NUMBER 27%, IP_ADDRESS 28% |
 
 ### 10.7 Release
 
-Build release v0.1 from the raw `.json` outputs, not from the per-batch `.jsonl` files: reconvert each track with the current converter, set every record's split from `dataset/fill/partition.json` and, for the top-up, `dataset/topup/assignments.json`, validate the combined file, deduplicate, prove that dev shares no scenario with test or test_ood, and check the floors of guideline §12. The assembly script is still to be written; it refuses outputs of the retired Astra batches, and after reconversion it applies the label fixes in `dataset/review/label_fixes.jsonl` (created by the review). The review (guideline §11) adds those fixes once the redactor is scored on this release, so rebuild the release after it. Then rebuild the robustness variants from the release file (`variants.py glue variants/glue.jsonl --from=<release file>`, guideline §12), so that they carry the reviewed text and labels.
+Build release v0.1 from the raw `.json` outputs, not from the per-batch `.jsonl` files: reconvert each track with the current converter, set every record's split from `dataset/fill/partition.json` and, for the top-ups, `dataset/topup/assignments.json` and `dataset/topup2/assignments.json`, validate the combined file, deduplicate, prove that dev shares no scenario with test or test_ood, and check the floors of guideline §12. The assembly script is still to be written; it refuses outputs of the retired Astra batches, and after reconversion it applies the label fixes in `dataset/review/label_fixes.jsonl` (created by the review). The review (guideline §11) adds those fixes once the redactor is scored on this release, so rebuild the release after it. Then rebuild the robustness variants from the release file (`variants.py glue variants/glue.jsonl --from=<release file>`, guideline §12), so that they carry the reviewed text and labels.
 
 | Track | Raw outputs | Plan | Model flags | Records |
 |---|---|---|---|---:|
@@ -307,14 +325,14 @@ Build release v0.1 from the raw `.json` outputs, not from the per-batch `.jsonl`
 | Seed C | `Astra*/astra_001`–`012.json` | `dataset/seed/astra` | `--model=gpt-6.2-astra --effort=xhigh` | 41 |
 | Fill | `<Model>*/<model>_fill_NNN.json` | `dataset/fill` | per card, the model in `assignments.json`: Astra is `--model=gpt-6.2-astra --effort=xhigh` through `astra_fill_085` and `--model=gpt-6.3-astra --effort=high` from `086` | 959 |
 | Top-up | `Fable*/fable_topup_NNN.json` (30) | `dataset/topup` | Fable's | 205 |
+| Top-up 2 | `Astra*/astra_topup2_NNN.json` (25) | `dataset/topup2` | `--model=gpt-6.3-astra --effort=high` | 71 |
 
 Every `convert` takes `--stage=seed --packs=<plan>/packs.json --assignments=<plan>/assignments.json --prompt_versions=dataset/seed/prompt_versions.json`; `validate` takes `<plan>/personas.json --packs=<plan>/packs.json`. Seed B Wave 11 converts with Fable's flags but counts as Neon in `partition.json` (§6.6).
 
 Open items for the assembly:
 
 - **Identifiers shared across records.** Guideline §9 lets a fictional person's values appear in more than one split, but the wave reports list the cases for a decision: Seed B Wave 11 (`ac-seed-000989`), Astra fill Waves 10 and 14, and top-up Waves T1–T3 (`ac-topup-dev-000044`, `ac-topup-test-000049` with `ac-seed-000810`, `ac-topup-testood-000012` and `000014` with `ac-seed-000249` and `ac-seed-000990`). The assembly should list every structured value shared across splits.
-- **Label fixes.** `dataset/review/label_fixes.jsonl` holds the 52 fixes of the Astra re-tag: span, secret and look-alike items (`old` and `new` with their `layer`) and record-level fields (`layer: record`, `axes.<name>` for an axis). `astra_retag.apply_fixes` applies them and refuses an `old` that does not match. Still to add: `ac-seed-000290` tags "khong co an tich" (§8), and its removal goes in the same file.
-- **A second top-up**, decided after Wave 16 (§10.6).
+- **Label fixes.** `dataset/review/label_fixes.jsonl` holds the 3 fixes of the blind re-tag: span, secret and look-alike items (`old` and `new` with their `layer`) and record-level fields (`layer: record`, `axes.<name>` for an axis). `retag.apply_fixes` applies them and refuses an `old` that does not match. Still to add: `ac-seed-000290` tags "khong co an tich" (§8), and its removal goes in the same file.
 
 ---
 

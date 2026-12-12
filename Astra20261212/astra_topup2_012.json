@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "axis_card_id": "ac-topup2-test-000013",
+      "persona_id": "p-01301",
+      "tagged_text": "{\n  \"event\": \"sim_replacement.otp_dispatch\",\n  \"reference\": \"⟦NEG:ref_id|GD2026053655⟧\",\n  \"values\": {\n    \"f1\": \"⟦NEG:placeholder|09xxxxxxxx⟧\",\n    \"f2\": \"⟦NEG:placeholder|***************⟧\",\n    \"f3\": \"⟦IP_ADDRESS|113.114.218.69⟧\"\n  },\n  \"status\": \"accepted\",\n  \"audit_note\": \"The messaging gateway has accepted the one-time password for delivery to the existing SIM. Delivery confirmation is pending. The replacement SIM shall remain inactive until the subscriber successfully completes verification. The subscriber number and handset identifier have been suppressed in this export in accordance with the applicable data retention policy.\"\n}",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-topup2-test-000014",
+      "persona_id": "p-00408",
+      "tagged_text": "chủ đề: rà lại lượt xem số dư theo yêu cầu ⟦NEG:ref_id|yc2026781707⟧\n\nchị ơi, em bên kiểm toán nội bộ vừa xuất danh sách truy cập cho hồ sơ ⟦NEG:product_code|NK1383213900107⟧, em lọc được hai dòng này ạ\n\nkhách tự xem | ⟦USERNAME|beanh71⟧ | ⟦IP_ADDRESS|222.18.96.209⟧ | ⟦BANK_ACCOUNT|249 815 801 6282⟧\ntra cứu tại quầy | ⟦USERNAME|dinhkim_69⟧ | ⟦IP_ADDRESS|14.47.109.148⟧ | ⟦BANK_ACCOUNT|249 815 801 6282⟧\n\nem doi chieu bang phan cong roi, ban o dong thu hai ko phu trach khach nay chị ạ. ô lý do tra cứu lại chỉ hiện ⟦NEG:placeholder|***⟧ nên em chưa rõ hôm đó có ai nhờ hỗ trợ gì không. chị hỏi lại bên quầy giúp em với nhé, để em còn ghi vào biên bản ạ.",
+      "attrs": [],
+      "persona": null
+    },
+    {
+      "axis_card_id": "ac-topup2-test-000015",
+      "persona_id": null,
+      "tagged_text": "B oi ban hd noi bo cua vp luat ⟦NEG:ref_id|HD2026770677⟧ ngay ⟦NEG:non_dob_date|03/12/2026⟧ cho mk trich BLDS tu ⟦NEG:provider_org|Thu Vien Phap Luat⟧ dc hok? Hs ⟦NEG:product_code|GH3457759535324⟧ thua ke theo di chuc thi trich dieu 624 con hs ⟦NEG:product_code|NK5125816144500⟧ theo phap luat thi dieu 649 nha, ca 2 cung hd dich vu so ⟦NEG:ref_id|7846428897⟧ ak",
+      "attrs": [],
+      "persona": null
+    }
+  ]
+}

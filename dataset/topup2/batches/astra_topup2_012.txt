@@ -1,0 +1,153 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8438959482, 8615716307. TAX_CODE, company: 0279484490, 0180867293. CARD_NUMBER: 9704263890163888 (domestic), 4289719717704265 (Visa).
+
+### Item ac-topup2-test-000013
+Card:
+{
+ "axis_card_id": "ac-topup2-test-000013",
+ "fmt": "json",
+ "domain": "telecom",
+ "register": "formal",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "none",
+ "code_switch": "english_carrier",
+ "density": "single",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "IP_ADDRESS"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "placeholder"
+ ],
+ "scenario": "Hệ thống gửi OTP xác thực đổi SIM ghi lại dòng log gồm số thuê bao, mã IMEI của máy đang dùng và địa chỉ IP của yêu cầu"
+}
+Persona (use it exactly):
+{"persona_id": "p-01301", "name": "Hoàng Văn Đăng", "gender": "male", "birth_year": 1988, "birth_province_code": "020", "carrier": "viettel", "bank": "HDBank"}
+Value pack:
+{
+ "value_pack_id": "vp-topup2-test-000013",
+ "IP_ADDRESS": "113.114.218.69",
+ "LOOKALIKES": {
+  "ref_id": "GD2026053655"
+ },
+ "notes": [
+  "The persona's part in this scene: SIM owner."
+ ]
+}
+
+### Item ac-topup2-test-000014
+Card:
+{
+ "axis_card_id": "ac-topup2-test-000014",
+ "fmt": "email",
+ "domain": "banking",
+ "register": "chat",
+ "diacritics": "mixed",
+ "casing": "lower",
+ "num_fmt": "spaced",
+ "ctx_kw": "none",
+ "code_switch": "none",
+ "density": "medium",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [
+  "complete"
+ ],
+ "labels_required": [
+  "USERNAME",
+  "IP_ADDRESS",
+  "BANK_ACCOUNT"
+ ],
+ "negatives_required": [
+  "ref_id",
+  "placeholder"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE"
+ ],
+ "scenario": "Kiểm toán nội bộ rà log và phát hiện nhân viên tra cứu số dư của khách không thuộc phần việc của mình, xuất danh sách truy cập"
+}
+Persona (use it exactly):
+{"persona_id": "p-00408", "name": "Hồ Thị Ánh", "gender": "female", "birth_year": 1971, "birth_province_code": "025", "carrier": "vinaphone", "bank": "OCB"}
+Value pack:
+{
+ "value_pack_id": "vp-topup2-test-000014",
+ "USERNAME": "beanh71",
+ "IP_ADDRESS": "222.18.96.209",
+ "BANK_ACCOUNT": "2498158016282",
+ "ORG": {
+  "name": "Công ty TNHH MTV Đầu tư Trí Việt Phát",
+  "TAX_CODE": "0105810918",
+  "PHONE": "+842470298321",
+  "ADDRESS": "số 56 phố Đội Cấn, phường Ba Đình, Hà Nội"
+ },
+ "LOOKALIKES": {
+  "ref_id": "YC2026781707"
+ },
+ "OTHER_PEOPLE": [
+  {
+   "relation": "other",
+   "name": "Kim Văn Định",
+   "gender": "male",
+   "DATE_OF_BIRTH": "1969-07-23",
+   "USERNAME": "dinhkim_69",
+   "IP_ADDRESS": "14.47.109.148",
+   "BANK_ACCOUNT": "3810146699310",
+   "bank": "OCB"
+  }
+ ],
+ "CONFUSABLES": [
+  {
+   "shape": "HEALTH_INSURANCE",
+   "kind": "product_code",
+   "value": "NK1383213900107",
+   "how": "as a stock, lot, serial, shipping or record code this situation really holds (mã hàng, số lô, số seri, mã vận đơn, mã hồ sơ), written bare, never as anyone's own identifier"
+  }
+ ],
+ "notes": [
+  "The persona's part in this scene: customer whose balance was looked up.",
+  "ORG holds the employer's own identifiers. Use them only if the text needs them, tagged with owner org.",
+  "OTHER_PEOPLE are further people for the scene. `relation` is what each one is to the persona; a spouse, partner, child, parent, sibling, grandparent or grandchild is exactly that. Anyone marked other can be any remaining party or a table row. Use them when the text needs someone besides the persona, instead of inventing identifiers.",
+  "Make the CONFUSABLES codes part of what this message is about, each in a role this situation really has; do not set them apart as text pasted, attached or sent by mistake, or as lines to ignore."
+ ]
+}
+
+### Item ac-topup2-test-000015
+Card:
+{
+ "axis_card_id": "ac-topup2-test-000015",
+ "fmt": "chat_turn",
+ "domain": "legal",
+ "register": "teencode_heavy",
+ "diacritics": "none",
+ "casing": "normal",
+ "num_fmt": "dotted",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date",
+  "provider_org"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE",
+  "HEALTH_INSURANCE",
+  "TAX_CODE"
+ ],
+ "scenario": "Trích dẫn các điều của Bộ luật Dân sự về thừa kế theo di chúc và theo pháp luật, dùng trong tài liệu hướng dẫn nội bộ của văn phòng luật"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "HD2026770677", "non_dob_date": "03/12/2026", "CONFUSABLES": [{"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "GH3457759535324", "how": "as a stock, lot, serial, shipping or record code this situation really holds (mã hàng, số lô, số seri, mã vận đơn, mã hồ sơ), written bare, never as anyone's own identifier"}, {"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "NK5125816144500", "how": "as a stock, lot, serial, shipping or record code this situation really holds (mã hàng, số lô, số seri, mã vận đơn, mã hồ sơ), written bare, never as anyone's own identifier"}, {"shape": "TAX_CODE", "kind": "ref_id", "value": "7846428897", "how": "as an order, contract, invoice, receipt, record or application number this situation really holds (mã đơn hàng, số hợp đồng, mã tra cứu hóa đơn, số biên lai, số hồ sơ), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled.", "Make the CONFUSABLES codes part of what this message is about, each in a role this situation really has; do not set them apart as text pasted, attached or sent by mistake, or as lines to ignore."]}

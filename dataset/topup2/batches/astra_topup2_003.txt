@@ -1,0 +1,101 @@
+Write one record per item below, in order.
+
+Spare values, for other people or companies in a record (do not invent these kinds): TAX_CODE, personal: 8334314634, 8964051053. TAX_CODE, company: 3578402396, 3698520088. CARD_NUMBER: 9704054682777468 (domestic), 4255910235267576 (Visa).
+
+### Item ac-topup2-dev-000007
+Card:
+{
+ "axis_card_id": "ac-topup2-dev-000007",
+ "fmt": "json",
+ "domain": "healthcare",
+ "register": "neutral",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "light",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "ref_id",
+  "non_dob_date",
+  "placeholder"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE",
+  "TAX_CODE",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Log hệ thống HIS ghi lỗi timeout khi gọi dịch vụ kê đơn điện tử, chỉ có mã lỗi, tên module và thời điểm, không có dữ liệu bệnh nhân"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"ref_id": "GD2026557152", "non_dob_date": "06/12/2026", "CONFUSABLES": [{"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "NK3706336139174", "how": "as a clinic's medical record or lab sample code (mã hồ sơ bệnh án, mã mẫu xét nghiệm), a field that is plainly not a health insurance card, written bare, never as anyone's own identifier"}, {"shape": "TAX_CODE", "kind": "ref_id", "value": "6476712940", "how": "as an order, contract or customer number (mã đơn hàng, số hợp đồng, mã khách hàng), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "49Z0532", "how": "as a warehouse, shelf or part code (mã kho, mã linh kiện), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-topup2-dev-000008
+Card:
+{
+ "axis_card_id": "ac-topup2-dev-000008",
+ "fmt": "chat_turn",
+ "domain": "telecom",
+ "register": "chat",
+ "diacritics": "full",
+ "casing": "normal",
+ "num_fmt": "spaced",
+ "ctx_kw": "formal",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "medium",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "non_dob_date",
+  "provider_org",
+  "hotline"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE",
+  "TAX_CODE",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Trích đoạn chính sách quy định về chuẩn hóa thông tin thuê bao, nêu thời hạn bổ sung giấy tờ và các trường hợp bị tạm khóa dịch vụ"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"non_dob_date": "11/06/2026", "hotline": "1900406559", "CONFUSABLES": [{"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "LO5768785947986", "how": "as a product, lot or serial code in a stock list (mã hàng, số lô, số seri), written bare, never as anyone's own identifier"}, {"shape": "TAX_CODE", "kind": "ref_id", "value": "5914788449", "how": "as an e-invoice lookup code or receipt number (mã tra cứu hóa đơn, số biên lai), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "73A12926", "how": "as a parking bay, locker or ticket code (mã ô đỗ, mã tủ, mã vé), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
+
+### Item ac-topup2-dev-000009
+Card:
+{
+ "axis_card_id": "ac-topup2-dev-000009",
+ "fmt": "support_ticket",
+ "domain": "healthcare",
+ "register": "formal",
+ "diacritics": "telex_leftover",
+ "casing": "normal",
+ "num_fmt": "plain",
+ "ctx_kw": "abbrev",
+ "code_switch": "none",
+ "density": "zero",
+ "length": "short",
+ "address_era": "na",
+ "form_targets": [],
+ "labels_required": [],
+ "negatives_required": [
+  "hotline",
+  "non_dob_date"
+ ],
+ "secrets_required": [
+  "otp"
+ ],
+ "confusables_required": [
+  "HEALTH_INSURANCE",
+  "TAX_CODE",
+  "LICENSE_PLATE"
+ ],
+ "scenario": "Thông báo bảo trì ứng dụng đặt lịch khám cuối tuần, khách chưa nhận được mã xác thực sẽ chờ hệ thống mở lại"
+}
+PII-free item. Persona: none (persona_id null).
+Look-alike pack: {"hotline": "1900188508", "non_dob_date": "26/01/2026", "SECRETS": {"otp": "166619"}, "CONFUSABLES": [{"shape": "HEALTH_INSURANCE", "kind": "product_code", "value": "GH2850454013742", "how": "as a product, lot or serial code in a stock list (mã hàng, số lô, số seri), written bare, never as anyone's own identifier"}, {"shape": "TAX_CODE", "kind": "ref_id", "value": "7777988126", "how": "as an e-invoice lookup code or receipt number (mã tra cứu hóa đơn, số biên lai), written bare, never as anyone's own identifier"}, {"shape": "LICENSE_PLATE", "kind": "product_code", "value": "21A97459", "how": "as a warehouse, shelf or part code (mã kho, mã linh kiện), written bare, never as anyone's own identifier"}], "notes": ["Write the SECRETS and CONFUSABLES values exactly as given; the other look-alikes may be restyled."]}
