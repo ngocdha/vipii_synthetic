@@ -51,6 +51,18 @@ KEPT = {"fable": (81, 128), "gemini": (105, 126)}  # planned Seed A and B batche
 # (decided 2026-12-08). The fill plan (units, partition.json, CELLS) still counts them as Neon, so it stays as
 # it was written; release_units counts them under the model that writes them.
 MOVED = {f"gemini_{n:03d}": "fable" for n in range(116, 127)}
+# Fill batches that a later model of the same family writes (switched 2026-12-12): GPT-6.3 Astra, at effort high,
+# from astra_fill_086. assignments.json names it on their cards. Until it has fill records, the coverage projection
+# estimates its cards at the yields of the model it replaced.
+SWITCHED = {"astra_fill": (86, "gpt-6.3-astra")}
+REPLACES = {"gpt-6.3-astra": "gpt-6.2-astra"}
+
+
+def model_id(prefix: str, batch: str) -> str:
+    """The model that writes a planned batch: its family's model in MODELS, or the switch in SWITCHED."""
+    series, _, number = batch.rpartition("_")
+    first, model = SWITCHED.get(series, (None, None))
+    return model if first is not None and int(number) >= first else MODELS[prefix]
 SPLITS = ("dev", "test", "test_ood")
 CELLS = {"fable": {"dev": 360, "test": 320, "test_ood": 120},
          "gemini": {"dev": 360, "test": 320, "test_ood": 120},
@@ -1101,7 +1113,7 @@ def write_plan(out, batches, brng, report, generic, extra=None):
     dump("personas.json", list(personas.values()))
     dump("assignments.json", [{"axis_card_id": r["card"]["axis_card_id"], "scenario_id": r["scenario"]["id"],
                                "persona_id": r["persona"]["persona_id"] if r["persona"] else None, "pool": r["pool"],
-                               "model": MODELS[r["model"]], "batch": r["batch"]} for r in order])
+                               "model": model_id(r["model"], r["batch"]), "batch": r["batch"]} for r in order])
     (out / "coverage_report.md").write_text(report + "\n" + generic.replace("# Axis coverage", "## Axis coverage", 1)
                                             .replace("\n## ", "\n### "), encoding="utf-8")
 
@@ -1167,6 +1179,9 @@ def yields(us):
         pooled = sum(tot[(m, l)] for l in RARE) / pn if pn else 1.0
         for l in REGEX:
             out[(m, l)] = (tot[(m, l)] / n[(m, l)], n[(m, l)]) if n[(m, l)] >= MIN_YIELD_N else (pooled, -n[(m, l)])
+    for m, old in REPLACES.items():  # a model with no fill records yet: the yields of the model it replaced
+        if (m, REGEX[0]) in out and not any(n[(m, l)] for l in REGEX) and (old, REGEX[0]) in out:
+            out.update({(m, l): out[(old, l)] for l in REGEX})
     return out
 
 
@@ -1454,6 +1469,9 @@ def cmd_topup(margin=MARGIN, write=False):
            f"(pooled over the rare labels where a label has fewer than {MIN_YIELD_N} cards, marked *).", "",
            "Yield, spans per required label on fill records (cards):"]
     for m in sorted({u["model"] for u in us}):
+        if m in REPLACES and not any(u["model"] == m and u["record"] is not None for u in us):
+            out.append(f"  {m:17s} no fill records yet; estimated at the yields of {REPLACES[m]}")
+            continue
         out.append(f"  {m:17s} " + " ".join(f"{l}={rate[(m, l)][0]:.2f}({abs(rate[(m, l)][1])}{'*' if rate[(m, l)][1] < 0 else ''})"
                                             for l in REGEX))
     out += ["", "Per split and label: on disk + pending estimate = projected / floor, target; short in spans; Fable slots."]

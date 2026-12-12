@@ -8,12 +8,13 @@
     python3 dataset/tools/astra_wave.py retry <n> <card> <feedback>
     python3 dataset/tools/astra_wave.py close <first> <last>
 
-preflight  Batch files present, outputs not yet written, prompt v3 current, the five-hour balance, the
-           allowance, the expected cost per batch (mean drop of the 14 batches before) and whether the
-           batches fit in this window.
+preflight  Batch files present, outputs not yet written, prompt v3 current, the batches' model and effort,
+           the five-hour balance, the allowance, the expected cost per batch (mean drop of the 14 batches
+           before) and how many batches fit in this window. A wave larger than the window starts anyway
+           and finishes after the reset; preflight says stop only when not one batch fits.
 run        For each batch in order: quota gate (balance minus allowance must stay at or above the 10%
-           reserve), a fresh `codex exec` session on gpt-6.2-astra at xhigh with the rendered seed prompt,
-           `wave_check.py check`, a check of the session log (prompt, batch, model, effort), the balance
+           reserve), a fresh `codex exec` session on the batch's model and effort with the rendered seed
+           prompt, `wave_check.py check`, a check of the session log (prompt, batch, model, effort), the balance
            after, and the batch audit (secrets, look-alikes, dual roles, tier B context, structure).
            Prints a few lines per batch. Stops with exit status 2 at the first batch that needs review
            (a fatal line, a warning or an audit problem) and 3 at a quota hold. Batches already closed
@@ -28,6 +29,10 @@ close      Once per wave: `wave_check.py check` over the range, the wave's audit
            astra_fill_001..<last> from raw JSON, the structured values the wave shares with other
            personas across the release on disk, release counts, the coverage projection and the
            balance table for wave_report.md.
+
+Each batch's model is the one its cards are assigned to in dataset/fill/assignments.json, and the model
+sets the effort (EFFORTS): GPT-6.2 Astra at xhigh wrote astra_fill_001-085; GPT-6.3 Astra at high writes
+astra_fill_086-120 (switched 2026-12-12). Records, record ids, checks and the rebuild follow the batch's model.
 
 Run every command from anywhere; paths resolve from this file. Run logs, balances and session ids go
 to .astra_runs/ (ignored by git). Keep the runbook out of AGENTS.md: Codex loads AGENTS.md into every
@@ -53,15 +58,11 @@ PLAN = DS / "fill"
 SEED_PROMPT = DS / "prompts" / "rendered" / "seed_system_prompt.txt"
 RUNS = ROOT / ".astra_runs"
 SESSIONS = Path.home() / ".codex" / "sessions"
-MODEL, EFFORT = "gpt-6.2-astra", "xhigh"
-ALLOWANCE, RESERVE, COST_LOOKBACK = 12, 10, 14
+EFFORTS = {"gpt-6.2-astra": "xhigh", "gpt-6.3-astra": "high"}  # the Astra models of the fill plan, and their effort
+ALLOWANCE, RESERVE, COST_LOOKBACK = 8, 10, 14
 TZ = ZoneInfo("Asia/Ho_Chi_Minh")
 WAVE_CHECK = [sys.executable, str(DS / "tools" / "wave_check.py")]
 VIPII = [sys.executable, str(DS / "tools" / "vipii.py")]
-CODEX_FLAGS = ["-m", MODEL, "-c", f'model_reasoning_effort="{EFFORT}"',
-               "-c", "model_instructions_file=" + json.dumps(str(SEED_PROMPT)),
-               "-c", "features.apps=false", "-c", 'web_search="disabled"',
-               "-c", "features.multi_agent=false", "-c", "features.shell_tool=false"]
 APP_CODEX = "/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
 TIER_B = set("BANK_ACCOUNT DATE_OF_BIRTH PASSPORT DRIVER_LICENSE LICENSE_PLATE TAX_CODE SOCIAL_INSURANCE "
              "HEALTH_INSURANCE OLD_NATIONAL_ID".split())
@@ -93,6 +94,23 @@ def name(n: int) -> str:
 
 def batch_file(n: int) -> Path:
     return PLAN / "batches" / f"{name(n)}.txt"
+
+
+def generator(n: int) -> tuple:
+    """(model, effort) of a batch: the model its cards are assigned to in the fill plan, at that model's effort."""
+    models = {a["model"] for a in plan("assign") if a["batch"] == name(n)}
+    if len(models) != 1 or not models <= EFFORTS.keys():
+        sys.exit(f"{name(n)}: assigned to {sorted(models) or 'no model'}; expected one of {', '.join(EFFORTS)}")
+    model = models.pop()
+    return model, EFFORTS[model]
+
+
+def codex_flags(n: int) -> list:
+    model, effort = generator(n)
+    return ["-m", model, "-c", f'model_reasoning_effort="{effort}"',
+            "-c", "model_instructions_file=" + json.dumps(str(SEED_PROMPT)),
+            "-c", "features.apps=false", "-c", 'web_search="disabled"',
+            "-c", "features.multi_agent=false", "-c", "features.shell_tool=false"]
 
 
 def batch_cards(n: int) -> list:
@@ -178,7 +196,7 @@ def drops_before(n: int, count: int) -> list:
 
 
 def allowance_before(n: int, floor: int = ALLOWANCE) -> int:
-    """The 12-point allowance, raised to the largest drop among the seven batches before this one."""
+    """The 8-point allowance, raised to the largest drop among the seven batches before this one."""
     return max([floor] + drops_before(n, 7))
 
 
@@ -213,12 +231,14 @@ def generate(n: int, allowance: int) -> dict:
               f"resets {reset:%Y-%m-%d %H:%M:%S} ICT. Stop; relaunching this wave after the reset resumes at "
               f"{stem}.", flush=True)
         sys.exit(3)
-    meta = {"before": opening, "reset_before": reset.isoformat(), "started": now().isoformat()}
+    model, effort = generator(n)
+    meta = {"before": opening, "reset_before": reset.isoformat(), "started": now().isoformat(),
+            "model": model, "effort": effort}
     save_meta(stem, meta)
     out = ROOT / f"Astra{now():%Y%m%d}" / f"{stem}.json"
     out.parent.mkdir(exist_ok=True)
     response, events, stderr = (RUNS / f"{stem}.{s}" for s in ("response.json", "events.jsonl", "stderr"))
-    cmd = [codex(), "-a", "never", "exec", "--ignore-user-config", *CODEX_FLAGS,
+    cmd = [codex(), "-a", "never", "exec", "--ignore-user-config", *codex_flags(n),
            "--sandbox", "read-only", "--json", "-o", str(response), "-"]
     with events.open("w") as ev, stderr.open("w") as err:
         proc = subprocess.run(cmd, cwd=ROOT, input=batch_file(n).read_text(encoding="utf-8"), text=True,
@@ -241,14 +261,16 @@ def generate(n: int, allowance: int) -> dict:
         sys.exit(f"{stem}: expected {{records: [{len(cards)} records]}} and a session id; see {response.relative_to(ROOT)}")
     with out.open("x", encoding="utf-8") as f:
         f.write(content.rstrip() + "\n")
-    print(f"{stem}: generated -> {out.relative_to(ROOT)}, session {meta['session']}, opening {opening}%", flush=True)
+    print(f"{stem}: generated by {model} at {effort} -> {out.relative_to(ROOT)}, session {meta['session']}, "
+          f"opening {opening}%", flush=True)
     return meta
 
 
 def check(n: int, save_as: str = None):
     """wave_check.py check for one batch. Returns (returncode, compact text, has warnings)."""
     out = output_of(n)
-    res = run_cmd(WAVE_CHECK + ["check", out.parent.name, str(n), str(n), f"--plan={PLAN.relative_to(ROOT)}"])
+    res = run_cmd(WAVE_CHECK + ["check", out.parent.name, str(n), str(n), f"--plan={PLAN.relative_to(ROOT)}",
+                                f"--model={generator(n)[0]}"])
     text = res.stdout + res.stderr
     RUNS.mkdir(exist_ok=True)
     (RUNS / f"{save_as or name(n)}.check.txt").write_text(text, encoding="utf-8")
@@ -256,7 +278,7 @@ def check(n: int, save_as: str = None):
 
 
 def verify_session(n: int, meta: dict) -> list:
-    """The generator's session log carries the rendered seed prompt, the batch and gpt-6.2-astra at xhigh."""
+    """The generator's session log carries the rendered seed prompt, the batch, and the batch's model and effort."""
     files = list(SESSIONS.glob(f"*/*/*/*{meta.get('session')}*.jsonl"))
     if len(files) != 1:
         return [f"session log for {meta.get('session')}: {len(files)} files found"]
@@ -271,7 +293,7 @@ def verify_session(n: int, meta: dict) -> list:
                for e in events if e["type"] == "response_item"):
         problems.append("session log: the batch file is not the user message")
     ctx = [e["payload"] for e in events if e["type"] == "turn_context"]
-    if not ctx or not all((c.get("model"), c.get("effort")) == (MODEL, EFFORT) for c in ctx):
+    if not ctx or not all((c.get("model"), c.get("effort")) == generator(n) for c in ctx):
         problems.append(f"session log: model/effort {[(c.get('model'), c.get('effort')) for c in ctx]}")
     return problems
 
@@ -301,7 +323,8 @@ def audit(numbers) -> dict:
             if validator is not None:
                 for err in validator.iter_errors(rec):
                     bad(f"record schema: {err.message[:150]}")
-            want = dict(stage="seed", model=MODEL, effort=EFFORT, prompt_version="v3", batch_id=name(n),
+            model, effort = generator(n)
+            want = dict(stage="seed", model=model, effort=effort, prompt_version="v3", batch_id=name(n),
                         axis_card_id=cid, value_pack_id=pack.get("value_pack_id"))
             if pv != want:
                 bad(f"provenance {pv}")
@@ -420,7 +443,9 @@ def cmd_preflight(first: int, last: int):
     done = [n for n in rng if output_of(n) is not None]
     todo = [n for n in rng if n not in done]
     cards = sum(len(batch_cards(n)) for n in rng)
-    print(f"{name(first)}-{name(last)}: {len(rng)} batches, {cards} cards; outputs already on disk: "
+    gens = list(dict.fromkeys(generator(n) for n in rng))
+    print(f"{name(first)}-{name(last)}: {len(rng)} batches, {cards} cards, on "
+          f"{', '.join(f'{m} at {e}' for m, e in gens)}; outputs already on disk: "
           f"{', '.join(name(n) + (' (closed)' if batch_closed(n) else ' (NOT closed)') for n in done) or 'none'}")
     opening, reset = read_balance()
     start = todo[0] if todo else first
@@ -433,6 +458,9 @@ def cmd_preflight(first: int, last: int):
           + ("all fit in this window" if opening >= need else f"about {min(launches, len(todo))} fit now"))
     if opening >= need:
         print(f"next: python3 dataset/tools/astra_wave.py run {start} {last}")
+    elif launches:
+        print(f"next: python3 dataset/tools/astra_wave.py run {start} {last}; expect a quota hold after about "
+              f"{launches} batches, then relaunch this wave after the reset at {reset:%H:%M} ICT to finish it")
     else:
         print(f"next: stop; relaunch this wave after the reset at {reset:%H:%M} ICT")
 
@@ -547,7 +575,7 @@ def cmd_retry(n: int, card: str, feedback: str):
     prompt = (f"Reviewer correction for {card}: {feedback} Return only that one corrected record, in full, in a "
               "records array. Preserve the rest of its wording, tags and attributes.")
     response, events, stderr = (RUNS / f"{rstem}.{s}" for s in ("response.json", "events.jsonl", "stderr"))
-    cmd = [codex(), "-a", "never", "exec", "--ignore-user-config", "--sandbox", "read-only", *CODEX_FLAGS,
+    cmd = [codex(), "-a", "never", "exec", "--ignore-user-config", "--sandbox", "read-only", *codex_flags(n),
            "resume", "--json", "-o", str(response), session, "-"]
     with events.open("w") as ev, stderr.open("w") as err:
         proc = subprocess.run(cmd, cwd=ROOT, input=prompt, text=True, stdout=ev, stderr=err)
@@ -580,14 +608,15 @@ def cmd_retry(n: int, card: str, feedback: str):
 
 
 def rebuild(last: int) -> dict:
-    """Convert astra_fill_001..last again from raw JSON in manifest order, compare with the stored
-    records, and validate the combined file."""
+    """Convert astra_fill_001..last again from raw JSON, each batch with its own model and effort, put the
+    records in manifest order, compare them with the stored records, and validate the combined file."""
     try:
         from jsonschema import Draft202012Validator
         raw_schema = Draft202012Validator(read(DS / "schema" / "generation_output.schema.json"))
     except ImportError:
         raw_schema = None
     raw, stored, problems = [], [], []
+    by_generator = collections.OrderedDict()  # (model, effort) -> raw records, in manifest order
     for n in range(1, last + 1):
         out = output_of(n)
         if out is None:
@@ -600,22 +629,33 @@ def rebuild(last: int) -> dict:
         if not batch_cards(n) == [r["axis_card_id"] for r in gen["records"]] == [r["provenance"]["axis_card_id"] for r in conv]:
             problems.append(f"{name(n)}: raw, stored and manifest order differ")
         raw += gen["records"]
+        by_generator.setdefault(generator(n), []).extend(gen["records"])
         stored += conv
     if len({r["id"] for r in stored}) != len(stored) or len({r["axis_card_id"] for r in raw}) != len(raw):
         problems.append("duplicate record ids or cards")
     RUNS.mkdir(exist_ok=True)
-    combined_raw, combined = RUNS / "rebuild.json", RUNS / "rebuild.jsonl"
-    combined_raw.write_text(json.dumps({"records": raw}, ensure_ascii=False), encoding="utf-8")
-    conv = run_cmd(VIPII + ["convert", str(combined_raw), str(PLAN / "cards.json"), str(combined), "--stage=seed",
-                            f"--model={MODEL}", f"--effort={EFFORT}", f"--packs={PLAN / 'packs.json'}",
-                            f"--assignments={PLAN / 'assignments.json'}",
-                            f"--prompt_versions={DS / 'seed' / 'prompt_versions.json'}"])
+    log, converted, conv_exit = "", {}, 0
+    for (model, effort), records in by_generator.items():
+        part_raw, part = RUNS / f"rebuild_{model}.json", RUNS / f"rebuild_{model}.jsonl"
+        part_raw.write_text(json.dumps({"records": records}, ensure_ascii=False), encoding="utf-8")
+        conv = run_cmd(VIPII + ["convert", str(part_raw), str(PLAN / "cards.json"), str(part), "--stage=seed",
+                                f"--model={model}", f"--effort={effort}", f"--packs={PLAN / 'packs.json'}",
+                                f"--assignments={PLAN / 'assignments.json'}",
+                                f"--prompt_versions={DS / 'seed' / 'prompt_versions.json'}"])
+        log += conv.stdout + conv.stderr
+        conv_exit = conv_exit or conv.returncode
+        if part.exists():
+            for line in part.read_text(encoding="utf-8").splitlines():
+                converted[json.loads(line)["provenance"]["axis_card_id"]] = line
+    combined = RUNS / "rebuild.jsonl"
+    combined.write_text("".join(converted[r["axis_card_id"]] + "\n" for r in raw if r["axis_card_id"] in converted),
+                        encoding="utf-8")
     val = run_cmd(VIPII + ["validate", str(combined), str(PLAN / "personas.json"), f"--packs={PLAN / 'packs.json'}"])
-    log = conv.stdout + conv.stderr + val.stdout + val.stderr
+    log += val.stdout + val.stderr
     (RUNS / f"rebuild_{last:03d}.log").write_text(log, encoding="utf-8")
-    same = combined.exists() and [json.loads(l) for l in combined.read_text(encoding="utf-8").splitlines()] == stored
-    if conv.returncode or val.returncode:
-        problems.append(f"convert exit {conv.returncode}, validate exit {val.returncode}; see .astra_runs/rebuild_{last:03d}.log")
+    same = [json.loads(l) for l in combined.read_text(encoding="utf-8").splitlines()] == stored
+    if conv_exit or val.returncode:
+        problems.append(f"convert exit {conv_exit}, validate exit {val.returncode}; see .astra_runs/rebuild_{last:03d}.log")
     if not same:
         problems.append("the rebuilt records differ from the stored .jsonl records")
     warnings = sorted({l.strip() for l in log.splitlines() if re.match(r"\s*W ", l)})
@@ -686,13 +726,14 @@ def cmd_close(first: int, last: int):
     missing = [name(n) for n in numbers if output_of(n) is None]
     if missing:
         sys.exit(f"not generated yet: {', '.join(missing)}")
-    folders = collections.OrderedDict()
+    groups = collections.OrderedDict()  # (folder, model) -> batch numbers
     for n in numbers:
-        folders.setdefault(output_of(n).parent, []).append(n)
+        groups.setdefault((output_of(n).parent, generator(n)[0]), []).append(n)
     print("== wave_check")
     total_fail = 0
-    for folder, ns in folders.items():
-        res = run_cmd(WAVE_CHECK + ["check", folder.name, str(ns[0]), str(ns[-1]), f"--plan={PLAN.relative_to(ROOT)}"])
+    for (folder, model), ns in groups.items():
+        res = run_cmd(WAVE_CHECK + ["check", folder.name, str(ns[0]), str(ns[-1]), f"--plan={PLAN.relative_to(ROOT)}",
+                                    f"--model={model}"])
         (RUNS / f"wave_{ns[0]:03d}_{ns[-1]:03d}.check.txt").write_text(res.stdout + res.stderr, encoding="utf-8")
         total_fail += res.returncode
         print(compact_check(res.stdout + res.stderr))
@@ -725,11 +766,11 @@ def cmd_close(first: int, last: int):
         for w in new:
             print("  " + w)
     sys.path.insert(0, str(DS / "tools"))
-    from fill_plan import release_units, MODELS
+    from fill_plan import release_units
     units = release_units()
     on_disk = [u for u in units if u["record"] is not None]
     fill = [u for u in units if u["card"]["axis_card_id"].startswith("ac-fill-")]
-    astra = collections.Counter(u["split"] for u in fill if u["record"] is not None and u["model"] == MODELS["astra"])
+    astra = collections.Counter(u["split"] for u in fill if u["record"] is not None and u["model"] in EFFORTS)
     print("\n== release on disk")
     print(f"{len(on_disk)} release records on disk; fill {sum(u['record'] is not None for u in fill)}/{len(fill)}; "
           f"Astra fill by split {dict(astra)}")

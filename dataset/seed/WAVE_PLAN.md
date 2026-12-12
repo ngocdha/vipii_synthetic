@@ -1,4 +1,4 @@
-# Wave plan: seed, fill and top-up runs (Fable 5.2, Gemini 4 Neon, GPT-6.2 Astra)
+# Wave plan: seed, fill and top-up runs (Fable 5.2, Gemini 4 Neon, GPT-6.2 and GPT-6.3 Astra)
 
 How every batch of release v0.1 was generated, with the progress tables. The details of each wave are in its `wave_report.md`; this file keeps one row per wave.
 
@@ -9,7 +9,7 @@ How every batch of release v0.1 was generated, with the progress tables. The det
 - Seed C (Astra): 41 records from `astra_001`–`012`; the rest of its plan is retired (§9).
 - Fill (§10): Fable 300 / 300 and Neon 300 / 300 done; Astra in progress (§10.4).
 - Top-up (§10.6): 205 / 205.
-- Next: Astra fill Waves 15–17 ([ASTRA_RUNBOOK.md](ASTRA_RUNBOOK.md)), then release assembly (§10.7).
+- Next: Astra fill Waves 15–16 on GPT-6.3 Astra ([ASTRA_RUNBOOK.md](ASTRA_RUNBOOK.md)), then release assembly (§10.7).
 
 ---
 
@@ -181,7 +181,7 @@ A Seed C batch of three cards used 6–12 points of the shared five-hour Codex b
 
 ### 9.2 How Astra batches run
 
-One fresh Codex session per batch, `gpt-6.2-astra` at effort `xhigh`, with the rendered seed prompt and the batch file, in batch order; outputs and notes go to `AstraYYYYMMDD/`. Retries resume the batch's own session (§4). From fill Wave 13, `astra_wave.py` runs all of this (§10.4).
+One fresh Codex session per batch, `gpt-6.2-astra` at effort `xhigh`, with the rendered seed prompt and the batch file, in batch order; outputs and notes go to `AstraYYYYMMDD/`. Retries resume the batch's own session (§4). From fill Wave 13, `astra_wave.py` runs all of this (§10.4). From `astra_fill_086` (fill Wave 15) the sessions run `gpt-6.3-astra` at effort `high` instead (switched 2026-12-12); `dataset/fill/assignments.json` names each card's model.
 
 ---
 
@@ -212,7 +212,7 @@ Beyond §4, the pilots checked the v3 features: every required secret present wi
 
 ### 10.4 Order and pace
 
-Astra is the critical path. After `astra_fill_085`, 35 batches remain in three waves of 11–12, one five-hour window per wave.
+Astra is the critical path. After `astra_fill_085`, 35 batches remain in two waves, one per split (16 and 19 batches), on GPT-6.3 Astra at `high`; a wave that outgrows the five-hour window finishes after the reset.
 
 Fable and Neon ran their kept seed waves, a pilot wave, and four fill waves each, all on 2026-12-07. A fill wave is a contiguous range of batches, at 11–13 concurrent subagents and 70–104 weight units.
 
@@ -240,9 +240,9 @@ Fable and Neon ran their kept seed waves, a pilot wave, and four fill waves each
 
 #### Astra fill batches (120 batches / 359 cards)
 
-From Wave 13, each Astra wave runs with `dataset/tools/astra_wave.py` as [ASTRA_RUNBOOK.md](ASTRA_RUNBOOK.md) describes, from the launch prompt `Launch Astra fill wave <N>. Follow dataset/seed/ASTRA_RUNBOOK.md.` Waves 4 and 5 ran six batches, Waves 6–14 seven, and Waves 15–17 run 11–12 (resized 2026-12-11).
+From Wave 13, each Astra wave runs with `dataset/tools/astra_wave.py` as [ASTRA_RUNBOOK.md](ASTRA_RUNBOOK.md) describes, from the launch prompt `Launch Astra fill wave <N>. Follow dataset/seed/ASTRA_RUNBOOK.md.` Waves 4 and 5 ran six batches, Waves 6–14 seven, and Waves 15 and 16 run one split each, 16 and 19 batches (resized 2026-12-12). From Wave 15 the batches run on GPT-6.3 Astra (`gpt-6.3-astra`) at effort `high` instead of GPT-6.2 Astra at `xhigh` (switched 2026-12-12). `dataset/fill/assignments.json` names each card's model, and `astra_wave.py`, `wave_check.py` and the rebuild in `close` stamp, check and reconvert each batch with its own model and effort.
 
-Pacing: a batch or retry starts only if the balance minus its allowance stays at or above a 10% reserve. The allowance is 12 points, raised to the largest drop among the seven batches before. Fill Waves 1–12 used 4–13 points per batch; with `astra_wave.py` (Waves 13–14) a batch uses 3–5, because the orchestrating session is much smaller. `preflight` estimates a batch at the mean drop of the 14 batches before it, rounded up (5 points after Wave 14), so a wave of 12 needs an opening balance of about 77%. A wave that does not fit waits for the reset; one that still runs out stops and is relaunched in the next window.
+Pacing: a batch or retry starts only if the balance minus its allowance stays at or above a 10% reserve. The allowance is 8 points (12 through Wave 14), raised to the largest drop among the seven batches before. Fill Waves 1–12 used 4–13 points per batch; with `astra_wave.py` (Waves 13–14) a batch uses 3–5, because the orchestrating session is much smaller. `preflight` estimates a batch at the mean drop of the 14 batches before it, rounded up (5 points after Wave 14, all at `xhigh`; `high`'s own drops replace them as they come in). From Wave 15 a wave starts when at least one batch fits. A wave larger than the balance stops at a quota hold and is relaunched after the reset, and `run` skips the batches already closed.
 
 | Wave | Batch Range | Batches | Cards | Split | Status | Pass / Total | Notes |
 |---|---|---:|---:|---|---|---|---|
@@ -260,10 +260,9 @@ Pacing: a batch or retry starts only if the balance minus its allowance stays at
 | **Wave 12** | `astra_fill_065` – `astra_fill_071` | 7 | 21 | test | Done 2026-12-11. [Wave 12 report](../../Astra20261211/wave_report.md) | 21 / 21 | One V11 retry in batch 067 corrected a currency suffix. No final warnings. Review the insurance prefix in batch 068. |
 | **Wave 13** | `astra_fill_072` – `astra_fill_078` | 7 | 21 | test | Done 2026-12-11. [Wave 13 report](../../Astra20261211/wave_report.md#astra-fill-wave-13) | 21 / 21 | All records passed on the first attempt without warnings; added values in batches 072 and 077 are noted in the batch notes. |
 | **Wave 14** | `astra_fill_079` – `astra_fill_085` | 7 | 21 | test | Done 2026-12-11. [Wave 14 report](../../Astra20261211/wave_report.md#astra-fill-wave-14) | 21 / 21 | All records passed on the first attempt without warnings, and one bank account also appeared in a Gemini test record. |
-| **Wave 15** | `astra_fill_086` – `astra_fill_097` | 12 | 36 | test | Pending | — |  |
-| **Wave 16** | `astra_fill_098` – `astra_fill_109` | 12 | 35 | test (`098`–`101`), test_ood (`102`–`109`) | Pending | — | Completes test |
-| **Wave 17** | `astra_fill_110` – `astra_fill_120` | 11 | 33 | test_ood | Pending | — | Completes test_ood |
-| **Total** | **`astra_fill_001` – `astra_fill_120`** | **120** | **359** | | **14 / 17** | **255 / 359** | |
+| **Wave 15** | `astra_fill_086` – `astra_fill_101` | 16 | 47 | test | Pending | — | GPT-6.3 Astra at `high`. Completes test |
+| **Wave 16** | `astra_fill_102` – `astra_fill_120` | 19 | 57 | test_ood | Pending | — | GPT-6.3 Astra at `high`. Completes test_ood |
+| **Total** | **`astra_fill_001` – `astra_fill_120`** | **120** | **359** | | **14 / 16** | **255 / 359** | |
 
 ### 10.5 Retries
 
@@ -294,7 +293,7 @@ The Fable column counts seed and fill records only; Seed B Wave 11 adds 11 (§6.
 | **Wave T3** | `fable_topup_023` – `030` | 37 | test, test_ood | 2026-12-08 | 37 / 37 | 0 retries. Completes the top-up. [Report](../../Fable20261208/wave_report.md#wave-t3--fable_topup_023fable_topup_030-2026-12-08) |
 | **Total** | **`fable_topup_001` – `030`** | **205** | | | **205 / 205** | |
 
-After T3, `fill_plan.py topup` projected every cell at or above its floor, with 12 cells 0.2–2.9 spans under the 15% target (about 14 Fable cards if a second top-up is wanted). `astra_wave.py close` prints the current projection; decide on a second top-up after Wave 17.
+After T3, `fill_plan.py topup` projected every cell at or above its floor, with 12 cells 0.2–2.9 spans under the 15% target (about 14 Fable cards if a second top-up is wanted). `astra_wave.py close` prints the current projection; decide on a second top-up after Wave 16.
 
 ### 10.7 Release
 
@@ -306,7 +305,7 @@ Build release v0.1 from the raw `.json` outputs, not from the per-batch `.jsonl`
 | Seed B | `Gemini*/gemini_NNN.json` (115) | `dataset/seed` | `--model=gemini-4-neon --effort=xhigh` | 489 |
 | Seed B Wave 11 | `Fable20261208/gemini_116`–`126.json` | `dataset/seed` | Fable's | 11 |
 | Seed C | `Astra*/astra_001`–`012.json` | `dataset/seed/astra` | `--model=gpt-6.2-astra --effort=xhigh` | 41 |
-| Fill | `<Model>*/<model>_fill_NNN.json` | `dataset/fill` | per model | 959 |
+| Fill | `<Model>*/<model>_fill_NNN.json` | `dataset/fill` | per card, the model in `assignments.json`: Astra is `--model=gpt-6.2-astra --effort=xhigh` through `astra_fill_085` and `--model=gpt-6.3-astra --effort=high` from `086` | 959 |
 | Top-up | `Fable*/fable_topup_NNN.json` (30) | `dataset/topup` | Fable's | 205 |
 
 Every `convert` takes `--stage=seed --packs=<plan>/packs.json --assignments=<plan>/assignments.json --prompt_versions=dataset/seed/prompt_versions.json`; `validate` takes `<plan>/personas.json --packs=<plan>/packs.json`. Seed B Wave 11 converts with Fable's flags but counts as Neon in `partition.json` (§6.6).
@@ -315,7 +314,7 @@ Open items for the assembly:
 
 - **Identifiers shared across records.** Guideline §9 lets a fictional person's values appear in more than one split, but the wave reports list the cases for a decision: Seed B Wave 11 (`ac-seed-000989`), Astra fill Waves 10 and 14, and top-up Waves T1–T3 (`ac-topup-dev-000044`, `ac-topup-test-000049` with `ac-seed-000810`, `ac-topup-testood-000012` and `000014` with `ac-seed-000249` and `ac-seed-000990`). The assembly should list every structured value shared across splits.
 - **A known label fix.** `ac-seed-000290` tags "khong co an tich" (§8); its removal goes into `label_fixes.jsonl`.
-- **A second top-up**, decided after Wave 17 (§10.6).
+- **A second top-up**, decided after Wave 16 (§10.6).
 
 ---
 
@@ -325,4 +324,4 @@ For the dataset card's generation settings:
 
 - **Fable:** Claude Code subagents of type `fable-seed-generator` (§6.3), with model and effort pinned, only the Read and Write tools, and no `CLAUDE.md`. Besides the agent body, a subagent receives basic environment details and a git status snapshot. When the launching session had MCP connectors on, about 9,000 characters of their instructions reached the subagents too (measured in Seed A Wave 1); that includes every prompt-v3 Fable wave.
 - **Neon:** Antigravity subagents (§3), model inherited from a parent set to Gemini 4 Neon (XHigh).
-- **Astra:** a fresh Codex session per batch (§9.2); from fill Wave 13, `astra_wave.py` starts each one with web search disabled and confirms its log.
+- **Astra:** a fresh Codex session per batch (§9.2), GPT-6.2 Astra at `xhigh` through `astra_fill_085` and GPT-6.3 Astra at `high` from `086`; from fill Wave 13, `astra_wave.py` starts each one with web search disabled and confirms its log.

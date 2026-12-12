@@ -19,7 +19,9 @@ merge      Puts the records of <folder>/retries/<batch>_r<k>.json into <folder>/
            re-serialized. Run `check` again afterwards.
 
 The folder name picks the model: Fable* -> fable_NNN, claude-fable-5-2; Gemini* -> gemini_NNN,
-gemini-4-neon; Astra* -> astra_NNN, gpt-6.2-astra. --plan names the plan directory that holds the
+gemini-4-neon; Astra* -> astra_NNN, gpt-6.2-astra. --model names another model of the folder's family,
+such as gpt-6.3-astra for astra_fill_086 on (astra_wave.py passes it), and the model sets the effort
+(EFFORT). --plan names the plan directory that holds the
 batches/, cards.json, packs.json, assignments.json and personas.json of the batches: dataset/seed by
 default, dataset/seed/astra for an Astra folder. In a plan whose batch files are named
 <model>_fill_NNN.txt (dataset/fill) or <model>_topup_NNN.txt (dataset/topup), batch number 7 means
@@ -40,7 +42,7 @@ WS = DS.parent
 VIPII = DS / "tools" / "vipii.py"
 AGENT = WS / ".claude" / "agents" / "fable-seed-generator.md"
 HALVES = {"fable": "claude-fable-5-2", "gemini": "gemini-4-neon", "astra": "gpt-6.2-astra"}
-EFFORT = {"fable": "high", "gemini": "xhigh", "astra": "xhigh"}
+EFFORT = {"claude-fable-5-2": "high", "gemini-4-neon": "xhigh", "gpt-6.2-astra": "xhigh", "gpt-6.3-astra": "high"}
 REC_KEYS = {"axis_card_id", "persona_id", "tagged_text", "attrs", "persona"}
 ATTR_KEYS = {"ref", "form", "disclosed", "owner", "normalized"}
 
@@ -286,6 +288,8 @@ def cmd_check(folder, first, last, model=None, plan=None, batches=None):
     folder = Path(folder) if Path(folder).is_absolute() else WS / folder
     gen, default_model = half_of(folder)  # the folder names the model that wrote the outputs
     model = model or default_model
+    if model not in EFFORT:
+        sys.exit(f"--model={model}: no effort known for it; add it to EFFORT")
     prefix = batch_prefix(batches, gen)
     plan = plan_dir(plan, prefix)
     assign = json.loads((plan / "assignments.json").read_text(encoding="utf-8"))
@@ -295,7 +299,7 @@ def cmd_check(folder, first, last, model=None, plan=None, batches=None):
     planted = {a["axis_card_id"]: scenarios[a["scenario_id"]]["collision"] for a in assign
                if scenarios.get(a["scenario_id"], {}).get("collision")}
     names = [batch_name(plan, prefix, n) for n in range(int(first), int(last) + 1)]
-    results = [check_batch(folder, b, model, EFFORT[gen], plan, persona_of, planted, packs) for b in names]
+    results = [check_batch(folder, b, model, EFFORT[model], plan, persona_of, planted, packs) for b in names]
 
     print(f"== {folder.name} {names[0]}-{names[-1]}, model {model}, plan {plan.relative_to(WS)}")
     for r in results:

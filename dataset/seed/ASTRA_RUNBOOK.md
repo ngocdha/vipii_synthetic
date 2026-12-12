@@ -8,18 +8,17 @@ Read this file and nothing else before you start. It stands in for `WAVE_PLAN.md
 
 | Wave | Batches | Cards | Split |
 |---|---|---:|---|
-| 15 | `086`–`097` | 36 | test |
-| 16 | `098`–`109` | 35 | test (`098`–`101`), test_ood (`102`–`109`); completes test |
-| 17 | `110`–`120` | 33 | test_ood; completes test_ood |
+| 15 | `086`–`101` | 47 | test; completes test |
+| 16 | `102`–`120` | 57 | test_ood; completes test_ood |
 
-Waves 6–14 ran seven batches. With this tool a batch costs 3–5 points of the five-hour balance instead of 4–13, so from Wave 15 a wave is 11–12 batches, one window each: it needs an opening balance of about 77%.
+From Wave 15 the batches run on GPT-6.3 Astra (`gpt-6.3-astra`) at effort `high`; `astra_fill_001`–`085` stay GPT-6.2 Astra at `xhigh`. `dataset/fill/assignments.json` names each card's model, and `astra_wave.py` takes the model and its effort from there. A wave is one split. At `preflight`'s estimate (5 points a batch, from the last 14 batches until `high`'s own readings replace them), 16 or 19 batches can outgrow one five-hour window: such a wave stops at a quota hold and finishes after the reset.
 
 ## Steps
 
 Run every command from the repository root as `python3 dataset/tools/astra_wave.py <command>`. `preflight`, `run` and `retry` read the shared five-hour balance and start Codex sessions, so they need network access (escalated permissions). `review`, `notes` and `close` need none.
 
-1. **`preflight <first> <last>`** prints the balance, the reset time, the allowance, the expected cost per batch, the opening balance the wave needs and its `next:` line. If `next:` says stop, the wave does not fit in this window: report the balance, the balance needed and the reset time, and stop without starting `run`. The user relaunches the wave after the reset.
-2. **`run <first> <last>`**, in the background. For each batch it checks the quota, starts a fresh `gpt-6.2-astra` session at `xhigh` with the rendered prompt, runs `wave_check.py check`, confirms the session log, records the balance and audits the records. It prints a few lines per batch. It exits 0 when the range is done, 2 at the first batch that needs review, and 3 at a quota hold. At a hold, finish the notes of the batches already closed, report which batches closed and the reset time, and stop; write no wave report yet. A relaunch of the same wave runs `preflight` and `run` over the whole range again: closed batches are skipped, and a batch with a notes file is already reviewed.
+1. **`preflight <first> <last>`** prints the batches' model and effort, the balance, the reset time, the allowance, the expected cost per batch, the opening balance the wave needs and its `next:` line. If `next:` names `run`, start it, even when it expects a quota hold partway (step 2 covers the hold). If `next:` says stop, not one batch fits now: report the balance and the reset time, and stop without starting `run`. The user relaunches the wave after the reset.
+2. **`run <first> <last>`**, in the background. For each batch it checks the quota, starts a fresh session on the batch's model and effort (`gpt-6.3-astra` at `high` from `086`) with the rendered prompt, runs `wave_check.py check`, confirms the session log, records the balance and audits the records. It prints a few lines per batch. It exits 0 when the range is done, 2 at the first batch that needs review, and 3 at a quota hold. At a hold, finish the notes of the batches already closed, report which batches closed and the reset time, and stop; write no wave report yet. A relaunch of the same wave runs `preflight` and `run` over the whole range again: closed batches are skipped, and a batch with a notes file is already reviewed.
 3. **Review each batch as `run` closes it.** `review <n>` prints each card's axes, persona, tagged text, spans and pack. Then `notes <n> <card>=<note> ...` writes the batch's reviewer notes, one note per card: what the PII is, which strings are look-alikes or secrets, and anything a human reviewer should check against the card or pack. Use one `review` call and one `notes` call per batch, sent in the same turn as your next wait on `run` where the tool allows it. When nothing is ready to review, wait on `run` with the longest yield the tool allows; do not poll with short waits or run commands to pass the time.
 4. **When `run` stops with exit 2:**
    - **Fatal line (`F …`):** run `retry <n> <card> "<the fatal line>. <a one-sentence fix>"`. It resumes the batch's own session, merges the corrected record and checks the batch again. Then write `retries/astra_fill_<n>_r<k>.notes.md`, one paragraph on what failed and what changed, and continue with `run <n+1> <last>`. After two failed retries of the same batch, stop and report it (`WAVE_PLAN.md` §10.5); the user plans a rerun or a replacement.
@@ -37,7 +36,7 @@ Write `wave_report.md` in the folder of the wave's last batch; the links in `clo
 
 1. One paragraph: the records and batches, the split, the date, how many passed first time, the retries, the final warnings, and "Review is pending (guideline §11)."
 2. The balance table from `close`.
-3. One paragraph: a fresh session per batch on `gpt-6.2-astra` at `xhigh` with web search disabled; the session logs confirmed (or the `PROBLEM` lines); the balance at preflight and at the first launch; the largest drop in one batch.
+3. One paragraph: a fresh session per batch on `gpt-6.3-astra` at `high` with web search disabled; the session logs confirmed (or the `PROBLEM` lines); the balance at preflight and at the first launch; the largest drop in one batch.
 4. `## Retry and review`, if anything was retried or flagged: one bullet each, with a link to the batch notes.
 5. `## Annotation checks`, from `close`'s audit line.
 6. `## Corpus checks`: the rebuild and its warnings (unchanged or new), shared structured values, the fill count and Astra records by split, and the coverage projection.
